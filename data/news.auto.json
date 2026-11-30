@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-11-30T10:12:23.544Z",
+  "updatedAt": "2026-11-30T14:22:46.537Z",
   "items": [
+    {
+      "id": "39c5aa0c0843",
+      "date": "2026-11-30",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "In this short blog post, we show how we are approaching this challenge at NVIDIA with AutoFA: a new open-source toolkit for failure analysis , designed to move beyond aggregate scores and static…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/nvidia/autofa",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "55e975998e59",
+      "date": "2026-11-30",
+      "title": "Edge AI in wonderland",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "At Arm Create in Shenzhen, I had the pleasure of exploring exactly this topic, showcasing the remarkable progress of edge AI and highlighting how the Arm AI Portal makes pre-optimized AI models more…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "bbaf1e095e5d",
+      "date": "2026-11-30",
+      "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "Google Antigravity 客户端 1.5.17 版本引入隐式差异化配额策略，自定义 Agent 消耗速率提升至默认 Agent 的四倍，且未在更新日志中披露。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "c3b654b95557",
       "date": "2026-11-30",
@@ -8,7 +51,10 @@
       "category": "industry",
       "source": "量子位",
       "summary": "具身智能的训练数据，正从数万小时迈向百万小时量级。 支撑这一轮数据扩张的重要来源，是Ego数据，也就是人类第一视角视频。人操作工具、完成任务的过程被记录下来，为具身模型学习真实世界中的操作提供素材。 从原始视频到可直接用于模型训练的标准数据集，中间仍有一道工程鸿沟。大量清洗、标注和结构化后处理工作，需要规模化、标准化的处理管线承接，而这些基础设施尚不完善。…",
-      "tags": ["国内", "AI"],
+      "tags": [
+        "国内",
+        "AI"
+      ],
       "link": "https://www.qbitai.com/2026/11/513919.html",
       "auto": true,
       "sourceId": "qbitai"
@@ -20,7 +66,10 @@
       "category": "release",
       "source": "量子位",
       "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。 日前，百川智能与国家超级计算济南中心在济南签署战略合作协议。百川医疗增强大模型 Baichuan-M4依托济南超算算力完成省级智能平台署，正式接入“山东省医疗健康人工智能服务平台”，成为其循证底座模型。 国家超级计算济南中心主任吴晓明表示，稳定超算算力是省级医疗 AI…",
-      "tags": ["国内", "AI"],
+      "tags": [
+        "国内",
+        "AI"
+      ],
       "link": "https://www.qbitai.com/2026/11/513915.html",
       "auto": true,
       "sourceId": "qbitai"
@@ -32,7 +81,10 @@
       "category": "industry",
       "source": "量子位",
       "summary": "11月27日，由智次方·物联网智库主办的 “2027中国AIoT产业年会暨创新私董会” 在深圳柏悦酒店举行。本届大会以“AIoT 3.0”为核心主题，围绕“物理AI觉醒·AIoT中年破局”，汇聚产业研究者与企业代表，通过重磅成果发布、主题分享、圆桌对话等形式，共同探讨AIoT产业的新变化与新机遇。本次大会也得到了…",
-      "tags": ["国内", "AI"],
+      "tags": [
+        "国内",
+        "AI"
+      ],
       "link": "https://www.qbitai.com/2026/11/513878.html",
       "auto": true,
       "sourceId": "qbitai"
@@ -44,7 +96,10 @@
       "category": "industry",
       "source": "量子位",
       "summary": "11月26日，中国电信天翼云与无问芯穹合资设立的北京翼芯智能科技有限公司（以下简称“翼芯智能”）正式揭牌 。翼芯智能致力于打造行业领先的推理技术服务提供商，将以更高性价比、更高吞吐的Token产能提升国产算力在推理场景下的实际效能，推动国内主流大模型低成本、规模化产业落地， 支撑国家科技自立自强，筑牢国家人工智能发展与安全的技术底座。…",
-      "tags": ["国内", "AI"],
+      "tags": [
+        "国内",
+        "AI"
+      ],
       "link": "https://www.qbitai.com/2026/11/513872.html",
       "auto": true,
       "sourceId": "qbitai"
@@ -56,7 +111,10 @@
       "category": "release",
       "source": "量子位",
       "summary": "不用传统仿真器也不上真机训练 ，AI自己就能在虚拟世界里把抓取、折叠这些复杂技能给自学通了？！ 要知道之前聊到世界模型，大家多少有点憋屈。模型大多只能用于策略评估，等机器人学好技能，再拉进来打分。 没人敢真把它当成训练场。 为什么？因为很多模型的物理预测不够准确，推演中经常出现穿模或运动失真。如果在其中直接进行策略迭代，智能体会因为错误的物理反馈而学到无法落地的动作。…",
-      "tags": ["国内", "AI"],
+      "tags": [
+        "国内",
+        "AI"
+      ],
       "link": "https://www.qbitai.com/2026/11/513865.html",
       "auto": true,
       "sourceId": "qbitai"
@@ -68,7 +126,10 @@
       "category": "industry",
       "source": "量子位",
       "summary": "关于最近闹得沸沸扬扬的“前沿AI实验室攻破RSA”传闻，Claude又搁着自抛自扣上了…… 就在刚刚，Anthropic工程师Steve Weis突然在推特上甩出一个网站链接。 配文只有干巴巴的一行字：“密码学事件审查组。” 这短短4个字，直接让无数吃瓜群众以为：Claude终于要来认领破解RSA-2048背后的，“某前沿实验室”了。…",
-      "tags": ["国内", "AI"],
+      "tags": [
+        "国内",
+        "AI"
+      ],
       "link": "https://www.qbitai.com/2026/11/513838.html",
       "auto": true,
       "sourceId": "qbitai"
@@ -80,7 +141,10 @@
       "category": "tool",
       "source": "InfoQ 中文站",
       "summary": "Steve Yegge 从高调预言“IDE 已死”“50% 工程师将被裁”，转向亲历多 Agent 协作的工程瓶颈，最终自建并发系统 Gas Town 探索可扩展 AI 编程范式。",
-      "tags": ["国内", "工程实践"],
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
       "link": "https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&utm_medium=article",
       "auto": true,
       "sourceId": "infoq-cn"
@@ -92,7 +156,10 @@
       "category": "tool",
       "source": "InfoQ 中文站",
       "summary": "该源未提供摘要，点原文查看",
-      "tags": ["国内", "工程实践"],
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
       "link": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article",
       "auto": true,
       "sourceId": "infoq-cn"
@@ -104,7 +171,10 @@
       "category": "release",
       "source": "InfoQ 中文站",
       "summary": "面对社区质疑，创始人 Theo 在社交平台 X 上一度情绪失控，放话“今晚就闭源 T3 Code”，尽管他随后又公开否认了闭源计划，但这场风波，已经把 AI 编程工具在隐私采集与权限越界上的灰色地带摆上了台面。",
-      "tags": ["国内", "工程实践"],
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
       "link": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH?utm_source=rss&utm_medium=article",
       "auto": true,
       "sourceId": "infoq-cn"
@@ -116,7 +186,10 @@
       "category": "tool",
       "source": "InfoQ 中文站",
       "summary": "Chartify 是基于 Snowflake Cortex Agent 构建的 Streamlit 应用，通过编码化15条图表设计规则（源自作者经验、权威书籍与论文）实现自动化图表推荐与渲染。项目关键挑战在于确保 Agent 推荐与最终可视化结果严格一致，过程中发现并定位了一个影响排序逻辑的深层 Bug。",
-      "tags": ["国内", "工程实践"],
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
       "link": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF?utm_source=rss&utm_medium=article",
       "auto": true,
       "sourceId": "infoq-cn"
@@ -128,7 +201,9 @@
       "category": "tool",
       "source": "Simon Willison",
       "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these…",
-      "tags": ["实践"],
+      "tags": [
+        "实践"
+      ],
       "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "auto": true,
       "sourceId": "simonwillison"
@@ -140,7 +215,9 @@
       "category": "tool",
       "source": "Hugging Face Blog",
       "summary": "Two goals I had two goals. The first was to see how easy it is to generate videos with diffusers on Trainium3. Not the simple clips from the examples: I wanted to make short films from a script,…",
-      "tags": ["开源"],
+      "tags": [
+        "开源"
+      ],
       "link": "https://huggingface.co/blog/video-trainium3",
       "auto": true,
       "sourceId": "huggingface"
@@ -152,7 +229,9 @@
       "category": "release",
       "source": "Hugging Face Blog",
       "summary": "Quick start You can choose Hardware , Model , and llama.cpp build in the Configuration sidebar. The current hardware choices are Radeon 8060S (gfx1151) and Radeon AI Pro R9700S (gfx1201).",
-      "tags": ["开源"],
+      "tags": [
+        "开源"
+      ],
       "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "auto": true,
       "sourceId": "huggingface"
@@ -164,7 +243,9 @@
       "category": "tool",
       "source": "Hugging Face Blog",
       "summary": "This latest version of Parse significantly extends its ability to read charts and tables, especially in more difficult and ambiguous cases. For example, bar charts or other plots that do not have any…",
-      "tags": ["开源"],
+      "tags": [
+        "开源"
+      ],
       "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
       "auto": true,
       "sourceId": "huggingface"
@@ -176,7 +257,9 @@
       "category": "tool",
       "source": "Hugging Face Blog",
       "summary": "This is an aspirational blog series for aspirational readers. We (us, the community, you) want to build our own agent swarms because they're exciting, challenging, and increasingly capable.…",
-      "tags": ["开源"],
+      "tags": [
+        "开源"
+      ],
       "link": "https://huggingface.co/blog/training-swarms",
       "auto": true,
       "sourceId": "huggingface"
@@ -188,7 +271,9 @@
       "category": "tool",
       "source": "Hugging Face Blog",
       "summary": "To better understand what that requires, we interviewed 17 scientists working in the natural, applied, and social sciences about the responsible development of AI agents. These systems can use tools…",
-      "tags": ["开源"],
+      "tags": [
+        "开源"
+      ],
       "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
       "auto": true,
       "sourceId": "huggingface"
@@ -200,7 +285,9 @@
       "category": "tool",
       "source": "Hugging Face Blog",
       "summary": "We built a small voice agent to close that gap, using CUGA as the agent harness. This post explains the use case and what we learned. You can try it yourself in CUGA Apps .",
-      "tags": ["开源"],
+      "tags": [
+        "开源"
+      ],
       "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
       "auto": true,
       "sourceId": "huggingface"
@@ -212,7 +299,9 @@
       "category": "release",
       "source": "OpenAI News",
       "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "tags": ["OpenAI"],
+      "tags": [
+        "OpenAI"
+      ],
       "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "auto": true,
       "sourceId": "openai"
@@ -224,7 +313,9 @@
       "category": "release",
       "source": "OpenAI News",
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "tags": ["OpenAI"],
+      "tags": [
+        "OpenAI"
+      ],
       "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
       "auto": true,
       "sourceId": "openai"
@@ -236,7 +327,9 @@
       "category": "tool",
       "source": "OpenAI News",
       "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "tags": ["OpenAI"],
+      "tags": [
+        "OpenAI"
+      ],
       "link": "https://openai.com/business/customer-stories/intentful-dots",
       "auto": true,
       "sourceId": "openai"
@@ -248,7 +341,9 @@
       "category": "release",
       "source": "OpenAI News",
       "summary": "“Solving this for one repository is easy. The challenge is solving it at scale,” says Victor Coelho, Senior Software Engineer at iFood. “The Remote Agents Platform is designed to make it possible to…",
-      "tags": ["OpenAI"],
+      "tags": [
+        "OpenAI"
+      ],
       "link": "https://openai.com/business/customer-stories/ifood",
       "auto": true,
       "sourceId": "openai"
@@ -260,7 +355,9 @@
       "category": "release",
       "source": "OpenAI News",
       "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "tags": ["OpenAI"],
+      "tags": [
+        "OpenAI"
+      ],
       "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "auto": true,
       "sourceId": "openai"
@@ -272,7 +369,9 @@
       "category": "release",
       "source": "Google DeepMind Blog",
       "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "tags": ["Google"],
+      "tags": [
+        "Google"
+      ],
       "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "auto": true,
       "sourceId": "deepmind"
@@ -284,7 +383,9 @@
       "category": "release",
       "source": "OpenAI News",
       "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "tags": ["OpenAI"],
+      "tags": [
+        "OpenAI"
+      ],
       "link": "https://openai.com/index/introducing-shirudo",
       "auto": true,
       "sourceId": "openai"
@@ -296,7 +397,9 @@
       "category": "release",
       "source": "OpenAI News",
       "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get…",
-      "tags": ["OpenAI"],
+      "tags": [
+        "OpenAI"
+      ],
       "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
       "auto": true,
       "sourceId": "openai"
@@ -308,7 +411,9 @@
       "category": "release",
       "source": "OpenAI News",
       "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "tags": ["OpenAI"],
+      "tags": [
+        "OpenAI"
+      ],
       "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
       "auto": true,
       "sourceId": "openai"
@@ -320,7 +425,9 @@
       "category": "release",
       "source": "Google DeepMind Blog",
       "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "tags": ["Google"],
+      "tags": [
+        "Google"
+      ],
       "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "auto": true,
       "sourceId": "deepmind"
@@ -332,7 +439,9 @@
       "category": "release",
       "source": "Google DeepMind Blog",
       "summary": "Google introduces Gemini 4 Neon, delivering frontier-level intelligence for complex coding and analysis at a lower cost. See what's new.",
-      "tags": ["Google"],
+      "tags": [
+        "Google"
+      ],
       "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
       "auto": true,
       "sourceId": "deepmind"
@@ -344,7 +453,9 @@
       "category": "release",
       "source": "Google DeepMind Blog",
       "summary": "该源未提供摘要，点原文查看",
-      "tags": ["Google"],
+      "tags": [
+        "Google"
+      ],
       "link": "https://deepmind.google/blog/genie-4-is-now-available/",
       "auto": true,
       "sourceId": "deepmind"
@@ -356,7 +467,9 @@
       "category": "release",
       "source": "Google DeepMind Blog",
       "summary": "该源未提供摘要，点原文查看",
-      "tags": ["Google"],
+      "tags": [
+        "Google"
+      ],
       "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
       "auto": true,
       "sourceId": "deepmind"
@@ -368,7 +481,9 @@
       "category": "release",
       "source": "Google DeepMind Blog",
       "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "tags": ["Google"],
+      "tags": [
+        "Google"
+      ],
       "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
       "auto": true,
       "sourceId": "deepmind"
