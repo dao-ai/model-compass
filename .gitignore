@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+.env*
+.DS_Store
+*.log
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# 本地数据库（用 seed 重新生成）
+prisma/ai-hub.db*
+
+# 打包产物 / 临时文件
+ai-hub-source.zip
+.tmp-tool-results/
+.export-stash/
+preview/
