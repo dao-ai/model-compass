@@ -27,7 +27,15 @@ jobs:
           node-version: 22
 
       # 仓库暂未提交 package-lock.json，用 npm install；
-      # 提交 lock 后可改回 npm ci
+      # 按 package.json 内容缓存 npm 缓存目录，命中后装包只需几十秒；
+      # 提交 lock 后可改成 npm ci + 缓存 key 带上 lock 哈希
+      - name: Cache npm
+        uses: actions/cache@v4
+        with:
+          path: ~/.npm
+          key: npm-${{ hashFiles('package.json') }}
+          restore-keys: npm-
+
       - run: npm install --no-audit --no-fund
 
       # 静态导出：后台 /admin 会被脚本临时移走；
