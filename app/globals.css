@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #08080a;
+  --color-panel: #0f1013;
+  --color-panel-2: #16171c;
+  --color-line: #26272e;
+  --color-fg: #eceef2;
+  --color-muted: #8d919c;
+  --color-dim: #5f636d;
+  --color-brand: #6ee7ff;
+  --color-brand-2: #a78bfa;
+  --color-open: #4ade80;
+  --color-closed: #fbbf24;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+* {
+  border-color: var(--color-line);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 细颗粒噪点，避免大面积纯黑发闷 */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.5;
+  background-image: radial-gradient(
+    circle at 1px 1px,
+    rgba(255, 255, 255, 0.04) 1px,
+    transparent 0
+  );
+  background-size: 3px 3px;
+}
+
+::selection {
+  background: rgba(110, 231, 255, 0.25);
+}
+
+.glow {
+  background: radial-gradient(
+    60% 55% at 50% 0%,
+    rgba(110, 231, 255, 0.1) 0%,
+    rgba(167, 139, 250, 0.06) 40%,
+    transparent 75%
+  );
+}
+
+.card-hover {
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+.card-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(110, 231, 255, 0.35);
+  background: var(--color-panel-2);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.fade-up {
+  animation: fade-up 0.5s ease both;
+}
