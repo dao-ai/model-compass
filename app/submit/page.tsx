@@ -17,7 +17,7 @@ export default function SubmitPage() {
       </div>
 
       <p className="mt-6 text-[12px] leading-relaxed text-dim">
-        本站为个人整理型资料库，提交入口接后台后可改为在线表单；当前可先通过站点管理员登记。
+        本站为人工整理的模型索引，提交入口接后台后可改为在线表单；当前可先通过站点管理员登记。
       </p>
     </main>
   );

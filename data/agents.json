@@ -84,7 +84,7 @@
     "category": "research",
     "pricing": "freemium",
     "summary": "搜索型问答引擎，每条结论附来源链接，适合快速做事实核查与行业调研。",
-    "features": ["带引用回答", "多模型可选", "Space 资料库", "合规来源标注"],
+    "features": ["带引用回答", "多模型可选", "Spaces 知识空间", "合规来源标注"],
     "platforms": ["Web", "iOS", "Android"],
     "releaseDate": "2022-08",
     "tags": ["检索", "引用", "调研"],

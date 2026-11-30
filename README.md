@@ -105,7 +105,7 @@ npm run collect && npm run build                     # 正式采集并重建
 
 ## 数据层：SQLite + Prisma
 
-内容不再写死在 TS 文件里，改为存进 SQLite（`prisma/ai-hub.db`），页面通过 `lib/store.ts` 异步读库。
+内容不再写死在 TS 文件里，改为存进 SQLite（`prisma/model-compass.db`），页面通过 `lib/store.ts` 异步读库。
 `data/*.json` 只是初始化种子，同时也是「库读不到」时的兜底，所以忘了 seed 也不会白屏。
 
 ```
@@ -135,7 +135,7 @@ npm run db:studio   # 想直接看表就用这个
 
 ## 数据存储：SQLite + Prisma
 
-前台数据不再直接读 `data/*.json`，而是读数据库（`prisma/ai-hub.db`），JSON 只在库为空时兜底。
+前台数据不再直接读 `data/*.json`，而是读数据库（`prisma/model-compass.db`），JSON 只在库为空时兜底。
 
 ```
 prisma/schema.prisma   # 一张 Entry 表：kind/slug/title/date/order/data(JSON)

@@ -5,7 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { PrismaClient } from "@prisma/client";
 
-const dbPath = path.join(process.cwd(), "prisma", "ai-hub.db");
+const dbPath = path.join(process.cwd(), "prisma", "model-compass.db");
 const prisma = new PrismaClient({ datasources: { db: { url: `file:${dbPath}` } } });
 
 const MAP = [

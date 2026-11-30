@@ -173,7 +173,7 @@ node scripts/collect.mjs --source=qbitai --limit=3`}
             title="挂定时任务"
             body="服务器 crontab 每天两次；GitHub 托管则启用仓库里的 .github/workflows/collect.yml。"
             code={`# crontab -e  (每天 08:10 与 20:10)
-10 8,20 * * * cd /path/to/ai-hub && npm run collect && npm run build`}
+10 8,20 * * * cd /path/to/model-compass && npm run collect && npm run build`}
           />
         </div>
       </section>
