@@ -18,10 +18,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
 
-      # 用 npm install 而非 npm ci：仓库暂未提交 package-lock.json
-      # （需要锁定版本时：本地跑一次 npm install，把 package-lock.json 提交上来，再把这里改回 npm ci）
-      - run: npm install --no-audit --no-fund
+      - run: npm ci
 
       - name: 抓取 RSS
         run: npm run collect
