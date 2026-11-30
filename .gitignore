@@ -8,7 +8,8 @@ tsconfig.tsbuildinfo
 next-env.d.ts
 
 # 本地数据库（用 seed 重新生成）
-prisma/ai-hub.db*
+prisma/*.db
+prisma/*.db-*
 
 # 打包产物 / 临时文件
 ai-hub-source.zip
