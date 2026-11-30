@@ -1,0 +1,216 @@
+"use client";
+
+import Link from "next/link";
+import { useMemo } from "react";
+import { useSearchParams } from "next/navigation";
+import { Rss, RefreshCw, Shuffle } from "lucide-react";
+import { balanceItems } from "@/lib/balance";
+import { monthLabel } from "@/lib/format";
+import { newsCategoryLabels } from "@/data/news";
+import type { NewsItem } from "@/lib/types";
+
+const cats = ["all", "release", "industry", "paper", "tool"] as const;
+
+type Stats = {
+  total: number;
+  manual: number;
+  auto: number;
+  okSources: number;
+  totalSources: number;
+};
+
+/**
+ * 资讯时间线。筛选与排序都在客户端完成：
+ * 一是点击即时响应，不用整页刷新；二是静态导出后仍可用（URL 参数在浏览器里读）。
+ */
+export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) {
+  const params = useSearchParams();
+  const cat = params.get("cat") ?? "all";
+  const src = params.get("src") ?? "all";
+  const order = params.get("order") ?? "balanced";
+
+  const sorted = useMemo(
+    () =>
+      order === "time"
+        ? [...items].sort((a, b) => b.date.localeCompare(a.date))
+        : balanceItems(items, { window: 6 }),
+    [items, order],
+  );
+
+  const list = useMemo(() => {
+    let out = sorted;
+    if (cat !== "all") out = out.filter((n) => n.category === cat);
+    if (src === "auto") out = out.filter((n) => n.auto);
+    if (src === "manual") out = out.filter((n) => !n.auto);
+    return out;
+  }, [sorted, cat, src]);
+
+  const groups = useMemo(() => {
+    const map = new Map<string, NewsItem[]>();
+    for (const n of list) {
+      const key = monthLabel(n.date);
+      if (!map.has(key)) map.set(key, []);
+      map.get(key)!.push(n);
+    }
+    return Array.from(map.entries());
+  }, [list]);
+
+  const qs = (patch: { cat?: string; src?: string; order?: string }) => {
+    const next = { cat, src, order, ...patch };
+    const p = new URLSearchParams();
+    if (next.cat !== "all") p.set("cat", next.cat);
+    if (next.src !== "all") p.set("src", next.src);
+    if (next.order !== "balanced") p.set("order", next.order);
+    const str = p.toString();
+    return str ? `/news?${str}` : "/news";
+  };
+
+  return (
+    <>
+      <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-xl border border-line bg-panel/60 px-4 py-3 text-[11.5px] text-muted">
+        <span className="inline-flex items-center gap-1.5 text-brand/90">
+          <Rss className="h-3.5 w-3.5" />
+          自动采集
+        </span>
+        <span className="text-line">|</span>
+        <span>
+          {stats.okSources}/{stats.totalSources} 源正常
+        </span>
+        <span className="text-line">|</span>
+        <span>
+          库存 {stats.total} 条（人工 {stats.manual} / 自动 {stats.auto}）
+        </span>
+        <Link
+          href="/sources"
+          className="ml-auto inline-flex items-center gap-1 text-brand/80 transition hover:text-brand"
+        >
+          <RefreshCw className="h-3 w-3" />
+          源状态
+        </Link>
+      </div>
+
+      <div className="mt-5 flex flex-wrap items-center gap-2">
+        {cats.map((c) => (
+          <Link
+            key={c}
+            href={qs({ cat: c })}
+            className={
+              cat === c
+                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
+                : "rounded-full border border-line bg-panel px-3 py-1 text-[12px] text-muted transition hover:border-brand/30 hover:text-fg"
+            }
+          >
+            {c === "all"
+              ? "全部"
+              : newsCategoryLabels[c as keyof typeof newsCategoryLabels]}
+          </Link>
+        ))}
+        <span className="mx-1 text-[11px] text-line">|</span>
+        {[
+          { k: "all", label: "全部来源" },
+          { k: "auto", label: "仅自动" },
+          { k: "manual", label: "仅人工" },
+        ].map((o) => (
+          <Link
+            key={o.k}
+            href={qs({ src: o.k })}
+            className={
+              src === o.k
+                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
+                : "rounded-full border border-line bg-panel px-3 py-1 text-[12px] text-dim transition hover:border-brand/30 hover:text-fg"
+            }
+          >
+            {o.label}
+          </Link>
+        ))}
+      </div>
+
+      <div className="mt-2.5 flex flex-wrap items-center gap-2">
+        <span className="mr-1 inline-flex items-center gap-1.5 text-[11.5px] text-dim">
+          <Shuffle className="h-3.5 w-3.5" />
+          排序
+        </span>
+        {[
+          { k: "balanced", label: "来源均衡" },
+          { k: "time", label: "纯时间序" },
+        ].map((o) => (
+          <Link
+            key={o.k}
+            href={qs({ order: o.k })}
+            className={
+              order === o.k
+                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
+                : "rounded-full border border-line bg-panel px-3 py-1 text-[12px] text-dim transition hover:border-brand/30 hover:text-fg"
+            }
+          >
+            {o.label}
+          </Link>
+        ))}
+        <span className="ml-1 text-[11px] text-dim">
+          {order === "time"
+            ? "严格按发布时间倒序"
+            : "以时间为主，同一来源不连续、同一分类不超过 2 条"}
+        </span>
+      </div>
+
+      <div className="mt-10 space-y-10">
+        {groups.map(([month, group]) => (
+          <section key={month}>
+            <h2 className="mb-3 text-[12px] uppercase tracking-widest text-dim">{month}</h2>
+            <div className="relative space-y-3 border-l border-line/70 pl-5">
+              {group.map((n) => (
+                <article
+                  key={n.id}
+                  className="relative rounded-xl border border-line bg-panel p-4 transition hover:border-brand/30"
+                >
+                  <span className="absolute -left-[25px] top-6 h-1.5 w-1.5 rounded-full bg-brand/70" />
+                  <div className="flex flex-wrap items-center gap-2 text-[11.5px]">
+                    <span className="font-mono text-dim">{n.date}</span>
+                    <span className="rounded border border-line px-1.5 py-0.5 text-muted">
+                      {newsCategoryLabels[n.category]}
+                    </span>
+                    {n.auto && (
+                      <span className="rounded border border-brand/25 bg-brand/10 px-1.5 py-0.5 text-[10.5px] text-brand/90">
+                        自动
+                      </span>
+                    )}
+                    <span className="text-dim">{n.source}</span>
+                  </div>
+                  <h3 className="mt-2 text-[14.5px] font-medium leading-snug">{n.title}</h3>
+                  <p className="mt-2 text-[12.5px] leading-relaxed text-muted">{n.summary}</p>
+                  <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                    {n.tags.map((t) => (
+                      <span
+                        key={t}
+                        className="rounded border border-line bg-panel-2 px-1.5 py-0.5 text-[10.5px] text-muted"
+                      >
+                        {t}
+                      </span>
+                    ))}
+                    {n.link && (
+                      <a
+                        href={n.link}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="ml-auto text-[11.5px] text-brand/80 hover:text-brand"
+                      >
+                        原文 →
+                      </a>
+                    )}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        ))}
+      </div>
+
+      {list.length === 0 && (
+        <div className="mt-10 rounded-xl border border-dashed border-line py-16 text-center">
+          <p className="text-[13px] text-muted">这个分类下还没有内容</p>
+          <p className="mt-1 text-[12px] text-dim">换个分类，或等下一次采集</p>
+        </div>
+      )}
+    </>
+  );
+}
