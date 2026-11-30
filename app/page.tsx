@@ -1,0 +1,210 @@
+import Link from "next/link";
+import { ArrowRight, Search, Layers, Bot, Newspaper, LineChart } from "lucide-react";
+import { modelTypeLabels } from "@/data/models";
+import { categoryLabels } from "@/data/agents";
+import { getBalancedNews, getNewsStats, newsCategoryLabels } from "@/lib/news";
+import { getAgents, getModels } from "@/lib/store";
+import { ModelCard } from "@/components/model-card";
+import { AgentCard } from "@/components/agent-card";
+
+const entries = [
+  { href: "/models?type=llm", icon: Layers, title: "语言模型", desc: "对话、推理、代码" },
+  { href: "/models?type=multimodal", icon: Layers, title: "多模态", desc: "图文音视频统一" },
+  { href: "/models?type=image", icon: Layers, title: "图像生成", desc: "文生图 / 编辑" },
+  { href: "/models?type=video", icon: Layers, title: "视频生成", desc: "短片与多镜头" },
+  { href: "/agents", icon: Bot, title: "Agent 产品", desc: "编程 / 办公 / 工作流" },
+  { href: "/news", icon: Newspaper, title: "资讯动态", desc: "发布与行业变化" },
+];
+
+export default async function HomePage() {
+  const models = await getModels();
+  const agents = await getAgents();
+  const newsStats = await getNewsStats();
+  const featured = models.slice(0, 6);
+  const featuredAgents = agents.slice(0, 3);
+  const latestNews = (await getBalancedNews()).slice(0, 4);
+
+  return (
+    <main>
+      {/* Hero */}
+      <section className="relative overflow-hidden">
+        <div className="glow pointer-events-none absolute inset-x-0 top-0 h-[420px]" />
+        <div className="relative mx-auto max-w-6xl px-5 pb-14 pt-16 md:pt-24">
+          <div className="fade-up inline-flex items-center gap-2 rounded-full border border-line bg-panel/60 px-3 py-1 text-[12px] text-muted">
+            <span className="h-1.5 w-1.5 rounded-full bg-brand" />
+            已收录 {models.length} 个模型 · {agents.length} 个 Agent 产品
+          </div>
+
+          <h1 className="fade-up mt-6 max-w-3xl text-balance text-[34px] font-semibold leading-[1.15] tracking-tight md:text-[52px]">
+            把模型、Agent 和 AI 动态
+            <br />
+            <span className="bg-gradient-to-r from-brand to-brand-2 bg-clip-text text-transparent">
+              收进一个地方
+            </span>
+          </h1>
+
+          <p className="fade-up mt-5 max-w-xl text-[14px] leading-relaxed text-muted md:text-[15px]">
+            按能力、厂商、开源状态查模型，按场景找 Agent 工具，按时间线跟行业变化。
+            不做资讯搬运，只做能查、能比、能用的结构化资料。
+          </p>
+
+          {/* 搜索 */}
+          <form action="/models" className="fade-up mt-8 flex max-w-xl gap-2">
+            <div className="relative flex-1">
+              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-dim" />
+              <input
+                name="q"
+                placeholder="搜模型名、厂商或标签，例如 Claude / 视频 / 开源"
+                className="h-12 w-full rounded-xl border border-line bg-panel pl-10 pr-4 text-[14px] text-fg outline-none transition placeholder:text-dim focus:border-brand/50 focus:bg-panel-2"
+              />
+            </div>
+            <button
+              type="submit"
+              className="h-12 shrink-0 rounded-xl bg-brand px-5 text-[14px] font-medium text-ink transition hover:bg-brand/85"
+            >
+              搜索
+            </button>
+          </form>
+
+          {/* 分类入口 */}
+          <div className="fade-up mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+            {entries.map((e) => (
+              <Link
+                key={e.title}
+                href={e.href}
+                className="group rounded-xl border border-line bg-panel/60 p-3.5 transition hover:border-brand/35 hover:bg-panel-2"
+              >
+                <e.icon className="h-4 w-4 text-brand/80" />
+                <div className="mt-2.5 text-[13px] font-medium">{e.title}</div>
+                <div className="mt-0.5 text-[11.5px] text-dim">{e.desc}</div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 模型 */}
+      <section className="mx-auto max-w-6xl px-5">
+        <SectionHead
+          title="热门模型"
+          desc="按使用频率与讨论热度挑选，完整列表可筛选对比"
+          href="/models"
+          linkText="全部模型"
+        />
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {featured.map((m) => (
+            <ModelCard key={m.slug} model={m} />
+          ))}
+        </div>
+      </section>
+
+      {/* Agent */}
+      <section className="mx-auto mt-16 max-w-6xl px-5">
+        <SectionHead
+          title="Agent 与工具"
+          desc="从会聊天到能干活，按场景挑"
+          href="/agents"
+          linkText="全部 Agent"
+        />
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {featuredAgents.map((a) => (
+            <AgentCard key={a.slug} agent={a} />
+          ))}
+        </div>
+      </section>
+
+      {/* 对比入口 */}
+      <section className="mx-auto mt-16 max-w-6xl px-5">
+        <Link
+          href="/compare"
+          className="group relative flex flex-col justify-between gap-6 overflow-hidden rounded-2xl border border-line bg-gradient-to-br from-panel-2 to-panel p-7 transition hover:border-brand/35 md:flex-row md:items-center"
+        >
+          <div>
+            <div className="flex items-center gap-1.5 text-[12px] text-brand">
+              <LineChart className="h-3.5 w-3.5" />
+              横向对比
+            </div>
+            <h3 className="mt-2 text-[22px] font-semibold tracking-tight">
+              一次比清 4 个模型的上下文、价格与定位
+            </h3>
+            <p className="mt-2 max-w-lg text-[13px] leading-relaxed text-muted">
+              勾选候选模型，按统一维度并排查看，避免被单点营销参数误导。
+            </p>
+          </div>
+          <span className="inline-flex shrink-0 items-center gap-2 rounded-xl border border-line bg-ink/40 px-4 py-2.5 text-[13px] transition group-hover:border-brand/40 group-hover:text-brand">
+            开始对比 <ArrowRight className="h-4 w-4" />
+          </span>
+        </Link>
+      </section>
+
+      {/* 资讯 */}
+      <section className="mx-auto mt-16 max-w-6xl px-5">
+        <SectionHead
+          title="最新动态"
+          desc={`自动采集 ${newsStats.totalSources} 个源 · 上次跑批 ${newsStats.lastRun}`}
+          href="/news"
+          linkText="全部资讯"
+        />
+        <div className="divide-y divide-line/70 overflow-hidden rounded-xl border border-line bg-panel/60">
+          {latestNews.map((n) => (
+            <Link
+              key={n.id}
+              href="/news"
+              className="group flex flex-col gap-2 px-5 py-4 transition hover:bg-panel-2 md:flex-row md:items-center md:gap-6"
+            >
+              <span className="w-24 shrink-0 font-mono text-[11.5px] text-dim">
+                {n.date}
+              </span>
+              <span className="shrink-0 rounded-md border border-line px-1.5 py-0.5 text-[10.5px] text-muted">
+                {newsCategoryLabels[n.category]}
+              </span>
+              <span className="text-[13.5px] text-fg/90 transition group-hover:text-fg">
+                {n.title}
+              </span>
+              <span className="ml-auto hidden text-[11px] text-dim lg:block">
+                {n.source}
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* 数据说明 */}
+      <section id="data-note" className="mx-auto mt-16 max-w-6xl px-5">
+        <div className="rounded-xl border border-line/70 bg-panel/40 p-5 text-[12.5px] leading-relaxed text-muted">
+          <span className="font-medium text-fg">数据说明：</span>
+          当前为种子数据，参数与价格整理自公开信息，可能滞后于厂商最新调整。
+          正式对外发布前请按官网逐条核对，或接入自动采集更新。
+        </div>
+      </section>
+    </main>
+  );
+}
+
+function SectionHead({
+  title,
+  desc,
+  href,
+  linkText,
+}: {
+  title: string;
+  desc: string;
+  href: string;
+  linkText: string;
+}) {
+  return (
+    <div className="mb-4 flex items-end justify-between gap-4">
+      <div>
+        <h2 className="text-[19px] font-semibold tracking-tight">{title}</h2>
+        <p className="mt-1 text-[12.5px] text-muted">{desc}</p>
+      </div>
+      <Link
+        href={href}
+        className="group inline-flex shrink-0 items-center gap-1 text-[12.5px] text-muted transition hover:text-brand"
+      >
+        {linkText}
+        <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
+      </Link>
+    </div>
+  );
+}
