@@ -52,7 +52,7 @@
     {
       "id": "arxiv-cl",
       "name": "arXiv cs.CL",
-      "url": "http://export.arxiv.org/rss/cs.CL",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
       "kind": "paper",
       "lang": "en",
       "categoryHint": "paper",
@@ -64,7 +64,7 @@
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
-      "url": "http://export.arxiv.org/rss/cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
       "kind": "paper",
       "lang": "en",
       "categoryHint": "paper",
