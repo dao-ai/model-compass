@@ -1,0 +1,85 @@
+{
+  "updatedAt": "2026-11-30T10:12:23.544Z",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "fetched": 8,
+      "kept": 8,
+      "filtered": 0,
+      "ms": 1241
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "status": "ok",
+      "fetched": 6,
+      "kept": 6,
+      "filtered": 0,
+      "ms": 397
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "fetched": 6,
+      "kept": 6,
+      "filtered": 0,
+      "ms": 637
+    },
+    {
+      "id": "simonwillison",
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "status": "ok",
+      "fetched": 4,
+      "kept": 1,
+      "filtered": 3,
+      "ms": 1160
+    },
+    {
+      "id": "arxiv-cl",
+      "name": "arXiv cs.CL",
+      "url": "http://export.arxiv.org/rss/cs.CL",
+      "status": "empty",
+      "fetched": 0,
+      "kept": 0,
+      "filtered": 0,
+      "ms": 644
+    },
+    {
+      "id": "arxiv-ai",
+      "name": "arXiv cs.AI",
+      "url": "http://export.arxiv.org/rss/cs.AI",
+      "status": "empty",
+      "fetched": 0,
+      "kept": 0,
+      "filtered": 0,
+      "ms": 507
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "url": "https://www.qbitai.com/wp-json/wp/v2/posts?per_page=8&_fields=id,link,title,excerpt,content,date",
+      "status": "ok",
+      "fetched": 6,
+      "kept": 6,
+      "filtered": 0,
+      "ms": 1660
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文站",
+      "url": "https://www.infoq.cn/feed",
+      "status": "ok",
+      "fetched": 4,
+      "kept": 4,
+      "filtered": 0,
+      "ms": 160
+    }
+  ]
+}
