@@ -1,11 +1,15 @@
-[{
-  "id": "r-1",
-  "title": "提示词工程指南",
-  "type": "文档",
-  "level": "入门",
-  "summary": "从角色设定、结构化输出到少样本示例的基础写法，适合作为团队内部规范的第一版。",
-  "url": "https://platform.openai.com/docs/guides/prompt-engineering",
-  "tags": ["Prompt", "基础"]
+[
+  {
+    "id": "r-1",
+    "title": "提示词工程指南",
+    "type": "文档",
+    "level": "入门",
+    "summary": "从角色设定、结构化输出到少样本示例的基础写法，适合作为团队内部规范的第一版。",
+    "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+    "tags": [
+      "Prompt",
+      "基础"
+    ]
   },
   {
     "id": "r-2",
@@ -14,7 +18,11 @@
     "level": "进阶",
     "summary": "理解工具声明、调用生命周期与权限边界，是让模型真正接入自有系统的关键一步。",
     "url": "https://modelcontextprotocol.io",
-    "tags": ["MCP", "Agent", "集成"]
+    "tags": [
+      "MCP",
+      "Agent",
+      "集成"
+    ]
   },
   {
     "id": "r-3",
@@ -23,7 +31,11 @@
     "level": "实战",
     "summary": "切片、混合检索、重排与引用约束的完整链路，含常见失败模式与排查顺序。",
     "url": "https://python.langchain.com/docs/tutorials/rag/",
-    "tags": ["RAG", "检索", "实战"]
+    "tags": [
+      "RAG",
+      "检索",
+      "实战"
+    ]
   },
   {
     "id": "r-4",
@@ -32,7 +44,10 @@
     "level": "进阶",
     "summary": "规划、反思、多智能体协作等模式的适用边界，避免把简单任务做成复杂系统。",
     "url": "https://www.anthropic.com/engineering/building-effective-agents",
-    "tags": ["Agent", "架构"]
+    "tags": [
+      "Agent",
+      "架构"
+    ]
   },
   {
     "id": "r-5",
@@ -41,7 +56,11 @@
     "level": "进阶",
     "summary": "数据准备、训练参数与效果评估的最小闭环，附带显存与成本估算方法。",
     "url": "https://huggingface.co/learn",
-    "tags": ["微调", "LoRA", "训练"]
+    "tags": [
+      "微调",
+      "LoRA",
+      "训练"
+    ]
   },
   {
     "id": "r-6",
@@ -50,7 +69,11 @@
     "level": "实战",
     "summary": "镜头、光线、运镜与画面节奏的描述结构，可复用到图生视频与多镜头叙事。",
     "url": "https://seed.bytedance.com",
-    "tags": ["视频", "Prompt", "镜头"]
+    "tags": [
+      "视频",
+      "Prompt",
+      "镜头"
+    ]
   },
   {
     "id": "r-7",
@@ -59,7 +82,10 @@
     "level": "进阶",
     "summary": "如何设计自己的评测集：任务抽样、评分标准、人工复核与回归对比。",
     "url": "https://github.com/openai/evals",
-    "tags": ["评测", "产品"]
+    "tags": [
+      "评测",
+      "产品"
+    ]
   },
   {
     "id": "r-8",
@@ -68,6 +94,10 @@
     "level": "入门",
     "summary": "显存估算、量化方案与推理框架选择，含常见踩坑点。",
     "url": "https://ollama.com",
-    "tags": ["部署", "量化", "本地"]
+    "tags": [
+      "部署",
+      "量化",
+      "本地"
+    ]
   }
 ]
