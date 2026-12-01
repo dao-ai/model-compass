@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { Check, Download, Plus, X } from "lucide-react";
 import { toPng } from "html-to-image";
@@ -43,19 +43,21 @@ function bestSet(values: (number | null)[], dir: Dir) {
   return out;
 }
 
-export function CompareBoard({
-  models,
-  initial,
-}: {
-  models: Model[];
-  /** 从详情页「同代竞品」带过来的预选（逗号分隔的 slug 已在页面侧校验） */
-  initial?: string[];
-}) {
+export function CompareBoard({ models }: { models: Model[] }) {
   const newest = [...models].sort(byNewest);
-  const preset = (initial ?? []).filter((s) => models.some((m) => m.slug === s));
-  const [selected, setSelected] = useState<string[]>(
-    (preset.length ? preset : newest.slice(0, 3).map((m) => m.slug)).slice(0, MAX),
-  );
+  const [selected, setSelected] = useState<string[]>(newest.slice(0, 3).map((m) => m.slug));
+
+  // 静态导出下页面不能读 searchParams，所以预选在客户端从 ?m= 取（详情页「同代竞品」的入口用这个）
+  useEffect(() => {
+    const raw = new URLSearchParams(window.location.search).get("m");
+    if (!raw) return;
+    const slugs = raw
+      .split(",")
+      .map((s) => s.trim())
+      .filter((s) => models.some((m) => m.slug === s))
+      .slice(0, MAX);
+    if (slugs.length) setSelected(slugs);
+  }, [models]);
   const [q, setQ] = useState("");
   const [exporting, setExporting] = useState(false);
   const tableRef = useRef<HTMLDivElement>(null);
