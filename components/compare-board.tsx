@@ -16,6 +16,32 @@ function byNewest(a: Model, b: Model) {
   return rank(a) - rank(b) || b.releaseDate.localeCompare(a.releaseDate);
 }
 
+type Dir = "high" | "low";
+
+type Row = {
+  label: string;
+  render: (m: Model, best: boolean) => React.ReactNode;
+  metric?: {
+    get: (m: Model) => number | null;
+    /** 同组才可比（例如价格按币种分组，美元和人民币不能直接比大小） */
+    group?: (m: Model) => string | null;
+    dir: Dir;
+  };
+};
+
+/** 找出最优的下标集合；全相同或不足两项时不高亮 */
+function bestSet(values: (number | null)[], dir: Dir) {
+  const nums = values.filter((v): v is number => v != null);
+  if (nums.length < 2) return new Set<number>();
+  if (new Set(nums).size === 1) return new Set<number>();
+  const target = dir === "high" ? Math.max(...nums) : Math.min(...nums);
+  const out = new Set<number>();
+  values.forEach((v, i) => {
+    if (v === target) out.add(i);
+  });
+  return out;
+}
+
 export function CompareBoard({ models }: { models: Model[] }) {
   const newest = [...models].sort(byNewest);
   const [selected, setSelected] = useState<string[]>(newest.slice(0, 3).map((m) => m.slug));
@@ -49,19 +75,27 @@ export function CompareBoard({ models }: { models: Model[] }) {
     );
   };
 
-  const priceCell = (m: Model, kind: "in" | "out") => {
+  const priceCell = (m: Model, kind: "in" | "out", best = false) => {
     const p = parsePrice(kind === "in" ? m.priceIn : m.priceOut);
     return (
       <span title={p.raw || undefined}>
-        <span className="font-mono text-[12px] text-fg/90">{formatPerMillion(p)}</span>
+        <span
+          className={
+            best ? "font-mono text-[12px] font-semibold" : "font-mono text-[12px] text-fg/90"
+          }
+        >
+          {formatPerMillion(p)}
+        </span>
         {p.kind === "token" && (
-          <span className="ml-1.5 text-[10.5px] text-dim">{p.raw.replace(/^约\s*/, "")}</span>
+          <span className={best ? "ml-1.5 text-[10.5px] opacity-70" : "ml-1.5 text-[10.5px] text-dim"}>
+            {p.raw.replace(/^约\s*/, "")}
+          </span>
         )}
       </span>
     );
   };
 
-  const rows: { label: string; render: (m: Model) => React.ReactNode }[] = [
+  const rows: Row[] = [
     { label: "厂商", render: (m) => m.vendor },
     { label: "类型", render: (m) => modelTypeLabels[m.type] },
     {
@@ -74,12 +108,43 @@ export function CompareBoard({ models }: { models: Model[] }) {
     },
     {
       label: "上下文",
-      render: (m) => (
-        <span className="font-mono">{formatContext(m.context)}</span>
+      render: (m, best) => (
+        <span className={best ? "font-mono font-semibold" : "font-mono"}>
+          {formatContext(m.context)}
+        </span>
       ),
+      metric: { get: (m) => m.context ?? null, dir: "high" },
     },
-    { label: "输入价格", render: (m) => priceCell(m, "in") },
-    { label: "输出价格", render: (m) => priceCell(m, "out") },
+    {
+      label: "输入价格",
+      render: (m, best) => priceCell(m, "in", best),
+      metric: {
+        get: (m) => {
+          const p = parsePrice(m.priceIn);
+          return p.kind === "token" ? p.perMillion : null;
+        },
+        group: (m) => {
+          const p = parsePrice(m.priceIn);
+          return p.kind === "token" ? p.currency : null;
+        },
+        dir: "low",
+      },
+    },
+    {
+      label: "输出价格",
+      render: (m, best) => priceCell(m, "out", best),
+      metric: {
+        get: (m) => {
+          const p = parsePrice(m.priceOut);
+          return p.kind === "token" ? p.perMillion : null;
+        },
+        group: (m) => {
+          const p = parsePrice(m.priceOut);
+          return p.kind === "token" ? p.currency : null;
+        },
+        dir: "low",
+      },
+    },
     { label: "发布", render: (m) => <span className="font-mono">{m.releaseDate}</span> },
     { label: "更新", render: (m) => <span className="font-mono">{m.updated}</span> },
     {
@@ -99,11 +164,23 @@ export function CompareBoard({ models }: { models: Model[] }) {
     },
   ];
 
+  const highlightOf = (row: Row) => {
+    const metric = row.metric;
+    if (!metric) return new Set<number>();
+    const vals = picked.map(metric.get);
+    if (metric.group) {
+      const groups = Array.from(
+        new Set(picked.map((m, i) => (vals[i] == null ? null : metric.group!(m))).filter(Boolean)),
+      );
+      if (groups.length > 1) return new Set<number>(); // 跨组不可比
+    }
+    return bestSet(vals, metric.dir);
+  };
+
   // 跑分：取已选模型涉及的所有评测名，缺项的显示 —
   const benchNames = Array.from(
     new Set(picked.flatMap((m) => m.benchmarks?.map((b) => b.name) ?? [])),
   );
-
 
   return (
     <div className="grid gap-6 lg:grid-cols-[280px_1fr]">
@@ -190,24 +267,36 @@ export function CompareBoard({ models }: { models: Model[] }) {
               </tr>
             </thead>
             <tbody>
-              {rows.map((r, i) => (
-                <tr
-                  key={r.label}
-                  className={i % 2 === 0 ? "bg-transparent" : "bg-ink/30"}
-                >
-                  <th className="p-4 text-left text-[12px] font-normal text-dim">
-                    {r.label}
-                  </th>
-                  {picked.map((m) => (
-                    <td
-                      key={m.slug}
-                      className="p-4 align-top text-[12.5px] text-fg/90"
-                    >
-                      {r.render(m)}
-                    </td>
-                  ))}
-                </tr>
-              ))}
+              {rows.map((r, i) => {
+                const hl = highlightOf(r);
+                return (
+                  <tr
+                    key={r.label}
+                    className={i % 2 === 0 ? "bg-transparent" : "bg-ink/30"}
+                  >
+                    <th className="p-4 text-left text-[12px] font-normal text-dim">
+                      {r.label}
+                    </th>
+                    {picked.map((m, idx) => {
+                      const best = hl.has(idx);
+                      return (
+                        <td
+                          key={m.slug}
+                          className="p-4 align-top text-[12.5px] text-fg/90"
+                        >
+                          {best ? (
+                            <span className="inline-flex items-center rounded-md border border-brand/60 bg-brand/10 px-1.5 py-0.5 font-semibold text-brand">
+                              {r.render(m, true)}
+                            </span>
+                          ) : (
+                            r.render(m, false)
+                          )}
+                        </td>
+                      );
+                    })}
+                  </tr>
+                );
+              })}
               {benchNames.length > 0 && (
                 <>
                   <tr className="border-t border-line bg-panel-2/50">
@@ -215,7 +304,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
                       colSpan={picked.length + 1}
                       className="px-4 py-2 text-left text-[11px] font-normal uppercase tracking-widest text-dim"
                     >
-                      跑分（仅列有出处的数值，悬停看来源）
+                      跑分（仅列有出处的数值，悬停看来源；最高分描边）
                     </th>
                   </tr>
                   {benchNames.map((name) => {
@@ -224,6 +313,9 @@ export function CompareBoard({ models }: { models: Model[] }) {
                         (m) => m.benchmarks?.find((b) => b.name === name)?.score ?? 0,
                       ),
                     );
+                    const tie = picked.filter(
+                      (m) => m.benchmarks?.find((b) => b.name === name)?.score === best,
+                    ).length;
                     return (
                       <tr key={name} className="bg-ink/30">
                         <th className="p-4 text-left text-[12px] font-normal text-dim">
@@ -238,7 +330,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
                               </td>
                             );
                           }
-                          const isBest = best > 0 && b.score === best;
+                          const isBest = best > 0 && b.score === best && tie < picked.length;
                           return (
                             <td
                               key={m.slug}
@@ -249,7 +341,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
                                 <span
                                   className={
                                     isBest
-                                      ? "font-mono text-[12.5px] text-brand"
+                                      ? "inline-flex items-center rounded-md border border-brand/60 bg-brand/10 px-1.5 py-0.5 font-mono text-[12.5px] font-semibold text-brand"
                                       : "font-mono text-[12.5px] text-fg/90"
                                   }
                                 >
@@ -296,7 +388,8 @@ export function CompareBoard({ models }: { models: Model[] }) {
       <div className="lg:col-span-2 lg:pl-[304px]">
         <p className="flex items-start gap-2 text-[11.5px] leading-relaxed text-dim">
           <Check className="mt-0.5 h-3 w-3 shrink-0 text-brand/60" />
-          对比维度取统一口径，价格折算为每百万 tokens（不做汇率换算）；跑分只收录有明确出处的数值，
+          对比维度取统一口径，价格折算为每百万 tokens（不做汇率换算，跨币种不比较大小）；跑分只收录有明确出处的数值，
+          青色描边为该行最优项（得分最高 / 价格最低 / 上下文最大），数值并列或只有一项时不描边。
           不同榜单题集与版本可能不同，仅用于定位判断，不构成采购建议。
         </p>
       </div>
