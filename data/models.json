@@ -10,9 +10,19 @@
     "priceOut": "约 $0.06 / 千 tokens",
     "releaseDate": "2025-08",
     "updated": "2025-11",
-    "tags": ["旗舰", "推理", "多模态", "Agent"],
+    "tags": [
+      "旗舰",
+      "推理",
+      "多模态",
+      "Agent"
+    ],
     "summary": "OpenAI 的旗舰通用模型，把推理能力与工具调用合并到同一模型里，适合长链条任务、代码生成与复杂指令遵循。",
-    "strengths": ["复杂推理与规划", "工具/函数调用稳定", "多模态输入", "生态与 SDK 完善"],
+    "strengths": [
+      "复杂推理与规划",
+      "工具/函数调用稳定",
+      "多模态输入",
+      "生态与 SDK 完善"
+    ],
     "url": "https://openai.com"
   },
   {
@@ -26,9 +36,18 @@
     "priceOut": "约 $15 / 百万 tokens",
     "releaseDate": "2025-09",
     "updated": "2025-11",
-    "tags": ["编程", "长上下文", "Agent"],
+    "tags": [
+      "编程",
+      "长上下文",
+      "Agent"
+    ],
     "summary": "当前编程与 Agent 场景口碑最好的模型之一，长上下文稳定、指令遵循细腻，配合 Claude Code 可做端到端开发。",
-    "strengths": ["代码质量与重构", "长文档理解", "减少幻觉的引用习惯", "Agent 工具链成熟"],
+    "strengths": [
+      "代码质量与重构",
+      "长文档理解",
+      "减少幻觉的引用习惯",
+      "Agent 工具链成熟"
+    ],
     "url": "https://anthropic.com"
   },
   {
@@ -42,9 +61,17 @@
     "priceOut": "约 $75 / 百万 tokens",
     "releaseDate": "2025-08",
     "updated": "2025-10",
-    "tags": ["旗舰", "推理", "高成本"],
+    "tags": [
+      "旗舰",
+      "推理",
+      "高成本"
+    ],
     "summary": "Anthropic 的高端型号，推理深度和写作质量最强，但价格明显更高，适合高价值低并发场景。",
-    "strengths": ["深度推理", "长文写作", "复杂分析"],
+    "strengths": [
+      "深度推理",
+      "长文写作",
+      "复杂分析"
+    ],
     "url": "https://anthropic.com"
   },
   {
@@ -58,9 +85,17 @@
     "priceOut": "约 $8 / 百万 tokens",
     "releaseDate": "2025-11",
     "updated": "2025-11",
-    "tags": ["超长上下文", "多模态", "视频理解"],
+    "tags": [
+      "超长上下文",
+      "多模态",
+      "视频理解"
+    ],
     "summary": "百万级上下文 + 原生多模态，视频、图片、PDF 混合输入处理能力强，适合大规模文档与素材分析。",
-    "strengths": ["百万 token 上下文", "视频/图像理解", "搜索与 grounding 能力"],
+    "strengths": [
+      "百万 token 上下文",
+      "视频/图像理解",
+      "搜索与 grounding 能力"
+    ],
     "url": "https://ai.google.dev"
   },
   {
@@ -74,9 +109,18 @@
     "priceOut": "约 ¥0.006 / 千 tokens",
     "releaseDate": "2025-11",
     "updated": "2025-11",
-    "tags": ["开源", "高性价比", "中文"],
+    "tags": [
+      "开源",
+      "高性价比",
+      "中文"
+    ],
     "summary": "国产开源旗舰，价格极低但通用能力接近一线闭源模型，是自建部署和批量调用场景的首选基座。",
-    "strengths": ["成本极低", "中文语料优势", "可私有化部署", "推理效率高"],
+    "strengths": [
+      "成本极低",
+      "中文语料优势",
+      "可私有化部署",
+      "推理效率高"
+    ],
     "url": "https://deepseek.com"
   },
   {
@@ -90,9 +134,17 @@
     "priceOut": "约 ¥0.012 / 千 tokens",
     "releaseDate": "2025-01",
     "updated": "2025-06",
-    "tags": ["开源", "推理链", "数学"],
+    "tags": [
+      "开源",
+      "推理链",
+      "数学"
+    ],
     "summary": "长思维链推理模型，数学与逻辑题表现突出，输出带显式推理过程，适合作为「可解释推理」的参考实现。",
-    "strengths": ["数学/逻辑推理", "推理过程可见", "开源可微调"],
+    "strengths": [
+      "数学/逻辑推理",
+      "推理过程可见",
+      "开源可微调"
+    ],
     "url": "https://deepseek.com"
   },
   {
@@ -106,9 +158,17 @@
     "priceOut": "约 ¥0.008 / 千 tokens",
     "releaseDate": "2025-04",
     "updated": "2025-09",
-    "tags": ["开源", "MoE", "多语言"],
+    "tags": [
+      "开源",
+      "MoE",
+      "多语言"
+    ],
     "summary": "通义千问旗舰 MoE 模型，中英与多语言均衡，工具链（量化、微调、部署）在国产开源里最完整。",
-    "strengths": ["中英双语", "MoE 推理成本可控", "生态工具齐全"],
+    "strengths": [
+      "中英双语",
+      "MoE 推理成本可控",
+      "生态工具齐全"
+    ],
     "url": "https://qwen.ai"
   },
   {
@@ -122,9 +182,17 @@
     "priceOut": "约 ¥0.016 / 千 tokens",
     "releaseDate": "2025-07",
     "updated": "2025-11",
-    "tags": ["开源", "Agent", "工具调用"],
+    "tags": [
+      "开源",
+      "Agent",
+      "工具调用"
+    ],
     "summary": "面向 Agent 场景优化的开源大模型，工具调用与多步任务执行是主要卖点，长上下文稳定。",
-    "strengths": ["Agent 任务执行", "工具调用格式稳定", "长上下文"],
+    "strengths": [
+      "Agent 任务执行",
+      "工具调用格式稳定",
+      "长上下文"
+    ],
     "url": "https://moonshot.cn"
   },
   {
@@ -138,9 +206,17 @@
     "priceOut": "约 ¥0.012 / 千 tokens",
     "releaseDate": "2025-10",
     "updated": "2025-11",
-    "tags": ["开源", "中文", "代码"],
+    "tags": [
+      "开源",
+      "中文",
+      "代码"
+    ],
     "summary": "智谱新一代基座，中文理解与代码能力提升明显，国内合规与私有化方案成熟。",
-    "strengths": ["中文语义", "代码生成", "企业私有化"],
+    "strengths": [
+      "中文语义",
+      "代码生成",
+      "企业私有化"
+    ],
     "url": "https://zhipuai.cn"
   },
   {
@@ -154,9 +230,17 @@
     "priceOut": "约 ¥0.012 / 千 tokens",
     "releaseDate": "2025-06",
     "updated": "2025-11",
-    "tags": ["多模态", "中文", "视觉理解"],
+    "tags": [
+      "多模态",
+      "中文",
+      "视觉理解"
+    ],
     "summary": "字节自研多模态基座，图像与视频理解、中文创意生成表现均衡，与豆包/即梦生态打通。",
-    "strengths": ["视觉理解", "创意文案", "中文语境"],
+    "strengths": [
+      "视觉理解",
+      "创意文案",
+      "中文语境"
+    ],
     "url": "https://doubao.com"
   },
   {
@@ -170,9 +254,17 @@
     "priceOut": "自建部署（无 API 费用）",
     "releaseDate": "2025-04",
     "updated": "2025-08",
-    "tags": ["开源", "MoE", "英文"],
+    "tags": [
+      "开源",
+      "MoE",
+      "英文"
+    ],
     "summary": "Meta 开源 MoE 模型，英文能力与生态兼容性好，适合作为本地实验与微调的基线。",
-    "strengths": ["开源许可宽松", "英文任务", "社区微调资源多"],
+    "strengths": [
+      "开源许可宽松",
+      "英文任务",
+      "社区微调资源多"
+    ],
     "url": "https://ai.meta.com"
   },
   {
@@ -186,9 +278,16 @@
     "priceOut": "约 $15 / 百万 tokens",
     "releaseDate": "2025-07",
     "updated": "2025-11",
-    "tags": ["推理", "实时信息"],
+    "tags": [
+      "推理",
+      "实时信息"
+    ],
     "summary": "与 X 平台数据深度结合的模型，擅长时效性问答与观点类任务，推理版本速度较快。",
-    "strengths": ["实时信息", "推理速度", "多语言"],
+    "strengths": [
+      "实时信息",
+      "推理速度",
+      "多语言"
+    ],
     "url": "https://x.ai"
   },
   {
@@ -202,9 +301,17 @@
     "priceOut": "约 ¥0.009 / 千 tokens",
     "releaseDate": "2025-10",
     "updated": "2025-11",
-    "tags": ["开源", "Agent", "性价比"],
+    "tags": [
+      "开源",
+      "Agent",
+      "性价比"
+    ],
     "summary": "主打 Agent 与工具调用的国产开源模型，延迟与成本控制较好，适合接入工作流。",
-    "strengths": ["低延迟", "工具调用", "成本可控"],
+    "strengths": [
+      "低延迟",
+      "工具调用",
+      "成本可控"
+    ],
     "url": "https://minimaxi.com"
   },
   {
@@ -218,9 +325,17 @@
     "priceOut": "约 ¥0.012 / 千 tokens",
     "releaseDate": "2025-07",
     "updated": "2025-10",
-    "tags": ["开源", "编程", "仓库级"],
+    "tags": [
+      "开源",
+      "编程",
+      "仓库级"
+    ],
     "summary": "面向仓库级代码任务的专用模型，支持多文件编辑与长代码上下文，可替代部分闭源编码模型。",
-    "strengths": ["仓库级理解", "多文件编辑", "开源可部署"],
+    "strengths": [
+      "仓库级理解",
+      "多文件编辑",
+      "开源可部署"
+    ],
     "url": "https://qwen.ai"
   },
   {
@@ -234,9 +349,17 @@
     "priceOut": null,
     "releaseDate": "2025-09",
     "updated": "2025-11",
-    "tags": ["文生图", "图生图", "中文提示词"],
+    "tags": [
+      "文生图",
+      "图生图",
+      "中文提示词"
+    ],
     "summary": "中文提示词理解准确、出图一致性强的图像模型，支持多图参考与局部编辑，商用素材友好。",
-    "strengths": ["中文提示词", "角色/风格一致性", "批量出图"],
+    "strengths": [
+      "中文提示词",
+      "角色/风格一致性",
+      "批量出图"
+    ],
     "url": "https://seed.bytedance.com"
   },
   {
@@ -250,9 +373,17 @@
     "priceOut": null,
     "releaseDate": "2025-11",
     "updated": "2025-11",
-    "tags": ["图像编辑", "多图融合", "文字渲染"],
+    "tags": [
+      "图像编辑",
+      "多图融合",
+      "文字渲染"
+    ],
     "summary": "以图像编辑与多图融合见长的模型，画面内文字渲染准确，适合海报、电商图与信息图。",
-    "strengths": ["精准局部编辑", "多图融合", "图内文字"],
+    "strengths": [
+      "精准局部编辑",
+      "多图融合",
+      "图内文字"
+    ],
     "url": "https://deepmind.google"
   },
   {
@@ -266,9 +397,17 @@
     "priceOut": null,
     "releaseDate": "2025-04",
     "updated": "2025-09",
-    "tags": ["艺术风格", "美学", "订阅"],
+    "tags": [
+      "艺术风格",
+      "美学",
+      "订阅"
+    ],
     "summary": "审美与风格化能力最强的图像工具之一，适合概念图、插画与氛围视觉，工程化与批量能力较弱。",
-    "strengths": ["艺术表现力", "风格统一", "社区提示词生态"],
+    "strengths": [
+      "艺术表现力",
+      "风格统一",
+      "社区提示词生态"
+    ],
     "url": "https://midjourney.com"
   },
   {
@@ -282,9 +421,17 @@
     "priceOut": null,
     "releaseDate": "2025-11",
     "updated": "2025-11",
-    "tags": ["开源", "文生图", "可控性"],
+    "tags": [
+      "开源",
+      "文生图",
+      "可控性"
+    ],
     "summary": "开源图像模型的新一代版本，结构可控性与细节质量提升，适合二次开发与私有化出图。",
-    "strengths": ["开源可商用", "结构化控制", "细节质感"],
+    "strengths": [
+      "开源可商用",
+      "结构化控制",
+      "细节质感"
+    ],
     "url": "https://bfl.ai"
   },
   {
@@ -298,9 +445,17 @@
     "priceOut": null,
     "releaseDate": "2025-10",
     "updated": "2025-11",
-    "tags": ["文生视频", "图生视频", "音画同步"],
+    "tags": [
+      "文生视频",
+      "图生视频",
+      "音画同步"
+    ],
     "summary": "支持原生音频与较长镜头连贯性的视频模型，叙事型短片表现突出，生成成本较高。",
-    "strengths": ["镜头连贯", "原生音效", "叙事镜头"],
+    "strengths": [
+      "镜头连贯",
+      "原生音效",
+      "叙事镜头"
+    ],
     "url": "https://openai.com/sora"
   },
   {
@@ -314,9 +469,17 @@
     "priceOut": null,
     "releaseDate": "2025-10",
     "updated": "2025-11",
-    "tags": ["文生视频", "电影感", "音效"],
+    "tags": [
+      "文生视频",
+      "电影感",
+      "音效"
+    ],
     "summary": "画面质感与光影最接近影视工业标准的视频模型，支持首尾帧与多镜头控制。",
-    "strengths": ["电影级质感", "运镜控制", "配音音效"],
+    "strengths": [
+      "电影级质感",
+      "运镜控制",
+      "配音音效"
+    ],
     "url": "https://deepmind.google/veo"
   },
   {
@@ -330,9 +493,17 @@
     "priceOut": null,
     "releaseDate": "2025-09",
     "updated": "2025-11",
-    "tags": ["图生视频", "多镜头", "性价比"],
+    "tags": [
+      "图生视频",
+      "多镜头",
+      "性价比"
+    ],
     "summary": "国产视频模型里的性价比选择，图生视频稳定、支持多镜头叙事，中文场景理解好。",
-    "strengths": ["图生视频一致性", "多镜头叙事", "成本低"],
+    "strengths": [
+      "图生视频一致性",
+      "多镜头叙事",
+      "成本低"
+    ],
     "url": "https://seed.bytedance.com"
   },
   {
@@ -346,9 +517,17 @@
     "priceOut": null,
     "releaseDate": "2025-06",
     "updated": "2025-11",
-    "tags": ["TTS", "情感", "多语种"],
+    "tags": [
+      "TTS",
+      "情感",
+      "多语种"
+    ],
     "summary": "情感表达最自然的语音合成之一，多语种口音与情绪标签控制细腻，适合配音与有声内容。",
-    "strengths": ["情绪控制", "多语种", "声音克隆"],
+    "strengths": [
+      "情绪控制",
+      "多语种",
+      "声音克隆"
+    ],
     "url": "https://elevenlabs.io"
   },
   {
@@ -362,9 +541,17 @@
     "priceOut": null,
     "releaseDate": "2023-11",
     "updated": "2025-06",
-    "tags": ["开源", "语音识别", "多语种"],
+    "tags": [
+      "开源",
+      "语音识别",
+      "多语种"
+    ],
     "summary": "最通用的开源语音转写基线，中文识别可用、时间戳与多语种支持完善，可本地离线跑。",
-    "strengths": ["开源离线", "多语种识别", "时间戳"],
+    "strengths": [
+      "开源离线",
+      "多语种识别",
+      "时间戳"
+    ],
     "url": "https://github.com/openai/whisper"
   },
   {
@@ -378,9 +565,685 @@
     "priceOut": null,
     "releaseDate": "2024-01",
     "updated": "2025-03",
-    "tags": ["开源", "向量检索", "RAG", "中文"],
+    "tags": [
+      "开源",
+      "向量检索",
+      "RAG",
+      "中文"
+    ],
     "summary": "中文 RAG 最常用的向量模型，同时支持稠密、稀疏与多向量检索，长文本表现稳定。",
-    "strengths": ["中文检索", "混合检索", "免部署成本"],
+    "strengths": [
+      "中文检索",
+      "混合检索",
+      "免部署成本"
+    ],
     "url": "https://github.com/FlagOpen/FlagEmbedding"
+  },
+  {
+    "slug": "gpt-6-astra",
+    "name": "GPT-6.2 Astra",
+    "vendor": "OpenAI",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 $8 / 百万 tokens",
+    "priceOut": "约 $40 / 百万 tokens",
+    "releaseDate": "2026-09",
+    "updated": "2026-11",
+    "tags": [
+      "旗舰",
+      "推理",
+      "Agent",
+      "计算机操作"
+    ],
+    "summary": "OpenAI 2026 年旗舰，主打计算机与浏览器操作、软件工程、网络安全等专业场景，官方称在 FrontierMath Tier 4 达到测评上限。6.2 版为 11 月迭代。",
+    "strengths": [
+      "复杂任务自主完成",
+      "前端/后端工程",
+      "网页与 GUI 操作",
+      "专业领域推理"
+    ],
+    "url": "https://openai.com/index/gpt-6-astra/"
+  },
+  {
+    "slug": "gpt-6-sol",
+    "name": "GPT-6 Sol",
+    "vendor": "OpenAI",
+    "type": "llm",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 $2 / 百万 tokens",
+    "priceOut": "约 $10 / 百万 tokens",
+    "releaseDate": "2026-09",
+    "updated": "2026-11",
+    "tags": [
+      "性价比",
+      "通用",
+      "Agent"
+    ],
+    "summary": "GPT-6 系列中的轻量档，定价只有 Astra 的四分之一到五分之一，第三方评测里「每美元智能」指标最高，适合大量日常调用。",
+    "strengths": [
+      "单位成本效率高",
+      "通用任务覆盖",
+      "工具调用",
+      "批量 Agent 场景"
+    ],
+    "url": "https://openai.com/index/gpt-6-astra/"
+  },
+  {
+    "slug": "gpt-5-6-sol",
+    "name": "GPT-5.6 Sol",
+    "vendor": "OpenAI",
+    "type": "llm",
+    "openness": "closed",
+    "context": 1000000,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-05",
+    "updated": "2026-09",
+    "tags": [
+      "上一代",
+      "长上下文"
+    ],
+    "summary": "GPT-6 之前的过渡代旗舰，官方对比页里仍作为基线出现；长上下文任务表现稳定，逐步被 GPT-6 系列替换。",
+    "strengths": [
+      "长文档处理",
+      "稳定输出",
+      "生态成熟"
+    ],
+    "url": "https://openai.com"
+  },
+  {
+    "slug": "claude-fable-5-2",
+    "name": "Claude Fable 5.2",
+    "vendor": "Anthropic",
+    "type": "llm",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 $8 / 百万 tokens",
+    "priceOut": "约 $40 / 百万 tokens",
+    "releaseDate": "2026-11",
+    "updated": "2026-11",
+    "tags": [
+      "榜首",
+      "旗舰",
+      "推理"
+    ],
+    "summary": "2026 年 11 月新旗舰，多个第三方榜单综合分第一，推理维度尤其突出；代价是单任务成本在前排里最高。",
+    "strengths": [
+      "复杂推理与规划",
+      "长链条任务",
+      "指令遵循",
+      "高风险场景的稳定性"
+    ],
+    "url": "https://www.anthropic.com"
+  },
+  {
+    "slug": "claude-opus-5-5",
+    "name": "Claude Opus 5.5",
+    "vendor": "Anthropic",
+    "type": "llm",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 $4 / 百万 tokens",
+    "priceOut": "约 $20 / 百万 tokens",
+    "releaseDate": "2026-09",
+    "updated": "2026-11",
+    "tags": [
+      "旗舰",
+      "Agent",
+      "编程"
+    ],
+    "summary": "Fable 之前的主力旗舰，价格是 Fable 一半，Agent 编程与长上下文任务上仍是很多团队的默认选择。",
+    "strengths": [
+      "Agent 编程",
+      "长上下文",
+      "工具编排",
+      "成本可控"
+    ],
+    "url": "https://www.anthropic.com"
+  },
+  {
+    "slug": "claude-sonnet-5-5",
+    "name": "Claude Sonnet 5.5",
+    "vendor": "Anthropic",
+    "type": "llm",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 $2 / 百万 tokens",
+    "priceOut": "约 $10 / 百万 tokens",
+    "releaseDate": "2026-09",
+    "updated": "2026-11",
+    "tags": [
+      "性价比",
+      "均衡",
+      "编程"
+    ],
+    "summary": "Anthropic 的均衡档，官方定位是「日常主力」：够快、够稳，价格压到 Opus 的一半以下。",
+    "strengths": [
+      "通用编程",
+      "日常对话",
+      "成本与质量平衡",
+      "工具调用"
+    ],
+    "url": "https://www.anthropic.com"
+  },
+  {
+    "slug": "claude-opus-4-7",
+    "name": "Claude Opus 4.7",
+    "vendor": "Anthropic",
+    "type": "llm",
+    "openness": "closed",
+    "context": 1000000,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-04",
+    "updated": "2026-09",
+    "tags": [
+      "上一代",
+      "长上下文"
+    ],
+    "summary": "2026 年 4 月的旗舰，1M 上下文是当时卖点；目前仍在提供，但已被 Opus 5.5 / Fable 系列接替。",
+    "strengths": [
+      "超长上下文",
+      "长文档分析",
+      "Agent 编程"
+    ],
+    "url": "https://www.anthropic.com"
+  },
+  {
+    "slug": "gemini-4-carbon",
+    "name": "Gemini 4 Carbon",
+    "vendor": "Google DeepMind",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 $2 / 百万 tokens（促销价）",
+    "priceOut": "约 $10 / 百万 tokens（促销价）",
+    "releaseDate": "2026-10",
+    "updated": "2026-11",
+    "tags": [
+      "旗舰",
+      "多模态",
+      "人类偏好第一"
+    ],
+    "summary": "Google 2026 年底的旗舰档，LMArena 盲测排名长期第一，多模态与长上下文是主要优势；标准价 $4/$20，促销时下调一半。",
+    "strengths": [
+      "多模态理解",
+      "人类偏好度高",
+      "长上下文",
+      "Google 生态集成"
+    ],
+    "url": "https://deepmind.google/models/gemini/"
+  },
+  {
+    "slug": "gemini-4-neon",
+    "name": "Gemini 4 Neon",
+    "vendor": "Google DeepMind",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 $3 / 百万 tokens",
+    "priceOut": "约 $15 / 百万 tokens",
+    "releaseDate": "2026-11",
+    "updated": "2026-11",
+    "tags": [
+      "旗舰",
+      "多模态",
+      "均衡"
+    ],
+    "summary": "Gemini 4 家族的中档，价格与 Carbon 接近但推理档位更高，第三方评测里「智能指数 / 每任务成本」平衡最好的一档。",
+    "strengths": [
+      "多模态",
+      "推理与成本平衡",
+      "长上下文",
+      "Agent 场景"
+    ],
+    "url": "https://deepmind.google/models/gemini/"
+  },
+  {
+    "slug": "gemini-4-hydrogen",
+    "name": "Gemini 4 Hydrogen",
+    "vendor": "Google DeepMind",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 $1.5 / 百万 tokens 起",
+    "priceOut": "约 $7.5 / 百万 tokens 起",
+    "releaseDate": "2026-11",
+    "updated": "2026-11",
+    "tags": [
+      "性价比",
+      "多模态"
+    ],
+    "summary": "Gemini 4 家族的低价档，$1.5 起步的输入价是四款里最低，适合高吞吐的检索增强与批处理任务。",
+    "strengths": [
+      "低成本",
+      "高吞吐",
+      "多模态基础能力"
+    ],
+    "url": "https://deepmind.google/models/gemini/"
+  },
+  {
+    "slug": "gemini-4-argon",
+    "name": "Gemini 4 Argon",
+    "vendor": "Google DeepMind",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 $2 / 百万 tokens",
+    "priceOut": "约 $10 / 百万 tokens",
+    "releaseDate": "2026-10",
+    "updated": "2026-11",
+    "tags": [
+      "旗舰",
+      "多模态"
+    ],
+    "summary": "Gemini 4 首发档之一，与 Carbon 同价位但风格不同，LMArena 上与 Carbon 咬得很紧。",
+    "strengths": [
+      "多模态",
+      "长上下文",
+      "生态集成"
+    ],
+    "url": "https://deepmind.google/models/gemini/"
+  },
+  {
+    "slug": "gemini-3-8-flash",
+    "name": "Gemini 3.8 Flash",
+    "vendor": "Google DeepMind",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-09",
+    "updated": "2026-09",
+    "tags": [
+      "快速",
+      "日常",
+      "上一代"
+    ],
+    "summary": "Gemini 3 代里迭代最快的 Flash 档，2026 年 9 月上线即替换 3.7 Flash，主打速度与日常任务。",
+    "strengths": [
+      "低延迟",
+      "日常任务",
+      "多模态输入"
+    ],
+    "url": "https://deepmind.google/models/gemini/"
+  },
+  {
+    "slug": "gemini-3-1-pro",
+    "name": "Gemini 3.1 Pro",
+    "vendor": "Google DeepMind",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": 1000000,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-02",
+    "updated": "2026-09",
+    "tags": [
+      "上一代",
+      "推理",
+      "长上下文"
+    ],
+    "summary": "2026 年上半年 Gemini 阵营的旗舰，1M 上下文，复杂规划与多步骤分析是强项；3.5 Pro 一再延期，它撑了大半年。",
+    "strengths": [
+      "复杂规划",
+      "多步骤分析",
+      "1M 上下文"
+    ],
+    "url": "https://deepmind.google/models/gemini/"
+  },
+  {
+    "slug": "grok-4-6",
+    "name": "Grok 4.6",
+    "vendor": "xAI",
+    "type": "llm",
+    "openness": "closed",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-08",
+    "updated": "2026-08",
+    "tags": [
+      "长流程",
+      "Agent",
+      "X 生态"
+    ],
+    "summary": "xAI 2026 年 8 月更新的旗舰，主打长流程代理任务，与 X 平台数据联动紧密。",
+    "strengths": [
+      "长流程 Agent 任务",
+      "实时信息",
+      "X 平台集成"
+    ],
+    "url": "https://x.ai"
+  },
+  {
+    "slug": "deepseek-v4-pro",
+    "name": "DeepSeek V4-Pro",
+    "vendor": "DeepSeek",
+    "type": "llm",
+    "openness": "open",
+    "context": null,
+    "priceIn": "约 $1.98 / 百万 tokens",
+    "priceOut": null,
+    "releaseDate": "2026-08",
+    "updated": "2026-08",
+    "tags": [
+      "开源",
+      "MIT",
+      "性价比",
+      "MoE"
+    ],
+    "summary": "1.6T 总参数 / 49B 激活的 MoE 开源旗舰，MIT 许可，2026 年 8 月转 GA；把旗舰级能力压到 2 美元以内的输入价。",
+    "strengths": [
+      "极致性价比",
+      "开源可自部署",
+      "中文与英文均衡",
+      "推理能力接近闭源旗舰"
+    ],
+    "url": "https://www.deepseek.com"
+  },
+  {
+    "slug": "deepseek-v4-1-flash",
+    "name": "DeepSeek V4.1-Flash",
+    "vendor": "DeepSeek",
+    "type": "llm",
+    "openness": "open",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-10",
+    "updated": "2026-11",
+    "tags": [
+      "开源",
+      "调用量第一",
+      "性价比"
+    ],
+    "summary": "OpenRouter 上周调用量连续六周全球第一的单款模型，周调用 100 万亿 tokens，超过其余上榜模型之和——低价高质把量做起来的典型。",
+    "strengths": [
+      "全球调用量第一",
+      "低成本高吞吐",
+      "开源权重",
+      "适合大批量推理"
+    ],
+    "url": "https://www.deepseek.com"
+  },
+  {
+    "slug": "kimi-k3",
+    "name": "Kimi K3",
+    "vendor": "月之暗面",
+    "type": "llm",
+    "openness": "open",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-06",
+    "updated": "2026-08",
+    "tags": [
+      "开源",
+      "超大规模",
+      "国产"
+    ],
+    "summary": "2.8 万亿参数、开放权重的巨无霸，被普遍认为当前规模最大的开源模型；中文任务与长文本处理是强项。",
+    "strengths": [
+      "超大规模参数",
+      "中文能力",
+      "长文本",
+      "开放权重"
+    ],
+    "url": "https://www.moonshot.cn"
+  },
+  {
+    "slug": "kimi-k3-1-pro",
+    "name": "Kimi K3.1 Pro",
+    "vendor": "月之暗面",
+    "type": "llm",
+    "openness": "open",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-08",
+    "updated": "2026-11",
+    "tags": [
+      "开源",
+      "MoE",
+      "国产"
+    ],
+    "summary": "K3 的调优版，2.8T 总参数 / 104B 激活，中文权威评测里与国内第一并列。",
+    "strengths": [
+      "中文评测领先",
+      "MoE 高效激活",
+      "长文本",
+      "开放权重"
+    ],
+    "url": "https://www.moonshot.cn"
+  },
+  {
+    "slug": "qwen3-8-max",
+    "name": "Qwen3.8-Max",
+    "vendor": "阿里云",
+    "type": "llm",
+    "openness": "closed",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-08",
+    "updated": "2026-08",
+    "tags": [
+      "旗舰",
+      "国产",
+      "专有许可"
+    ],
+    "summary": "阿里 2026 年 8 月发布的旗舰，2.4 万亿参数，Max 档为专有许可（非开放权重），官方公布了独立第三方评测成绩。",
+    "strengths": [
+      "中文第一梯队",
+      "多语言",
+      "长上下文",
+      "企业级场景"
+    ],
+    "url": "https://qwen.ai"
+  },
+  {
+    "slug": "qwen3-8-flash",
+    "name": "Qwen3.8 Flash",
+    "vendor": "阿里云",
+    "type": "llm",
+    "openness": "closed",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-08",
+    "updated": "2026-08",
+    "tags": [
+      "轻量",
+      "国产",
+      "性价比"
+    ],
+    "summary": "Qwen3.8 的轻量档，为高并发场景设计，价格明显低于 Max，适合做路由里的小模型。",
+    "strengths": [
+      "低延迟",
+      "成本低",
+      "中文对话",
+      "适合做前置分类"
+    ],
+    "url": "https://qwen.ai"
+  },
+  {
+    "slug": "qwen3-8-27b",
+    "name": "Qwen3.8-27B",
+    "vendor": "阿里云",
+    "type": "llm",
+    "openness": "open",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-08",
+    "updated": "2026-08",
+    "tags": [
+      "开源",
+      "Apache 2.0",
+      "本地部署"
+    ],
+    "summary": "Apache 2.0 许可的 27B 开放权重版本，一张消费级显卡就能跑，是国内开源生态里最常被拿去做微调的基座之一。",
+    "strengths": [
+      "Apache 2.0 可商用",
+      "单卡可跑",
+      "中文能力",
+      "适合微调"
+    ],
+    "url": "https://qwen.ai"
+  },
+  {
+    "slug": "glm-5-3",
+    "name": "GLM-5.3",
+    "vendor": "智谱 AI",
+    "type": "llm",
+    "openness": "open",
+    "context": null,
+    "priceIn": "约 ¥1.40 / 百万 tokens 起",
+    "priceOut": null,
+    "releaseDate": "2026-08",
+    "updated": "2026-08",
+    "tags": [
+      "开源",
+      "MIT",
+      "编程",
+      "Agent"
+    ],
+    "summary": "744B 总参数 / 40B 激活，MIT 权重，2026 年 8 月发布；中文权威评测里编码与 Agent 任务表现突出，价格压到 1.4 元档。",
+    "strengths": [
+      "编码任务",
+      "Agent 任务",
+      "MIT 可商用",
+      "价格低"
+    ],
+    "url": "https://z.ai"
+  },
+  {
+    "slug": "hunyuan-hy4-flash",
+    "name": "混元 Hy4 flash",
+    "vendor": "腾讯",
+    "type": "llm",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 ¥0.5 / 百万 tokens",
+    "priceOut": "约 ¥2 / 百万 tokens",
+    "releaseDate": "2026-11",
+    "updated": "2026-11",
+    "tags": [
+      "国产",
+      "低价",
+      "调用量第二"
+    ],
+    "summary": "腾讯混元 2026 年底的轻量档，输入 0.5 元 / 输出 2 元每百万 tokens；OpenRouter 周调用量冲进全球第二，仅次于 DeepSeek V4.1-Flash。",
+    "strengths": [
+      "极低价格",
+      "中文场景",
+      "调用量验证",
+      "高并发"
+    ],
+    "url": "https://hunyuan.tencent.com"
+  },
+  {
+    "slug": "llama-4-scout",
+    "name": "Llama 4 Scout",
+    "vendor": "Meta",
+    "type": "llm",
+    "openness": "open",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2025-04",
+    "updated": "2026-06",
+    "tags": [
+      "开源",
+      "MoE",
+      "Meta"
+    ],
+    "summary": "Meta 开源阵营的代表之一，与 Maverick 同代（Behemoth 已搁置）；2026 年 Meta 重心转向闭源旗舰 Muse，Llama 的迭代节奏明显放缓。",
+    "strengths": [
+      "开放权重",
+      "社区生态",
+      "本地微调",
+      "多语言"
+    ],
+    "url": "https://ai.meta.com"
+  },
+  {
+    "slug": "nano-banana-2",
+    "name": "Nano Banana 2",
+    "vendor": "Google DeepMind",
+    "type": "image",
+    "openness": "closed",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-02",
+    "updated": "2026-09",
+    "tags": [
+      "图像",
+      "多模态输入",
+      "编辑"
+    ],
+    "summary": "即 Gemini 3.1 Flash Image，2026 年 2 月上线，接替 Nano Banana Pro 成为 Gemini 家族的图像生成与编辑主力。",
+    "strengths": [
+      "图像编辑一致性",
+      "多图参考",
+      "速度",
+      "与 Gemini 生态打通"
+    ],
+    "url": "https://deepmind.google/models/gemini/"
+  },
+  {
+    "slug": "gemini-3-1-flash-tts",
+    "name": "Gemini 3.1 Flash TTS",
+    "vendor": "Google DeepMind",
+    "type": "audio",
+    "openness": "closed",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-04",
+    "updated": "2026-06",
+    "tags": [
+      "语音合成",
+      "多语言",
+      "情绪控制"
+    ],
+    "summary": "2026 年 4 月的语音合成模型，支持 70 多种语言、200 多个音频标签，可以用标签控制语气与情绪。",
+    "strengths": [
+      "70+ 语言",
+      "音频标签控制",
+      "低延迟",
+      "批量合成"
+    ],
+    "url": "https://deepmind.google/models/gemini/"
+  },
+  {
+    "slug": "gemini-embedding-2",
+    "name": "Gemini Embedding 2",
+    "vendor": "Google DeepMind",
+    "type": "embedding",
+    "openness": "closed",
+    "context": null,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-03",
+    "updated": "2026-06",
+    "tags": [
+      "向量",
+      "多模态嵌入",
+      "RAG"
+    ],
+    "summary": "2026 年 3 月的多模态嵌入模型，文本、图像等可以映射到同一向量空间，适合多模态检索与 RAG。",
+    "strengths": [
+      "多模态统一向量",
+      "检索质量",
+      "与 Gemini 配对",
+      "长文档切片友好"
+    ],
+    "url": "https://deepmind.google/models/gemini/"
   }
 ]

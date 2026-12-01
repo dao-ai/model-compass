@@ -6,10 +6,24 @@
     "category": "chat",
     "pricing": "freemium",
     "summary": "最通用的对话式助手，覆盖写作、编程、图像、文件分析与联网搜索，插件与连接器生态最丰富。",
-    "features": ["深度研究", "文件/图片分析", "自定义 GPT", "连接器接第三方服务"],
-    "platforms": ["Web", "iOS", "Android", "桌面端"],
+    "features": [
+      "深度研究",
+      "文件/图片分析",
+      "自定义 GPT",
+      "连接器接第三方服务"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "桌面端"
+    ],
     "releaseDate": "2023-03",
-    "tags": ["通用", "多模态", "研究"],
+    "tags": [
+      "通用",
+      "多模态",
+      "研究"
+    ],
     "url": "https://chatgpt.com"
   },
   {
@@ -19,10 +33,23 @@
     "category": "coding",
     "pricing": "paid",
     "summary": "在终端里工作的编码 Agent，能读仓库、改多文件、跑测试并提交，适合真实项目的端到端开发。",
-    "features": ["仓库级理解", "自动改多文件", "运行命令与测试", "MCP 扩展"],
-    "platforms": ["CLI", "VS Code", "桌面端"],
+    "features": [
+      "仓库级理解",
+      "自动改多文件",
+      "运行命令与测试",
+      "MCP 扩展"
+    ],
+    "platforms": [
+      "CLI",
+      "VS Code",
+      "桌面端"
+    ],
     "releaseDate": "2025-02",
-    "tags": ["编程", "Agent", "终端"],
+    "tags": [
+      "编程",
+      "Agent",
+      "终端"
+    ],
     "url": "https://claude.com/product/claude-code"
   },
   {
@@ -32,10 +59,23 @@
     "category": "coding",
     "pricing": "freemium",
     "summary": "基于编辑器的 AI 编程 IDE，代码补全、对话式重构与多文件 Agent 三种模式一体。",
-    "features": ["语义补全", "Composer 多文件编辑", "代码库索引", "终端集成"],
-    "platforms": ["Windows", "macOS", "Linux"],
+    "features": [
+      "语义补全",
+      "Composer 多文件编辑",
+      "代码库索引",
+      "终端集成"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
     "releaseDate": "2023-03",
-    "tags": ["IDE", "编程", "多文件"],
+    "tags": [
+      "IDE",
+      "编程",
+      "多文件"
+    ],
     "url": "https://cursor.com"
   },
   {
@@ -45,10 +85,24 @@
     "category": "coding",
     "pricing": "paid",
     "summary": "最普及的 IDE 补全工具，近年增加了 Agent 模式与代码审查能力，与 GitHub 工作流结合紧密。",
-    "features": ["行内补全", "Agent 模式", "PR 评审", "多 IDE 支持"],
-    "platforms": ["VS Code", "JetBrains", "Neovim", "Web"],
+    "features": [
+      "行内补全",
+      "Agent 模式",
+      "PR 评审",
+      "多 IDE 支持"
+    ],
+    "platforms": [
+      "VS Code",
+      "JetBrains",
+      "Neovim",
+      "Web"
+    ],
     "releaseDate": "2021-06",
-    "tags": ["补全", "团队协作", "企业"],
+    "tags": [
+      "补全",
+      "团队协作",
+      "企业"
+    ],
     "url": "https://github.com/features/copilot"
   },
   {
@@ -58,10 +112,24 @@
     "category": "chat",
     "pricing": "freemium",
     "summary": "国内普及度最高的中文助手，覆盖写作、办公、学习与图像生成，中文语境与本地服务接入好。",
-    "features": ["文档/表格处理", "AI 绘画", "语音对话", "公众号/办公生态"],
-    "platforms": ["Web", "iOS", "Android", "桌面端"],
+    "features": [
+      "文档/表格处理",
+      "AI 绘画",
+      "语音对话",
+      "公众号/办公生态"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "桌面端"
+    ],
     "releaseDate": "2023-08",
-    "tags": ["中文", "办公", "通用"],
+    "tags": [
+      "中文",
+      "办公",
+      "通用"
+    ],
     "url": "https://doubao.com"
   },
   {
@@ -71,10 +139,24 @@
     "category": "chat",
     "pricing": "freemium",
     "summary": "长文本与深度检索见长的中文助手，适合读长篇报告、做资料综述与联网问答。",
-    "features": ["超长文档解析", "联网搜索", "深度研究", "文件批量处理"],
-    "platforms": ["Web", "iOS", "Android", "桌面端"],
+    "features": [
+      "超长文档解析",
+      "联网搜索",
+      "深度研究",
+      "文件批量处理"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "桌面端"
+    ],
     "releaseDate": "2023-10",
-    "tags": ["中文", "长文本", "研究"],
+    "tags": [
+      "中文",
+      "长文本",
+      "研究"
+    ],
     "url": "https://kimi.moonshot.cn"
   },
   {
@@ -84,10 +166,23 @@
     "category": "research",
     "pricing": "freemium",
     "summary": "搜索型问答引擎，每条结论附来源链接，适合快速做事实核查与行业调研。",
-    "features": ["带引用回答", "多模型可选", "Spaces 知识空间", "合规来源标注"],
-    "platforms": ["Web", "iOS", "Android"],
+    "features": [
+      "带引用回答",
+      "多模型可选",
+      "Spaces 知识空间",
+      "合规来源标注"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
     "releaseDate": "2022-08",
-    "tags": ["检索", "引用", "调研"],
+    "tags": [
+      "检索",
+      "引用",
+      "调研"
+    ],
     "url": "https://perplexity.ai"
   },
   {
@@ -97,10 +192,23 @@
     "category": "research",
     "pricing": "freemium",
     "summary": "基于自有资料的问答与笔记工具，只在你上传的材料里找答案，还能把文档生成播客音频。",
-    "features": ["资料限定回答", "自动摘要", "思维导图", "音频概览"],
-    "platforms": ["Web", "iOS", "Android"],
+    "features": [
+      "资料限定回答",
+      "自动摘要",
+      "思维导图",
+      "音频概览"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
     "releaseDate": "2023-07",
-    "tags": ["知识库", "学习", "播客"],
+    "tags": [
+      "知识库",
+      "学习",
+      "播客"
+    ],
     "url": "https://notebooklm.google.com"
   },
   {
@@ -110,10 +218,21 @@
     "category": "automation",
     "pricing": "freemium",
     "summary": "低代码 Agent/Bot 搭建平台，拖拽编排工作流、插件与知识库，可一键发布到多个平台。",
-    "features": ["可视化工作流", "插件市场", "知识库", "多平台发布"],
-    "platforms": ["Web"],
+    "features": [
+      "可视化工作流",
+      "插件市场",
+      "知识库",
+      "多平台发布"
+    ],
+    "platforms": [
+      "Web"
+    ],
     "releaseDate": "2024-02",
-    "tags": ["工作流", "Bot", "低代码"],
+    "tags": [
+      "工作流",
+      "Bot",
+      "低代码"
+    ],
     "url": "https://coze.cn"
   },
   {
@@ -123,10 +242,22 @@
     "category": "automation",
     "pricing": "api",
     "summary": "开源的 LLM 应用开发平台，Agent 编排、RAG 知识库、可观测性齐全，支持私有化部署。",
-    "features": ["可视化编排", "RAG 管道", "多模型接入", "自托管"],
-    "platforms": ["Web", "Docker"],
+    "features": [
+      "可视化编排",
+      "RAG 管道",
+      "多模型接入",
+      "自托管"
+    ],
+    "platforms": [
+      "Web",
+      "Docker"
+    ],
     "releaseDate": "2023-05",
-    "tags": ["开源", "RAG", "私有化"],
+    "tags": [
+      "开源",
+      "RAG",
+      "私有化"
+    ],
     "url": "https://dify.ai"
   },
   {
@@ -136,10 +267,22 @@
     "category": "automation",
     "pricing": "freemium",
     "summary": "通用自动化平台 + AI 节点，能把模型调用串进 Webhook、邮件、数据库等真实系统里。",
-    "features": ["节点式流程", "AI Agent 节点", "自托管", "上千集成"],
-    "platforms": ["Web", "Docker"],
+    "features": [
+      "节点式流程",
+      "AI Agent 节点",
+      "自托管",
+      "上千集成"
+    ],
+    "platforms": [
+      "Web",
+      "Docker"
+    ],
     "releaseDate": "2019-10",
-    "tags": ["自动化", "集成", "自托管"],
+    "tags": [
+      "自动化",
+      "集成",
+      "自托管"
+    ],
     "url": "https://n8n.io"
   },
   {
@@ -149,10 +292,23 @@
     "category": "image",
     "pricing": "freemium",
     "summary": "国内主流 AI 创作平台，图像、视频、数字人一体，中文提示词友好，适合短视频素材生产。",
-    "features": ["文生图/图生图", "图生视频", "数字人口播", "画布编辑"],
-    "platforms": ["Web", "iOS", "Android"],
+    "features": [
+      "文生图/图生图",
+      "图生视频",
+      "数字人口播",
+      "画布编辑"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
     "releaseDate": "2023-12",
-    "tags": ["绘画", "视频", "短视频"],
+    "tags": [
+      "绘画",
+      "视频",
+      "短视频"
+    ],
     "url": "https://jimeng.jianying.com"
   },
   {
@@ -162,10 +318,22 @@
     "category": "video",
     "pricing": "freemium",
     "summary": "主打图生视频与运镜控制的视频生成平台，物理运动自然，适合广告与短剧片段生产。",
-    "features": ["首尾帧", "运镜控制", "视频延长", "对口型"],
-    "platforms": ["Web", "API"],
+    "features": [
+      "首尾帧",
+      "运镜控制",
+      "视频延长",
+      "对口型"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
     "releaseDate": "2024-06",
-    "tags": ["视频", "运镜", "短剧"],
+    "tags": [
+      "视频",
+      "运镜",
+      "短剧"
+    ],
     "url": "https://klingai.com"
   },
   {
@@ -175,10 +343,24 @@
     "category": "video",
     "pricing": "freemium",
     "summary": "集成 AI 能力的视频剪辑工具，自动字幕、文本成片、AI 包装与素材生成一体，落地效率高。",
-    "features": ["智能字幕", "图文成片", "AI 包装", "模板生态"],
-    "platforms": ["Windows", "macOS", "iOS", "Android"],
+    "features": [
+      "智能字幕",
+      "图文成片",
+      "AI 包装",
+      "模板生态"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
     "releaseDate": "2019-05",
-    "tags": ["剪辑", "字幕", "短视频"],
+    "tags": [
+      "剪辑",
+      "字幕",
+      "短视频"
+    ],
     "url": "https://jianying.com"
   },
   {
@@ -188,10 +370,22 @@
     "category": "image",
     "pricing": "paid",
     "summary": "美学导向的图像生成服务，风格与质感突出，适合概念视觉、插画与品牌氛围图。",
-    "features": ["风格参考", "角色一致性", "放大与变体", "图生图"],
-    "platforms": ["Web", "Discord"],
+    "features": [
+      "风格参考",
+      "角色一致性",
+      "放大与变体",
+      "图生图"
+    ],
+    "platforms": [
+      "Web",
+      "Discord"
+    ],
     "releaseDate": "2022-07",
-    "tags": ["艺术", "插画", "风格"],
+    "tags": [
+      "艺术",
+      "插画",
+      "风格"
+    ],
     "url": "https://midjourney.com"
   },
   {
@@ -201,10 +395,23 @@
     "category": "office",
     "pricing": "paid",
     "summary": "嵌在文档与数据库里的助手，能做会议纪要、内容改写、数据库自动填充与跨页检索。",
-    "features": ["文档内写作", "会议纪要", "数据库 AI 属性", "企业搜索"],
-    "platforms": ["Web", "桌面端", "移动端"],
+    "features": [
+      "文档内写作",
+      "会议纪要",
+      "数据库 AI 属性",
+      "企业搜索"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端",
+      "移动端"
+    ],
     "releaseDate": "2023-02",
-    "tags": ["文档", "知识管理", "团队"],
+    "tags": [
+      "文档",
+      "知识管理",
+      "团队"
+    ],
     "url": "https://notion.so"
   },
   {
@@ -214,10 +421,23 @@
     "category": "office",
     "pricing": "paid",
     "summary": "接入企业知识库的办公 Agent，可在群聊、文档、会议中调用，做纪要、问答与任务跟进。",
-    "features": ["会议纪要", "企业知识问答", "群内 Agent", "自动化流程"],
-    "platforms": ["Web", "桌面端", "移动端"],
+    "features": [
+      "会议纪要",
+      "企业知识问答",
+      "群内 Agent",
+      "自动化流程"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端",
+      "移动端"
+    ],
     "releaseDate": "2024-03",
-    "tags": ["企业", "会议", "协同"],
+    "tags": [
+      "企业",
+      "会议",
+      "协同"
+    ],
     "url": "https://feishu.cn"
   },
   {
@@ -227,10 +447,325 @@
     "category": "audio",
     "pricing": "freemium",
     "summary": "配音与有声内容工作室，支持多角色情感配音、声音克隆与多语种翻译配音。",
-    "features": ["情感配音", "声音克隆", "多语种配音", "长音频项目"],
-    "platforms": ["Web", "API"],
+    "features": [
+      "情感配音",
+      "声音克隆",
+      "多语种配音",
+      "长音频项目"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
     "releaseDate": "2024-01",
-    "tags": ["配音", "TTS", "播客"],
+    "tags": [
+      "配音",
+      "TTS",
+      "播客"
+    ],
     "url": "https://elevenlabs.io"
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "vendor": "Anthropic",
+    "category": "chat",
+    "pricing": "freemium",
+    "summary": "Anthropic 的对话式助手，主打长文档理解、谨慎可靠与编程协作；2026 年主力档为 Opus 5.5 与 Sonnet 5.5。",
+    "features": [
+      "长文档分析",
+      "Artifacts 产物",
+      "Projects 项目空间",
+      "MCP 工具接入"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "桌面端"
+    ],
+    "releaseDate": "2023-11",
+    "tags": [
+      "通用",
+      "长上下文",
+      "编程"
+    ],
+    "url": "https://claude.ai"
+  },
+  {
+    "slug": "gemini-app",
+    "name": "Gemini",
+    "vendor": "Google",
+    "category": "chat",
+    "pricing": "freemium",
+    "summary": "Google 的对话助手，深度绑定 Gmail、Docs、搜索与 Android；多模态输入（图片、语音、视频）是默认能力。",
+    "features": [
+      "多模态输入",
+      "Google 全家桶打通",
+      "Canvas 文档能力",
+      "Deep Research"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "releaseDate": "2024-02",
+    "tags": [
+      "通用",
+      "多模态",
+      "生态集成"
+    ],
+    "url": "https://gemini.google.com"
+  },
+  {
+    "slug": "grok",
+    "name": "Grok",
+    "vendor": "xAI",
+    "category": "chat",
+    "pricing": "freemium",
+    "summary": "xAI 的助手，实时接入 X 平台内容，2026 年旗舰为 Grok 4.6，长流程代理任务与热点追踪是差异点。",
+    "features": [
+      "X 实时信息",
+      "长流程 Agent",
+      "图像理解",
+      "语音对话"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "releaseDate": "2023-11",
+    "tags": [
+      "通用",
+      "实时",
+      "Agent"
+    ],
+    "url": "https://x.ai"
+  },
+  {
+    "slug": "manus",
+    "name": "Manus",
+    "vendor": "Manus",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "通用任务代理，给一句话目标就自己去浏览网页、操作软件、产出文件；适合调研、整理与多步骤交付。",
+    "features": [
+      "自动浏览网页",
+      "多步骤任务规划",
+      "文件产出",
+      "任务过程可视"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseDate": "2025-03",
+    "tags": [
+      "代理",
+      "自动化",
+      "调研"
+    ],
+    "url": "https://manus.im"
+  },
+  {
+    "slug": "devin",
+    "name": "Devin",
+    "vendor": "Cognition",
+    "category": "coding",
+    "pricing": "paid",
+    "summary": "面向工程的自主编码代理，接仓库、跑测试、提 PR；适合把「小需求整包丢过去」的团队工作流。",
+    "features": [
+      "仓库级理解",
+      "自主跑测试",
+      "自动提 PR",
+      "Slack 集成"
+    ],
+    "platforms": [
+      "Web",
+      "Slack"
+    ],
+    "releaseDate": "2024-03",
+    "tags": [
+      "编码",
+      "代理",
+      "工程化"
+    ],
+    "url": "https://devin.ai"
+  },
+  {
+    "slug": "windsurf",
+    "name": "Windsurf",
+    "vendor": "Windsurf",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "带 Agent 模式的 IDE，最大的特点是「Cascade」能跨文件连续改动并自检，对大型重构比较友好。",
+    "features": [
+      "Cascade 跨文件改动",
+      "上下文索引",
+      "终端集成",
+      "内置预览"
+    ],
+    "platforms": [
+      "桌面端",
+      "Web"
+    ],
+    "releaseDate": "2024-11",
+    "tags": [
+      "编码",
+      "IDE",
+      "重构"
+    ],
+    "url": "https://windsurf.com"
+  },
+  {
+    "slug": "cline",
+    "name": "Cline",
+    "vendor": "Cline",
+    "category": "coding",
+    "pricing": "free",
+    "summary": "开源的 VS Code 编码代理插件，自带模型无关的对话与编辑能力，适合想自己接 API、自己控成本的开发者。",
+    "features": [
+      "开源可审计",
+      "自带 API Key",
+      "多文件编辑",
+      "终端命令执行"
+    ],
+    "platforms": [
+      "VS Code"
+    ],
+    "releaseDate": "2024-07",
+    "tags": [
+      "编码",
+      "开源",
+      "插件"
+    ],
+    "url": "https://cline.bot"
+  },
+  {
+    "slug": "trae",
+    "name": "TRAE",
+    "vendor": "字节跳动",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "字节的 AI 原生 IDE，中文语境下开箱可用，内置 Agent 自动改代码、跑命令，国内网络访问友好。",
+    "features": [
+      "中文 IDE",
+      "Agent 自动改码",
+      "内置终端",
+      "多模型可选"
+    ],
+    "platforms": [
+      "桌面端",
+      "Web"
+    ],
+    "releaseDate": "2025-01",
+    "tags": [
+      "编码",
+      "国产",
+      "IDE"
+    ],
+    "url": "https://trae.ai"
+  },
+  {
+    "slug": "lovable",
+    "name": "Lovable",
+    "vendor": "Lovable",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "对话式建站/建应用工具，描述需求就生成可运行的前端项目，还能一键接数据库与部署。",
+    "features": [
+      "对话生成应用",
+      "实时预览",
+      "数据库接入",
+      "一键部署"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseDate": "2024-11",
+    "tags": [
+      "编码",
+      "建站",
+      "低代码"
+    ],
+    "url": "https://lovable.dev"
+  },
+  {
+    "slug": "suno",
+    "name": "Suno",
+    "vendor": "Suno",
+    "category": "audio",
+    "pricing": "freemium",
+    "summary": "AI 音乐生成，写一句描述就能出带人声的完整歌曲，支持风格、歌词、续写与分轨。",
+    "features": [
+      "文生歌曲",
+      "自定义歌词",
+      "风格控制",
+      "人声与伴奏分离"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "releaseDate": "2023-12",
+    "tags": [
+      "音乐",
+      "生成",
+      "创作"
+    ],
+    "url": "https://suno.com"
+  },
+  {
+    "slug": "gamma",
+    "name": "Gamma",
+    "vendor": "Gamma",
+    "category": "office",
+    "pricing": "freemium",
+    "summary": "用一段话生成演示文稿、网页与文档，排版自动完成，适合把提纲快速变成能发的材料。",
+    "features": [
+      "文生演示",
+      "自动排版",
+      "网页/文档导出",
+      "团队协作"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseDate": "2023-03",
+    "tags": [
+      "办公",
+      "演示",
+      "效率"
+    ],
+    "url": "https://gamma.app"
+  },
+  {
+    "slug": "canva-ai",
+    "name": "Canva 魔力工作室",
+    "vendor": "Canva",
+    "category": "image",
+    "pricing": "freemium",
+    "summary": "设计平台的 AI 套件，文生图、抠图、改尺寸、批量生成都在同一个画布里完成，非设计师上手最快。",
+    "features": [
+      "文生图",
+      "一键抠图",
+      "批量改尺寸",
+      "品牌套件"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "桌面端"
+    ],
+    "releaseDate": "2023-10",
+    "tags": [
+      "设计",
+      "图像",
+      "模板"
+    ],
+    "url": "https://www.canva.com"
   }
 ]
