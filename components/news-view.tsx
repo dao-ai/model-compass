@@ -260,10 +260,22 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
                         自动
                       </span>
                     )}
+                    {n.titleZh && (
+                      <span className="rounded border border-line px-1.5 py-0.5 text-[10.5px] text-muted">
+                        中译
+                      </span>
+                    )}
                     <span className="text-dim">{n.source}</span>
                   </div>
-                  <h3 className="mt-2 text-[14.5px] font-medium leading-snug">{n.title}</h3>
-                  <p className="mt-2 text-[12.5px] leading-relaxed text-muted">{n.summary}</p>
+                  <h3 className="mt-2 text-[14.5px] font-medium leading-snug">
+                    {n.titleZh ?? n.title}
+                  </h3>
+                  {n.titleZh && n.titleZh !== n.title && (
+                    <p className="mt-1 text-[11.5px] leading-snug text-dim">{n.title}</p>
+                  )}
+                  <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
+                    {n.summaryZh ?? n.summary}
+                  </p>
                   <div className="mt-3 flex flex-wrap items-center gap-1.5">
                     {n.tags.map((t) => (
                       <span

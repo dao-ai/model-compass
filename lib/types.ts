@@ -68,6 +68,9 @@ export interface NewsItem {
   sourceId?: string;
   /** true = 采集脚本自动抓取，false/undefined = 人工维护 */
   auto?: boolean;
+  /** 中文译稿（英文来源条目由 data/news.zh.json 提供） */
+  titleZh?: string;
+  summaryZh?: string;
 }
 
 export type SourceStatus = "ok" | "empty" | "error";

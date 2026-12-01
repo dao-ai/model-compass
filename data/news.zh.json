@@ -1,0 +1,162 @@
+{
+  "updatedAt": "2026-12-01",
+  "note": "英文来源条目的中文译稿，按条目 id 索引；采集新增条目未收录时页面回落显示英文原文。",
+  "items": {
+    "56ed04547c65": {
+      "titleZh": "Netomi 为企业打开「智能体网络」",
+      "summaryZh": "Netomi 的 Agentic Digital Experience Studio 借助 OpenAI 的前沿模型，在客户浏览的过程中动态塑造品牌的数字体验。"
+    },
+    "42e75c4eeacc": {
+      "titleZh": "未来必须掌握在人手里",
+      "summaryZh": "OpenAI 提出一套共享 AI 安全标准的起点方案，目的是在模型能力提升的同时，保证人类始终掌控局面。"
+    },
+    "e1c113cf7eac": {
+      "titleZh": "Smart Biz iT 用 dots 给小微企业当「网络教练」",
+      "summaryZh": "创始人 Shawn Thornton 用 dot 统筹任务与跟进、主动发现问题，让小团队在开发 SecuriNav 的同时照常服务客户。"
+    },
+    "e093bb0035b6": {
+      "titleZh": "Hugging Face 开源生态状况：2026 年秋季",
+      "summaryZh": "Hugging Face 官方博客发布的 2026 年秋季开源生态观察报告。"
+    },
+    "4dbb5820bd85": {
+      "titleZh": "Olmicro 发布：小而高效的开源混合模型",
+      "summaryZh": "一次性放出五个完全开源的基础语言模型，参数量从 2.75 亿到 27 亿，面向研究与实验场景。"
+    },
+    "7d9b2122caf5": {
+      "titleZh": "Granite Docling V2：面向端到端文档转换的紧凑视觉语言模型",
+      "summaryZh": "IBM Granite 推出的紧凑视觉语言模型，把文档解析与格式转换做成一条端到端流程。"
+    },
+    "e738ce8fe022": {
+      "titleZh": "ChatGPT 的讲解对中级语言学习者：任务有改善，元认知无普适提升",
+      "summaryZh": "研究考察 ChatGPT 生成的可解释内容能否培养中级二语学习者的元认知，结果是特定任务有提升，但没有出现跨任务的通用增益。"
+    },
+    "773faa54aff2": {
+      "titleZh": "把智能体移出热循环：跨超算中心的自愈式 DFT 工作流",
+      "summaryZh": "高通量密度泛函理论计算广泛用于计算化学与材料科学，论文给出让智能体不阻塞主循环、可跨 HPC 中心自愈执行的方案。"
+    },
+    "f3c302ea9306": {
+      "titleZh": "面向语音识别的声学敏感语言模型困惑度",
+      "summaryZh": "指出语音识别里传统困惑度指标的信息论局限，提出对声学信息更敏感的评价方式。"
+    },
+    "09f0534a2dc1": {
+      "titleZh": "现代神经 TTS 架构中清辅音的频谱边界失效",
+      "summaryZh": "已有研究发现多个 TTS 系统在清擦音上存在可统计的声学偏差，本文进一步定位到频谱边界处的失效模式。"
+    },
+    "e79d4f6a6650": {
+      "titleZh": "面向差分隐私文本生成的模型对齐：以人为中心提升可接受度与可用性",
+      "summaryZh": "把差分隐私用于文本脱敏时，生成模型常牺牲可读性；论文提出以人为中心的对齐路径，兼顾隐私保护与文本可用。"
+    },
+    "712dc397109b": {
+      "titleZh": "迈向社交世界模型：涌现的故事与可玩的电影化世界",
+      "summaryZh": "构想能长期维持虚拟社会的世界模型，其中自主角色会积累经验、发展关系，并从中涌现出剧情。"
+    },
+    "e79aa37859c9": {
+      "titleZh": "沉睡 15 年之后：让 GPU 规划器重新可用并继续扩展",
+      "summaryZh": "CuDPlan 是早期的 GPU 经典规划器，把算子的紧凑后缀表示与批处理结合；论文让它重获新生并做了现代化扩展。"
+    },
+    "38622c3bf528": {
+      "titleZh": "Trident：用三个 LLM 协同守护动态智能体系统",
+      "summaryZh": "AI 智能体已是软件与自动驾驶等系统的核心部件，论文提出三模型架构来加固运行中智能体的安全性。"
+    },
+    "19d6a97b9ba6": {
+      "titleZh": "在 Qwen3-4B 上对 TreeOPSD 的预注册复现",
+      "summaryZh": "按预注册流程复现 TreeOPSD：在 Qwen3-4B-Thinking-2507 上用 HotpotQA 训练搜索智能体，并测量效果。"
+    },
+    "4239eaa5a77e": {
+      "titleZh": "跨大模型家族的字母序列类比推理",
+      "summaryZh": "检验大模型的类比推理能力是普遍存在还是只在个别模型上出现，跨模型家族做了对比。"
+    },
+    "39c5aa0c0843": {
+      "titleZh": "AutoFA：让 AI 改进更有针对性",
+      "summaryZh": "NVIDIA 开源 AutoFA 工具包做失败分析，目标是从聚合分数与静态评测，转向定位具体的失败模式。"
+    },
+    "55e975998e59": {
+      "titleZh": "边缘 AI 的奇境漫游",
+      "summaryZh": "作者在深圳 Arm Create 活动上分享边缘 AI 的进展，并介绍 Arm AI Portal 如何让预优化模型更容易拿到。"
+    },
+    "a841d25e346f": {
+      "titleZh": "代码生成的示意图，比专用生图模型更好用",
+      "summaryZh": "2026 年下半年的前沿模型在视觉推理与创意设计上明显变强，让它直接产出代码驱动的示意图，往往比调用生图模型更可控、更实用。"
+    },
+    "2d7f8b4f8454": {
+      "titleZh": "把 Trainium3 开上赛道：用 LTX-2.5 生成视频",
+      "summaryZh": "作者实测在 Trainium3 上用 diffusers 生成视频的难度，目标不是示例短片，而是按剧本剪出完整短片。"
+    },
+    "02a088434703": {
+      "titleZh": "llama.cpp 跑分面板上线：覆盖 AMD Ryzen 与 Radeon",
+      "summaryZh": "可按硬件、模型、llama.cpp 构建版本筛选查看跑分，当前硬件包含 Radeon 8060S 与 Radeon AI Pro R9700S。"
+    },
+    "d3aa48daa62d": {
+      "titleZh": "基于 Nemotron 3.5 Parse 的实践：开放数据、微调与更快推理",
+      "summaryZh": "新版 Parse 明显增强图表读取能力，尤其能处理没有坐标轴等难例的柱状图与曲线图。"
+    },
+    "c01600d41603": {
+      "titleZh": "蜂群、鸟群、帮派：多智能体系统怎么搭、怎么训、怎么评",
+      "summaryZh": "系列博客开篇，讲为什么要自建智能体集群，以及搭建、训练、评估的完整路径。"
+    },
+    "37b5c9ba9326": {
+      "titleZh": "科学家给 AI 智能体划的底线",
+      "summaryZh": "访谈 17 位来自自然科学、应用科学与社会科学的研究者，讨论智能体具备工具调用能力后，负责任开发需要什么。"
+    },
+    "d0a3a7f662b5": {
+      "titleZh": "用 CUGA 搭一个印度语系语音智能体",
+      "summaryZh": "以 CUGA 作为智能体框架做了一个小型语音助手，文中说明使用场景与经验，并可在 CUGA Apps 中试用。"
+    },
+    "3c6728c1bfd1": {
+      "titleZh": "GPT-6 展现出内生的蛋白质设计能力",
+      "summaryZh": "GPT-6 借助推理与代码设计蛋白质结构与序列，实验室测试在五个靶点上观察到结合证据。"
+    },
+    "f3aa9260f109": {
+      "titleZh": "用 Astra 搜寻遥远行星",
+      "summaryZh": "两位业余天文学家借助 Codex 与 Astra，在 NASA 开普勒与 TESS 的公开数据里寻找潜在系外行星。"
+    },
+    "ec442b764e04": {
+      "titleZh": "Intentful 如何用 dots 把时间还给增长",
+      "summaryZh": "Marina Petrova 的 dot「Aria」帮忙检索网站、撰写提案，并主动标记消息、推进问题闭环。"
+    },
+    "7a6462e387eb": {
+      "titleZh": "iFood 如何在 1.5 万个仓库上规模化运行编码智能体",
+      "summaryZh": "iFood 高级工程师称「单个仓库好办，规模化才是难点」，其 Remote Agents Platform 正是为此设计。"
+    },
+    "99b93f3e1098": {
+      "titleZh": "Clay 用 Codex 与 ChatGPT 帮销售团队提效",
+      "summaryZh": "Clay 接入 ChatGPT 与 Codex，让用户调研商机、把数据转成市场打法，推理由 GPT-6 系列承担。"
+    },
+    "f14a6f6dfd19": {
+      "titleZh": "从谱图到结构：用 Mass Spec Skills 识别分子",
+      "summaryZh": "Mass Spec Skills 帮助使用 Google Antigravity 的科研人员解读串联质谱数据。"
+    },
+    "1d0c151fefed": {
+      "titleZh": "OpenAI 与思科推出 Shirudo",
+      "summaryZh": "Shirudo 是面向 Linux 的开源运行时，帮团队在推送补丁的过程中保护正在运行的系统。"
+    },
+    "f8a4e02f4212": {
+      "titleZh": "面向企业法务的「连通智能」",
+      "summaryZh": "OpenAI 与 LECG、Cooley 的代表对谈，讨论 AI 如何帮企业法务串起业务上下文、沉淀可复用的工作流。"
+    },
+    "680b35173b97": {
+      "titleZh": "Richpanel 30 天把客服自动化率做到 50%",
+      "summaryZh": "Richpanel 用 GPT-6 Astra 与 GPT-6.1 Sol 给客服智能体配备工具与流程，对话环节交给 GPT-6 Luna。"
+    },
+    "61dcf1169479": {
+      "titleZh": "用智能体团队与形式化验证寻找更快的量子算法",
+      "summaryZh": "面向聚变与化学场景，通过智能体团队配合形式化验证来改进量子算法。"
+    },
+    "b898a1b2127c": {
+      "titleZh": "Gemini 4 Neon 发布",
+      "summaryZh": "Gemini 4 Neon 以更低成本提供前沿级智能，主打复杂编码与分析任务。"
+    },
+    "50e3ea47cbae": {
+      "titleZh": "Genie 4 已上线",
+      "summaryZh": "Genie 4 正式可用（原来源未提供摘要，点原文查看）。"
+    },
+    "a8d5fa7d24b3": {
+      "titleZh": "Gemini 4 Hydrogen 发布",
+      "summaryZh": "Gemini 4 Hydrogen 介绍页（原来源未提供摘要，点原文查看）。"
+    },
+    "e879c6fc35d4": {
+      "titleZh": "AlphaGenome 2：解读细胞如何读取 DNA，从而更懂疾病",
+      "summaryZh": "预测 DNA 序列及其变异如何影响特定人体细胞类型与疾病发生。"
+    }
+  }
+}

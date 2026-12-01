@@ -1,15 +1,31 @@
 import autoData from "@/data/news.auto.json";
+import zhData from "@/data/news.zh.json";
 import report from "@/data/collect-report.json";
 import { newsCategoryLabels } from "@/data/news";
 import type { CollectReport, NewsItem, SourceReport } from "@/lib/types";
 import { balanceItems } from "@/lib/balance";
 import { getManualNews } from "@/lib/store";
 
+const zhDict = (zhData.items ?? {}) as Record<
+  string,
+  { titleZh?: string; summaryZh?: string }
+>;
+
+/** 给英文来源条目挂上中文译稿（按 id 匹配，未收录则保留原文） */
+function withZh(items: NewsItem[]): NewsItem[] {
+  return items.map((n) => {
+    const zh = zhDict[n.id];
+    return zh ? { ...n, titleZh: zh.titleZh, summaryZh: zh.summaryZh } : n;
+  });
+}
+
 /** 人工维护（读库）+ 自动采集（读采集产物），按日期倒序合并 */
 export async function getAllNews(): Promise<NewsItem[]> {
   const manual = await getManualNews();
-  return [...manual, ...(autoData.items as NewsItem[])].sort((a, b) =>
-    b.date.localeCompare(a.date),
+  return withZh(
+    [...manual, ...(autoData.items as NewsItem[])].sort((a, b) =>
+      b.date.localeCompare(a.date),
+    ),
   );
 }
 
