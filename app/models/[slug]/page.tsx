@@ -55,7 +55,7 @@ export default async function ModelDetailPage({
   ];
 
   return (
-    <main className="mx-auto max-w-6xl px-5 pb-10 pt-10">
+    <main className="mx-auto w-full max-w-[1600px] px-6 md:px-10 pb-10 pt-10">
       <Link
         href="/models"
         className="inline-flex items-center gap-1.5 text-[12.5px] text-muted transition hover:text-fg"

@@ -29,13 +29,13 @@ export default async function HomePage() {
       {/* Hero */}
       <section className="relative overflow-hidden">
         <div className="glow pointer-events-none absolute inset-x-0 top-0 h-[420px]" />
-        <div className="relative mx-auto max-w-6xl px-5 pb-14 pt-16 md:pt-24">
+        <div className="relative mx-auto w-full max-w-[1600px] px-6 md:px-10 pb-14 pt-16 md:pt-24">
           <div className="fade-up inline-flex items-center gap-2 rounded-full border border-line bg-panel/60 px-3 py-1 text-[12px] text-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-brand" />
             已收录 {models.length} 个模型 · {agents.length} 个 Agent 产品
           </div>
 
-          <h1 className="fade-up mt-6 max-w-3xl text-balance text-[34px] font-semibold leading-[1.15] tracking-tight md:text-[52px]">
+          <h1 className="fade-up mt-6 max-w-4xl text-balance text-[34px] font-semibold leading-[1.15] tracking-tight md:text-[52px]">
             把模型、Agent 和 AI 动态
             <br />
             <span className="bg-gradient-to-r from-brand to-brand-2 bg-clip-text text-transparent">
@@ -43,13 +43,13 @@ export default async function HomePage() {
             </span>
           </h1>
 
-          <p className="fade-up mt-5 max-w-xl text-[14px] leading-relaxed text-muted md:text-[15px]">
+          <p className="fade-up mt-5 max-w-2xl text-[14px] leading-relaxed text-muted md:text-[15px]">
             按能力、厂商、开源状态查模型，按场景找 Agent 工具，按时间线跟行业变化。
             不做资讯搬运，只做能查、能比、能用的结构化资料。
           </p>
 
           {/* 搜索 */}
-          <form action="/models" className="fade-up mt-8 flex max-w-xl gap-2">
+          <form action="/models" className="fade-up mt-8 flex max-w-2xl gap-2">
             <div className="relative flex-1">
               <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-dim" />
               <input
@@ -84,7 +84,7 @@ export default async function HomePage() {
       </section>
 
       {/* 模型 */}
-      <section className="mx-auto max-w-6xl px-5">
+      <section className="mx-auto w-full max-w-[1600px] px-6 md:px-10">
         <SectionHead
           title="热门模型"
           desc="按使用频率与讨论热度挑选，完整列表可筛选对比"

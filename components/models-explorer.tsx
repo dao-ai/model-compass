@@ -162,7 +162,7 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
           <p className="mt-1 text-[12px] text-dim">试试更短的关键词，或清空筛选</p>
         </div>
       ) : (
-        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {list.map((m) => (
             <ModelCard key={m.slug} model={m} />
           ))}
