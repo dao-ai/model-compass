@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { useSearchParams } from "next/navigation";
 import { Rss, RefreshCw, Shuffle, ChevronDown, CalendarDays } from "lucide-react";
 import { balanceItems } from "@/lib/balance";
 import { monthLabel } from "@/lib/format";
@@ -34,11 +33,20 @@ type Stats = {
  * 一是点击即时响应，不用整页刷新；二是静态导出后仍可用（URL 参数在浏览器里读）。
  */
 export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) {
-  const params = useSearchParams();
-  const cat = params.get("cat") ?? "all";
-  const src = params.get("src") ?? "all";
-  const order = params.get("order") ?? "balanced";
-  const win = params.get("win") ?? "7";
+  const [cat, setCat] = useState<string>("all");
+  const [src, setSrc] = useState<string>("all");
+  const [order, setOrder] = useState<string>("balanced");
+  const [win, setWin] = useState<string>("7");
+
+  // 地址栏参数只作为初始值。
+  // 不用 useSearchParams：它会让整页在静态导出时退出预渲染，页面只剩空壳。
+  useEffect(() => {
+    const p = new URLSearchParams(window.location.search);
+    setCat(p.get("cat") ?? "all");
+    setSrc(p.get("src") ?? "all");
+    setOrder(p.get("order") ?? "balanced");
+    setWin(p.get("win") ?? "7");
+  }, []);
 
   const sorted = useMemo(
     () =>
@@ -86,15 +94,25 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
     return Array.from(map.entries());
   }, [visible]);
 
-  const qs = (patch: { cat?: string; src?: string; order?: string; win?: string }) => {
+  /**
+   * 点筛选：先改状态（页面立刻重排），再把当前条件写回地址栏。
+   * 只动 query，不拼完整路径，免得子路径部署（/model-compass）下跳错地方。
+   */
+  const apply = (patch: { cat?: string; src?: string; order?: string; win?: string }) => {
     const next = { cat, src, order, win, ...patch };
+    setCat(next.cat);
+    setSrc(next.src);
+    setOrder(next.order);
+    setWin(next.win);
+
     const p = new URLSearchParams();
     if (next.cat !== "all") p.set("cat", next.cat);
     if (next.src !== "all") p.set("src", next.src);
     if (next.order !== "balanced") p.set("order", next.order);
     if (next.win !== "7") p.set("win", next.win);
     const str = p.toString();
-    return str ? `/news?${str}` : "/news";
+    const base = window.location.pathname;
+    window.history.replaceState(null, "", str ? `${base}?${str}` : base);
   };
 
   return (
@@ -127,9 +145,10 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
           时间窗
         </span>
         {WINDOWS.map((w) => (
-          <Link
+          <button
             key={w.k}
-            href={qs({ win: w.k })}
+            type="button"
+            onClick={() => apply({ win: w.k })}
             className={
               win === w.k
                 ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
@@ -137,23 +156,28 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
             }
           >
             {w.label}
-          </Link>
+          </button>
         ))}
         {win !== "all" && (
           <span className="text-[11px] text-dim">
             只看 {WINDOWS.find((w) => w.k === win)?.label}内 ·{" "}
-            <Link href={qs({ win: "all" })} className="text-brand/80 hover:text-brand">
+            <button
+              type="button"
+              onClick={() => apply({ win: "all" })}
+              className="text-brand/80 hover:text-brand"
+            >
               全部 {list.length} 条
-            </Link>
+            </button>
           </span>
         )}
       </div>
 
       <div className="mt-5 flex flex-wrap items-center gap-2">
         {cats.map((c) => (
-          <Link
+          <button
             key={c}
-            href={qs({ cat: c })}
+            type="button"
+            onClick={() => apply({ cat: c })}
             className={
               cat === c
                 ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
@@ -163,7 +187,7 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
             {c === "all"
               ? "全部"
               : newsCategoryLabels[c as keyof typeof newsCategoryLabels]}
-          </Link>
+          </button>
         ))}
         <span className="mx-1 text-[11px] text-line">|</span>
         {[
@@ -171,9 +195,10 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
           { k: "auto", label: "仅自动" },
           { k: "manual", label: "仅人工" },
         ].map((o) => (
-          <Link
+          <button
             key={o.k}
-            href={qs({ src: o.k })}
+            type="button"
+            onClick={() => apply({ src: o.k })}
             className={
               src === o.k
                 ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
@@ -181,7 +206,7 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
             }
           >
             {o.label}
-          </Link>
+          </button>
         ))}
       </div>
 
@@ -194,9 +219,10 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
           { k: "balanced", label: "来源均衡" },
           { k: "time", label: "纯时间序" },
         ].map((o) => (
-          <Link
+          <button
             key={o.k}
-            href={qs({ order: o.k })}
+            type="button"
+            onClick={() => apply({ order: o.k })}
             className={
               order === o.k
                 ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
@@ -204,7 +230,7 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
             }
           >
             {o.label}
-          </Link>
+          </button>
         ))}
         <span className="ml-1 text-[11px] text-dim">
           {order === "time"
@@ -293,9 +319,13 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
             {WINDOWS.find((w) => w.k === win)?.label ?? "最近 7 天"}内没有新内容
           </p>
           <p className="mt-1 text-[12px] text-dim">
-            <Link href={qs({ win: "all" })} className="text-brand/80 hover:text-brand">
+            <button
+              type="button"
+              onClick={() => apply({ win: "all" })}
+              className="text-brand/80 hover:text-brand"
+            >
               展开全部 {list.length} 条历史资讯 →
-            </Link>
+            </button>
           </p>
         </div>
       )}

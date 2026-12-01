@@ -1,24 +1,24 @@
 "use client";
 
 import { useMemo, useState, useEffect } from "react";
-import { useSearchParams } from "next/navigation";
 import { Search, X } from "lucide-react";
 import type { AgentProduct } from "@/lib/types";
 import { agentCategoryOptions, categoryLabels, pricingLabels } from "@/data/agents";
 import { AgentCard } from "@/components/agent-card";
 
 export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
-  const sp = useSearchParams();
   const [q, setQ] = useState("");
   const [category, setCategory] = useState("all");
   const [pricing, setPricing] = useState("all");
 
+  // 不用 useSearchParams：它会导致静态导出整页退出预渲染
   useEffect(() => {
+    const sp = new URLSearchParams(window.location.search);
     const urlQ = sp.get("q");
     const urlCat = sp.get("category");
     if (urlQ) setQ(urlQ);
     if (urlCat) setCategory(urlCat);
-  }, [sp]);
+  }, []);
 
   const list = useMemo(() => {
     const kw = q.trim().toLowerCase();

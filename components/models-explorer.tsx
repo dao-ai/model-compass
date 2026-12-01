@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo, useState, useEffect } from "react";
-import { useSearchParams } from "next/navigation";
 import { Search, X, SlidersHorizontal } from "lucide-react";
 import type { Model } from "@/lib/types";
 import { modelTypeOptions, modelTypeLabels } from "@/data/models";
@@ -10,7 +9,6 @@ import { ModelCard } from "@/components/model-card";
 type SortKey = "default" | "new" | "context";
 
 export function ModelsExplorer({ models }: { models: Model[] }) {
-  const sp = useSearchParams();
   const [q, setQ] = useState("");
   const [type, setType] = useState<string>("all");
   const [openness, setOpenness] = useState<string>("all");
@@ -18,12 +16,14 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
   const [sort, setSort] = useState<SortKey>("default");
 
   // 从 URL 同步初始筛选（支持首页搜索跳转、导航分类跳转）
+  // 注意：不用 useSearchParams——静态导出时它会让整页退出预渲染，页面只剩空壳
   useEffect(() => {
+    const sp = new URLSearchParams(window.location.search);
     const urlQ = sp.get("q");
     const urlType = sp.get("type");
     if (urlQ) setQ(urlQ);
     if (urlType) setType(urlType);
-  }, [sp]);
+  }, []);
 
   const vendors = useMemo(
     () => ["all", ...Array.from(new Set(models.map((m) => m.vendor)))],
