@@ -78,6 +78,18 @@ body::before {
   scrollbar-width: none;
 }
 
+/* 对比表滚动容器：老 iOS（Safari < 15.4 / iOS 15 之前）不认 dvh，
+   先给 vh 兜底，支持 dvh 的浏览器再用 dvh 修正移动端工具栏所占高度 */
+.table-scroll {
+  max-height: calc(100vh - 9rem);
+  -webkit-overflow-scrolling: touch;
+}
+@supports (height: 100dvh) {
+  .table-scroll {
+    max-height: calc(100dvh - 9rem);
+  }
+}
+
 @keyframes fade-up {
   from {
     opacity: 0;

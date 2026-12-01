@@ -295,7 +295,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
           </div>
           <div
             ref={tableRef}
-            className="max-h-[calc(100dvh-9rem)] overflow-auto rounded-xl border border-line bg-panel"
+            className="table-scroll overflow-auto rounded-xl border border-line bg-panel"
           >
           <table className="w-full min-w-[640px] text-left">
             <thead>
