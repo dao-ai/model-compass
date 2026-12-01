@@ -1,6 +1,135 @@
 {
-  "updatedAt": "2026-11-30T14:51:50.929Z",
+  "updatedAt": "2026-12-01T01:51:18.778Z",
   "items": [
+    {
+      "id": "30672bc1d553",
+      "date": "2026-12-01",
+      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "啥，你告诉我现在的具身智能机器人，都进入这样的「开发者时间」了嘛！？ 30支队伍， 48小时 极限开发，一口气提交了 150 个高难度具身任务。 数据不用采，模型不用训，上层Agent灵活接、通用智能基模也给你备好，主打一个具身大舞台有梦想你就来～ 瞧！哪怕选手没专门教过拧螺丝，咱小机器人照样能认准颜色、精准对位，稳稳当当地拧进去，这波操作简直不要太丝滑：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514038.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "4e604cb4866b",
+      "date": "2026-12-01",
+      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "category": "tool",
+      "source": "量子位",
+      "summary": "游戏圈用上AI的速度，有点惊人。 在Steam平台上，主动披露使用AI的新作占比，2024年还只有10.9%，2025年爬升至19.9%，到 2026年年中已突破30% 。 国内市场同样狂飙，2026年上半年，TapTap新发行的游戏中， 超过4000款借助AI制作 。 如果把视线转向在研项目与行业赛事，AI的渗透率更为夸张。 在刚刚收官的2026腾讯游戏创作大赛中，…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514008.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "99d5fe1e42fd",
+      "date": "2026-12-01",
+      "title": "当 Agent 开发的门槛越来越低，企业规模化应用的门槛在哪里？",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "加航因客服机器人误导用户致赔偿，凸显 Agent 生产化中信息可靠性、规则遵循与责任归属的关键挑战。麦肯锡与 Gartner 数据表明，多数企业仍卡在试验阶段，规模化受阻于系统集成、质量验证、权限管控与成本度量等实操瓶颈。亚马逊云科技通过 Bedrock AgentCore 实战课，提供了可落地的构建到生产参考路径。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/KLWAP1ueDfRiiSuN23lX?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "56ed04547c65",
+      "date": "2026-11-30",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "42e75c4eeacc",
+      "date": "2026-11-30",
+      "title": "People must remain in control of the future",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "e1c113cf7eac",
+      "date": "2026-11-30",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "category": "tool",
+      "source": "OpenAI News",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "e093bb0035b6",
+      "date": "2026-11-30",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "A Blog post by Hugging Face on Hugging Face",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "4dbb5820bd85",
+      "date": "2026-11-30",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "category": "release",
+      "source": "Hugging Face Blog",
+      "summary": "Today we’re releasing Olmicro , a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/allenai/olmicro",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "7d9b2122caf5",
+      "date": "2026-11-30",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "A Blog post by IBM Granite on Hugging Face",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
     {
       "id": "e738ce8fe022",
       "date": "2026-11-30",
