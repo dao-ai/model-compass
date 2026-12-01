@@ -31,13 +31,20 @@ components/
   models-explorer.tsx / agents-explorer.tsx   列表页交互
   compare-board.tsx                    对比面板
 data/
-  models.ts      24 个模型的类型化数据 + 类型/标签字典
-  agents.ts      18 个 Agent 产品 + 场景/定价字典
-  news.ts        资讯条目
-  resources.ts   学习资源
+  models.json        51 个模型（含价格、上下文、标签、部分跑分 benchmarks）
+  agents.json        30 个 Agent 产品
+  news.json          人工资讯条目
+  news.auto.json     采集器产出（每 12 小时更新）
+  news.zh.json       英文资讯的中文译稿字典
+  resources.json     学习资源
+  sources.json       采集源配置
 lib/
   types.ts       全部数据结构定义
   format.ts      上下文长度、日期格式化
+  store.ts       读 data/*.json 的薄封装（页面只依赖这里）
+  price.ts       价格归一成「每百万 tokens」
+  peers.ts       同代竞品口径（详情页与对比页共用）
+  news.ts        人工 + 自动资讯合并，按日期倒序
 ```
 
 ## 资讯自动采集
@@ -71,10 +78,11 @@ npm run collect && npm run build                     # 正式采集并重建
 
 ## 怎么新增一条数据
 
-1. 在 `data/models.ts`（或 `agents.ts`）里追加一个对象，字段照抄现有条目；
+1. 直接改 `data/models.json` / `data/agents.json`，追加一个对象，字段照抄现有条目；
    `slug` 用英文短横线命名，它同时是详情页 URL。
-2. 保存后 `npm run build` 会自动为新条目生成详情页，无需改任何页面代码。
-3. 新增类型/场景时，记得同步更新 `modelTypeLabels` / `categoryLabels` 字典，
+2. 存盘后 dev 刷新就能看到，`npm run build` 会自动为新条目生成详情页，不用改页面代码。
+3. 发布：`.\deploy.ps1 -Message "add: xxx" -Include "data/models.json"`。
+4. 新增类型/场景时，同步更新 `data/models.ts`（字典所在处）里的 `modelTypeLabels` / `categoryLabels`，
    筛选器会自动多出一个按钮。
 
 ## 设计约定
@@ -85,10 +93,9 @@ npm run collect && npm run build                     # 正式采集并重建
 
 ## 下一步（可选）
 
-- 数据从本地 TS 迁到 SQLite/Postgres + Prisma，加后台录入表单
-- 接采集脚本（厂商 changelog / RSS）自动更新 `news`
+- 接更多厂商 changelog 源，扩大自动资讯覆盖
 - 搜索换 Fuse.js 或 Meilisearch，支持模糊与拼音
-- 部署 Vercel，绑定域名；如需国内访问可换阿里云/腾讯云静态托管 + CDN
+- 部署 Vercel / 国内静态托管 + CDN，绑自有域名
 
 ### 资讯排序：来源 + 分类均衡
 
@@ -103,48 +110,16 @@ npm run collect && npm run build                     # 正式采集并重建
 调参：`sourceMaxRun` 控制同源连续上限（改 2 允许成对），`categoryMaxRun` 控制同分类上限，
 `window` 是让位搜索范围（越大越均衡，日期偏移也越大）。
 
-## 数据层：SQLite + Prisma
+## 数据存放：data/*.json 就是真源
 
-内容不再写死在 TS 文件里，改为存进 SQLite（`prisma/model-compass.db`），页面通过 `lib/store.ts` 异步读库。
-`data/*.json` 只是初始化种子，同时也是「库读不到」时的兜底，所以忘了 seed 也不会白屏。
+站点没有后台、没有数据库：`data/*.json` 是唯一数据源，`lib/store.ts` 只是薄封装，
+构建时把 JSON 直接烤进 HTML。改 JSON → 刷新 dev 就能看到 → 跑 `deploy.ps1` 上线，中间不需要任何「同步」步骤。
 
-```
-prisma/schema.prisma   # 单张 Entry 表：kind(内容类型) + slug + title + date + order + data(JSON)
-scripts/seed-db.mjs    # 把 data/*.json 灌进库，重复执行会跳过已有条目
-lib/db.ts              # Prisma 客户端，用绝对路径连库，避免 CLI/运行时的相对路径不一致
-lib/store.ts           # 读库 + 兜底种子；saveEntry / deleteEntry / listEntries
-lib/fields.ts          # 各类内容有哪些字段、表单怎么渲染、表单怎么解析
-```
+- 模型：`data/models.json`（价格、上下文、标签、有出处的跑分 `benchmarks`）
+- Agent：`data/agents.json`
+- 人工资讯：`data/news.json`；采集产物 `data/news.auto.json`；英文源中译稿 `data/news.zh.json`
+- 资源：`data/resources.json`；采集源：`data/sources.json`
+- 字典（类型名、场景名）：`data/models.ts`、`data/agents.ts`
 
-首次使用：
-
-```
-npm run db:push     # 建表（改 schema 后也要跑）
-npm run db:seed     # JSON → 库；加 -- --force 会用 JSON 覆盖已改条目（慎用）
-npm run db:export   # 库 → data/*.json，线上构建读的就是这份
-npm run db:studio   # 想直接看表就用这个
-```
-
-### 后台录入
-
-访问 `/admin`：选内容类型 → 列表 → 逐条编辑。表单字段由 `lib/fields.ts` 生成，
-保存走 Server Action 写库并 `revalidatePath` 刷新前台，删除有独立确认页。
-后台首页的「同步到 JSON」把库写回 `data/*.json`（等同 `npm run db:export`）。
-某一类在库里是空的会跳过，避免还没 seed 就把种子文件清掉。
-改 slug 会删掉旧主键；表单没列出的字段（如模型跑分）保存时原样保留。
-
-- 一条记录 = 一个实体，`data` 列存整段 JSON，所以加字段不用改表结构，改 `lib/fields.ts` 就行。
-- 自动采集的资讯仍在文件里（`data/news.auto.json`），不进库，避免采集脚本和后台抢同一张表。
-- 部署到公网前记得加访问控制（当前后台没有鉴权，只适合本地/内网）。
-
-### 发布与仓库约定
-
-- **数据库不进仓库**（`.gitignore` 里 `prisma/*.db`）。它是本地运行时产物，二进制、每次编辑都变，
-  提交进去只会让 diff 变脏。
-- 因此 **GitHub Pages 构建不依赖数据库**：CI 里没有 `prisma/*.db`，`lib/store.ts` 读库失败会自动回退到
-  `data/*.json` 种子，静态导出照样能生成全部页面。也就是说 `data/*.json` 才是随仓库分发的真源。
-- 本地页面读库。改了 `data/*.json` 要 `npm run db:seed -- --force` 才进页面；在后台改完要 `npm run db:export`（或点「同步到 JSON」）才回到 JSON，提交后线上才会变。
-- 为什么是「宽表 + JSON 列」而不是每种内容建一张表：模型、Agent、资讯、资源字段差异太大，拆表等于四套
-  读写与表单逻辑；把业务属性整体塞进 `data`，只把 `kind/slug/title/date/order` 拆成列，一套逻辑覆盖四类内容。
-- `/admin` 依赖 Server Action 与 SQLite，**不参与静态导出**（`scripts/export-site.mjs` 导出前会临时移走
-  `app/admin` 和 `components/admin-form.tsx`，结束后还原），所以线上站点没有后台入口。
+约定：价格一律按「原始写法 + 每百万折算」双轨呈现，不做汇率换算；跑分只收有出处（榜单/模型卡/发布页）
+的数值，来源字符串与时间写在 `source` / `asOf` 里，页面悬停可见。

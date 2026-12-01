@@ -37,7 +37,7 @@ jobs:
 
       - run: npm ci
 
-      # 静态导出：后台 /admin 会被脚本临时移走；
+      # 静态导出：站点没有后台也没有数据库，数据全在 data/*.json；
       # Pages 挂在 /<repo-name>/ 子路径，资源与内部链接都带此前缀
       - name: Build static site
         env:

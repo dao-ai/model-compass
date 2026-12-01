@@ -26,7 +26,6 @@ const cols = [
       { label: "采集源状态", href: "/sources" },
       { label: "提交收录", href: "/submit" },
       { label: "数据说明", href: "/#data-note" },
-      { label: "后台录入", href: "/admin" },
     ],
   },
 ];

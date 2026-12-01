@@ -9,15 +9,9 @@
     "lint": "next lint",
     "collect": "node scripts/collect.mjs",
     "collect:dry": "node scripts/collect.mjs --dry",
-    "db:push": "prisma db push",
-    "db:seed": "node scripts/seed-db.mjs",
-    "db:export": "tsx scripts/export-db.ts",
-    "db:studio": "prisma studio",
-    "postinstall": "prisma generate",
     "export:site": "node scripts/export-site.mjs"
   },
   "dependencies": {
-    "@prisma/client": "^6.16.2",
     "clsx": "^2.1.1",
     "fast-xml-parser": "^5.12.1",
     "html-to-image": "^1.11.13",
@@ -31,7 +25,6 @@
     "@types/node": "^22.10.7",
     "@types/react": "^19.0.7",
     "@types/react-dom": "^19.0.3",
-    "prisma": "^6.16.2",
     "tailwindcss": "^4.1.11",
     "tsx": "^4.23.15",
     "typescript": "^5.7.3"
