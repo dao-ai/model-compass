@@ -618,7 +618,16 @@
       "网页与 GUI 操作",
       "专业领域推理"
     ],
-    "url": "https://openai.com/index/gpt-6-astra/"
+    "url": "https://openai.com/index/gpt-6-astra/",
+    "benchmarks": [
+      {
+        "score": 64.6,
+        "source": "OpenAI GPT-6 Astra 发布页",
+        "asOf": "2026-09",
+        "unit": "%",
+        "name": "Terminal-Bench Science 0.1"
+      }
+    ]
   },
   {
     "slug": "gpt-6-sol",
@@ -690,7 +699,23 @@
       "指令遵循",
       "高风险场景的稳定性"
     ],
-    "url": "https://www.anthropic.com"
+    "url": "https://www.anthropic.com",
+    "benchmarks": [
+      {
+        "score": 93,
+        "source": "ia-top.fr 2026-11 榜单",
+        "asOf": "2026-11",
+        "unit": "%",
+        "name": "SWE-bench Pro"
+      },
+      {
+        "score": 73.2,
+        "source": "ia-top.fr 2026-11 榜单",
+        "asOf": "2026-11",
+        "unit": "%",
+        "name": "Humanity's Last Exam"
+      }
+    ]
   },
   {
     "slug": "claude-opus-5-5",
@@ -715,7 +740,16 @@
       "工具编排",
       "成本可控"
     ],
-    "url": "https://www.anthropic.com"
+    "url": "https://www.anthropic.com",
+    "benchmarks": [
+      {
+        "score": 89.9,
+        "source": "ia-top.fr 2026-11 榜单",
+        "asOf": "2026-11",
+        "unit": "%",
+        "name": "SWE-bench Pro"
+      }
+    ]
   },
   {
     "slug": "claude-sonnet-5-5",
@@ -740,7 +774,16 @@
       "成本与质量平衡",
       "工具调用"
     ],
-    "url": "https://www.anthropic.com"
+    "url": "https://www.anthropic.com",
+    "benchmarks": [
+      {
+        "score": 56.9,
+        "source": "ia-top.fr 2026-11 榜单",
+        "asOf": "2026-11",
+        "unit": "%",
+        "name": "Humanity's Last Exam"
+      }
+    ]
   },
   {
     "slug": "claude-opus-4-7",
@@ -979,7 +1022,16 @@
       "开源权重",
       "适合大批量推理"
     ],
-    "url": "https://www.deepseek.com"
+    "url": "https://www.deepseek.com",
+    "benchmarks": [
+      {
+        "score": 90.6,
+        "source": "ia-top.fr 2026-11 榜单",
+        "asOf": "2026-11",
+        "unit": "%",
+        "name": "Terminal-Bench 2.1"
+      }
+    ]
   },
   {
     "slug": "kimi-k3",

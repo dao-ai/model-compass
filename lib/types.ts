@@ -7,6 +7,19 @@ export type ModelType =
   | "code"
   | "embedding";
 
+export interface BenchmarkScore {
+  /** 榜单/评测名，如 MMLU-Pro、GPQA Diamond、LMArena Elo */
+  name: string;
+  /** 分数或 Elo；量程见 unit */
+  score: number;
+  /** 量程与单位，如 "%"、"Elo"、"0-1" */
+  unit?: string;
+  /** 数据出处（厂商页 / 榜单），用于核对 */
+  source?: string;
+  /** 数据日期，形如 2026-09 */
+  asOf?: string;
+}
+
 export interface Model {
   slug: string;
   name: string;
@@ -24,6 +37,8 @@ export interface Model {
   summary: string;
   strengths: string[];
   url: string;
+  /** 已核实的跑分；没有可靠来源就留空，页面不显示该区块 */
+  benchmarks?: BenchmarkScore[];
 }
 
 export type AgentCategory =
