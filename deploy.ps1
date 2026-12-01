@@ -1,10 +1,14 @@
 # 一键发布：提交本地改动 → 推送到 GitHub → 等 Pages 部署结果
 # 用法：
-#   .\deploy.ps1                      # 自动生成提交信息（按改动文件列）
-#   .\deploy.ps1 -Message "修首页样式"  # 指定提交信息
-#   .\deploy.ps1 -NoCommit            # 只推送并等结果，不提交
+#   .\deploy.ps1 -Message "修首页样式" -Include "app/page.tsx,components/x.tsx"
+#                                     # 只提交这些文件（推荐，多会话共享工作区时用）
+#   .\deploy.ps1 -Message "..." -All   # 提交工作区全部改动（老的 git add -A 行为）
+#   .\deploy.ps1 -NoCommit             # 只推送并等结果，不提交
+#   .\deploy.ps1                       # 工作区干净时=只推送；有改动时会列出来并退出，不会盲提交
 param(
     [string]$Message = "",
+    [string[]]$Include = @(),
+    [switch]$All,
     [switch]$NoCommit,
     [int]$TimeoutMinutes = 15
 )
@@ -43,19 +47,58 @@ Info "站点  : $siteUrl"
 Write-Host ""
 
 # ---------- 2. 提交本地改动 ----------
+# 不再默认 git add -A：工作区可能同时有别的会话/别人没验证完的改动，
+# 盲提交会把半成品打包上线，所以默认只提交 -Include 里点名的文件。
 if (-not $NoCommit) {
-    $changes = git status --porcelain
-    if ($changes) {
-        $files = (git status --porcelain | ForEach-Object { $_.Substring(3).Trim() }) -join "、"
-        if ([string]::IsNullOrWhiteSpace($Message)) {
-            $Message = "update: " + ($files.Substring(0, [Math]::Min(60, $files.Length)))
-        }
-        Info "发现改动，正在提交：$Message"
-        git add -A | Out-Null
-        git commit -m $Message | Out-Null
-        Ok "已提交"
-    } else {
+    $dirty = git status --porcelain
+    if (-not $dirty) {
         Info "工作区无改动，跳过提交"
+    } else {
+        $dirtyFiles = @($dirty | ForEach-Object { $_.Substring(3).Trim() })
+
+        if ($All) {
+            $toAdd = $dirtyFiles
+        } elseif ($Include.Count -gt 0) {
+            $toAdd = @()
+            foreach ($f in $Include) {
+                $norm = $f.Trim().Trim('"').Replace('\', '/')
+                if (Test-Path -LiteralPath $norm) {
+                    $toAdd += $norm
+                } else {
+                    Bad "待提交文件不存在：$norm"
+                    exit 1
+                }
+            }
+        } else {
+            $toAdd = @()
+        }
+
+        if ($toAdd.Count -eq 0) {
+            Warn "工作区有 $($dirtyFiles.Count) 处改动，但没有点名要提交哪些，已停下（不会盲提交）："
+            $dirtyFiles | ForEach-Object { Write-Host "  - $_" }
+            Write-Host ""
+            Warn "确认哪些属于本次改动后重跑，例如："
+            Write-Host "  .\deploy.ps1 -Message `"说明`" -Include `"$(($dirtyFiles | Select-Object -First 2) -join ',')`""
+            Warn "确实要全部提交时加 -All；只想推送已有提交加 -NoCommit"
+            exit 2
+        }
+
+        $still = @($dirtyFiles | Where-Object { $toAdd -notcontains $_ })
+        if ($still.Count -gt 0) {
+            Warn "以下改动不在本次提交范围内，会留在工作区："
+            $still | ForEach-Object { Write-Host "  - $_" }
+        }
+
+        if ([string]::IsNullOrWhiteSpace($Message)) {
+            $Message = "update: " + ($toAdd -join "、")
+            if ($Message.Length -gt 72) { $Message = $Message.Substring(0, 72) }
+        }
+
+        Info "正在提交（$($toAdd.Count) 个文件）：$Message"
+        foreach ($f in $toAdd) { git --literal-pathspecs add -- $f | Out-Null }
+        git commit -m $Message | Out-Null
+        if ($LASTEXITCODE -ne 0) { Bad "提交失败（可能这些文件没有实际改动）"; exit 1 }
+        Ok "已提交"
     }
 } else {
     Info "-NoCommit：跳过提交"
