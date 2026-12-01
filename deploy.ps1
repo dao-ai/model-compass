@@ -12,6 +12,14 @@ param(
 $ErrorActionPreference = "Stop"
 Set-Location -Path $PSScriptRoot
 
+# 兜底：某些环境下 shell 的 PATH 里没有 git（本机装在 Program Files\Git）
+if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
+    foreach ($p in @("C:\Program Files\Git\cmd", "C:\Program Files (x86)\Git\cmd")) {
+        if (Test-Path (Join-Path $p "git.exe")) { $env:PATH = "$p;$env:PATH"; break }
+    }
+}
+if (-not (Get-Command git -ErrorAction SilentlyContinue)) { Write-Host "找不到 git，请先安装 Git for Windows" -ForegroundColor Red; exit 1 }
+
 function Info($t) { Write-Host $t -ForegroundColor Cyan }
 function Ok($t)   { Write-Host $t -ForegroundColor Green }
 function Warn($t) { Write-Host $t -ForegroundColor Yellow }

@@ -1,15 +1,25 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { Rss, RefreshCw, Shuffle } from "lucide-react";
+import { Rss, RefreshCw, Shuffle, ChevronDown, CalendarDays } from "lucide-react";
 import { balanceItems } from "@/lib/balance";
 import { monthLabel } from "@/lib/format";
 import { newsCategoryLabels } from "@/data/news";
 import type { NewsItem } from "@/lib/types";
 
 const cats = ["all", "release", "industry", "paper", "tool"] as const;
+
+/** 时间窗：默认只看最近 7 天，老条目折叠进「全部」 */
+const WINDOWS = [
+  { k: "7", label: "最近 7 天", days: 7 },
+  { k: "30", label: "最近 30 天", days: 30 },
+  { k: "all", label: "全部", days: 0 },
+] as const;
+
+/** 首屏条数与「加载更多」的步长 */
+const STEP = 12;
 
 type Stats = {
   total: number;
@@ -28,6 +38,7 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
   const cat = params.get("cat") ?? "all";
   const src = params.get("src") ?? "all";
   const order = params.get("order") ?? "balanced";
+  const win = params.get("win") ?? "7";
 
   const sorted = useMemo(
     () =>
@@ -45,22 +56,43 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
     return out;
   }, [sorted, cat, src]);
 
+  /** 时间窗过滤：以浏览器当天为基准，静态页面也能算对 */
+  const windowed = useMemo(() => {
+    const cfg = WINDOWS.find((w) => w.k === win) ?? WINDOWS[0];
+    if (!cfg.days) return list;
+    const cutoff = new Date();
+    cutoff.setHours(0, 0, 0, 0);
+    cutoff.setDate(cutoff.getDate() - (cfg.days - 1));
+    const key = cutoff.toISOString().slice(0, 10);
+    return list.filter((n) => String(n.date).slice(0, 10) >= key);
+  }, [list, win]);
+
+  /** 首屏只渲染 STEP 条，其余按需展开 */
+  const [shown, setShown] = useState(STEP);
+  useEffect(() => {
+    setShown(STEP);
+  }, [cat, src, order, win]);
+
+  const visible = useMemo(() => windowed.slice(0, shown), [windowed, shown]);
+  const rest = windowed.length - visible.length;
+
   const groups = useMemo(() => {
     const map = new Map<string, NewsItem[]>();
-    for (const n of list) {
+    for (const n of visible) {
       const key = monthLabel(n.date);
       if (!map.has(key)) map.set(key, []);
       map.get(key)!.push(n);
     }
     return Array.from(map.entries());
-  }, [list]);
+  }, [visible]);
 
-  const qs = (patch: { cat?: string; src?: string; order?: string }) => {
-    const next = { cat, src, order, ...patch };
+  const qs = (patch: { cat?: string; src?: string; order?: string; win?: string }) => {
+    const next = { cat, src, order, win, ...patch };
     const p = new URLSearchParams();
     if (next.cat !== "all") p.set("cat", next.cat);
     if (next.src !== "all") p.set("src", next.src);
     if (next.order !== "balanced") p.set("order", next.order);
+    if (next.win !== "7") p.set("win", next.win);
     const str = p.toString();
     return str ? `/news?${str}` : "/news";
   };
@@ -87,6 +119,34 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
           <RefreshCw className="h-3 w-3" />
           源状态
         </Link>
+      </div>
+
+      <div className="mt-5 flex flex-wrap items-center gap-2">
+        <span className="mr-1 inline-flex items-center gap-1.5 text-[11.5px] text-dim">
+          <CalendarDays className="h-3.5 w-3.5" />
+          时间窗
+        </span>
+        {WINDOWS.map((w) => (
+          <Link
+            key={w.k}
+            href={qs({ win: w.k })}
+            className={
+              win === w.k
+                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
+                : "rounded-full border border-line bg-panel px-3 py-1 text-[12px] text-dim transition hover:border-brand/30 hover:text-fg"
+            }
+          >
+            {w.label}
+          </Link>
+        ))}
+        {win !== "all" && (
+          <span className="text-[11px] text-dim">
+            只看 {WINDOWS.find((w) => w.k === win)?.label}内 ·{" "}
+            <Link href={qs({ win: "all" })} className="text-brand/80 hover:text-brand">
+              全部 {list.length} 条
+            </Link>
+          </span>
+        )}
       </div>
 
       <div className="mt-5 flex flex-wrap items-center gap-2">
@@ -204,6 +264,41 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
           </section>
         ))}
       </div>
+
+      {rest > 0 && (
+        <div className="mt-8 flex flex-col items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setShown((v) => v + STEP)}
+            className="inline-flex items-center gap-1.5 rounded-full border border-line bg-panel px-4 py-2 text-[12.5px] text-muted transition hover:border-brand/40 hover:text-brand"
+          >
+            <ChevronDown className="h-3.5 w-3.5" />
+            加载更多（还有 {rest} 条）
+          </button>
+          <span className="text-[11px] text-dim">
+            已显示 {visible.length} / {windowed.length} 条
+          </span>
+        </div>
+      )}
+
+      {windowed.length > 0 && rest === 0 && windowed.length > STEP && (
+        <div className="mt-8 text-center text-[11px] text-dim">
+          已全部显示，共 {windowed.length} 条
+        </div>
+      )}
+
+      {list.length > 0 && windowed.length === 0 && (
+        <div className="mt-10 rounded-xl border border-dashed border-line py-16 text-center">
+          <p className="text-[13px] text-muted">
+            {WINDOWS.find((w) => w.k === win)?.label ?? "最近 7 天"}内没有新内容
+          </p>
+          <p className="mt-1 text-[12px] text-dim">
+            <Link href={qs({ win: "all" })} className="text-brand/80 hover:text-brand">
+              展开全部 {list.length} 条历史资讯 →
+            </Link>
+          </p>
+        </div>
+      )}
 
       {list.length === 0 && (
         <div className="mt-10 rounded-xl border border-dashed border-line py-16 text-center">
