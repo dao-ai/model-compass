@@ -22,7 +22,7 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
           </div>
           <h1 className="mt-2 text-[22px] font-semibold tracking-tight">内容录入</h1>
           <p className="mt-1.5 text-[12.5px] text-muted">
-            改完即写入 SQLite，并自动刷新前台页面。数据源在主库，JSON 只在库为空时兜底。
+            改完写入 SQLite，本地前台立刻用新数据。线上静态站读的是 data/*.json，要发布这些改动，回到后台首页点「同步到 JSON」。
           </p>
         </div>
         <Link

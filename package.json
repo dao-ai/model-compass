@@ -11,6 +11,7 @@
     "collect:dry": "node scripts/collect.mjs --dry",
     "db:push": "prisma db push",
     "db:seed": "node scripts/seed-db.mjs",
+    "db:export": "tsx scripts/export-db.ts",
     "db:studio": "prisma studio",
     "postinstall": "prisma generate",
     "export:site": "node scripts/export-site.mjs"

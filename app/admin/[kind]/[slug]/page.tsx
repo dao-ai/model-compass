@@ -12,10 +12,13 @@ const KINDS: Kind[] = ["model", "agent", "news", "resource"];
 
 export default async function AdminEditPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ kind: string; slug: string }>;
+  searchParams: Promise<Record<string, string | undefined>>;
 }) {
   const { kind, slug: rawSlug } = await params;
+  const query = await searchParams;
   if (!KINDS.includes(kind as Kind)) notFound();
   const k = kind as Kind;
 
@@ -70,6 +73,12 @@ export default async function AdminEditPage({
           删除
         </Link>
       </div>
+
+      {query.error && (
+        <p className="mt-4 rounded-lg border border-red-500/30 bg-red-500/10 px-3 py-2 text-[12.5px] text-red-300">
+          {query.error}
+        </p>
+      )}
 
       <div className="mt-5 rounded-xl border border-line bg-panel/60 p-5">
         <AdminForm kind={k} payload={payload} mode="edit" />

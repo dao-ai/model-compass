@@ -28,8 +28,8 @@ export default async function DeleteEntryPage({
           确认删除这条{KIND_LABELS[k]}？
         </p>
         <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
-          「{entry.title || entry.slug}」会从数据库移除，前台页面随后刷新。
-          种子 JSON 里仍有旧副本，需要时可在列表里点「新建」重新录入，或运行 npm run db:seed -- --force 全量覆盖。
+          「{entry.title || entry.slug}」会从数据库移除，本地前台随后刷新。
+          data/*.json 要等同步之后才会去掉这条；还没同步时，线上构建仍会带上旧副本。
         </p>
 
         <form action={deleteEntryAction} className="mt-4 flex items-center gap-3">

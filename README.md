@@ -120,7 +120,8 @@ lib/fields.ts          # 各类内容有哪些字段、表单怎么渲染、表�
 
 ```
 npm run db:push     # 建表（改 schema 后也要跑）
-npm run db:seed     # 导入种子；加 -- --force 会用 JSON 覆盖已改条目（慎用）
+npm run db:seed     # JSON → 库；加 -- --force 会用 JSON 覆盖已改条目（慎用）
+npm run db:export   # 库 → data/*.json，线上构建读的就是这份
 npm run db:studio   # 想直接看表就用这个
 ```
 
@@ -128,6 +129,9 @@ npm run db:studio   # 想直接看表就用这个
 
 访问 `/admin`：选内容类型 → 列表 → 逐条编辑。表单字段由 `lib/fields.ts` 生成，
 保存走 Server Action 写库并 `revalidatePath` 刷新前台，删除有独立确认页。
+后台首页的「同步到 JSON」把库写回 `data/*.json`（等同 `npm run db:export`）。
+某一类在库里是空的会跳过，避免还没 seed 就把种子文件清掉。
+改 slug 会删掉旧主键；表单没列出的字段（如模型跑分）保存时原样保留。
 
 - 一条记录 = 一个实体，`data` 列存整段 JSON，所以加字段不用改表结构，改 `lib/fields.ts` 就行。
 - 自动采集的资讯仍在文件里（`data/news.auto.json`），不进库，避免采集脚本和后台抢同一张表。
@@ -139,8 +143,7 @@ npm run db:studio   # 想直接看表就用这个
   提交进去只会让 diff 变脏。
 - 因此 **GitHub Pages 构建不依赖数据库**：CI 里没有 `prisma/*.db`，`lib/store.ts` 读库失败会自动回退到
   `data/*.json` 种子，静态导出照样能生成全部页面。也就是说 `data/*.json` 才是随仓库分发的真源。
-- 本地只要改过 `data/*.json`，就必须 `npm run db:seed -- --force` 才会出现在页面上（页面读库，不读 JSON）；
-  只跑 `npm run dev` 看到旧数据，八成是漏了这一步。
+- 本地页面读库。改了 `data/*.json` 要 `npm run db:seed -- --force` 才进页面；在后台改完要 `npm run db:export`（或点「同步到 JSON」）才回到 JSON，提交后线上才会变。
 - 为什么是「宽表 + JSON 列」而不是每种内容建一张表：模型、Agent、资讯、资源字段差异太大，拆表等于四套
   读写与表单逻辑；把业务属性整体塞进 `data`，只把 `kind/slug/title/date/order` 拆成列，一套逻辑覆盖四类内容。
 - `/admin` 依赖 Server Action 与 SQLite，**不参与静态导出**（`scripts/export-site.mjs` 导出前会临时移走

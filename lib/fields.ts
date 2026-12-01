@@ -178,6 +178,29 @@ export function parseForm(kind: Kind, formData: FormData): Record<string, unknow
   return out;
 }
 
+/**
+ * 用表单结果覆盖旧记录，但留下表单里没有的字段（如模型跑分）。
+ * 空文本若原来是 null 或根本没有该键，保持原样，避免同步回 JSON 时把 null 写成 ""。
+ */
+export function mergePayload(
+  kind: Kind,
+  parsed: Record<string, unknown>,
+  previous: Record<string, unknown> | null,
+): Record<string, unknown> {
+  const out: Record<string, unknown> = { ...(previous ?? {}) };
+  for (const field of FIELDS[kind]) {
+    const value = parsed[field.name];
+    const prev = previous?.[field.name];
+    if ((field.type === "text" || field.type === "textarea") && value === "") {
+      if (prev === undefined) continue;
+      out[field.name] = prev === null ? null : "";
+      continue;
+    }
+    out[field.name] = value;
+  }
+  return out;
+}
+
 export function emptyPayload(kind: Kind): Record<string, unknown> {
   const out: Record<string, unknown> = {};
   for (const field of FIELDS[kind]) {

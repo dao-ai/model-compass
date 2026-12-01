@@ -103,11 +103,20 @@ export async function getEntry(kind: Kind, slug: string) {
   }
 }
 
-export async function saveEntry(kind: Kind, slug: string, payload: Record<string, unknown>) {
+export async function saveEntry(
+  kind: Kind,
+  slug: string,
+  payload: Record<string, unknown>,
+  previousSlug?: string,
+) {
   const id = `${kind}:${slug}`;
   const data = JSON.stringify(payload);
-  const existing = await getEntry(kind, slug);
+  const existing = await getEntry(kind, previousSlug || slug);
   const order = existing?.order ?? (await nextOrder(kind));
+
+  if (existing && existing.id !== id) {
+    await prisma.entry.delete({ where: { id: existing.id } });
+  }
 
   return prisma.entry.upsert({
     where: { id },

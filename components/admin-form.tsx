@@ -1,4 +1,4 @@
-import { FIELDS, listToText, type Field } from "@/lib/fields";
+import { FIELDS, SLUG_FIELD, listToText, type Field } from "@/lib/fields";
 import type { Kind } from "@/lib/store";
 import { saveEntryAction } from "@/app/admin/actions";
 
@@ -63,6 +63,9 @@ export function AdminForm({
   return (
     <form action={saveEntryAction} className="space-y-4">
       <input type="hidden" name="kind" value={kind} />
+      {mode === "edit" && (
+        <input type="hidden" name="originalSlug" value={String(payload[SLUG_FIELD[kind]] ?? "")} />
+      )}
       <div className="grid gap-4 md:grid-cols-2">
         {FIELDS[kind].map((field) => (
           <div key={field.name} className={field.wide ? "md:col-span-2" : ""}>
