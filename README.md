@@ -133,37 +133,15 @@ npm run db:studio   # 想直接看表就用这个
 - 自动采集的资讯仍在文件里（`data/news.auto.json`），不进库，避免采集脚本和后台抢同一张表。
 - 部署到公网前记得加访问控制（当前后台没有鉴权，只适合本地/内网）。
 
-## 数据存储：SQLite + Prisma
+### 发布与仓库约定
 
-前台数据不再直接读 `data/*.json`，而是读数据库（`prisma/model-compass.db`），JSON 只在库为空时兜底。
-
-```
-prisma/schema.prisma   # 一张 Entry 表：kind/slug/title/date/order/data(JSON)
-lib/db.ts              # PrismaClient 单例，用绝对路径连库
-lib/store.ts           # 读写封装：getModels() / getEntry() / saveEntry() / deleteEntry()
-scripts/seed-db.mjs    # 把 data/*.json 灌进库（幂等）
-```
-
-首次运行：
-
-```bash
-npm install          # postinstall 会自动 prisma generate
-npm run db:push      # 建表
-npm run db:seed      # 灌种子数据（58 条）
-npm run build
-```
-
-`Entry` 用「宽表 + JSON 列」而不是给每种内容建一张表：模型、Agent、资讯、资源的字段差异太大，
-拆表会让后台表单和查询都要写四套；把业务属性整体存 JSON，只把 `kind/slug/title/date/order`
-这些查询与排序需要的列拆出来，一套读写逻辑覆盖四种内容。
-
-## 后台录入
-
-访问 `/admin`：按类型列出条目，点进任意一条即可表单编辑，保存后写入数据库并 `revalidatePath`
-刷新前台（站点是静态生成，刷新后按需重建对应页面）。删除是两步：先跳转确认页，再点「确认删除」，
-不会误删。
-
-新增条目：`/admin/<kind>/new`，填 slug（资讯/资源填 id）即可创建。
-
-字段定义集中在 `lib/fields.ts`，每种内容一张字段表（类型、下拉选项、是否多行、列表字段按行拆分）。
-要加字段：先在 `lib/types.ts` 补类型，再在 `lib/fields.ts` 加一行，表单与解析自动生效。
+- **数据库不进仓库**（`.gitignore` 里 `prisma/*.db`）。它是本地运行时产物，二进制、每次编辑都变，
+  提交进去只会让 diff 变脏。
+- 因此 **GitHub Pages 构建不依赖数据库**：CI 里没有 `prisma/*.db`，`lib/store.ts` 读库失败会自动回退到
+  `data/*.json` 种子，静态导出照样能生成全部页面。也就是说 `data/*.json` 才是随仓库分发的真源。
+- 本地只要改过 `data/*.json`，就必须 `npm run db:seed -- --force` 才会出现在页面上（页面读库，不读 JSON）；
+  只跑 `npm run dev` 看到旧数据，八成是漏了这一步。
+- 为什么是「宽表 + JSON 列」而不是每种内容建一张表：模型、Agent、资讯、资源字段差异太大，拆表等于四套
+  读写与表单逻辑；把业务属性整体塞进 `data`，只把 `kind/slug/title/date/order` 拆成列，一套逻辑覆盖四类内容。
+- `/admin` 依赖 Server Action 与 SQLite，**不参与静态导出**（`scripts/export-site.mjs` 导出前会临时移走
+  `app/admin` 和 `components/admin-form.tsx`，结束后还原），所以线上站点没有后台入口。

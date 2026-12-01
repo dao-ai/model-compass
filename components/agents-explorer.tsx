@@ -86,8 +86,13 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
         ))}
       </div>
 
-      <div className="mt-6 text-[12px] text-dim">
-        共 <span className="font-mono text-fg">{list.length}</span> 个产品
+      <div className="mt-6 flex flex-wrap items-baseline justify-between gap-2 text-[12px] text-dim">
+        <span>
+          共 <span className="font-mono text-fg">{list.length}</span> 个产品
+        </span>
+        <span className="text-[11px]">
+          Agent 是持续迭代的在线产品，不标「上一代 / 已停用」
+        </span>
       </div>
 
       {list.length === 0 ? (

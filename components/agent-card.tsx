@@ -16,6 +16,9 @@ export function AgentCard({ agent }: { agent: AgentProduct }) {
           </div>
           <div className="mt-0.5 text-[12px] text-muted">
             {agent.vendor} · {categoryLabels[agent.category]}
+            <span className="ml-1.5 font-mono text-[10.5px] text-dim">
+              {agent.releaseDate}
+            </span>
           </div>
         </div>
         <span className="shrink-0 rounded-full border border-brand/25 bg-brand/10 px-2 py-0.5 text-[10.5px] text-brand">
