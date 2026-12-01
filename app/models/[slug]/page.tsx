@@ -6,6 +6,8 @@ import { getModel, getModels } from "@/lib/store";
 import { formatContext } from "@/lib/format";
 import { ModelCard, OpennessDot, Tag } from "@/components/model-card";
 import { BenchTable, PriceSpecTable } from "@/components/model-matrix";
+import { PeerStrip } from "@/components/peer-strip";
+import { pickPeers, byNewest } from "@/lib/peers";
 
 export async function generateStaticParams() {
   return (await getModels()).map((m) => ({ slug: m.slug }));
@@ -35,20 +37,19 @@ export default async function ModelDetailPage({
   if (!model) notFound();
 
   const models = await getModels();
-  const related = models
-    .filter((m) => m.slug !== model.slug && m.type === model.type)
-    .slice(0, 3);
 
-  // 对比对象：同类型优先，同代（同年发布）优先，其次按发布时间倒序
-  const year = model.releaseDate.slice(0, 4);
-  const peers = models
-    .filter((m) => m.slug !== model.slug && m.type === model.type)
-    .sort((a, b) => {
-      const sameA = a.releaseDate.startsWith(year) ? 0 : 1;
-      const sameB = b.releaseDate.startsWith(year) ? 0 : 1;
-      return sameA - sameB || b.releaseDate.localeCompare(a.releaseDate);
-    })
-    .slice(0, 6);
+  // 对比对象：同类型 + 同代（发布日期最接近），与对比页同一套口径
+  const peers = pickPeers(models, model, 6);
+
+  const related = models
+    .filter(
+      (m) =>
+        m.slug !== model.slug &&
+        m.type === model.type &&
+        !peers.some((p) => p.slug === m.slug),
+    )
+    .sort(byNewest)
+    .slice(0, 3);
 
   const meta = [
     { label: "厂商", value: model.vendor },
@@ -148,6 +149,21 @@ export default async function ModelDetailPage({
           </p>
         </aside>
       </div>
+
+      {peers.length > 0 && (
+        <section className="mt-14">
+          <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="text-[16px] font-semibold">同代竞品</h2>
+            <Link
+              href={`/compare/?m=${[model.slug, ...peers.slice(0, 3).map((p) => p.slug)].join(",")}`}
+              className="text-[11.5px] text-muted hover:text-brand"
+            >
+              把这几个拉到对比页 →
+            </Link>
+          </div>
+          <PeerStrip current={model} peers={peers.slice(0, 5)} />
+        </section>
+      )}
 
       {peers.length > 0 && (
         <section className="mt-14">

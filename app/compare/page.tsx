@@ -6,8 +6,18 @@ export const metadata = {
   description: "一次并排对比最多 4 个模型的厂商、上下文、价格与能力定位。",
 };
 
-export default async function ComparePage() {
+export default async function ComparePage({
+  searchParams,
+}: {
+  searchParams: Promise<{ m?: string }>;
+}) {
   const models = await getModels();
+  const { m } = await searchParams;
+  const initial = (m ?? "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter((s) => models.some((x) => x.slug === s))
+    .slice(0, 4);
   return (
     <main className="mx-auto w-full max-w-[1600px] px-6 md:px-10 pb-10 pt-14">
       <div className="max-w-2xl">
@@ -21,7 +31,7 @@ export default async function ComparePage() {
       </div>
 
       <div className="mt-9">
-        <CompareBoard models={models} />
+        <CompareBoard models={models} initial={initial} />
       </div>
     </main>
   );

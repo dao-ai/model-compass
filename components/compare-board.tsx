@@ -1,8 +1,9 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { Check, Plus, X } from "lucide-react";
+import { Check, Download, Plus, X } from "lucide-react";
+import { toPng } from "html-to-image";
 import type { Model } from "@/lib/types";
 import { modelTypeLabels } from "@/data/models";
 import { formatContext } from "@/lib/format";
@@ -42,10 +43,48 @@ function bestSet(values: (number | null)[], dir: Dir) {
   return out;
 }
 
-export function CompareBoard({ models }: { models: Model[] }) {
+export function CompareBoard({
+  models,
+  initial,
+}: {
+  models: Model[];
+  /** 从详情页「同代竞品」带过来的预选（逗号分隔的 slug 已在页面侧校验） */
+  initial?: string[];
+}) {
   const newest = [...models].sort(byNewest);
-  const [selected, setSelected] = useState<string[]>(newest.slice(0, 3).map((m) => m.slug));
+  const preset = (initial ?? []).filter((s) => models.some((m) => m.slug === s));
+  const [selected, setSelected] = useState<string[]>(
+    (preset.length ? preset : newest.slice(0, 3).map((m) => m.slug)).slice(0, MAX),
+  );
   const [q, setQ] = useState("");
+  const [exporting, setExporting] = useState(false);
+  const tableRef = useRef<HTMLDivElement>(null);
+
+  const exportPng = async () => {
+    const node = tableRef.current;
+    if (!node || exporting) return;
+    setExporting(true);
+    try {
+      const dataUrl = await toPng(node, {
+        width: node.scrollWidth,
+        height: node.scrollHeight,
+        pixelRatio: 2,
+        backgroundColor: "#08080a",
+        style: { overflow: "visible" },
+      });
+      const a = document.createElement("a");
+      const d = new Date();
+      const stamp = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}`;
+      a.href = dataUrl;
+      a.download = `模型罗盘-模型对比-${stamp}.png`;
+      a.click();
+    } catch (err) {
+      console.error(err);
+      alert("导出失败，可先直接截图，或稍后重试");
+    } finally {
+      setExporting(false);
+    }
+  };
 
   const picked = selected
     .map((s) => models.find((m) => m.slug === s))
@@ -238,15 +277,35 @@ export function CompareBoard({ models }: { models: Model[] }) {
           <p className="text-[13px] text-muted">从左侧选择 2–4 个模型开始对比</p>
         </div>
       ) : (
-        <div className="overflow-x-auto rounded-xl border border-line bg-panel">
+        <div className="min-w-0">
+          <div className="mb-2 flex items-center justify-between gap-2">
+            <span className="text-[11.5px] text-dim">
+              共 {picked.length} 个模型 · 青色描边为最优项
+            </span>
+            <button
+              onClick={exportPng}
+              disabled={exporting}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-panel px-2.5 py-1.5 text-[12px] text-muted transition hover:border-brand/50 hover:text-fg disabled:opacity-50"
+            >
+              <Download className="h-3.5 w-3.5" />
+              {exporting ? "导出中…" : "导出为图片"}
+            </button>
+          </div>
+          <div
+            ref={tableRef}
+            className="max-h-[calc(100dvh-9rem)] overflow-auto rounded-xl border border-line bg-panel"
+          >
           <table className="w-full min-w-[640px] text-left">
             <thead>
               <tr className="border-b border-line">
-                <th className="w-28 p-4 align-top text-[11.5px] font-normal uppercase tracking-widest text-dim">
+                <th className="sticky left-0 top-0 z-30 w-28 border-r border-line bg-panel p-4 align-top text-[11.5px] font-normal uppercase tracking-widest text-dim">
                   维度
                 </th>
                 {picked.map((m) => (
-                  <th key={m.slug} className="p-4 align-top">
+                  <th
+                    key={m.slug}
+                    className="sticky top-0 z-20 bg-panel p-4 align-top"
+                  >
                     <div className="flex items-start justify-between gap-2">
                       <Link
                         href={`/models/${m.slug}`}
@@ -274,7 +333,11 @@ export function CompareBoard({ models }: { models: Model[] }) {
                     key={r.label}
                     className={i % 2 === 0 ? "bg-transparent" : "bg-ink/30"}
                   >
-                    <th className="p-4 text-left text-[12px] font-normal text-dim">
+                    <th
+                      className={`sticky left-0 z-10 border-r border-line p-4 text-left text-[12px] font-normal text-dim ${
+                        i % 2 === 0 ? "bg-panel" : "bg-[#0b0c0e]"
+                      }`}
+                    >
                       {r.label}
                     </th>
                     {picked.map((m, idx) => {
@@ -318,7 +381,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
                     ).length;
                     return (
                       <tr key={name} className="bg-ink/30">
-                        <th className="p-4 text-left text-[12px] font-normal text-dim">
+                        <th className="sticky left-0 z-10 border-r border-line bg-[#0b0c0e] p-4 text-left text-[12px] font-normal text-dim">
                           {name}
                         </th>
                         {picked.map((m) => {
@@ -370,7 +433,9 @@ export function CompareBoard({ models }: { models: Model[] }) {
                 </>
               )}
               <tr className="border-t border-line">
-                <th className="p-4 text-left text-[12px] font-normal text-dim">定位</th>
+                <th className="sticky left-0 z-10 border-r border-line bg-panel p-4 text-left text-[12px] font-normal text-dim">
+                  定位
+                </th>
                 {picked.map((m) => (
                   <td
                     key={m.slug}
@@ -382,6 +447,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
               </tr>
             </tbody>
           </table>
+          </div>
         </div>
       )}
 
