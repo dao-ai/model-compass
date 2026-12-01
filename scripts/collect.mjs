@@ -15,6 +15,7 @@ import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { XMLParser } from "fast-xml-parser";
+import { translateMissing } from "./translate.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const AUTO_PATH = path.join(ROOT, "data/news.auto.json");
@@ -478,6 +479,10 @@ async function main() {
     "utf8",
   );
   console.log(`\n已写入 data/news.auto.json（${merged.length} 条）`);
+
+  if (!args.includes("--no-translate")) {
+    await translateMissing({ dry: false });
+  }
 }
 
 main().catch((err) => {
