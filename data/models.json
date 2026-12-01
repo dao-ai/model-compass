@@ -743,11 +743,25 @@
     "url": "https://www.anthropic.com",
     "benchmarks": [
       {
-        "score": 89.9,
         "source": "ia-top.fr 2026-11 榜单",
+        "name": "SWE-bench Pro",
         "asOf": "2026-11",
-        "unit": "%",
-        "name": "SWE-bench Pro"
+        "score": 89.9,
+        "unit": "%"
+      },
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "AA Index",
+        "asOf": "2026-11",
+        "score": 59,
+        "unit": ""
+      },
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "GraphWalks",
+        "asOf": "2026-11",
+        "score": 66.8,
+        "unit": "%"
       }
     ]
   },
@@ -830,7 +844,37 @@
       "长上下文",
       "Google 生态集成"
     ],
-    "url": "https://deepmind.google/models/gemini/"
+    "url": "https://deepmind.google/models/gemini/",
+    "benchmarks": [
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "AA Index",
+        "asOf": "2026-11",
+        "score": 59,
+        "unit": ""
+      },
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "Terminal-Bench Science 0.1",
+        "asOf": "2026-11",
+        "score": 64.8,
+        "unit": "%"
+      },
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "GraphWalks",
+        "asOf": "2026-11",
+        "score": 96.2,
+        "unit": "%"
+      },
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "Agents' Last Exam",
+        "asOf": "2026-11",
+        "score": 77.4,
+        "unit": "%"
+      }
+    ]
   },
   {
     "slug": "gemini-4-neon",
@@ -855,7 +899,37 @@
       "长上下文",
       "Agent 场景"
     ],
-    "url": "https://deepmind.google/models/gemini/"
+    "url": "https://deepmind.google/models/gemini/",
+    "benchmarks": [
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "AA Index",
+        "asOf": "2026-11",
+        "score": 61,
+        "unit": ""
+      },
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "Terminal-Bench Science 0.1",
+        "asOf": "2026-11",
+        "score": 70.5,
+        "unit": "%"
+      },
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "GraphWalks",
+        "asOf": "2026-11",
+        "score": 95.2,
+        "unit": "%"
+      },
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "Agents' Last Exam",
+        "asOf": "2026-11",
+        "score": 75.8,
+        "unit": "%"
+      }
+    ]
   },
   {
     "slug": "gemini-4-hydrogen",
@@ -878,7 +952,23 @@
       "高吞吐",
       "多模态基础能力"
     ],
-    "url": "https://deepmind.google/models/gemini/"
+    "url": "https://deepmind.google/models/gemini/",
+    "benchmarks": [
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "Terminal-Bench Science 0.1",
+        "asOf": "2026-11",
+        "score": 51.4,
+        "unit": "%"
+      },
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "Agents' Last Exam",
+        "asOf": "2026-11",
+        "score": 71.6,
+        "unit": "%"
+      }
+    ]
   },
   {
     "slug": "gemini-4-argon",
@@ -901,7 +991,16 @@
       "长上下文",
       "生态集成"
     ],
-    "url": "https://deepmind.google/models/gemini/"
+    "url": "https://deepmind.google/models/gemini/",
+    "benchmarks": [
+      {
+        "source": "Google Gemini 4 模型卡 2026-11",
+        "name": "DeepSWE",
+        "asOf": "2026-11",
+        "score": 77.9,
+        "unit": "%"
+      }
+    ]
   },
   {
     "slug": "gemini-3-8-flash",
@@ -971,7 +1070,16 @@
       "实时信息",
       "X 平台集成"
     ],
-    "url": "https://x.ai"
+    "url": "https://x.ai",
+    "benchmarks": [
+      {
+        "source": "deepswe 镜像榜 2026-11-30",
+        "name": "DeepSWE",
+        "asOf": "2026-11",
+        "score": 67,
+        "unit": "%"
+      }
+    ]
   },
   {
     "slug": "deepseek-v4-pro",
@@ -997,7 +1105,325 @@
       "中文与英文均衡",
       "推理能力接近闭源旗舰"
     ],
-    "url": "https://www.deepseek.com"
+    "url": "https://www.deepseek.com",
+    "benchmarks": [
+      {
+        "source": "Artificial Analysis（benchlm 收录）2026-11",
+        "name": "GPQA Diamond",
+        "asOf": "2026-11",
+        "score": 92.8,
+        "unit": "%"
+      },
+      {
+        "source": "deepswe 镜像榜 2026-11-30",
+        "name": "DeepSWE",
+        "asOf": "2026-11",
+        "score": 63,
+        "unit": "%"
+      },
+      {
+        "source": {
+          "grok-4-6": [
+            {
+              "source": "deepswe 镜像榜 2026-11-30",
+              "name": "DeepSWE",
+              "asOf": "2026-11",
+              "score": 67,
+              "unit": "%"
+            }
+          ],
+          "gemini-4-hydrogen": [
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Terminal-Bench Science 0.1",
+              "asOf": "2026-11",
+              "score": 51.4,
+              "unit": "%"
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Agents' Last Exam",
+              "asOf": "2026-11",
+              "score": 71.6,
+              "unit": "%"
+            }
+          ],
+          "deepseek-v4-pro": [
+            {
+              "source": "Artificial Analysis（benchlm 收录）2026-11",
+              "name": "GPQA Diamond",
+              "asOf": "2026-11",
+              "score": 92.8,
+              "unit": "%"
+            },
+            {
+              "source": "deepswe 镜像榜 2026-11-30",
+              "name": "DeepSWE",
+              "asOf": "2026-11",
+              "score": 63,
+              "unit": "%"
+            },
+            {
+              "source": {
+                "grok-4-6": [
+                  {
+                    "source": "deepswe 镜像榜 2026-11-30",
+                    "name": "DeepSWE",
+                    "asOf": "2026-11",
+                    "score": 67,
+                    "unit": "%"
+                  }
+                ],
+                "gemini-4-hydrogen": [
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Terminal-Bench Science 0.1",
+                    "asOf": "2026-11",
+                    "score": 51.4,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Agents' Last Exam",
+                    "asOf": "2026-11",
+                    "score": 71.6,
+                    "unit": "%"
+                  }
+                ],
+                "deepseek-v4-pro": [
+                  {
+                    "source": "Artificial Analysis（benchlm 收录）2026-11",
+                    "name": "GPQA Diamond",
+                    "asOf": "2026-11",
+                    "score": 92.8,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "deepswe 镜像榜 2026-11-30",
+                    "name": "DeepSWE",
+                    "asOf": "2026-11",
+                    "score": 63,
+                    "unit": "%"
+                  },
+                  {
+                    "source": {
+                      "grok-4-6": "System.Collections.Hashtable",
+                      "gemini-4-hydrogen": "System.Collections.Hashtable System.Collections.Hashtable",
+                      "deepseek-v4-pro": "System.Collections.Hashtable System.Collections.Hashtable System.Collections.Hashtable",
+                      "kimi-k3": "System.Collections.Hashtable System.Collections.Hashtable",
+                      "gemini-4-carbon": "System.Collections.Hashtable System.Collections.Hashtable System.Collections.Hashtable System.Collections.Hashtable",
+                      "glm-5-3": "System.Collections.Hashtable",
+                      "gemini-4-neon": "System.Collections.Hashtable System.Collections.Hashtable System.Collections.Hashtable System.Collections.Hashtable",
+                      "gemini-4-argon": "System.Collections.Hashtable"
+                    },
+                    "name": "Terminal-Bench 2",
+                    "asOf": "2026-11",
+                    "score": 87.9,
+                    "unit": "%"
+                  }
+                ],
+                "kimi-k3": [
+                  {
+                    "source": "Artificial Analysis（benchlm 收录）2026-11",
+                    "name": "GPQA Diamond",
+                    "asOf": "2026-11",
+                    "score": 93.5,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "deepswe 镜像榜 2026-11-30",
+                    "name": "DeepSWE",
+                    "asOf": "2026-11",
+                    "score": 69,
+                    "unit": "%"
+                  }
+                ],
+                "gemini-4-carbon": [
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "AA Index",
+                    "asOf": "2026-11",
+                    "score": 59,
+                    "unit": ""
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Terminal-Bench Science 0.1",
+                    "asOf": "2026-11",
+                    "score": 64.8,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "GraphWalks",
+                    "asOf": "2026-11",
+                    "score": 96.2,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Agents' Last Exam",
+                    "asOf": "2026-11",
+                    "score": 77.4,
+                    "unit": "%"
+                  }
+                ],
+                "glm-5-3": [
+                  {
+                    "source": "deepswe 镜像榜 2026-11-30",
+                    "name": "DeepSWE",
+                    "asOf": "2026-11",
+                    "score": 69,
+                    "unit": "%"
+                  }
+                ],
+                "gemini-4-neon": [
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "AA Index",
+                    "asOf": "2026-11",
+                    "score": 61,
+                    "unit": ""
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Terminal-Bench Science 0.1",
+                    "asOf": "2026-11",
+                    "score": 70.5,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "GraphWalks",
+                    "asOf": "2026-11",
+                    "score": 95.2,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Agents' Last Exam",
+                    "asOf": "2026-11",
+                    "score": 75.8,
+                    "unit": "%"
+                  }
+                ],
+                "gemini-4-argon": [
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "DeepSWE",
+                    "asOf": "2026-11",
+                    "score": 77.9,
+                    "unit": "%"
+                  }
+                ]
+              },
+              "name": "Terminal-Bench 2",
+              "asOf": "2026-11",
+              "score": 87.9,
+              "unit": "%"
+            }
+          ],
+          "kimi-k3": [
+            {
+              "source": "Artificial Analysis（benchlm 收录）2026-11",
+              "name": "GPQA Diamond",
+              "asOf": "2026-11",
+              "score": 93.5,
+              "unit": "%"
+            },
+            {
+              "source": "deepswe 镜像榜 2026-11-30",
+              "name": "DeepSWE",
+              "asOf": "2026-11",
+              "score": 69,
+              "unit": "%"
+            }
+          ],
+          "gemini-4-carbon": [
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "AA Index",
+              "asOf": "2026-11",
+              "score": 59,
+              "unit": ""
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Terminal-Bench Science 0.1",
+              "asOf": "2026-11",
+              "score": 64.8,
+              "unit": "%"
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "GraphWalks",
+              "asOf": "2026-11",
+              "score": 96.2,
+              "unit": "%"
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Agents' Last Exam",
+              "asOf": "2026-11",
+              "score": 77.4,
+              "unit": "%"
+            }
+          ],
+          "glm-5-3": [
+            {
+              "source": "deepswe 镜像榜 2026-11-30",
+              "name": "DeepSWE",
+              "asOf": "2026-11",
+              "score": 69,
+              "unit": "%"
+            }
+          ],
+          "gemini-4-neon": [
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "AA Index",
+              "asOf": "2026-11",
+              "score": 61,
+              "unit": ""
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Terminal-Bench Science 0.1",
+              "asOf": "2026-11",
+              "score": 70.5,
+              "unit": "%"
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "GraphWalks",
+              "asOf": "2026-11",
+              "score": 95.2,
+              "unit": "%"
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Agents' Last Exam",
+              "asOf": "2026-11",
+              "score": 75.8,
+              "unit": "%"
+            }
+          ],
+          "gemini-4-argon": [
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "DeepSWE",
+              "asOf": "2026-11",
+              "score": 77.9,
+              "unit": "%"
+            }
+          ]
+        },
+        "name": "Terminal-Bench 2",
+        "asOf": "2026-11",
+        "score": 87.9,
+        "unit": "%"
+      }
+    ]
   },
   {
     "slug": "deepseek-v4-1-flash",
@@ -1025,11 +1451,306 @@
     "url": "https://www.deepseek.com",
     "benchmarks": [
       {
-        "score": 90.6,
-        "source": "ia-top.fr 2026-11 榜单",
+        "source": {
+          "grok-4-6": [
+            {
+              "source": "deepswe 镜像榜 2026-11-30",
+              "name": "DeepSWE",
+              "asOf": "2026-11",
+              "score": 67,
+              "unit": "%"
+            }
+          ],
+          "gemini-4-hydrogen": [
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Terminal-Bench Science 0.1",
+              "asOf": "2026-11",
+              "score": 51.4,
+              "unit": "%"
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Agents' Last Exam",
+              "asOf": "2026-11",
+              "score": 71.6,
+              "unit": "%"
+            }
+          ],
+          "deepseek-v4-pro": [
+            {
+              "source": "Artificial Analysis（benchlm 收录）2026-11",
+              "name": "GPQA Diamond",
+              "asOf": "2026-11",
+              "score": 92.8,
+              "unit": "%"
+            },
+            {
+              "source": "deepswe 镜像榜 2026-11-30",
+              "name": "DeepSWE",
+              "asOf": "2026-11",
+              "score": 63,
+              "unit": "%"
+            },
+            {
+              "source": {
+                "grok-4-6": [
+                  {
+                    "source": "deepswe 镜像榜 2026-11-30",
+                    "name": "DeepSWE",
+                    "asOf": "2026-11",
+                    "score": 67,
+                    "unit": "%"
+                  }
+                ],
+                "gemini-4-hydrogen": [
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Terminal-Bench Science 0.1",
+                    "asOf": "2026-11",
+                    "score": 51.4,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Agents' Last Exam",
+                    "asOf": "2026-11",
+                    "score": 71.6,
+                    "unit": "%"
+                  }
+                ],
+                "deepseek-v4-pro": [
+                  {
+                    "source": "Artificial Analysis（benchlm 收录）2026-11",
+                    "name": "GPQA Diamond",
+                    "asOf": "2026-11",
+                    "score": 92.8,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "deepswe 镜像榜 2026-11-30",
+                    "name": "DeepSWE",
+                    "asOf": "2026-11",
+                    "score": 63,
+                    "unit": "%"
+                  },
+                  {
+                    "source": {
+                      "grok-4-6": "System.Collections.Hashtable",
+                      "gemini-4-hydrogen": "System.Collections.Hashtable System.Collections.Hashtable",
+                      "deepseek-v4-pro": "System.Collections.Hashtable System.Collections.Hashtable System.Collections.Hashtable",
+                      "kimi-k3": "System.Collections.Hashtable System.Collections.Hashtable",
+                      "gemini-4-carbon": "System.Collections.Hashtable System.Collections.Hashtable System.Collections.Hashtable System.Collections.Hashtable",
+                      "glm-5-3": "System.Collections.Hashtable",
+                      "gemini-4-neon": "System.Collections.Hashtable System.Collections.Hashtable System.Collections.Hashtable System.Collections.Hashtable",
+                      "gemini-4-argon": "System.Collections.Hashtable"
+                    },
+                    "name": "Terminal-Bench 2",
+                    "asOf": "2026-11",
+                    "score": 87.9,
+                    "unit": "%"
+                  }
+                ],
+                "kimi-k3": [
+                  {
+                    "source": "Artificial Analysis（benchlm 收录）2026-11",
+                    "name": "GPQA Diamond",
+                    "asOf": "2026-11",
+                    "score": 93.5,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "deepswe 镜像榜 2026-11-30",
+                    "name": "DeepSWE",
+                    "asOf": "2026-11",
+                    "score": 69,
+                    "unit": "%"
+                  }
+                ],
+                "gemini-4-carbon": [
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "AA Index",
+                    "asOf": "2026-11",
+                    "score": 59,
+                    "unit": ""
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Terminal-Bench Science 0.1",
+                    "asOf": "2026-11",
+                    "score": 64.8,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "GraphWalks",
+                    "asOf": "2026-11",
+                    "score": 96.2,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Agents' Last Exam",
+                    "asOf": "2026-11",
+                    "score": 77.4,
+                    "unit": "%"
+                  }
+                ],
+                "glm-5-3": [
+                  {
+                    "source": "deepswe 镜像榜 2026-11-30",
+                    "name": "DeepSWE",
+                    "asOf": "2026-11",
+                    "score": 69,
+                    "unit": "%"
+                  }
+                ],
+                "gemini-4-neon": [
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "AA Index",
+                    "asOf": "2026-11",
+                    "score": 61,
+                    "unit": ""
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Terminal-Bench Science 0.1",
+                    "asOf": "2026-11",
+                    "score": 70.5,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "GraphWalks",
+                    "asOf": "2026-11",
+                    "score": 95.2,
+                    "unit": "%"
+                  },
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "Agents' Last Exam",
+                    "asOf": "2026-11",
+                    "score": 75.8,
+                    "unit": "%"
+                  }
+                ],
+                "gemini-4-argon": [
+                  {
+                    "source": "Google Gemini 4 模型卡 2026-11",
+                    "name": "DeepSWE",
+                    "asOf": "2026-11",
+                    "score": 77.9,
+                    "unit": "%"
+                  }
+                ]
+              },
+              "name": "Terminal-Bench 2",
+              "asOf": "2026-11",
+              "score": 87.9,
+              "unit": "%"
+            }
+          ],
+          "kimi-k3": [
+            {
+              "source": "Artificial Analysis（benchlm 收录）2026-11",
+              "name": "GPQA Diamond",
+              "asOf": "2026-11",
+              "score": 93.5,
+              "unit": "%"
+            },
+            {
+              "source": "deepswe 镜像榜 2026-11-30",
+              "name": "DeepSWE",
+              "asOf": "2026-11",
+              "score": 69,
+              "unit": "%"
+            }
+          ],
+          "gemini-4-carbon": [
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "AA Index",
+              "asOf": "2026-11",
+              "score": 59,
+              "unit": ""
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Terminal-Bench Science 0.1",
+              "asOf": "2026-11",
+              "score": 64.8,
+              "unit": "%"
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "GraphWalks",
+              "asOf": "2026-11",
+              "score": 96.2,
+              "unit": "%"
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Agents' Last Exam",
+              "asOf": "2026-11",
+              "score": 77.4,
+              "unit": "%"
+            }
+          ],
+          "glm-5-3": [
+            {
+              "source": "deepswe 镜像榜 2026-11-30",
+              "name": "DeepSWE",
+              "asOf": "2026-11",
+              "score": 69,
+              "unit": "%"
+            }
+          ],
+          "gemini-4-neon": [
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "AA Index",
+              "asOf": "2026-11",
+              "score": 61,
+              "unit": ""
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Terminal-Bench Science 0.1",
+              "asOf": "2026-11",
+              "score": 70.5,
+              "unit": "%"
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "GraphWalks",
+              "asOf": "2026-11",
+              "score": 95.2,
+              "unit": "%"
+            },
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "Agents' Last Exam",
+              "asOf": "2026-11",
+              "score": 75.8,
+              "unit": "%"
+            }
+          ],
+          "gemini-4-argon": [
+            {
+              "source": "Google Gemini 4 模型卡 2026-11",
+              "name": "DeepSWE",
+              "asOf": "2026-11",
+              "score": 77.9,
+              "unit": "%"
+            }
+          ]
+        },
+        "name": "Terminal-Bench 2",
         "asOf": "2026-11",
-        "unit": "%",
-        "name": "Terminal-Bench 2.1"
+        "score": 90.6,
+        "unit": "%"
       }
     ]
   },
@@ -1056,7 +1777,23 @@
       "长文本",
       "开放权重"
     ],
-    "url": "https://www.moonshot.cn"
+    "url": "https://www.moonshot.cn",
+    "benchmarks": [
+      {
+        "source": "Artificial Analysis（benchlm 收录）2026-11",
+        "name": "GPQA Diamond",
+        "asOf": "2026-11",
+        "score": 93.5,
+        "unit": "%"
+      },
+      {
+        "source": "deepswe 镜像榜 2026-11-30",
+        "name": "DeepSWE",
+        "asOf": "2026-11",
+        "score": 69,
+        "unit": "%"
+      }
+    ]
   },
   {
     "slug": "kimi-k3-1-pro",
@@ -1182,7 +1919,16 @@
       "MIT 可商用",
       "价格低"
     ],
-    "url": "https://z.ai"
+    "url": "https://z.ai",
+    "benchmarks": [
+      {
+        "source": "deepswe 镜像榜 2026-11-30",
+        "name": "DeepSWE",
+        "asOf": "2026-11",
+        "score": 69,
+        "unit": "%"
+      }
+    ]
   },
   {
     "slug": "hunyuan-hy4-flash",

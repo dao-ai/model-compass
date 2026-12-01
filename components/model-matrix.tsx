@@ -154,7 +154,7 @@ export function BenchTable({
                 if (!b) return <td key={n} className="px-3 py-2.5 text-dim">—</td>;
                 const pct = maxOf(n) ? Math.round((b.score / maxOf(n)) * 100) : 0;
                 return (
-                  <td key={n} className="whitespace-nowrap px-3 py-2.5">
+                  <td key={n} className="whitespace-nowrap px-3 py-2.5" title={`${b.source ?? ""}${b.asOf ? " · " + b.asOf : ""}`}>
                     <span className="inline-flex items-center gap-2">
                       <span className="font-mono text-[12px] text-fg/90">
                         {b.score}
