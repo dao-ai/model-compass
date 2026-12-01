@@ -4,6 +4,21 @@ import { modelTypeLabels } from "@/data/models";
 import { formatContext } from "@/lib/format";
 
 export function Tag({ children }: { children: React.ReactNode }) {
+  const label = String(children);
+  if (label === "已停用") {
+    return (
+      <span className="rounded-full border border-rose-400/30 bg-rose-400/10 px-2 py-0.5 text-[11px] text-rose-300">
+        已停用
+      </span>
+    );
+  }
+  if (label === "上一代") {
+    return (
+      <span className="rounded-full border border-amber-400/30 bg-amber-400/10 px-2 py-0.5 text-[11px] text-amber-300">
+        上一代
+      </span>
+    );
+  }
   return (
     <span className="rounded-full border border-line bg-panel-2 px-2 py-0.5 text-[11px] text-muted">
       {children}
@@ -30,10 +45,15 @@ export function OpennessDot({ openness }: { openness: Model["openness"] }) {
 }
 
 export function ModelCard({ model }: { model: Model }) {
+  const retired = model.tags.includes("已停用");
   return (
     <Link
       href={`/models/${model.slug}`}
-      className="card-hover group flex flex-col rounded-xl border border-line bg-panel p-4"
+      className={
+        retired
+          ? "card-hover group flex flex-col rounded-xl border border-line bg-panel p-4 opacity-60"
+          : "card-hover group flex flex-col rounded-xl border border-line bg-panel p-4"
+      }
     >
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">

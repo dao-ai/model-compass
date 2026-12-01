@@ -43,7 +43,14 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
         .includes(kw);
     });
 
-    if (sort === "new") {
+    // 默认：新一代在前。已停用的永远沉底，避免旧型号抢占首屏
+    if (sort === "default") {
+      const rank = (m: Model) =>
+        m.tags.includes("已停用") ? 2 : m.tags.includes("上一代") ? 1 : 0;
+      out = [...out].sort(
+        (a, b) => rank(a) - rank(b) || b.releaseDate.localeCompare(a.releaseDate),
+      );
+    } else if (sort === "new") {
       out = [...out].sort((a, b) => b.updated.localeCompare(a.updated));
     } else if (sort === "context") {
       out = [...out].sort((a, b) => (b.context ?? 0) - (a.context ?? 0));
@@ -95,7 +102,7 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
             onChange={(e) => setSort(e.target.value as SortKey)}
             className="h-11 rounded-xl border border-line bg-panel px-3 text-[13px] text-muted outline-none focus:border-brand/50"
           >
-            <option value="default">默认排序</option>
+            <option value="default">最新代优先</option>
             <option value="new">最近更新</option>
             <option value="context">上下文从大到小</option>
           </select>
