@@ -62,21 +62,78 @@ export function CompareBoard({ models }: { models: Model[] }) {
   const [exporting, setExporting] = useState(false);
   const tableRef = useRef<HTMLDivElement>(null);
 
+  /** 给导出的表格加页眉（站点名 + 日期）与页脚（来源链接），避免发出去看不出处 */
+  const stampImage = async (dataUrl: string, dateLabel: string, slugs: string[]) => {
+    const img = new Image();
+    await new Promise<void>((resolve, reject) => {
+      img.onload = () => resolve();
+      img.onerror = () => reject(new Error("表格位图加载失败"));
+      img.src = dataUrl;
+    });
+
+    // dataUrl 已经是 2 倍图，下面的字号与留白都按 2x 画布写
+    const headH = 140;
+    const footH = 84;
+    const c = document.createElement("canvas");
+    c.width = img.width;
+    c.height = headH + img.height + footH;
+    const ctx = c.getContext("2d");
+    if (!ctx) return dataUrl;
+
+    ctx.fillStyle = "#08080a";
+    ctx.fillRect(0, 0, c.width, c.height);
+
+    // 顶部左侧青色竖条
+    ctx.fillStyle = "#6ee7ff";
+    ctx.fillRect(48, 40, 6, 56);
+
+    ctx.fillStyle = "#eceef2";
+    ctx.font =
+      "700 40px ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif";
+    ctx.fillText("模型罗盘 · 模型对比", 68, 78);
+
+    ctx.fillStyle = "#8d919c";
+    ctx.font = "22px ui-monospace, Menlo, Consolas, monospace";
+    ctx.fillText(`Model Compass · ${slugs.length} 个模型 · ${dateLabel}`, 68, 110);
+
+    ctx.drawImage(img, 0, headH);
+
+    ctx.strokeStyle = "#26272e";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(48, headH + img.height + 26);
+    ctx.lineTo(c.width - 48, headH + img.height + 26);
+    ctx.stroke();
+
+    ctx.fillStyle = "#5f636d";
+    ctx.font = "20px ui-monospace, Menlo, Consolas, monospace";
+    ctx.fillText("dao-ai.github.io/model-compass", 48, headH + img.height + 58);
+    ctx.textAlign = "right";
+    ctx.fillText("价格按每百万 tokens 折算 · 跑分仅收录有出处的数值", c.width - 48, headH + img.height + 58);
+    ctx.textAlign = "left";
+
+    return c.toDataURL("image/png");
+  };
+
   const exportPng = async () => {
     const node = tableRef.current;
     if (!node || exporting) return;
     setExporting(true);
     try {
-      const dataUrl = await toPng(node, {
+      const raw = await toPng(node, {
         width: node.scrollWidth,
         height: node.scrollHeight,
         pixelRatio: 2,
         backgroundColor: "#08080a",
         style: { overflow: "visible" },
+        // 导出图里不要「移除」这种纯交互元素
+        filter: (el) => !(el instanceof Element && el.classList.contains("no-export")),
       });
-      const a = document.createElement("a");
       const d = new Date();
       const stamp = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}`;
+      const dateLabel = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+      const dataUrl = await stampImage(raw, dateLabel, selected).catch(() => raw);
+      const a = document.createElement("a");
       a.href = dataUrl;
       a.download = `模型罗盘-模型对比-${stamp}.png`;
       a.click();
@@ -118,19 +175,19 @@ export function CompareBoard({ models }: { models: Model[] }) {
 
   const priceCell = (m: Model, kind: "in" | "out", best = false) => {
     const p = parsePrice(kind === "in" ? m.priceIn : m.priceOut);
-    return (
-      <span title={p.raw || undefined}>
-        <span
-          className={
-            best ? "font-mono text-[12px] font-semibold" : "font-mono text-[12px] text-fg/90"
-          }
-        >
+    // 高亮态只留主数值（原文放 title 里），否则原文小字会把描边框撑破
+    if (best) {
+      return (
+        <span title={p.raw || undefined} className="font-mono text-[12px] font-semibold">
           {formatPerMillion(p)}
         </span>
+      );
+    }
+    return (
+      <span title={p.raw || undefined}>
+        <span className="font-mono text-[12px] text-fg/90">{formatPerMillion(p)}</span>
         {p.kind === "token" && (
-          <span className={best ? "ml-1.5 text-[10.5px] opacity-70" : "ml-1.5 text-[10.5px] text-dim"}>
-            {p.raw.replace(/^约\s*/, "")}
-          </span>
+          <span className="ml-1.5 text-[10.5px] text-dim">{p.raw.replace(/^约\s*/, "")}</span>
         )}
       </span>
     );
@@ -317,7 +374,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
                       </Link>
                       <button
                         onClick={() => toggle(m.slug)}
-                        className="mt-0.5 text-dim hover:text-fg"
+                        className="no-export mt-0.5 text-dim hover:text-fg"
                         aria-label="移除"
                       >
                         <X className="h-3.5 w-3.5" />
@@ -333,7 +390,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
                 return (
                   <tr
                     key={r.label}
-                    className={i % 2 === 0 ? "bg-transparent" : "bg-ink/30"}
+                    className={i % 2 === 0 ? "bg-transparent" : "bg-[#0b0c0e]"}
                   >
                     <th
                       className={`sticky left-0 z-10 border-r border-line p-4 text-left text-[12px] font-normal text-dim ${
