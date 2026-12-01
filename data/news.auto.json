@@ -1,6 +1,111 @@
 {
-  "updatedAt": "2026-12-01T01:51:18.778Z",
+  "updatedAt": "2026-12-01T07:43:58.586Z",
   "items": [
+    {
+      "id": "b86ae6eff40e",
+      "date": "2026-12-01",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "12 月 1 日，哔哩哔哩（以下简称“B站”）宣布推出AI开源先锋计划，面向AI开发者与AI研究员提供亿级流量与生态资源专项扶持。程序员阿江 – Relakkes、Jack-Cui、数字生命卡兹克等十余位GitHub万星开发者已率先加入。 加入计划的开发者在…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514127.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "4fca3bdd09dd",
+      "date": "2026-12-01",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "量子位 | 公众号Qbiai 刚刚，Anthropic的密码学突破公开了，直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题。 闹麻了。 一个 尚未公开的内部研究版Claude模型，在没有任何人类预设定理的情况下，在格密码 （Lattice Cryptography） 领域拿下了四项理论突破。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514115.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "6ff92553bad6",
+      "date": "2026-12-01",
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "工业化是根基，人工智能是新的变量。 当两者相遇，一个问题摆到了台前： AI能不能真正走进工厂，帮助更多国家、更多企业把创新做成产品？ 过去一年，AI圈最热闹的画面是什么？ 大模型陪你聊天、写代码、画图、剪视频，甚至操控机器人翻跟头。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514071.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "9ce2880766e1",
+      "date": "2026-12-01",
+      "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "本文为 InfoQ 对中能拾贝创始人兼 CTO 刘勇的访谈，围绕工业 AI 进入生产现场，内容涉及大模型的能力边界与人机分工、知识工程补齐现场事实、老师傅经验的规则化、“多级水合” 与 “知识锚定”、从建议到执行的约束、多 Agent 协作及跨电站复制成本。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "a3a354800732",
+      "date": "2026-12-01",
+      "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "在他看来，Agent 已展现出强大的执行能力，但如何发现有价值的问题、形成“科研品味”，仍是持续自我改进的重要挑战。更多研究进展、实验结果与实践案例，他将在 AICon 演讲《闭环 AI 自我进化：从 Skill、Harness 到模型训练与评估》中进一步展开。以下为本次访谈内容。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "df32fe94128c",
+      "date": "2026-12-01",
+      "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "5c91d10c0774",
+      "date": "2026-12-01",
+      "title": "用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "Uber 法务合同修订智能体集成于 Word，融合 RAG、律师历史反馈与确定性规则，实现条款意图识别、风险评估与策略推荐，准确率达 91%，审查耗时降超 20%。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/jPEVgYp84FdlYz3kpuTX?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "30672bc1d553",
       "date": "2026-12-01",
@@ -760,20 +865,6 @@
         "Google"
       ],
       "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "auto": true,
-      "sourceId": "deepmind"
-    },
-    {
-      "id": "e879c6fc35d4",
-      "date": "2026-11-11",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
       "auto": true,
       "sourceId": "deepmind"
     }
