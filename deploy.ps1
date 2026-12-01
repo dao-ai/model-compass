@@ -84,16 +84,33 @@ Write-Host ""
 # ---------- 4. 推送 ----------
 Info "推送到 origin/$branch ..."
 $env:GIT_TERMINAL_PROMPT = "0"
+
+# git push 在被锁或半成功时也会返回 0（例如 "Everything up-to-date"），
+# 所以除了退出码，还要看输出里有没有 error / rejected 之类的字样
+function PushFailed($out) {
+    if ($LASTEXITCODE -ne 0) { return $true }
+    $text = ($out | Out-String)
+    return ($text -match '(?m)^\s*(error|fatal):' -or $text -match '! \[rejected\]' -or $text -match 'Permission denied')
+}
+
 $pushOut = git push origin $branch 2>&1
 $pushOut | ForEach-Object { Write-Host "  $_" }
-if ($LASTEXITCODE -ne 0) {
+
+# 推送前的 HEAD，用来判断这次是否真的把新提交送出去了
+$headBefore = (git rev-parse HEAD).Trim()
+if ((PushFailed $pushOut)) {
+    if (($pushOut | Out-String) -match 'Permission denied|Unable to create') {
+        Bad "推送失败：写 .git 被系统拒绝（文件权限问题），本次没有推上去"
+        Warn "请检查 E:\ 目录的写入权限，或换用有权限的账户执行"
+        exit 1
+    }
     # 推送瞬间又有人（bot）推了新提交：再补一次 rebase 后重试
     Warn "推送被拒，重新同步后再试一次 ..."
     git fetch origin $branch 2>&1 | Out-Null
     git -c core.editor=true pull --rebase origin $branch 2>&1 | ForEach-Object { Write-Host "  $_" }
     $pushOut = git push origin $branch 2>&1
     $pushOut | ForEach-Object { Write-Host "  $_" }
-    if ($LASTEXITCODE -ne 0) { Bad "推送失败，请检查 GitHub 凭据或冲突"; exit 1 }
+    if ((PushFailed $pushOut)) { Bad "推送失败，请检查 GitHub 凭据或冲突"; exit 1 }
 }
 Ok "推送完成"
 

@@ -6,15 +6,19 @@ import { Check, Plus, X } from "lucide-react";
 import type { Model } from "@/lib/types";
 import { modelTypeLabels } from "@/data/models";
 import { formatContext } from "@/lib/format";
+import { formatPerMillion, parsePrice } from "@/lib/price";
 
 const MAX = 4;
 
+/** 新一代优先，已停用垫底 */
+function byNewest(a: Model, b: Model) {
+  const rank = (m: Model) => (m.tags.includes("已停用") ? 1 : 0);
+  return rank(a) - rank(b) || b.releaseDate.localeCompare(a.releaseDate);
+}
+
 export function CompareBoard({ models }: { models: Model[] }) {
-  const [selected, setSelected] = useState<string[]>(
-    ["gpt-5", "claude-sonnet-4-5", "gemini-3-pro"].filter((s) =>
-      models.some((m) => m.slug === s),
-    ),
-  );
+  const newest = [...models].sort(byNewest);
+  const [selected, setSelected] = useState<string[]>(newest.slice(0, 3).map((m) => m.slug));
   const [q, setQ] = useState("");
 
   const picked = selected
@@ -23,14 +27,16 @@ export function CompareBoard({ models }: { models: Model[] }) {
 
   const pool = useMemo(() => {
     const kw = q.trim().toLowerCase();
-    return models.filter((m) => {
-      if (selected.includes(m.slug)) return false;
-      if (!kw) return true;
-      return [m.name, m.vendor, m.tags.join(" ")]
-        .join(" ")
-        .toLowerCase()
-        .includes(kw);
-    });
+    return [...models]
+      .sort(byNewest)
+      .filter((m) => {
+        if (selected.includes(m.slug)) return false;
+        if (!kw) return true;
+        return [m.name, m.vendor, m.tags.join(" ")]
+          .join(" ")
+          .toLowerCase()
+          .includes(kw);
+      });
   }, [models, q, selected]);
 
   const toggle = (slug: string) => {
@@ -40,6 +46,18 @@ export function CompareBoard({ models }: { models: Model[] }) {
         : prev.length >= MAX
           ? prev
           : [...prev, slug],
+    );
+  };
+
+  const priceCell = (m: Model, kind: "in" | "out") => {
+    const p = parsePrice(kind === "in" ? m.priceIn : m.priceOut);
+    return (
+      <span title={p.raw || undefined}>
+        <span className="font-mono text-[12px] text-fg/90">{formatPerMillion(p)}</span>
+        {p.kind === "token" && (
+          <span className="ml-1.5 text-[10.5px] text-dim">{p.raw.replace(/^约\s*/, "")}</span>
+        )}
+      </span>
     );
   };
 
@@ -60,14 +78,8 @@ export function CompareBoard({ models }: { models: Model[] }) {
         <span className="font-mono">{formatContext(m.context)}</span>
       ),
     },
-    {
-      label: "输入价格",
-      render: (m) => <span className="text-[12px]">{m.priceIn ?? "—"}</span>,
-    },
-    {
-      label: "输出价格",
-      render: (m) => <span className="text-[12px]">{m.priceOut ?? "—"}</span>,
-    },
+    { label: "输入价格", render: (m) => priceCell(m, "in") },
+    { label: "输出价格", render: (m) => priceCell(m, "out") },
     { label: "发布", render: (m) => <span className="font-mono">{m.releaseDate}</span> },
     { label: "更新", render: (m) => <span className="font-mono">{m.updated}</span> },
     {
@@ -86,6 +98,12 @@ export function CompareBoard({ models }: { models: Model[] }) {
       ),
     },
   ];
+
+  // 跑分：取已选模型涉及的所有评测名，缺项的显示 —
+  const benchNames = Array.from(
+    new Set(picked.flatMap((m) => m.benchmarks?.map((b) => b.name) ?? [])),
+  );
+
 
   return (
     <div className="grid gap-6 lg:grid-cols-[280px_1fr]">
@@ -190,6 +208,75 @@ export function CompareBoard({ models }: { models: Model[] }) {
                   ))}
                 </tr>
               ))}
+              {benchNames.length > 0 && (
+                <>
+                  <tr className="border-t border-line bg-panel-2/50">
+                    <th
+                      colSpan={picked.length + 1}
+                      className="px-4 py-2 text-left text-[11px] font-normal uppercase tracking-widest text-dim"
+                    >
+                      跑分（仅列有出处的数值，悬停看来源）
+                    </th>
+                  </tr>
+                  {benchNames.map((name) => {
+                    const best = Math.max(
+                      ...picked.map(
+                        (m) => m.benchmarks?.find((b) => b.name === name)?.score ?? 0,
+                      ),
+                    );
+                    return (
+                      <tr key={name} className="bg-ink/30">
+                        <th className="p-4 text-left text-[12px] font-normal text-dim">
+                          {name}
+                        </th>
+                        {picked.map((m) => {
+                          const b = m.benchmarks?.find((x) => x.name === name);
+                          if (!b) {
+                            return (
+                              <td key={m.slug} className="p-4 text-[12px] text-dim">
+                                —
+                              </td>
+                            );
+                          }
+                          const isBest = best > 0 && b.score === best;
+                          return (
+                            <td
+                              key={m.slug}
+                              className="p-4 align-top"
+                              title={`${b.source ?? ""}${b.asOf ? " · " + b.asOf : ""}`}
+                            >
+                              <span className="flex items-center gap-2">
+                                <span
+                                  className={
+                                    isBest
+                                      ? "font-mono text-[12.5px] text-brand"
+                                      : "font-mono text-[12.5px] text-fg/90"
+                                  }
+                                >
+                                  {b.score}
+                                  {b.unit ? b.unit : ""}
+                                </span>
+                                <span className="hidden h-1 w-14 overflow-hidden rounded-full bg-line sm:block">
+                                  <span
+                                    className={
+                                      isBest
+                                        ? "block h-full rounded-full bg-brand"
+                                        : "block h-full rounded-full bg-brand/50"
+                                    }
+                                    style={{
+                                      width: `${best ? Math.max(2, Math.round((b.score / best) * 100)) : 0}%`,
+                                    }}
+                                  />
+                                </span>
+                              </span>
+                            </td>
+                          );
+                        })}
+                      </tr>
+                    );
+                  })}
+                </>
+              )}
               <tr className="border-t border-line">
                 <th className="p-4 text-left text-[12px] font-normal text-dim">定位</th>
                 {picked.map((m) => (
@@ -209,7 +296,8 @@ export function CompareBoard({ models }: { models: Model[] }) {
       <div className="lg:col-span-2 lg:pl-[304px]">
         <p className="flex items-start gap-2 text-[11.5px] leading-relaxed text-dim">
           <Check className="mt-0.5 h-3 w-3 shrink-0 text-brand/60" />
-          对比维度取统一口径，价格随批量与缓存策略变化，仅用于定位判断，不构成采购建议。
+          对比维度取统一口径，价格折算为每百万 tokens（不做汇率换算）；跑分只收录有明确出处的数值，
+          不同榜单题集与版本可能不同，仅用于定位判断，不构成采购建议。
         </p>
       </div>
     </div>
