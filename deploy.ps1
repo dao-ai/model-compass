@@ -62,23 +62,46 @@ if (-not $NoCommit) {
 }
 Write-Host ""
 
-# ---------- 3. 推送 ----------
-$ahead = (git rev-list "$branch@{u}..$branch" --count 2>$null)
-if (-not $ahead) { $ahead = 0 }
-$headBefore = (git rev-parse HEAD).Trim()
+# ---------- 3. 同步远端（采集 bot 会定期推送数据提交，先 rebase 再推，避免 fetch first）----------
+Info "同步远端 origin/$branch ..."
+git fetch origin $branch 2>&1 | Out-Null
+$behind = [int](git rev-list "$branch..origin/$branch" --count 2>$null)
+if ($behind -gt 0) {
+    Info "落后远端 $behind 个提交，正在 rebase ..."
+    $rebaseOut = git -c core.editor=true pull --rebase origin $branch 2>&1
+    if ($LASTEXITCODE -ne 0) {
+        Bad "rebase 失败，可能有冲突："
+        $rebaseOut | ForEach-Object { Write-Host "  $_" }
+        Warn "解决冲突后重跑，或用 git rebase --abort 放弃"
+        exit 1
+    }
+    Ok "已变基到远端最新"
+} else {
+    Info "已是最新"
+}
+Write-Host ""
 
+# ---------- 4. 推送 ----------
 Info "推送到 origin/$branch ..."
 $env:GIT_TERMINAL_PROMPT = "0"
 $pushOut = git push origin $branch 2>&1
 $pushOut | ForEach-Object { Write-Host "  $_" }
-if ($LASTEXITCODE -ne 0) { Bad "推送失败，请检查 GitHub 凭据或冲突"; exit 1 }
+if ($LASTEXITCODE -ne 0) {
+    # 推送瞬间又有人（bot）推了新提交：再补一次 rebase 后重试
+    Warn "推送被拒，重新同步后再试一次 ..."
+    git fetch origin $branch 2>&1 | Out-Null
+    git -c core.editor=true pull --rebase origin $branch 2>&1 | ForEach-Object { Write-Host "  $_" }
+    $pushOut = git push origin $branch 2>&1
+    $pushOut | ForEach-Object { Write-Host "  $_" }
+    if ($LASTEXITCODE -ne 0) { Bad "推送失败，请检查 GitHub 凭据或冲突"; exit 1 }
+}
 Ok "推送完成"
 
 $head = (git rev-parse HEAD).Trim()
 $short = $head.Substring(0, 7)
 Write-Host ""
 
-# ---------- 4. 等 Actions 结果 ----------
+# ---------- 5. 等 Actions 结果 ----------
 Info "等待 GitHub Actions（commit $short）..."
 $deadline = (Get-Date).AddMinutes($TimeoutMinutes)
 $runId = $null
