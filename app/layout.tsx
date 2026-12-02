@@ -35,8 +35,15 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="zh-CN" className="dark">
+    <html lang="zh-CN" data-theme="dark" suppressHydrationWarning>
       <body className="relative min-h-screen antialiased">
+        {/* 首屏绘制前同步应用已保存的主题，避免刷新时先闪一下默认深色 */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{var t=localStorage.getItem('model-compass-theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:'dark'}catch(e){}",
+          }}
+        />
         <div className="relative z-10">
           <SiteNav />
           {children}

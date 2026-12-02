@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 @theme {
+  /* 深色为默认主题。浅色主题在下方用 :root[data-theme="light"] 覆盖同名变量；
+     Tailwind 生成的颜色类都是 var(--color-*)，切换 html 上的 data-theme 即全站生效。 */
   --color-ink: #08080a;
   --color-panel: #0f1013;
   --color-panel-2: #16171c;
@@ -12,10 +14,44 @@
   --color-brand-2: #a78bfa;
   --color-open: #4ade80;
   --color-closed: #fbbf24;
+  --color-stripe: #0b0c0e;
 
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "PingFang SC",
     "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+/* 装饰色无法直接用 Tailwind 颜色类表达，抽成变量供两套主题各自覆盖 */
+:root {
+  --noise-dot: rgba(255, 255, 255, 0.04);
+  --selection-bg: rgba(110, 231, 255, 0.25);
+  --glow-brand: rgba(110, 231, 255, 0.1);
+  --glow-brand-2: rgba(167, 139, 250, 0.06);
+  --hover-border: rgba(110, 231, 255, 0.35);
+  color-scheme: dark;
+}
+
+/* 浅色主题：只覆盖颜色变量，组件无需改动 */
+:root[data-theme="light"] {
+  --color-ink: #fbfbfd;
+  --color-panel: #ffffff;
+  --color-panel-2: #f1f2f6;
+  --color-line: #e0e2e9;
+  --color-fg: #16181f;
+  --color-muted: #585d6b;
+  --color-dim: #8b909d;
+  --color-brand: #0e7c96;
+  --color-brand-2: #6d3fd4;
+  --color-open: #15803d;
+  --color-closed: #b45309;
+  --color-stripe: #f4f5f8;
+
+  --noise-dot: rgba(16, 24, 40, 0.05);
+  --selection-bg: rgba(14, 124, 150, 0.22);
+  --glow-brand: rgba(14, 124, 150, 0.1);
+  --glow-brand-2: rgba(109, 63, 212, 0.07);
+  --hover-border: rgba(14, 124, 150, 0.45);
+  color-scheme: light;
 }
 
 * {
@@ -31,9 +67,10 @@ body {
   color: var(--color-fg);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-/* 细颗粒噪点，避免大面积纯黑发闷 */
+/* 细颗粒噪点，避免大面积纯色发闷 */
 body::before {
   content: "";
   position: fixed;
@@ -43,21 +80,21 @@ body::before {
   opacity: 0.5;
   background-image: radial-gradient(
     circle at 1px 1px,
-    rgba(255, 255, 255, 0.04) 1px,
+    var(--noise-dot) 1px,
     transparent 0
   );
   background-size: 3px 3px;
 }
 
 ::selection {
-  background: rgba(110, 231, 255, 0.25);
+  background: var(--selection-bg);
 }
 
 .glow {
   background: radial-gradient(
     60% 55% at 50% 0%,
-    rgba(110, 231, 255, 0.1) 0%,
-    rgba(167, 139, 250, 0.06) 40%,
+    var(--glow-brand) 0%,
+    var(--glow-brand-2) 40%,
     transparent 75%
   );
 }
@@ -67,8 +104,22 @@ body::before {
 }
 .card-hover:hover {
   transform: translateY(-2px);
-  border-color: rgba(110, 231, 255, 0.35);
+  border-color: var(--hover-border);
   background: var(--color-panel-2);
+}
+
+/* 主题切换按钮：图标显隐由 html 上的 data-theme 决定，组件无需持有状态 */
+:root[data-theme="dark"] .theme-icon-moon {
+  display: none;
+}
+:root[data-theme="light"] .theme-icon-sun {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    transition: none;
+  }
 }
 
 .no-scrollbar::-webkit-scrollbar {

@@ -11,6 +11,14 @@ import { formatPerMillion, parsePrice } from "@/lib/price";
 
 const MAX = 4;
 
+/** 读取当前主题的 CSS 变量，让导出的 PNG 跟随深浅色主题 */
+function themeColor(name: string, fallback: string) {
+  const value = getComputedStyle(document.documentElement)
+    .getPropertyValue(name)
+    .trim();
+  return value || fallback;
+}
+
 /** 新一代优先，已停用垫底 */
 function byNewest(a: Model, b: Model) {
   const rank = (m: Model) => (m.tags.includes("已停用") ? 1 : 0);
@@ -80,32 +88,39 @@ export function CompareBoard({ models }: { models: Model[] }) {
     const ctx = c.getContext("2d");
     if (!ctx) return dataUrl;
 
-    ctx.fillStyle = "#08080a";
+    const ink = themeColor("--color-ink", "#08080a");
+    const fg = themeColor("--color-fg", "#eceef2");
+    const muted = themeColor("--color-muted", "#8d919c");
+    const dim = themeColor("--color-dim", "#5f636d");
+    const line = themeColor("--color-line", "#26272e");
+    const brand = themeColor("--color-brand", "#6ee7ff");
+
+    ctx.fillStyle = ink;
     ctx.fillRect(0, 0, c.width, c.height);
 
-    // 顶部左侧青色竖条
-    ctx.fillStyle = "#6ee7ff";
+    // 顶部左侧品牌色竖条
+    ctx.fillStyle = brand;
     ctx.fillRect(48, 40, 6, 56);
 
-    ctx.fillStyle = "#eceef2";
+    ctx.fillStyle = fg;
     ctx.font =
       "700 40px ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif";
     ctx.fillText("模型罗盘 · 模型对比", 68, 78);
 
-    ctx.fillStyle = "#8d919c";
+    ctx.fillStyle = muted;
     ctx.font = "22px ui-monospace, Menlo, Consolas, monospace";
     ctx.fillText(`Model Compass · ${slugs.length} 个模型 · ${dateLabel}`, 68, 110);
 
     ctx.drawImage(img, 0, headH);
 
-    ctx.strokeStyle = "#26272e";
+    ctx.strokeStyle = line;
     ctx.lineWidth = 2;
     ctx.beginPath();
     ctx.moveTo(48, headH + img.height + 26);
     ctx.lineTo(c.width - 48, headH + img.height + 26);
     ctx.stroke();
 
-    ctx.fillStyle = "#5f636d";
+    ctx.fillStyle = dim;
     ctx.font = "20px ui-monospace, Menlo, Consolas, monospace";
     ctx.fillText("dao-ai.github.io/model-compass", 48, headH + img.height + 58);
     ctx.textAlign = "right";
@@ -124,7 +139,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
         width: node.scrollWidth,
         height: node.scrollHeight,
         pixelRatio: 2,
-        backgroundColor: "#08080a",
+        backgroundColor: themeColor("--color-ink", "#08080a"),
         style: { overflow: "visible" },
         // 导出图里不要「移除」这种纯交互元素
         filter: (el) => !(el instanceof Element && el.classList.contains("no-export")),
@@ -390,11 +405,11 @@ export function CompareBoard({ models }: { models: Model[] }) {
                 return (
                   <tr
                     key={r.label}
-                    className={i % 2 === 0 ? "bg-transparent" : "bg-[#0b0c0e]"}
+                    className={i % 2 === 0 ? "bg-transparent" : "bg-stripe"}
                   >
                     <th
                       className={`sticky left-0 z-10 border-r border-line p-4 text-left text-[12px] font-normal text-dim ${
-                        i % 2 === 0 ? "bg-panel" : "bg-[#0b0c0e]"
+                        i % 2 === 0 ? "bg-panel" : "bg-stripe"
                       }`}
                     >
                       {r.label}
@@ -440,7 +455,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
                     ).length;
                     return (
                       <tr key={name} className="bg-ink/30">
-                        <th className="sticky left-0 z-10 border-r border-line bg-[#0b0c0e] p-4 text-left text-[12px] font-normal text-dim">
+                        <th className="sticky left-0 z-10 border-r border-line bg-stripe p-4 text-left text-[12px] font-normal text-dim">
                           {name}
                         </th>
                         {picked.map((m) => {

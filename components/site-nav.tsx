@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Sparkles } from "lucide-react";
 import { MobileNav } from "./mobile-nav";
+import { ThemeToggle } from "./theme-toggle";
 
 const links = [
   { href: "/models", label: "模型库" },
@@ -45,6 +46,7 @@ export function SiteNav() {
           >
             搜索模型
           </Link>
+          <ThemeToggle />
           <MobileNav />
         </div>
       </div>
