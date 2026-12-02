@@ -796,14 +796,14 @@
         "unit": "%"
       },
       {
-        "source": "Google Gemini 4 模型卡 2026-11",
+        "source": "Artificial Analysis Intelligence Index v4.3.2",
         "name": "AA Index",
-        "asOf": "2026-11",
-        "score": 59,
+        "asOf": "2026-09",
+        "score": 58,
         "unit": ""
       },
       {
-        "source": "Google Gemini 4 模型卡 2026-11",
+        "source": "Google Gemini 4 模型卡对比表（Opus 5.5 列）",
         "name": "GraphWalks",
         "asOf": "2026-11",
         "score": 66.8,
