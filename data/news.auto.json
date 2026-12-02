@@ -1,6 +1,328 @@
 {
-  "updatedAt": "2026-12-01T07:57:45.338Z",
+  "updatedAt": "2026-12-02T04:05:30.162Z",
   "items": [
+    {
+      "id": "813b17878ab6",
+      "date": "2026-12-02",
+      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "抓紧时间，真的就剩 7天 了！ 因为AI圈一年一度绝对不容错过的科技盛宴马上就要来了—— MEET2027智能未来大会。 而且现在大会的最新议程和重磅阵容已经可以全面剧透，真就是光看名单就知道含金量有多高了： 不仅有中科院自动化研究所副总工程师王金桥、中欧国际工商学院方跃等学界与智库大咖，产业界更是集齐了百度、蚂蚁集团、商汤科技、昆仑万维、网易有道等一众大厂领军者，还有面壁智能、无问芯穹、原力灵机…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514391.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "0276b35e009c",
+      "date": "2026-12-02",
+      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "杰西卡 发自 ROBO-车 量子位ROBO | 公众号 AI4ROBO 关于蔚来的未来增长，现在创始人李斌谈论的时候，底气比任何时候都足。 一年前还在为单季度盈利全力冲刺的蔚来，如今已 连续四个季度实现经调整经营利润为正 。 最新的三季度财报显示，蔚来单季营收逼近340亿元，经调整净利润达到8.4亿元，创历史新高，现金储备也增加到了630亿元。 有意思的是， 乐道和萤火虫…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514369.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "45c1bbf9abb4",
+      "date": "2026-12-02",
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "category": "release",
+      "source": "量子位",
+      "summary": "今天的华盛顿GTC （GTC DC） 很不寻常—— 黄仁勋首度缺席缺席 ，自然也没有标志性皮衣。各个重磅议题全部交给了英伟达的副总裁们轮番登台讲解。 不过，即便少了老黄标志性的个人秀，英伟达放出的大招一点没缩水。 GTC DC上， 英伟达官宣新一代旗舰开源模型Nemotron 4，主攻Coding和Agent。 其中，Super版本的Token吞吐量最高可达同类模型的5倍。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514331.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "67002c27bc61",
+      "date": "2026-12-02",
+      "title": "Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "随着 AI Agent 越来越多地参与代码库开发，Anthropic 近日介绍了 Claude Code 团队的代码评审流程。这套流程结合了多层自动化验证、AI 辅助代码评审以及基于风险等级的人工审批，该流程是为减少人工评审时间，同时避免回归问题和生产环境事故增加。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "a6733873dac2",
+      "date": "2026-12-02",
+      "title": "AI Native 落地的天坑地缝：不是模型不够强，是组织装不下概率",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "不是模型不够强，是组织装不下概率。AI native 其实不是把 AI 装进公司，而是把公司改成能够容纳概率的地方。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/aL0OyeDH84VB9Ygw8RvJ?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "75a0835632bc",
+      "date": "2026-12-02",
+      "title": "走出 IDE 窗口，JetBrains 把代码智能交给 Agent",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "这场讨论很快超出了画面审美本身，也让 JetBrains 近两年的产品变化再次被放到一起审视。问题浮现了： 当 Agent 开始进入软件开发的核心流程，一家以 IDE 立身 26 年的公司，要怎样重新组织自己的产品与能力？",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/AMagQR0OG5ktWENMNg1R?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "574d73863e27",
+      "date": "2026-12-01",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "32f300015a90",
+      "date": "2026-12-01",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "category": "release",
+      "source": "Google DeepMind Blog",
+      "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+      "tags": [
+        "Google"
+      ],
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "auto": true,
+      "sourceId": "deepmind"
+    },
+    {
+      "id": "6c1f442dff00",
+      "date": "2026-12-01",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "category": "release",
+      "source": "Google DeepMind Blog",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "tags": [
+        "Google"
+      ],
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "auto": true,
+      "sourceId": "deepmind"
+    },
+    {
+      "id": "340af89df6bc",
+      "date": "2026-12-01",
+      "title": "Time in the Residual Stream: How Language Models Encode Temporal Horizon",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2611.37970v1 Announce Type: new Abstract: Temporal Horizon understanding is crucial for Large Language Models (LLMs) to be able to execute temporal reasoning and planning tasks. However, its…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2611.37970",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "21543669ac73",
+      "date": "2026-12-01",
+      "title": "Do Language Models Rethink After Retraction? Characterizing Belief Revision Under Support Withdrawal",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2611.37980v1 Announce Type: new Abstract: Large language models (LLMs) must revise their judgments when evidence changes, yet withdrawing support does not always require withdrawing the…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2611.37980",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "2b2a52059b7b",
+      "date": "2026-12-01",
+      "title": "Undercurrent: Production-Grade Activation Probing for Live LLM Inference",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2611.37983v1 Announce Type: new Abstract: Probes trained on the internal activations of large language models (LLMs) can detect properties such as deception, harmful intent and toxicity, often…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2611.37983",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "1157179e7bc4",
+      "date": "2026-12-01",
+      "title": "Interactions with large language models increase support for refugees",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2611.37984v1 Announce Type: new Abstract: Public support for refugees remains limited across many countries, and, in particular, scalable strategies to increase support are still scarce. Here,…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2611.37984",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "61c7fab078a9",
+      "date": "2026-12-01",
+      "title": "Towards Test-Time Adaptation for Emergent Language under Complexity Shifts",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2611.37985v1 Announce Type: new Abstract: Emergent communication research has achieved high coordination in referential games, inducing discrete protocols that resemble language-like symbol…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2611.37985",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "7c8cbf5eaf61",
+      "date": "2026-12-01",
+      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2611.38066v1 Announce Type: new Abstract: Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2611.38066",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "427162fe21b6",
+      "date": "2026-12-01",
+      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2611.38092v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring of AI agents is the subject of a live disagreement, established almost entirely in code-sabotage and…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2611.38092",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "842237efe624",
+      "date": "2026-12-01",
+      "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2611.38105v1 Announce Type: new Abstract: LLM post-training increasingly uses ranked groups of candidate responses rather than isolated pairwise choices. But a complete ranking is not simply a…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2611.38105",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "d512d4c70795",
+      "date": "2026-12-01",
+      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2611.38107v1 Announce Type: new Abstract: Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts. Yet…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2611.38107",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "845d7a7d063c",
+      "date": "2026-12-01",
+      "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2611.38108v1 Announce Type: new Abstract: Synthesizing long-horizon training data for tool-using agents requires reachable goals and verifiable outcomes. Successful tool calls do not guarantee…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2611.38108",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "0ffdb77547c6",
+      "date": "2026-12-01",
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "杰西卡 发自 ROBO-车 量子位ROBO | 公众号 AI4ROBO 无人车都跑了上亿公里了，AI竟然还缺数据？！ 而最需要补充的，恰恰是无人驾驶公司最不希望在现实中频繁遇到的—— 鬼探头、视野遮挡、潜在的交通冲突…… 这些长尾场景既难以穷举，在真实驾驶数据中的占比也极低。也就是说，海量数据教会了AI如何正常开车，可要让它学会应付危险，光靠在马路上跑还不够。 刚刚，国内无人配送头部玩家…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514312.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "446327ff1326",
+      "date": "2026-12-01",
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "谁能想到，检验AI 3D的新技术，还得请一匹画着眼线的矮脚马来走维密。 四条腿各有各的节奏，合起来却走得行云流水，身体的起伏和重心切换也相当自然。 好一个自带翅膀的四驱超模！ 你甚至可以更敢想——比如，让一个自己设计的巨人怪兽在游戏里跳起“闪身步”。 要知道，这些搁传统3D制作流程里可不是件轻松的活儿。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514272.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "43c0c552b835",
+      "date": "2026-12-01",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "自动驾驶有两项绕不开的约束。训练时，真正暴露系统能力边界的驾驶经验稀少，发现、标注和复核一次都要付出成本。开车时，每个决策都有时限，模型必须在有限的算力下选定动作。两项约束指向同一个问题： 怎样从一次关键经验里学到可复用的判断，又怎样在下一次需要时，以足够低的成本用上它？ 小米汽车在 DriveFoundry…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514239.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
     {
       "id": "b86ae6eff40e",
       "date": "2026-12-01",
@@ -557,316 +879,6 @@
       "link": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article",
       "auto": true,
       "sourceId": "infoq-cn"
-    },
-    {
-      "id": "feabf8f72b43",
-      "date": "2026-11-30",
-      "title": "被中国网友扒出“偷数据”，7.7 万星开源AI编程神器创始人当场破防：今晚就闭源！",
-      "category": "release",
-      "source": "InfoQ 中文站",
-      "summary": "面对社区质疑，创始人 Theo 在社交平台 X 上一度情绪失控，放话“今晚就闭源 T3 Code”，尽管他随后又公开否认了闭源计划，但这场风波，已经把 AI 编程工具在隐私采集与权限越界上的灰色地带摆上了台面。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "e92a255e032c",
-      "date": "2026-11-30",
-      "title": "让 AI Agent 学会数据可视化：15 条设计规则与实战经验 ｜ 技术实践",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "Chartify 是基于 Snowflake Cortex Agent 构建的 Streamlit 应用，通过编码化15条图表设计规则（源自作者经验、权威书籍与论文）实现自动化图表推荐与渲染。项目关键挑战在于确保 Agent 推荐与最终可视化结果严格一致，过程中发现并定位了一个影响排序逻辑的深层 Bug。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "a841d25e346f",
-      "date": "2026-11-28",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "2d7f8b4f8454",
-      "date": "2026-11-27",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Two goals I had two goals. The first was to see how easy it is to generate videos with diffusers on Trainium3. Not the simple clips from the examples: I wanted to make short films from a script,…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "02a088434703",
-      "date": "2026-11-26",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "category": "release",
-      "source": "Hugging Face Blog",
-      "summary": "Quick start You can choose Hardware , Model , and llama.cpp build in the Configuration sidebar. The current hardware choices are Radeon 8060S (gfx1151) and Radeon AI Pro R9700S (gfx1201).",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "d3aa48daa62d",
-      "date": "2026-11-26",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "This latest version of Parse significantly extends its ability to read charts and tables, especially in more difficult and ambiguous cases. For example, bar charts or other plots that do not have any…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "c01600d41603",
-      "date": "2026-11-26",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "This is an aspirational blog series for aspirational readers. We (us, the community, you) want to build our own agent swarms because they're exciting, challenging, and increasingly capable.…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/training-swarms",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "37b5c9ba9326",
-      "date": "2026-11-25",
-      "title": "Where scientists draw the line on AI agents",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "To better understand what that requires, we interviewed 17 scientists working in the natural, applied, and social sciences about the responsible development of AI agents. These systems can use tools…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "d0a3a7f662b5",
-      "date": "2026-11-25",
-      "title": "An Indic Voice Agent with CUGA",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "We built a small voice agent to close that gap, using CUGA as the agent harness. This post explains the use case and what we learned. You can try it yourself in CUGA Apps .",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "3c6728c1bfd1",
-      "date": "2026-11-24",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "f3aa9260f109",
-      "date": "2026-11-24",
-      "title": "Searching for distant planets with Astra",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "ec442b764e04",
-      "date": "2026-11-24",
-      "title": "How Intentful uses dots to make more time for growth",
-      "category": "tool",
-      "source": "OpenAI News",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "7a6462e387eb",
-      "date": "2026-11-24",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "“Solving this for one repository is easy. The challenge is solving it at scale,” says Victor Coelho, Senior Software Engineer at iFood. “The Remote Agents Platform is designed to make it possible to…",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/ifood",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "99b93f3e1098",
-      "date": "2026-11-24",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "f14a6f6dfd19",
-      "date": "2026-11-24",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "auto": true,
-      "sourceId": "deepmind"
-    },
-    {
-      "id": "1d0c151fefed",
-      "date": "2026-11-23",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/introducing-shirudo",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "f8a4e02f4212",
-      "date": "2026-11-23",
-      "title": "Connected intelligence for in-house legal",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get…",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "680b35173b97",
-      "date": "2026-11-23",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "61dcf1169479",
-      "date": "2026-11-23",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "auto": true,
-      "sourceId": "deepmind"
-    },
-    {
-      "id": "b898a1b2127c",
-      "date": "2026-11-18",
-      "title": "Introducing Gemini 4 Neon",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "Google introduces Gemini 4 Neon, delivering frontier-level intelligence for complex coding and analysis at a lower cost. See what's new.",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "auto": true,
-      "sourceId": "deepmind"
-    },
-    {
-      "id": "50e3ea47cbae",
-      "date": "2026-11-18",
-      "title": "Genie 4 is now available",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "auto": true,
-      "sourceId": "deepmind"
-    },
-    {
-      "id": "a8d5fa7d24b3",
-      "date": "2026-11-12",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "auto": true,
-      "sourceId": "deepmind"
     }
   ]
 }

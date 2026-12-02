@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:57:45.338Z",
+  "updatedAt": "2026-12-02T04:05:30.162Z",
   "sources": [
     {
       "id": "openai",
@@ -7,9 +7,9 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "fetched": 8,
-      "kept": 0,
+      "kept": 1,
       "filtered": 0,
-      "ms": 217
+      "ms": 2040
     },
     {
       "id": "deepmind",
@@ -17,19 +17,20 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "fetched": 6,
-      "kept": 1,
+      "kept": 2,
       "filtered": 0,
-      "ms": 192
+      "ms": 1129
     },
     {
       "id": "huggingface",
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
-      "status": "ok",
-      "fetched": 6,
+      "status": "error",
+      "fetched": 0,
       "kept": 0,
       "filtered": 0,
-      "ms": 180
+      "ms": 34244,
+      "error": "fetch failed"
     },
     {
       "id": "simonwillison",
@@ -38,18 +39,18 @@
       "status": "ok",
       "fetched": 4,
       "kept": 0,
-      "filtered": 3,
-      "ms": 111
+      "filtered": 4,
+      "ms": 2314
     },
     {
       "id": "arxiv-cl",
       "name": "arXiv cs.CL",
       "url": "https://rss.arxiv.org/rss/cs.CL",
-      "status": "empty",
-      "fetched": 0,
-      "kept": 0,
+      "status": "ok",
+      "fetched": 5,
+      "kept": 5,
       "filtered": 0,
-      "ms": 131
+      "ms": 2033
     },
     {
       "id": "arxiv-ai",
@@ -57,9 +58,9 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "status": "ok",
       "fetched": 5,
-      "kept": 0,
+      "kept": 5,
       "filtered": 0,
-      "ms": 130
+      "ms": 1989
     },
     {
       "id": "qbitai",
@@ -67,9 +68,9 @@
       "url": "https://www.qbitai.com/wp-json/wp/v2/posts?per_page=8&_fields=id,link,title,excerpt,content,date",
       "status": "ok",
       "fetched": 6,
-      "kept": 0,
+      "kept": 6,
       "filtered": 0,
-      "ms": 3848
+      "ms": 842
     },
     {
       "id": "infoq-cn",
@@ -77,9 +78,9 @@
       "url": "https://www.infoq.cn/feed",
       "status": "ok",
       "fetched": 4,
-      "kept": 0,
-      "filtered": 0,
-      "ms": 1137
+      "kept": 3,
+      "filtered": 1,
+      "ms": 232
     }
   ]
 }
