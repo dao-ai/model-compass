@@ -149,7 +149,7 @@ export default async function HomePage() {
           {latestNews.map((n) => (
             <Link
               key={n.id}
-              href="/news"
+              href={`/news?id=${encodeURIComponent(n.id)}`}
               className="group flex flex-col gap-2 px-5 py-4 transition hover:bg-panel-2 md:flex-row md:items-center md:gap-6"
             >
               <span className="w-24 shrink-0 font-mono text-[11.5px] text-dim">

@@ -40,12 +40,31 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
 
   // 地址栏参数只作为初始值。
   // 不用 useSearchParams：它会让整页在静态导出时退出预渲染，页面只剩空壳。
+  // ?id= 用于首页动态深链：强制展开全部时间窗并定位到该条目。
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
     setCat(p.get("cat") ?? "all");
     setSrc(p.get("src") ?? "all");
     setOrder(p.get("order") ?? "balanced");
-    setWin(p.get("win") ?? "7");
+    const deepId = p.get("id");
+    setWin(deepId ? "all" : p.get("win") ?? "7");
+    if (deepId) setShown(9999);
+  }, []);
+
+  // 深链定位：等条目渲染后滚动过去并短暂高亮
+  useEffect(() => {
+    const deepId = new URLSearchParams(window.location.search).get("id");
+    if (!deepId) return;
+    const timer = window.setTimeout(() => {
+      const el = document.getElementById(`news-${deepId}`);
+      if (!el) return;
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      el.classList.add("ring-2", "ring-brand/60");
+      window.setTimeout(() => {
+        el.classList.remove("ring-2", "ring-brand/60");
+      }, 2600);
+    }, 120);
+    return () => window.clearTimeout(timer);
   }, []);
 
   const sorted = useMemo(
@@ -247,7 +266,8 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
               {group.map((n) => (
                 <article
                   key={n.id}
-                  className="relative rounded-xl border border-line bg-panel p-4 transition hover:border-brand/30"
+                  id={`news-${n.id}`}
+                  className="relative scroll-mt-24 rounded-xl border border-line bg-panel p-4 transition hover:border-brand/30"
                 >
                   <span className="absolute -left-[25px] top-6 h-1.5 w-1.5 rounded-full bg-brand/70" />
                   <div className="flex flex-wrap items-center gap-2 text-[11.5px]">

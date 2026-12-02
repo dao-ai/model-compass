@@ -4,6 +4,7 @@ import { ArrowLeft, ExternalLink } from "lucide-react";
 import { modelTypeLabels } from "@/data/models";
 import { getModel, getModels } from "@/lib/store";
 import { formatContext } from "@/lib/format";
+import { formatPerMillion, parsePrice } from "@/lib/price";
 import { ModelCard, OpennessDot, Tag } from "@/components/model-card";
 import { BenchTable, PriceSpecTable } from "@/components/model-matrix";
 import { PeerStrip } from "@/components/peer-strip";
@@ -51,7 +52,11 @@ export default async function ModelDetailPage({
     .sort(byNewest)
     .slice(0, 3);
 
-  const meta = [
+  // 价格统一按「每百万 tokens」口径展示，与对比页一致；原文（含「约」）保留在悬停提示里
+  const priceIn = parsePrice(model.priceIn);
+  const priceOut = parsePrice(model.priceOut);
+
+  const meta: { label: string; value: string; title?: string }[] = [
     { label: "厂商", value: model.vendor },
     { label: "类型", value: modelTypeLabels[model.type] },
     { label: "上下文", value: formatContext(model.context) },
@@ -59,11 +64,13 @@ export default async function ModelDetailPage({
     { label: "最近更新", value: model.updated },
     {
       label: "输入价格",
-      value: model.priceIn ?? "—",
+      value: formatPerMillion(priceIn),
+      title: model.priceIn || undefined,
     },
     {
       label: "输出价格",
-      value: model.priceOut ?? "—",
+      value: formatPerMillion(priceOut),
+      title: model.priceOut || undefined,
     },
   ];
 
@@ -125,11 +132,17 @@ export default async function ModelDetailPage({
             <div className="text-[12px] uppercase tracking-widest text-dim">
               规格速览
             </div>
+            <p className="mt-1.5 text-[11px] text-dim">价格统一折算为每百万 tokens</p>
             <dl className="mt-3 divide-y divide-line/70">
               {meta.map((row) => (
                 <div key={row.label} className="flex items-start justify-between gap-4 py-2.5">
                   <dt className="shrink-0 text-[12px] text-dim">{row.label}</dt>
-                  <dd className="text-right text-[12.5px] text-fg/90">{row.value}</dd>
+                  <dd
+                    className="text-right text-[12.5px] text-fg/90"
+                    title={row.title}
+                  >
+                    {row.value}
+                  </dd>
                 </div>
               ))}
             </dl>
