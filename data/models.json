@@ -652,7 +652,30 @@
       "工具调用",
       "批量 Agent 场景"
     ],
-    "url": "https://openai.com/index/gpt-6-astra/"
+    "url": "https://openai.com/index/gpt-6-astra/",
+    "benchmarks": [
+      {
+        "score": 56.4,
+        "source": "OpenAI GPT-6 Sol 发布页",
+        "asOf": "2026-09",
+        "unit": "%",
+        "name": "Agents' Last Exam"
+      },
+      {
+        "score": 33.2,
+        "source": "OpenAI GPT-6 Sol 发布页",
+        "asOf": "2026-09",
+        "unit": "%",
+        "name": "AutomationBench 1.0.6"
+      },
+      {
+        "score": 60.5,
+        "source": "OpenAI GPT-6 Sol 发布页",
+        "asOf": "2026-09",
+        "unit": "%",
+        "name": "OSWorld 2.0 离线版"
+      }
+    ]
   },
   {
     "slug": "gpt-5-6-sol",
@@ -674,7 +697,30 @@
       "稳定输出",
       "生态成熟"
     ],
-    "url": "https://openai.com"
+    "url": "https://openai.com",
+    "benchmarks": [
+      {
+        "score": 88.8,
+        "source": "OpenAI GPT-5.6 Sol 预览页",
+        "asOf": "2026-05",
+        "unit": "%",
+        "name": "Terminal-Bench 2.1"
+      },
+      {
+        "score": 91.9,
+        "source": "OpenAI GPT-5.6 Sol 预览页",
+        "asOf": "2026-05",
+        "unit": "%",
+        "name": "Terminal-Bench 2.1 (Ultra)"
+      },
+      {
+        "score": 53.6,
+        "source": "OpenAI GPT-5.6 发布页",
+        "asOf": "2026-05",
+        "unit": "%",
+        "name": "Agents' Last Exam"
+      }
+    ]
   },
   {
     "slug": "claude-fable-5-2",
@@ -819,7 +865,30 @@
       "长文档分析",
       "Agent 编程"
     ],
-    "url": "https://www.anthropic.com"
+    "url": "https://www.anthropic.com",
+    "benchmarks": [
+      {
+        "score": 94.2,
+        "source": "Anthropic Claude Opus 4.7 System Card",
+        "asOf": "2026-04",
+        "unit": "%",
+        "name": "GPQA Diamond"
+      },
+      {
+        "score": 64.3,
+        "source": "Anthropic Claude Opus 4.7 System Card",
+        "asOf": "2026-04",
+        "unit": "%",
+        "name": "SWE-bench Pro"
+      },
+      {
+        "score": 82.1,
+        "source": "Anthropic Claude Opus 4.7 System Card",
+        "asOf": "2026-04",
+        "unit": "%",
+        "name": "CharXiv Reasoning"
+      }
+    ]
   },
   {
     "slug": "gemini-4-carbon",
@@ -1023,7 +1092,30 @@
       "日常任务",
       "多模态输入"
     ],
-    "url": "https://deepmind.google/models/gemini/"
+    "url": "https://deepmind.google/models/gemini/",
+    "benchmarks": [
+      {
+        "score": 73.7,
+        "source": "Google Gemini 3.8 Flash 模型卡",
+        "asOf": "2026-09",
+        "unit": "%",
+        "name": "DeepSWE v1.1"
+      },
+      {
+        "score": 89.4,
+        "source": "Google Gemini 3.8 Flash 模型卡",
+        "asOf": "2026-09",
+        "unit": "%",
+        "name": "Terminal-Bench 2.1"
+      },
+      {
+        "score": 86.2,
+        "source": "Google Gemini 3.8 Flash 模型卡",
+        "asOf": "2026-09",
+        "unit": "%",
+        "name": "CharXiv Reasoning"
+      }
+    ]
   },
   {
     "slug": "gemini-3-1-pro",
@@ -1046,7 +1138,30 @@
       "多步骤分析",
       "1M 上下文"
     ],
-    "url": "https://deepmind.google/models/gemini/"
+    "url": "https://deepmind.google/models/gemini/",
+    "benchmarks": [
+      {
+        "score": 94.3,
+        "source": "Google DeepMind Gemini 3.1 Pro 评估页",
+        "asOf": "2026-02",
+        "unit": "%",
+        "name": "GPQA Diamond"
+      },
+      {
+        "score": 77.1,
+        "source": "Google DeepMind Gemini 3.1 Pro 评估页",
+        "asOf": "2026-02",
+        "unit": "%",
+        "name": "ARC-AGI-2"
+      },
+      {
+        "score": 80.6,
+        "source": "Google DeepMind Gemini 3.1 Pro 评估页",
+        "asOf": "2026-02",
+        "unit": "%",
+        "name": "SWE-bench Verified"
+      }
+    ]
   },
   {
     "slug": "grok-4-6",
@@ -1818,7 +1933,30 @@
       "长文本",
       "开放权重"
     ],
-    "url": "https://www.moonshot.cn"
+    "url": "https://www.moonshot.cn",
+    "benchmarks": [
+      {
+        "score": 65.7,
+        "source": "Kimi K3.1 Pro 官方发布页",
+        "asOf": "2026-08",
+        "unit": "%",
+        "name": "Terminal-Bench 4.0"
+      },
+      {
+        "score": 92.7,
+        "source": "Kimi K3.1 Pro 官方发布页",
+        "asOf": "2026-08",
+        "unit": "%",
+        "name": "BenchCAD"
+      },
+      {
+        "score": 61.2,
+        "source": "Kimi K3.1 Pro 官方发布页",
+        "asOf": "2026-08",
+        "unit": "%",
+        "name": "Kimi Code Bench 3.0"
+      }
+    ]
   },
   {
     "slug": "qwen3-8-max",
@@ -1843,7 +1981,30 @@
       "长上下文",
       "企业级场景"
     ],
-    "url": "https://qwen.ai"
+    "url": "https://qwen.ai",
+    "benchmarks": [
+      {
+        "score": 93,
+        "source": "阿里云 Qwen3.8 发布数据",
+        "asOf": "2026-08",
+        "unit": "%",
+        "name": "PaperBench"
+      },
+      {
+        "score": 86.1,
+        "source": "阿里云 Qwen3.8 发布数据",
+        "asOf": "2026-08",
+        "unit": "%",
+        "name": "OSWorld-Verified"
+      },
+      {
+        "score": 82.8,
+        "source": "阿里云 Qwen3.8 发布数据",
+        "asOf": "2026-08",
+        "unit": "%",
+        "name": "IFBench"
+      }
+    ]
   },
   {
     "slug": "qwen3-8-flash",
@@ -1953,7 +2114,30 @@
       "调用量验证",
       "高并发"
     ],
-    "url": "https://hunyuan.tencent.com"
+    "url": "https://hunyuan.tencent.com",
+    "benchmarks": [
+      {
+        "score": 91.92,
+        "source": "Fireworks 第三方评测 2026-11",
+        "asOf": "2026-11",
+        "unit": "%",
+        "name": "GPQA Diamond"
+      },
+      {
+        "score": 90.6,
+        "source": "Fireworks 第三方评测 2026-11",
+        "asOf": "2026-11",
+        "unit": "%",
+        "name": "SWE-bench Verified"
+      },
+      {
+        "score": 96.67,
+        "source": "Fireworks 第三方评测 2026-11",
+        "asOf": "2026-11",
+        "unit": "",
+        "name": "AIME 2026"
+      }
+    ]
   },
   {
     "slug": "llama-4-scout",
