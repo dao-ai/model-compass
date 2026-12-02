@@ -1,6 +1,286 @@
 {
-  "updatedAt": "2026-12-02T04:05:30.162Z",
+  "updatedAt": "2026-12-02T10:45:33.421Z",
   "items": [
+    {
+      "id": "16ff9e68f22e",
+      "date": "2026-12-02",
+      "title": "Benchmarking Neural Networks on Formal Language Classes",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.00199v1 Announce Type: new Abstract: Understanding the computational abilities of neural networks is key to predicting their performance on real-world tasks, and formal language theory…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.00199",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "2d8b6ca5fe42",
+      "date": "2026-12-02",
+      "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.00242v1 Announce Type: new Abstract: Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.00242",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "7781d1aa03c6",
+      "date": "2026-12-02",
+      "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.00254v1 Announce Type: new Abstract: Defenses against jailbreak and prompt injection attacks on large language models are compared by their attack success rates, which mean little if the…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.00254",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "0dab86c80a0e",
+      "date": "2026-12-02",
+      "title": "Trustworthy AI for Aviation Safety: Ontology-Defined Graph Learning, Cross-Dataset Reliability, and Confidence-Based Human Oversight",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.00376v1 Announce Type: new Abstract: Reliable artificial intelligence (AI) for safety-critical engineering requires accurate predictions and uncertainty-aware decision mechanisms that…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.00376",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "575ffc8c6034",
+      "date": "2026-12-02",
+      "title": "Do LLMs Know What They Have Seen?",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.00380v1 Announce Type: new Abstract: When a language model says a claim sounds familiar, has it learned the fact? This matters whenever a system lets that judgment decide whether to trust…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.00380",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "29a3cc365ab0",
+      "date": "2026-12-02",
+      "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.00004v1 Announce Type: new Abstract: Accurate prediction of battery ageing is limited not only by parameter uncertainty, but also by physical mechanisms that are absent from the governing…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.00004",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "af357f0ce81b",
+      "date": "2026-12-02",
+      "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.00012v1 Announce Type: new Abstract: Road-level trajectory recovery reconstructs traversed road segments from sparse GPS observations, supporting location-based Web services. Cross-city…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.00012",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "6cd45dd1949a",
+      "date": "2026-12-02",
+      "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.00018v1 Announce Type: new Abstract: Agent Skills expose a name and a short description for every skill before any procedure is loaded, and an agent selects a skill from this metadata…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.00018",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "0286db841c41",
+      "date": "2026-12-02",
+      "title": "Relational State Memory: Remembering What Relationships Become",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.00020v1 Announce Type: new Abstract: A social agent may recall every interaction with a collaborator and still face a consequential question: should this person be entrusted with the next…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.00020",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "641ea5126e07",
+      "date": "2026-12-02",
+      "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.00081v1 Announce Type: new Abstract: Online training can help a speculative decoding drafter adapt to serving traffic, but each update on a shared GPU consumes capacity that could serve…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.00081",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "dbc3bd864357",
+      "date": "2026-12-02",
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "如果只选一场大会，一次性看懂中国人工智能的全貌—— 那一定是它。 2026中国人工智能大会暨全国人工智能学院院长（系主任）年会，12月5日-6日落地四川成都空港国际会议中心。 扫码注册，锁定参会席位。 关于这场大会，了解三件事 一、它是中国AI领域的“老牌顶流”…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514512.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "7133c086d6bb",
+      "date": "2026-12-02",
+      "title": "啥？连影视飓风也开始做benchmark了？",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "啥？Tim要进军AI学术圈了吗？ 影视飓风不测手机、相机、无人机了，要测大模型了？ 最新消息， 影视飓风 联合国科大、南洋理工大学、上海交大、复旦、南大等机构，推出了一个多模态大模型评测基准「MediaStormBench」。 △ 目前已公开在arXiv上的论文 这套Benchmark来自影视飓风的日常工作实战。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514496.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "01ce6e2af214",
+      "date": "2026-12-02",
+      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "2026年12月1日，元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会，全球首发面向物理AI的操作系统级平台Matrix OS 1.0，并同步启动元点“星火计划”。面向产业对高质量数据日益增长的需求，元点科技通过智能化数据引擎、工业化生产体系与真实产业场景网络，推动物理AI数据从作坊式交付走向规模化、体系化供给，助力产业应用落地。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514476.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "792c999d46c6",
+      "date": "2026-12-02",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "category": "release",
+      "source": "量子位",
+      "summary": "Surprise~~ 就在刚刚， 云计算一哥 （亚马逊云科技）很突然地就发了自家 首个 开源的前沿模型—— Amazon Ergo 。 这个模型是由亚马逊云科技高级副总裁 Peter DeSantis 在今年的re:Invent 2026发布的，他话音刚落，现场观众的反应be like： 啊？啊？？啊？？？ 然后Peter DeSantis还来了一句，大意是：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514404.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "a949aabcd434",
+      "date": "2026-12-02",
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "从数字智能走向物理智能，从底层模型创新走向产业基础设施建设，OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地。 近日，OmAI联汇再获资本青睐，宣布完成新一轮融资，本轮融资获得多家产业资本及专业投资机构的共同支持。这是公司继此前今年8月份数亿元融资后再度获得资本市场认可，进一步助其加速领跑物理AI基础模型，也充分彰显了其技术路线的前瞻性、商业化能力及长期产业价值。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/514400.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "813fe131ac14",
+      "date": "2026-12-02",
+      "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "da636954f843",
+      "date": "2026-12-02",
+      "title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "12 月 18-19 日， AICon 全球人工智能开发与应用大会北京站 即将拉开帷幕！这是 2026 年 InfoQ 技术大会最后一场会议，又恰逢年终总结和技术复盘最密集的时间窗口，我们相信，本次大会的内容将为技术人年终总结提供极具价值的参考答案。本次大会共策划了 13 个技术专题、近 60 场专题演讲，汇集了 40 多家企业和机构。我们希望在这场大会上，把以下话题聊透：",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "fad9013be94b",
+      "date": "2026-12-02",
+      "title": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "12月2日，在阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光表示，“模型＋工程化＋Agent Infra＋企业转型路径”是进一步打开 AI Coding 价值空间的“放大器”，",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "2783174684e3",
+      "date": "2026-12-02",
+      "title": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "在这波密集发布期间，知名播客主持人 Shawn Wang（swyx） 独家专访了 DeepMind 后训练副总裁 Melvin Johnson 和开发者体验负责人 Omar Sanseviero。顺着 Shawn 的追问，这波体感逆转背后的秘密浮出了水面。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "813b17878ab6",
       "date": "2026-12-02",
@@ -90,6 +370,34 @@
       "link": "https://www.infoq.cn/article/AMagQR0OG5ktWENMNg1R?utm_source=rss&utm_medium=article",
       "auto": true,
       "sourceId": "infoq-cn"
+    },
+    {
+      "id": "8ce253a3f85c",
+      "date": "2026-12-01",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "category": "release",
+      "source": "Hugging Face Blog",
+      "summary": "Today we’re releasing DR Tulu 2 , a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "9481c9bad7bc",
+      "date": "2026-12-01",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "We wanted to know how much of the gap a harness can close when the model stays the same. VAKRA gave us a way to measure it.",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "auto": true,
+      "sourceId": "huggingface"
     },
     {
       "id": "574d73863e27",
@@ -571,314 +879,6 @@
       "link": "https://arxiv.org/abs/2611.34956",
       "auto": true,
       "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "773faa54aff2",
-      "date": "2026-11-30",
-      "title": "Keeping the Agent Out of the Hot Loop: Self-Healing DFT Workflows Across HPC Centers",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2611.34958v1 Announce Type: new Abstract: High-throughput Density Functional Theory (DFT) workflows are widely used in computational chemistry, materials science, and condensed matter physics,…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2611.34958",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "f3c302ea9306",
-      "date": "2026-11-30",
-      "title": "Acoustic Sensitive Language Model Perplexity for Automatic Speech Recognition",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2611.35000v1 Announce Type: new Abstract: Traditional evaluation of language models (LM) for automatic speech recognition (ASR) uses either the information theoretic -motivated perplexity (PPL)…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2611.35000",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "09f0534a2dc1",
-      "date": "2026-11-30",
-      "title": "Spectral Boundary Failures in Voiceless Obstruents Across Modern Neural TTS Architectures",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2611.35127v1 Announce Type: new Abstract: Prior work has shown that voiceless fricatives exhibit statistically significant acoustic-phonetic deviations from natural speech across several TTS…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2611.35127",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "e79d4f6a6650",
-      "date": "2026-11-30",
-      "title": "Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2611.35153v1 Announce Type: new Abstract: Integrating Differential Privacy (DP) into text privatization has been bolstered by leveraging generative models for private text generation. However,…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2611.35153",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "712dc397109b",
-      "date": "2026-11-30",
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2611.35062",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "e79aa37859c9",
-      "date": "2026-11-30",
-      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2611.35069",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "38622c3bf528",
-      "date": "2026-11-30",
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2611.35150",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "19d6a97b9ba6",
-      "date": "2026-11-30",
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2611.35156",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "4239eaa5a77e",
-      "date": "2026-11-30",
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2611.35158",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "f3c3bacd0d78",
-      "date": "2026-11-30",
-      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "每年WISE，36氪都会回看这一年商业发生了什么，也追问哪些变化可能塑造未来。11月28日，WISE2026商业之王大会在北京亦庄收官。把这三天聊到的变化放进更长的时间里，我们想问：今天发生的事，哪些会成为未来二十年的起点？…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/11/513962.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "39c5aa0c0843",
-      "date": "2026-11-30",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "In this short blog post, we show how we are approaching this challenge at NVIDIA with AutoFA: a new open-source toolkit for failure analysis , designed to move beyond aggregate scores and static…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/nvidia/autofa",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "55e975998e59",
-      "date": "2026-11-30",
-      "title": "Edge AI in wonderland",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "At Arm Create in Shenzhen, I had the pleasure of exploring exactly this topic, showcasing the remarkable progress of edge AI and highlighting how the Arm AI Portal makes pre-optimized AI models more…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "bbaf1e095e5d",
-      "date": "2026-11-30",
-      "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "Google Antigravity 客户端 1.5.17 版本引入隐式差异化配额策略，自定义 Agent 消耗速率提升至默认 Agent 的四倍，且未在更新日志中披露。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "c3b654b95557",
-      "date": "2026-11-30",
-      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "具身智能的训练数据，正从数万小时迈向百万小时量级。 支撑这一轮数据扩张的重要来源，是Ego数据，也就是人类第一视角视频。人操作工具、完成任务的过程被记录下来，为具身模型学习真实世界中的操作提供素材。 从原始视频到可直接用于模型训练的标准数据集，中间仍有一道工程鸿沟。大量清洗、标注和结构化后处理工作，需要规模化、标准化的处理管线承接，而这些基础设施尚不完善。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/11/513919.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "21004b5315b6",
-      "date": "2026-11-30",
-      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-      "category": "release",
-      "source": "量子位",
-      "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。 日前，百川智能与国家超级计算济南中心在济南签署战略合作协议。百川医疗增强大模型 Baichuan-M4依托济南超算算力完成省级智能平台署，正式接入“山东省医疗健康人工智能服务平台”，成为其循证底座模型。 国家超级计算济南中心主任吴晓明表示，稳定超算算力是省级医疗 AI…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/11/513915.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "8225740f105f",
-      "date": "2026-11-30",
-      "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "11月27日，由智次方·物联网智库主办的 “2027中国AIoT产业年会暨创新私董会” 在深圳柏悦酒店举行。本届大会以“AIoT 3.0”为核心主题，围绕“物理AI觉醒·AIoT中年破局”，汇聚产业研究者与企业代表，通过重磅成果发布、主题分享、圆桌对话等形式，共同探讨AIoT产业的新变化与新机遇。本次大会也得到了…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/11/513878.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "9cc7e2351378",
-      "date": "2026-11-30",
-      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "11月26日，中国电信天翼云与无问芯穹合资设立的北京翼芯智能科技有限公司（以下简称“翼芯智能”）正式揭牌 。翼芯智能致力于打造行业领先的推理技术服务提供商，将以更高性价比、更高吞吐的Token产能提升国产算力在推理场景下的实际效能，推动国内主流大模型低成本、规模化产业落地， 支撑国家科技自立自强，筑牢国家人工智能发展与安全的技术底座。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/11/513872.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "dc72556617d1",
-      "date": "2026-11-30",
-      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
-      "category": "release",
-      "source": "量子位",
-      "summary": "不用传统仿真器也不上真机训练 ，AI自己就能在虚拟世界里把抓取、折叠这些复杂技能给自学通了？！ 要知道之前聊到世界模型，大家多少有点憋屈。模型大多只能用于策略评估，等机器人学好技能，再拉进来打分。 没人敢真把它当成训练场。 为什么？因为很多模型的物理预测不够准确，推演中经常出现穿模或运动失真。如果在其中直接进行策略迭代，智能体会因为错误的物理反馈而学到无法落地的动作。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/11/513865.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "19a28b8c40cc",
-      "date": "2026-11-30",
-      "title": "马斯克围观“Claude攻破RSA”，反转了",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "关于最近闹得沸沸扬扬的“前沿AI实验室攻破RSA”传闻，Claude又搁着自抛自扣上了…… 就在刚刚，Anthropic工程师Steve Weis突然在推特上甩出一个网站链接。 配文只有干巴巴的一行字：“密码学事件审查组。” 这短短4个字，直接让无数吃瓜群众以为：Claude终于要来认领破解RSA-2048背后的，“某前沿实验室”了。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/11/513838.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "79efdc2daadb",
-      "date": "2026-11-30",
-      "title": "年烧百万美元后的多 Agent 大撤退：为什么这位前谷歌架构师年初鼓吹“裁员 50%”，年底却亲手拆掉了 AI 工厂？",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "Steve Yegge 从高调预言“IDE 已死”“50% 工程师将被裁”，转向亲历多 Agent 协作的工程瓶颈，最终自建并发系统 Gas Town 探索可扩展 AI 编程范式。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "9e155323794f",
-      "date": "2026-11-30",
-      "title": "别再给老系统打补丁了！Shopify创始人：一年内，AI将把全球线上软件全部重写一遍",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
     }
   ]
 }
