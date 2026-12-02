@@ -1,4 +1,4 @@
-# 一键发布：提交本地改动 → 推送到 GitHub → 等 Pages 部署结果
+﻿# 一键发布：提交本地改动 → 推送到 GitHub → 等 Pages 部署结果
 # 用法：
 #   .\deploy.ps1 -Message "修首页样式" -Include "app/page.tsx,components/x.tsx"
 #                                     # 只提交这些文件（推荐，多会话共享工作区时用）
@@ -13,7 +13,10 @@ param(
     [int]$TimeoutMinutes = 15
 )
 
-$ErrorActionPreference = "Stop"
+# 5.1 下 native 命令的 stderr 经 2>&1 会被包成 ErrorRecord，若 ErrorActionPreference=Stop
+# 会把 git fetch/push 的普通进度信息当成终止错误，脚本直接中断；5.1 降到 Continue，
+# 错误判断仍靠 $LASTEXITCODE 与输出文本匹配，不影响 7.x 行为。
+$ErrorActionPreference = if ($PSVersionTable.PSVersion.Major -lt 7) { "Continue" } else { "Stop" }
 Set-Location -Path $PSScriptRoot
 
 # 兜底：某些环境下 shell 的 PATH 里没有 git（本机装在 Program Files\Git）
