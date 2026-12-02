@@ -309,9 +309,12 @@ async function main() {
   );
 
   // 已有自动条目 + 手写条目的标题指纹，用于跨次去重
+  // 人工条目唯一真源是 data/news.json；news.ts 只是类型 + 字典的薄封装，不含 title 字面量
   const existing = await readJson(AUTO_PATH, { updatedAt: "", items: [] });
-  const manual = await readFile(path.join(ROOT, "data/news.ts"), "utf8");
-  const manualTitles = [...manual.matchAll(/title:\s*"([^"]+)"/g)].map((m) => titleKey(m[1]));
+  const manual = await readJson(path.join(ROOT, "data/news.json"), []);
+  const manualTitles = (Array.isArray(manual) ? manual : [])
+    .map((n) => (typeof n.title === "string" ? titleKey(n.title) : ""))
+    .filter(Boolean);
 
   const seen = new Set([...existing.items.map((i) => i.id), ...manualTitles]);
   const report = [];

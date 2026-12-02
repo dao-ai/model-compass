@@ -8,12 +8,12 @@ const nextConfig: NextConfig = {
     remotePatterns: [{ protocol: "https", hostname: "**" }],
     unoptimized: isExport,
   },
-  // 静态导出用于发布预览站；后台（server actions + SQLite）不参与导出
+  // 静态导出用于 GitHub Pages：站点没有后台和数据库，data/*.json 构建时烤进 HTML
   ...(isExport
     ? {
         output: "export" as const,
         trailingSlash: true,
-        // 发布到平台时站点挂在 /app/<id>/ 子路径下，资源与内部链接都要带前缀
+        // Pages 挂在 /<repo-name>/ 子路径下，资源与内部链接都要带前缀
         basePath: process.env.NEXT_BASE_PATH || undefined,
         assetPrefix: process.env.NEXT_BASE_PATH || undefined,
       }

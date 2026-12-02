@@ -1,9 +1,9 @@
 import type { NewsItem } from "@/lib/types";
 
-/** 种子内容：用于验证时间线与列表交互，正式运营时应由后台或采集脚本填充 */
+/** 人工资讯字典与分类标签；数据源是 news.json，采集条目在 news.auto.json */
 import raw from "./news.json";
 
-/** 初始种子数据（JSON）。运行时优先读数据库，见 lib/store.ts */
+/** 人工维护的资讯条目 */
 export const news = raw as unknown as NewsItem[];
 
 export const newsCategoryLabels: Record<NewsItem["category"], string> = {

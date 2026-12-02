@@ -94,12 +94,14 @@ npm run collect && npm run build                     # 正式采集并重建
 ## 下一步（可选）
 
 - 接更多厂商 changelog 源，扩大自动资讯覆盖
+- 模型数据刷新：部分条目的 `updated` 还停在 2025 年（带「上一代」标签），只有 13/51 有跑分
 - 搜索换 Fuse.js 或 Meilisearch，支持模糊与拼音
-- 部署 Vercel / 国内静态托管 + CDN，绑自有域名
+- 移动端导航：`site-nav.tsx` 在小屏隐藏了菜单，缺汉堡入口
+- 绑自有域名 + CDN（现已部署在 GitHub Pages：`dao-ai.github.io/model-compass`）
 
 ### 资讯排序：来源 + 分类均衡
 
-`app/news/page.tsx` 默认用 `lib/balance.ts` 的 `balanceItems()`：先按日期倒序，再逐条扫描，
+`components/news-view.tsx`（客户端）默认用 `lib/balance.ts` 的 `balanceItems()`：先按日期倒序，再逐条扫描，
 同一来源连续超上限（`sourceMaxRun: 1`）或同一分类连续超上限（`categoryMaxRun: 2`）时，
 在后续 `window`（默认 6）条内找一个能打破重复的条目交换位置，跑几轮直到稳定。
 只做局部换位，日期基本保持单调；均衡模式下每个来源内部仍严格按时间倒序。

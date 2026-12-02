@@ -2,15 +2,34 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "模型罗盘 · 模型 / Agent / AI 动态",
-    template: "%s · 模型罗盘",
+    default: `${SITE_NAME} · 模型 / Agent / AI 动态`,
+    template: `%s · ${SITE_NAME}`,
   },
-  description:
-    "汇总主流大模型、AI Agent 产品与行业动态的中文选型索引站，支持按类型、厂商、开源状态筛选与横向对比。",
+  description: SITE_DESCRIPTION,
   keywords: ["大模型", "AI Agent", "模型对比", "AI 工具", "LLM"],
+  applicationName: SITE_NAME,
+  openGraph: {
+    type: "website",
+    locale: "zh_CN",
+    siteName: SITE_NAME,
+    url: SITE_URL,
+    title: `${SITE_NAME} · 模型 / Agent / AI 动态`,
+    description: SITE_DESCRIPTION,
+    // 显式指定相对路径：metadataBase 已含 /model-compass，
+    // 让 Next.js 自动拼 OG 图哈希时会重复加一次 basePath，这里绕开
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: SITE_NAME }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${SITE_NAME} · 模型 / Agent / AI 动态`,
+    description: SITE_DESCRIPTION,
+  },
+  robots: { index: true, follow: true },
 };
 
 export default function RootLayout({
