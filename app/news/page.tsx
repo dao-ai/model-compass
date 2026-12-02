@@ -15,8 +15,8 @@ export default async function NewsPage() {
   return (
     <main className="page-prose pb-10 pt-14">
       <div>
-        <h1 className="text-[28px] font-semibold tracking-tight md:text-[34px]">资讯动态</h1>
-        <p className="mt-3 text-[13.5px] leading-relaxed text-muted">
+        <h1 className="text-display font-semibold tracking-tight">资讯动态</h1>
+        <p className="mt-3 text-note leading-relaxed text-muted">
           只记会影响决策的事：模型能力变化、价格调整、平台规则与值得读的评测。
           自动从 {s.totalSources} 个信息源抓取，人工再做补充。
         </p>

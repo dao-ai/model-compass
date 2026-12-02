@@ -58,7 +58,7 @@ export function MobileNav() {
                   key={l.href}
                   href={l.href}
                   onClick={() => setOpen(false)}
-                  className={`rounded-md px-3 py-2.5 text-[14px] transition ${
+                  className={`rounded-md px-3 py-2.5 text-body transition ${
                     active
                       ? "bg-brand/10 font-medium text-brand"
                       : "text-muted hover:bg-panel-2 hover:text-fg"

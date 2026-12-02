@@ -9,8 +9,8 @@ function Price({ label, value }: { label: string; value?: string | null }) {
   const p = parsePrice(value);
   return (
     <div className="flex items-baseline justify-between gap-2">
-      <span className="text-[10.5px] text-dim">{label}</span>
-      <span className="font-mono text-[12px] text-fg/90">{formatPerMillion(p)}</span>
+      <span className="text-caption text-dim">{label}</span>
+      <span className="font-mono text-label text-fg/90">{formatPerMillion(p)}</span>
     </div>
   );
 }
@@ -29,29 +29,29 @@ export function PeerStrip({ current, peers }: { current: Model; peers: Model[] }
             <div className="flex items-start justify-between gap-2">
               <Link
                 href={`/models/${m.slug}`}
-                className="min-w-0 text-[13.5px] font-semibold hover:text-brand"
+                className="min-w-0 text-note font-semibold hover:text-brand"
               >
                 <span className="block truncate">{m.name}</span>
               </Link>
-              <span className="shrink-0 rounded border border-line bg-panel-2 px-1.5 py-0.5 text-[10px] text-dim">
+              <span className="shrink-0 rounded border border-line bg-panel-2 px-1.5 py-0.5 text-caption text-dim">
                 {m.releaseDate}
               </span>
             </div>
-            <p className="mt-0.5 text-[11px] text-dim">{m.vendor}</p>
+            <p className="mt-0.5 text-caption text-dim">{m.vendor}</p>
 
             <div className="mt-3 space-y-1.5">
               <Price label="输入/百万" value={m.priceIn} />
               <Price label="输出/百万" value={m.priceOut} />
               <div className="flex items-baseline justify-between gap-2">
-                <span className="text-[10.5px] text-dim">上下文</span>
-                <span className="font-mono text-[12px] text-fg/90">
+                <span className="text-caption text-dim">上下文</span>
+                <span className="font-mono text-label text-fg/90">
                   {formatContext(m.context)}
                 </span>
               </div>
             </div>
 
             <div className="mt-3 flex items-center justify-between gap-2 border-t border-line pt-2.5">
-              <span className="text-[11px] text-dim">
+              <span className="text-caption text-dim">
                 {delta === null ? (
                   "无共同跑分"
                 ) : (
@@ -63,7 +63,7 @@ export function PeerStrip({ current, peers }: { current: Model; peers: Model[] }
               </span>
               <Link
                 href={`/compare/?m=${current.slug},${m.slug}`}
-                className="inline-flex items-center gap-1 text-[11.5px] text-muted hover:text-brand"
+                className="inline-flex items-center gap-1 text-label text-muted hover:text-brand"
               >
                 去对比
                 <ArrowUpRight className="h-3 w-3" />

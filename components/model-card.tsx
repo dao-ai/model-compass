@@ -7,20 +7,20 @@ export function Tag({ children }: { children: React.ReactNode }) {
   const label = String(children);
   if (label === "已停用") {
     return (
-      <span className="rounded-full border border-retired/30 bg-retired/10 px-2 py-0.5 text-[11px] text-retired">
+      <span className="rounded-full border border-retired/30 bg-retired/10 px-2 py-0.5 text-caption text-retired">
         已停用
       </span>
     );
   }
   if (label === "上一代") {
     return (
-      <span className="rounded-full border border-legacy/30 bg-legacy/10 px-2 py-0.5 text-[11px] text-legacy">
+      <span className="rounded-full border border-legacy/30 bg-legacy/10 px-2 py-0.5 text-caption text-legacy">
         上一代
       </span>
     );
   }
   return (
-    <span className="rounded-full border border-line bg-panel-2 px-2 py-0.5 text-[11px] text-muted">
+    <span className="rounded-full border border-line bg-panel-2 px-2 py-0.5 text-caption text-muted">
       {children}
     </span>
   );
@@ -29,7 +29,7 @@ export function Tag({ children }: { children: React.ReactNode }) {
 export function OpennessDot({ openness }: { openness: Model["openness"] }) {
   const open = openness === "open";
   return (
-    <span className="inline-flex items-center gap-1.5 text-[11px]">
+    <span className="inline-flex items-center gap-1.5 text-caption">
       <span
         className={
           open
@@ -51,27 +51,27 @@ export function ModelCard({ model }: { model: Model }) {
       href={`/models/${model.slug}`}
       className={
         retired
-          ? "card-hover group flex flex-col rounded-xl border border-line bg-panel p-4 opacity-60"
-          : "card-hover group flex flex-col rounded-xl border border-line bg-panel p-4"
+          ? "card-hover group flex h-full flex-col rounded-xl border border-line bg-panel p-4 opacity-60"
+          : "card-hover group flex h-full flex-col rounded-xl border border-line bg-panel p-4"
       }
     >
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
-          <div className="truncate text-[15px] font-semibold tracking-tight">
+          <div className="truncate text-body font-semibold tracking-tight">
             {model.name}
           </div>
-          <div className="mt-0.5 text-[12px] text-muted">
+          <div className="mt-0.5 text-label text-muted">
             {model.vendor} · {modelTypeLabels[model.type]}
           </div>
         </div>
         <OpennessDot openness={model.openness} />
       </div>
 
-      <p className="mt-3 line-clamp-2 text-[12.5px] leading-relaxed text-muted">
+      <p className="mt-3 line-clamp-2 text-note leading-relaxed text-muted">
         {model.summary}
       </p>
 
-      <div className="mt-3 grid grid-cols-2 gap-2 border-t border-line/70 pt-3 text-[11.5px]">
+      <div className="mt-3 grid grid-cols-2 gap-2 border-t border-line/70 pt-3 text-label">
         <div>
           <div className="text-dim">上下文</div>
           <div className="mt-0.5 font-mono text-fg/90">

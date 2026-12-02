@@ -11,10 +11,10 @@ export default async function ComparePage() {
   return (
     <main className="page-shell pb-10 pt-14">
       <div className="max-w-2xl">
-        <h1 className="text-[28px] font-semibold tracking-tight md:text-[34px]">
+        <h1 className="text-display font-semibold tracking-tight">
           模型对比
         </h1>
-        <p className="mt-3 text-[13.5px] leading-relaxed text-muted">
+        <p className="mt-3 text-note leading-relaxed text-muted">
           选最多 4 个模型，按同一套维度并排看。先看上下文和价格是否符合场景，
           再看能力标签与定位描述。
         </p>

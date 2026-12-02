@@ -91,7 +91,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
     const ink = themeColor("--color-ink", "#08080a");
     const fg = themeColor("--color-fg", "#eceef2");
     const muted = themeColor("--color-muted", "#8d919c");
-    const dim = themeColor("--color-dim", "#5f636d");
+    const dim = themeColor("--color-dim", "#808590");
     const line = themeColor("--color-line", "#26272e");
     const brand = themeColor("--color-brand", "#6ee7ff");
 
@@ -193,16 +193,16 @@ export function CompareBoard({ models }: { models: Model[] }) {
     // 高亮态只留主数值（原文放 title 里），否则原文小字会把描边框撑破
     if (best) {
       return (
-        <span title={p.raw || undefined} className="font-mono text-[12px] font-semibold">
+        <span title={p.raw || undefined} className="font-mono text-label font-semibold">
           {formatPerMillion(p)}
         </span>
       );
     }
     return (
       <span title={p.raw || undefined}>
-        <span className="font-mono text-[12px] text-fg/90">{formatPerMillion(p)}</span>
+        <span className="font-mono text-label text-fg/90">{formatPerMillion(p)}</span>
         {p.kind === "token" && (
-          <span className="ml-1.5 text-[10.5px] text-dim">{p.raw.replace(/^约\s*/, "")}</span>
+          <span className="ml-1.5 text-caption text-dim">{p.raw.replace(/^约\s*/, "")}</span>
         )}
       </span>
     );
@@ -267,7 +267,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
           {m.tags.map((t) => (
             <span
               key={t}
-              className="rounded border border-line bg-panel-2 px-1.5 py-0.5 text-[10.5px] text-muted"
+              className="rounded border border-line bg-panel-2 px-1.5 py-0.5 text-caption text-muted"
             >
               {t}
             </span>
@@ -301,13 +301,14 @@ export function CompareBoard({ models }: { models: Model[] }) {
       <aside className="lg:sticky lg:top-24 lg:self-start">
         <div className="rounded-xl border border-line bg-panel p-4">
           <div className="flex items-center justify-between">
-            <span className="text-[12px] uppercase tracking-widest text-dim">
+            <span className="text-label uppercase tracking-widest text-dim">
               已选 {selected.length}/{MAX}
             </span>
             {selected.length > 0 && (
               <button
                 onClick={() => setSelected([])}
-                className="text-[11.5px] text-dim hover:text-fg"
+                aria-label="清空已选模型"
+                className="text-label text-dim hover:text-fg"
               >
                 清空
               </button>
@@ -315,10 +316,12 @@ export function CompareBoard({ models }: { models: Model[] }) {
           </div>
 
           <input
+            type="search"
+            aria-label="搜索可加入的模型"
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder="搜索可加入的模型…"
-            className="mt-3 h-9 w-full rounded-lg border border-line bg-ink px-3 text-[12.5px] outline-none placeholder:text-dim focus:border-brand/50"
+            className="mt-3 h-9 w-full rounded-lg border border-line bg-ink px-3 text-note outline-none placeholder:text-dim focus:border-brand/50"
           />
 
           <div className="no-scrollbar mt-3 max-h-[420px] space-y-1 overflow-y-auto pr-1">
@@ -327,11 +330,12 @@ export function CompareBoard({ models }: { models: Model[] }) {
                 key={m.slug}
                 onClick={() => toggle(m.slug)}
                 disabled={selected.length >= MAX}
+                aria-label={`添加 ${m.name}`}
                 className="flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-left transition hover:bg-panel-2 disabled:cursor-not-allowed disabled:opacity-40"
               >
                 <span className="min-w-0">
-                  <span className="block truncate text-[12.5px]">{m.name}</span>
-                  <span className="block truncate text-[10.5px] text-dim">
+                  <span className="block truncate text-note">{m.name}</span>
+                  <span className="block truncate text-caption text-dim">
                     {m.vendor}
                   </span>
                 </span>
@@ -339,7 +343,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
               </button>
             ))}
             {pool.length === 0 && (
-              <p className="px-1 py-6 text-center text-[12px] text-dim">没有更多可加入的模型</p>
+              <p className="px-1 py-6 text-center text-label text-dim">没有更多可加入的模型</p>
             )}
           </div>
         </div>
@@ -348,42 +352,49 @@ export function CompareBoard({ models }: { models: Model[] }) {
       {/* 对比表 */}
       {picked.length === 0 ? (
         <div className="flex min-h-[280px] items-center justify-center rounded-xl border border-dashed border-line">
-          <p className="text-[13px] text-muted">从左侧选择 2–4 个模型开始对比</p>
+          <p className="text-note text-muted">从左侧选择 2–4 个模型开始对比</p>
         </div>
       ) : (
         <div className="min-w-0">
           <div className="mb-2 flex items-center justify-between gap-2">
-            <span className="text-[11.5px] text-dim">
+            <span className="text-label text-dim">
               共 {picked.length} 个模型 · 青色描边为最优项
             </span>
             <button
               onClick={exportPng}
               disabled={exporting}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-panel px-2.5 py-1.5 text-[12px] text-muted transition hover:border-brand/50 hover:text-fg disabled:opacity-50"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-panel px-2.5 py-1.5 text-label text-muted transition hover:border-brand/50 hover:text-fg disabled:opacity-50"
             >
               <Download className="h-3.5 w-3.5" />
               {exporting ? "导出中…" : "导出为图片"}
             </button>
           </div>
+          <p className="mb-2 text-caption text-dim md:hidden">
+            ← 左右滑动查看全部模型，维度列已固定
+          </p>
           <div
             ref={tableRef}
+            tabIndex={0}
+            role="region"
+            aria-label="模型对比表，可左右滚动查看"
             className="table-scroll overflow-auto rounded-xl border border-line bg-panel"
           >
           <table className="w-full min-w-[640px] text-left">
+            <caption className="sr-only">模型横向对比表</caption>
             <thead>
               <tr className="border-b border-line">
-                <th className="sticky left-0 top-0 z-30 w-28 border-r border-line bg-panel p-4 align-top text-[11.5px] font-normal uppercase tracking-widest text-dim">
+                <th scope="col" className="sticky left-0 top-0 z-30 w-28 border-r border-line bg-panel p-3 md:p-4 align-top text-label font-normal uppercase tracking-widest text-dim">
                   维度
                 </th>
                 {picked.map((m) => (
-                  <th
+                  <th scope="col"
                     key={m.slug}
-                    className="sticky top-0 z-20 bg-panel p-4 align-top"
+                    className="sticky top-0 z-20 bg-panel p-3 md:p-4 align-top"
                   >
                     <div className="flex items-start justify-between gap-2">
                       <Link
                         href={`/models/${m.slug}`}
-                        className="text-[14px] font-semibold hover:text-brand"
+                        className="text-body font-semibold hover:text-brand"
                       >
                         {m.name}
                       </Link>
@@ -407,8 +418,8 @@ export function CompareBoard({ models }: { models: Model[] }) {
                     key={r.label}
                     className={i % 2 === 0 ? "bg-transparent" : "bg-stripe"}
                   >
-                    <th
-                      className={`sticky left-0 z-10 border-r border-line p-4 text-left text-[12px] font-normal text-dim ${
+                    <th scope="row"
+                      className={`sticky left-0 z-10 border-r border-line p-3 md:p-4 text-left text-label font-normal text-dim ${
                         i % 2 === 0 ? "bg-panel" : "bg-stripe"
                       }`}
                     >
@@ -419,7 +430,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
                       return (
                         <td
                           key={m.slug}
-                          className="p-4 align-top text-[12.5px] text-fg/90"
+                          className="p-3 md:p-4 align-top text-note text-fg/90"
                         >
                           {best ? (
                             <span className="inline-flex items-center rounded-md border border-brand/60 bg-brand/10 px-1.5 py-0.5 font-semibold text-brand">
@@ -437,9 +448,9 @@ export function CompareBoard({ models }: { models: Model[] }) {
               {benchNames.length > 0 && (
                 <>
                   <tr className="border-t border-line bg-panel-2/50">
-                    <th
+                    <th scope="colgroup"
                       colSpan={picked.length + 1}
-                      className="px-4 py-2 text-left text-[11px] font-normal uppercase tracking-widest text-dim"
+                      className="px-4 py-2 text-left text-caption font-normal uppercase tracking-widest text-dim"
                     >
                       跑分（仅列有出处的数值，悬停看来源；最高分描边）
                     </th>
@@ -455,14 +466,14 @@ export function CompareBoard({ models }: { models: Model[] }) {
                     ).length;
                     return (
                       <tr key={name} className="bg-ink/30">
-                        <th className="sticky left-0 z-10 border-r border-line bg-stripe p-4 text-left text-[12px] font-normal text-dim">
+                        <th scope="row" className="sticky left-0 z-10 border-r border-line bg-stripe p-3 md:p-4 text-left text-label font-normal text-dim">
                           {name}
                         </th>
                         {picked.map((m) => {
                           const b = m.benchmarks?.find((x) => x.name === name);
                           if (!b) {
                             return (
-                              <td key={m.slug} className="p-4 text-[12px] text-dim">
+                              <td key={m.slug} className="p-3 md:p-4 text-label text-dim">
                                 —
                               </td>
                             );
@@ -471,15 +482,15 @@ export function CompareBoard({ models }: { models: Model[] }) {
                           return (
                             <td
                               key={m.slug}
-                              className="p-4 align-top"
+                              className="p-3 md:p-4 align-top"
                               title={`${b.source ?? ""}${b.asOf ? " · " + b.asOf : ""}`}
                             >
                               <span className="flex items-center gap-2">
                                 <span
                                   className={
                                     isBest
-                                      ? "inline-flex items-center rounded-md border border-brand/60 bg-brand/10 px-1.5 py-0.5 font-mono text-[12.5px] font-semibold text-brand"
-                                      : "font-mono text-[12.5px] text-fg/90"
+                                      ? "inline-flex items-center rounded-md border border-brand/60 bg-brand/10 px-1.5 py-0.5 font-mono text-note font-semibold text-brand"
+                                      : "font-mono text-note text-fg/90"
                                   }
                                 >
                                   {b.score}
@@ -507,13 +518,13 @@ export function CompareBoard({ models }: { models: Model[] }) {
                 </>
               )}
               <tr className="border-t border-line">
-                <th className="sticky left-0 z-10 border-r border-line bg-panel p-4 text-left text-[12px] font-normal text-dim">
+                <th scope="row" className="sticky left-0 z-10 border-r border-line bg-panel p-3 md:p-4 text-left text-label font-normal text-dim">
                   定位
                 </th>
                 {picked.map((m) => (
                   <td
                     key={m.slug}
-                    className="p-4 align-top text-[12px] leading-relaxed text-muted"
+                    className="p-3 md:p-4 align-top text-label leading-relaxed text-muted"
                   >
                     {m.summary}
                   </td>
@@ -526,7 +537,7 @@ export function CompareBoard({ models }: { models: Model[] }) {
       )}
 
       <div className="lg:col-span-2 lg:pl-[304px]">
-        <p className="flex items-start gap-2 text-[11.5px] leading-relaxed text-dim">
+        <p className="flex items-start gap-2 text-label leading-relaxed text-dim">
           <Check className="mt-0.5 h-3 w-3 shrink-0 text-brand/60" />
           对比维度取统一口径，价格折算为每百万 tokens（不做汇率换算，跨币种不比较大小）；跑分只收录有明确出处的数值，
           青色描边为该行最优项（得分最高 / 价格最低 / 上下文最大），数值并列或只有一项时不描边。

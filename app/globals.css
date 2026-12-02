@@ -20,6 +20,20 @@
   --color-retired: #fca5a5;
   --color-legacy: #fcd34d;
 
+  /* ── 字号体系：7 级基础 + 1 展示级 ─────────────────────────────
+     收敛原先 20 种任意 px（223 处）。命名按用途而非尺寸，且避开 Tailwind
+     内置的 xs/sm/base/lg/xl，避免覆盖默认类。
+     caption 11 / label 12 / note 13 / body 15 / section 18 / title 24 /
+     display 32；hero 48 仅首页 Hero 桌面使用（有意例外，见 app/page.tsx）。 */
+  --text-caption: 11px;
+  --text-label: 12px;
+  --text-note: 13px;
+  --text-body: 15px;
+  --text-section: 18px;
+  --text-title: 24px;
+  --text-display: 32px;
+  --text-hero: 48px;
+
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "PingFang SC",
     "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -146,10 +160,13 @@ body::before {
 .card-hover {
   transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
 }
-.card-hover:hover {
-  transform: translateY(-2px);
-  border-color: var(--hover-border);
-  background: var(--color-panel-2);
+/* 触屏设备没有真正的 hover，点击后不应一直保持位移与高亮 */
+@media (hover: hover) {
+  .card-hover:hover {
+    transform: translateY(-2px);
+    border-color: var(--hover-border);
+    background: var(--color-panel-2);
+  }
 }
 
 /* 主题切换按钮：图标显隐由 html 上的 data-theme 决定，组件无需持有状态 */

@@ -42,7 +42,7 @@ export default async function AgentDetailPage({
     <main className="page-shell pb-10 pt-10">
       <Link
         href="/agents"
-        className="inline-flex items-center gap-1.5 text-[12.5px] text-muted transition hover:text-fg"
+        className="inline-flex items-center gap-1.5 text-note text-muted transition hover:text-fg"
       >
         <ArrowLeft className="h-3.5 w-3.5" />
         Agent 库
@@ -50,25 +50,25 @@ export default async function AgentDetailPage({
 
       <div className="mt-6 grid gap-8 lg:grid-cols-[1fr_300px]">
         <div>
-          <h1 className="text-[30px] font-semibold tracking-tight md:text-[36px]">
+          <h1 className="text-display font-semibold tracking-tight">
             {agent.name}
           </h1>
-          <p className="mt-1.5 text-[13px] text-muted">
+          <p className="mt-1.5 text-note text-muted">
             {agent.vendor} · {categoryLabels[agent.category]} ·{" "}
             {pricingLabels[agent.pricing]}
           </p>
 
-          <p className="mt-6 max-w-2xl text-[14px] leading-[1.8] text-fg/85">
+          <p className="mt-6 max-w-2xl text-body leading-[1.8] text-fg/85">
             {agent.summary}
           </p>
 
           <div className="mt-8">
-            <h2 className="text-[13px] uppercase tracking-widest text-dim">核心功能</h2>
+            <h2 className="text-section font-semibold tracking-tight">核心功能</h2>
             <ul className="mt-3 space-y-2">
               {agent.features.map((f) => (
                 <li
                   key={f}
-                  className="flex items-start gap-2.5 text-[13px] text-fg/85"
+                  className="flex items-start gap-2.5 text-note text-fg/85"
                 >
                   <span className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-brand" />
                   {f}
@@ -78,7 +78,7 @@ export default async function AgentDetailPage({
           </div>
 
           <div className="mt-8">
-            <h2 className="text-[13px] uppercase tracking-widest text-dim">标签</h2>
+            <h2 className="text-section font-semibold tracking-tight">标签</h2>
             <div className="mt-3 flex flex-wrap gap-2">
               {agent.tags.map((t) => (
                 <Tag key={t}>{t}</Tag>
@@ -89,7 +89,7 @@ export default async function AgentDetailPage({
 
         <aside className="space-y-4">
           <div className="rounded-xl border border-line bg-panel p-4">
-            <div className="text-[12px] uppercase tracking-widest text-dim">基本信息</div>
+            <div className="text-label uppercase tracking-widest text-dim">基本信息</div>
             <dl className="mt-3 divide-y divide-line/70">
               {[
                 { label: "厂商", value: agent.vendor },
@@ -100,8 +100,8 @@ export default async function AgentDetailPage({
                 { label: "资料核对", value: agentsVerifiedAt },
               ].map((row) => (
                 <div key={row.label} className="flex items-start justify-between gap-4 py-2.5">
-                  <dt className="shrink-0 text-[12px] text-dim">{row.label}</dt>
-                  <dd className="text-right text-[12.5px] text-fg/90">{row.value}</dd>
+                  <dt className="shrink-0 text-label text-dim">{row.label}</dt>
+                  <dd className="text-right text-note text-fg/90">{row.value}</dd>
                 </div>
               ))}
             </dl>
@@ -111,12 +111,12 @@ export default async function AgentDetailPage({
             href={agent.url}
             target="_blank"
             rel="noreferrer"
-            className="flex items-center justify-center gap-2 rounded-xl bg-brand px-4 py-3 text-[13.5px] font-medium text-ink transition hover:bg-brand/85"
+            className="flex items-center justify-center gap-2 rounded-xl bg-brand px-4 py-3 text-note font-medium text-ink transition hover:bg-brand/85"
           >
             访问官网 <ExternalLink className="h-3.5 w-3.5" />
           </a>
 
-          <p className="px-1 text-[11.5px] leading-relaxed text-dim">
+          <p className="px-1 text-label leading-relaxed text-dim">
             产品形态与功能持续迭代，本页信息按公开资料整理，请以官网为准。
           </p>
         </aside>
@@ -125,10 +125,10 @@ export default async function AgentDetailPage({
       {related.length > 0 && (
         <section className="mt-16">
           <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
-            <h2 className="text-[16px] font-semibold">同类产品</h2>
+            <h2 className="text-section font-semibold">同类产品</h2>
             <Link
               href={`/agents?category=${encodeURIComponent(agent.category)}`}
-              className="text-[11.5px] text-muted hover:text-brand"
+              className="text-label text-muted hover:text-brand"
             >
               查看全部{categoryLabels[agent.category]}产品 →
             </Link>

@@ -36,15 +36,15 @@ export default async function SourcesPage() {
     <main className="page-prose pb-10 pt-10">
       <Link
         href="/news"
-        className="inline-flex items-center gap-1.5 text-[12.5px] text-muted transition hover:text-fg"
+        className="inline-flex items-center gap-1.5 text-note text-muted transition hover:text-fg"
       >
         <ArrowLeft className="h-3.5 w-3.5" />
         资讯动态
       </Link>
 
       <div className="mt-6">
-        <h1 className="text-[28px] font-semibold tracking-tight">采集源状态</h1>
-        <p className="mt-3 max-w-2xl text-[13.5px] leading-relaxed text-muted">
+        <h1 className="text-display font-semibold tracking-tight">采集源状态</h1>
+        <p className="mt-3 max-w-2xl text-note leading-relaxed text-muted">
           最近一次跑批：<CollectFreshness updatedAt={newsStats.updatedAt} />
           ，启用 {activeRows.length} 个源，{healthy} 个正常。抓取失败的源不影响其他源，
           下一次跑批会自动重试。
@@ -52,7 +52,7 @@ export default async function SourcesPage() {
       </div>
 
       <div className="mt-8 overflow-hidden rounded-xl border border-line bg-panel">
-        <div className="grid grid-cols-[1fr_64px_64px_64px_64px] gap-2 border-b border-line px-4 py-2.5 text-[11px] uppercase tracking-widest text-dim">
+        <div className="grid grid-cols-[1fr_64px_64px_64px_64px] gap-2 border-b border-line px-4 py-2.5 text-caption uppercase tracking-widest text-dim">
           <span>信息源</span>
           <span className="text-right">抓到</span>
           <span className="text-right">新增</span>
@@ -78,30 +78,30 @@ export default async function SourcesPage() {
                     }`}
                   />
                 )}
-                <span className={`truncate text-[13px] ${s.active ? "" : "text-muted"}`}>
+                <span className={`truncate text-note ${s.active ? "" : "text-muted"}`}>
                   {s.name}
                 </span>
-                <span className="shrink-0 rounded border border-line px-1 text-[10px] text-dim">
+                <span className="shrink-0 rounded border border-line px-1 text-caption text-dim">
                   {s.id}
                 </span>
                 {!s.active && (
-                  <span className="shrink-0 rounded border border-line bg-panel-2 px-1 py-0.5 text-[10px] text-dim">
+                  <span className="shrink-0 rounded border border-line bg-panel-2 px-1 py-0.5 text-caption text-dim">
                     未启用
                   </span>
                 )}
                 {s.active && s.report?.status === "empty" && (
-                  <span className="shrink-0 text-[10px] text-dim">无更新</span>
+                  <span className="shrink-0 text-caption text-dim">无更新</span>
                 )}
                 {(s.tags ?? []).map((t) => (
                   <span
                     key={t}
-                    className="shrink-0 rounded border border-line/70 px-1 py-0.5 text-[10px] text-dim"
+                    className="shrink-0 rounded border border-line/70 px-1 py-0.5 text-caption text-dim"
                   >
                     {t}
                   </span>
                 ))}
               </div>
-              <div className="mt-1 pl-5 text-[10.5px] leading-relaxed text-dim">
+              <div className="mt-1 pl-5 text-caption leading-relaxed text-dim">
                 {s.report?.error ? (
                   <span className="text-closed/80">{s.report.error}</span>
                 ) : s.note ? (
@@ -115,30 +115,30 @@ export default async function SourcesPage() {
             </div>
             {s.report ? (
               <>
-                <span className="text-right font-mono text-[12px]">{s.report.fetched}</span>
-                <span className="text-right font-mono text-[12px]">{s.report.kept}</span>
-                <span className="text-right font-mono text-[12px] text-dim">
+                <span className="text-right font-mono text-label">{s.report.fetched}</span>
+                <span className="text-right font-mono text-label">{s.report.kept}</span>
+                <span className="text-right font-mono text-label text-dim">
                   {s.report.filtered}
                 </span>
-                <span className="text-right font-mono text-[10.5px] text-dim">
+                <span className="text-right font-mono text-caption text-dim">
                   {s.report.ms}ms
                 </span>
               </>
             ) : (
-              <span className="col-span-4 text-right font-mono text-[11px] text-dim">—</span>
+              <span className="col-span-4 text-right font-mono text-caption text-dim">—</span>
             )}
           </div>
         ))}
       </div>
 
-      <p className="mt-3 text-[11.5px] leading-relaxed text-dim">
+      <p className="mt-3 text-label leading-relaxed text-dim">
         抓到 = 源返回的条目数；新增 = 本次新入库；过滤 = 被关键词门槛拦掉的新闻。
         同一批条目重复跑不会重复入库，所以「新增 0」通常代表已是最新状态。
         采集计划为每天两次（北京时间 08:10 / 20:10），距上次超过 14 小时变黄、18 小时标红。
       </p>
 
       <section className="mt-10">
-        <h2 className="text-[16px] font-semibold">怎么加源 / 怎么定时跑</h2>
+        <h2 className="text-section font-semibold">怎么加源 / 怎么定时跑</h2>
 
         <div className="mt-4 space-y-3">
           <Step
@@ -180,7 +180,7 @@ node scripts/collect.mjs --source=qbitai --limit=3`}
         </div>
       </section>
 
-      <p className="mt-8 flex items-start gap-2 rounded-xl border border-line bg-panel/50 p-4 text-[11.5px] leading-relaxed text-dim">
+      <p className="mt-8 flex items-start gap-2 rounded-xl border border-line bg-panel/50 p-4 text-label leading-relaxed text-dim">
         <Terminal className="mt-0.5 h-3.5 w-3.5 shrink-0 text-brand/60" />
         只抓标题、摘要、链接与发布时间，不转载全文。国内站点普遍有反爬：机器之心、36 氪直接返回 HTML，
         需走自建 RSSHub 或带登录态；这类源保持「未启用」，避免脏数据进时间线。
@@ -203,13 +203,13 @@ function Step({
   return (
     <div className="rounded-xl border border-line bg-panel p-4">
       <div className="flex items-center gap-2">
-        <span className="flex h-5 w-5 items-center justify-center rounded-md bg-brand/15 font-mono text-[11px] text-brand">
+        <span className="flex h-5 w-5 items-center justify-center rounded-md bg-brand/15 font-mono text-caption text-brand">
           {n}
         </span>
-        <span className="text-[13.5px] font-medium">{title}</span>
+        <span className="text-note font-medium">{title}</span>
       </div>
-      <p className="mt-2 text-[12.5px] leading-relaxed text-muted">{body}</p>
-      <pre className="mt-3 overflow-x-auto rounded-lg border border-line bg-ink/70 p-3 font-mono text-[11.5px] leading-relaxed text-fg/80">
+      <p className="mt-2 text-note leading-relaxed text-muted">{body}</p>
+      <pre className="mt-3 overflow-x-auto rounded-lg border border-line bg-ink/70 p-3 font-mono text-label leading-relaxed text-fg/80">
         {code}
       </pre>
     </div>

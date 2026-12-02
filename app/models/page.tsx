@@ -12,10 +12,10 @@ export default async function ModelsPage() {
   return (
     <main className="page-shell pb-10 pt-14">
       <div className="max-w-2xl">
-        <h1 className="text-[28px] font-semibold tracking-tight md:text-[34px]">
+        <h1 className="text-display font-semibold tracking-tight">
           模型库
         </h1>
-        <p className="mt-3 text-[13.5px] leading-relaxed text-muted">
+        <p className="mt-3 text-note leading-relaxed text-muted">
           覆盖语言、多模态、图像、视频、语音与向量模型。上下文与价格仅作参考，
           调用前请以厂商定价页为准。
         </p>

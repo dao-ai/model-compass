@@ -136,7 +136,7 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
 
   return (
     <>
-      <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-xl border border-line bg-panel/60 px-4 py-3 text-[11.5px] text-muted">
+      <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-xl border border-line bg-panel/60 px-4 py-3 text-label text-muted">
         <span className="inline-flex items-center gap-1.5 text-brand/90">
           <Rss className="h-3.5 w-3.5" />
           自动采集
@@ -159,7 +159,7 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
       </div>
 
       <div className="mt-5 flex flex-wrap items-center gap-2">
-        <span className="mr-1 inline-flex items-center gap-1.5 text-[11.5px] text-dim">
+        <span className="mr-1 inline-flex items-center gap-1.5 text-label text-dim">
           <CalendarDays className="h-3.5 w-3.5" />
           时间窗
         </span>
@@ -170,15 +170,15 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
             onClick={() => apply({ win: w.k })}
             className={
               win === w.k
-                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
-                : "rounded-full border border-line bg-panel px-3 py-1 text-[12px] text-dim transition hover:border-brand/30 hover:text-fg"
+                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand"
+                : "rounded-full border border-line bg-panel px-3 py-1 text-label text-dim transition hover:border-brand/30 hover:text-fg"
             }
           >
             {w.label}
           </button>
         ))}
         {win !== "all" && (
-          <span className="text-[11px] text-dim">
+          <span className="text-caption text-dim">
             只看 {WINDOWS.find((w) => w.k === win)?.label}内 ·{" "}
             <button
               type="button"
@@ -199,8 +199,8 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
             onClick={() => apply({ cat: c })}
             className={
               cat === c
-                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
-                : "rounded-full border border-line bg-panel px-3 py-1 text-[12px] text-muted transition hover:border-brand/30 hover:text-fg"
+                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand"
+                : "rounded-full border border-line bg-panel px-3 py-1 text-label text-muted transition hover:border-brand/30 hover:text-fg"
             }
           >
             {c === "all"
@@ -208,7 +208,7 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
               : newsCategoryLabels[c as keyof typeof newsCategoryLabels]}
           </button>
         ))}
-        <span className="mx-1 text-[11px] text-line">|</span>
+        <span className="mx-1 text-caption text-line">|</span>
         {[
           { k: "all", label: "全部来源" },
           { k: "auto", label: "仅自动" },
@@ -220,8 +220,8 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
             onClick={() => apply({ src: o.k })}
             className={
               src === o.k
-                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
-                : "rounded-full border border-line bg-panel px-3 py-1 text-[12px] text-dim transition hover:border-brand/30 hover:text-fg"
+                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand"
+                : "rounded-full border border-line bg-panel px-3 py-1 text-label text-dim transition hover:border-brand/30 hover:text-fg"
             }
           >
             {o.label}
@@ -230,7 +230,7 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
       </div>
 
       <div className="mt-2.5 flex flex-wrap items-center gap-2">
-        <span className="mr-1 inline-flex items-center gap-1.5 text-[11.5px] text-dim">
+        <span className="mr-1 inline-flex items-center gap-1.5 text-label text-dim">
           <Shuffle className="h-3.5 w-3.5" />
           排序
         </span>
@@ -244,14 +244,14 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
             onClick={() => apply({ order: o.k })}
             className={
               order === o.k
-                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] text-brand"
-                : "rounded-full border border-line bg-panel px-3 py-1 text-[12px] text-dim transition hover:border-brand/30 hover:text-fg"
+                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand"
+                : "rounded-full border border-line bg-panel px-3 py-1 text-label text-dim transition hover:border-brand/30 hover:text-fg"
             }
           >
             {o.label}
           </button>
         ))}
-        <span className="ml-1 text-[11px] text-dim">
+        <span className="ml-1 text-caption text-dim">
           {order === "time"
             ? "严格按发布时间倒序"
             : "以时间为主，同一来源不连续、同一分类不超过 2 条"}
@@ -261,7 +261,7 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
       <div className="mt-10 space-y-10">
         {groups.map(([month, group]) => (
           <section key={month}>
-            <h2 className="mb-3 text-[12px] uppercase tracking-widest text-dim">{month}</h2>
+            <h2 className="mb-3 text-label uppercase tracking-widest text-dim">{month}</h2>
             <div className="relative space-y-3 border-l border-line/70 pl-5">
               {group.map((n) => (
                 <article
@@ -270,37 +270,37 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
                   className="relative scroll-mt-24 rounded-xl border border-line bg-panel p-4 transition hover:border-brand/30"
                 >
                   <span className="absolute -left-[25px] top-6 h-1.5 w-1.5 rounded-full bg-brand/70" />
-                  <div className="flex flex-wrap items-center gap-2 text-[11.5px]">
+                  <div className="flex flex-wrap items-center gap-2 text-label">
                     <span className="font-mono text-dim">{n.date}</span>
                     <span className="rounded border border-line px-1.5 py-0.5 text-muted">
                       {newsCategoryLabels[n.category]}
                     </span>
                     {n.auto && (
-                      <span className="rounded border border-brand/25 bg-brand/10 px-1.5 py-0.5 text-[10.5px] text-brand/90">
+                      <span className="rounded border border-brand/25 bg-brand/10 px-1.5 py-0.5 text-caption text-brand/90">
                         自动
                       </span>
                     )}
                     {n.titleZh && (
-                      <span className="rounded border border-line px-1.5 py-0.5 text-[10.5px] text-muted">
+                      <span className="rounded border border-line px-1.5 py-0.5 text-caption text-muted">
                         中译
                       </span>
                     )}
                     <span className="text-dim">{n.source}</span>
                   </div>
-                  <h3 className="mt-2 text-[14.5px] font-medium leading-snug">
+                  <h3 className="mt-2 text-body font-medium leading-snug">
                     {n.titleZh ?? n.title}
                   </h3>
                   {n.titleZh && n.titleZh !== n.title && (
-                    <p className="mt-1 text-[11.5px] leading-snug text-dim">{n.title}</p>
+                    <p className="mt-1 text-label leading-snug text-dim">{n.title}</p>
                   )}
-                  <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
+                  <p className="mt-2 text-note leading-relaxed text-muted">
                     {n.summaryZh ?? n.summary}
                   </p>
                   <div className="mt-3 flex flex-wrap items-center gap-1.5">
                     {n.tags.map((t) => (
                       <span
                         key={t}
-                        className="rounded border border-line bg-panel-2 px-1.5 py-0.5 text-[10.5px] text-muted"
+                        className="rounded border border-line bg-panel-2 px-1.5 py-0.5 text-caption text-muted"
                       >
                         {t}
                       </span>
@@ -310,7 +310,7 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
                         href={n.link}
                         target="_blank"
                         rel="noreferrer"
-                        className="ml-auto text-[11.5px] text-brand/80 hover:text-brand"
+                        className="ml-auto text-label text-brand/80 hover:text-brand"
                       >
                         原文 →
                       </a>
@@ -328,29 +328,29 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
           <button
             type="button"
             onClick={() => setShown((v) => v + STEP)}
-            className="inline-flex items-center gap-1.5 rounded-full border border-line bg-panel px-4 py-2 text-[12.5px] text-muted transition hover:border-brand/40 hover:text-brand"
+            className="inline-flex items-center gap-1.5 rounded-full border border-line bg-panel px-4 py-2 text-note text-muted transition hover:border-brand/40 hover:text-brand"
           >
             <ChevronDown className="h-3.5 w-3.5" />
             加载更多（还有 {rest} 条）
           </button>
-          <span className="text-[11px] text-dim">
+          <span className="text-caption text-dim">
             已显示 {visible.length} / {windowed.length} 条
           </span>
         </div>
       )}
 
       {windowed.length > 0 && rest === 0 && windowed.length > STEP && (
-        <div className="mt-8 text-center text-[11px] text-dim">
+        <div className="mt-8 text-center text-caption text-dim">
           已全部显示，共 {windowed.length} 条
         </div>
       )}
 
       {list.length > 0 && windowed.length === 0 && (
         <div className="mt-10 rounded-xl border border-dashed border-line py-16 text-center">
-          <p className="text-[13px] text-muted">
+          <p className="text-note text-muted">
             {WINDOWS.find((w) => w.k === win)?.label ?? "最近 7 天"}内没有新内容
           </p>
-          <p className="mt-1 text-[12px] text-dim">
+          <p className="mt-1 text-label text-dim">
             <button
               type="button"
               onClick={() => apply({ win: "all" })}
@@ -364,8 +364,8 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
 
       {list.length === 0 && (
         <div className="mt-10 rounded-xl border border-dashed border-line py-16 text-center">
-          <p className="text-[13px] text-muted">这个分类下还没有内容</p>
-          <p className="mt-1 text-[12px] text-dim">换个分类，或等下一次采集</p>
+          <p className="text-note text-muted">这个分类下还没有内容</p>
+          <p className="mt-1 text-label text-dim">换个分类，或等下一次采集</p>
         </div>
       )}
     </>

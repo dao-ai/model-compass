@@ -56,7 +56,7 @@ export function CollectFreshness({ updatedAt }: { updatedAt: string }) {
       </span>
       <span className={`font-mono ${tone}`}> · {humanize(elapsed)}前</span>
       {stale && (
-        <span className="ml-2 inline-flex items-center gap-1 text-[12px] text-red-400">
+        <span className="ml-2 inline-flex items-center gap-1 text-label text-red-400">
           <AlertTriangle className="h-3 w-3 shrink-0" />
           采集已超时，定时任务可能未触发
         </span>

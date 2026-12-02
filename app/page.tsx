@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { ArrowRight, Search, Layers, Bot, Newspaper, LineChart } from "lucide-react";
-import { modelTypeLabels } from "@/data/models";
-import { categoryLabels } from "@/data/agents";
+import { agentsVerifiedAt } from "@/data/agents";
 import { getBalancedNews, getNewsStats, newsCategoryLabels } from "@/lib/news";
 import { getAgents, getModels } from "@/lib/store";
+import type { Model } from "@/lib/types";
 import { ModelCard } from "@/components/model-card";
 import { AgentCard } from "@/components/agent-card";
 
@@ -16,15 +16,22 @@ const entries = [
   { href: "/news", icon: Newspaper, title: "资讯动态", desc: "发布与行业变化" },
 ];
 
-// 首页精选覆盖三类典型场景，各取一个代表；
-// 避免固定取数组前三条导致三张卡都是编程工具
+// Agent 侧按场景各取一个代表；模型侧没有使用量 / 热度数据，
+// 旧的 slice(0, 6) 会固定取到数组最老的 6 条，与「热门」文案和 Agent 侧时间口径倒挂。
+// 改为按能力类型各取一个「最近更新」的代表，口径可解释、可验证。
 const FEATURED_AGENT_SCENES = ["chat", "automation", "image"] as const;
+const FEATURED_MODEL_TYPES = ["llm", "multimodal", "image", "video", "audio", "code"] as const;
+const byUpdatedDesc = (a: Model, b: Model) =>
+  String(b.updated).localeCompare(String(a.updated));
 
 export default async function HomePage() {
   const models = await getModels();
   const agents = await getAgents();
   const newsStats = await getNewsStats();
-  const featured = models.slice(0, 6);
+  const featured = FEATURED_MODEL_TYPES.flatMap((type) => {
+    const hit = models.filter((m) => m.type === type).sort(byUpdatedDesc)[0];
+    return hit ? [hit] : [];
+  });
   const featuredAgents = FEATURED_AGENT_SCENES.flatMap((scene) => {
     const hit = agents.find((a) => a.category === scene);
     return hit ? [hit] : [];
@@ -37,12 +44,12 @@ export default async function HomePage() {
       <section className="relative overflow-hidden">
         <div className="glow pointer-events-none absolute inset-x-0 top-0 h-[420px]" />
         <div className="relative page-shell pb-14 pt-16 md:pt-24">
-          <div className="fade-up inline-flex items-center gap-2 rounded-full border border-line bg-panel/60 px-3 py-1 text-[12px] text-muted">
+          <div className="fade-up inline-flex items-center gap-2 rounded-full border border-line bg-panel/60 px-3 py-1 text-label text-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-brand" />
             已收录 {models.length} 个模型 · {agents.length} 个 Agent 产品
           </div>
 
-          <h1 className="fade-up mt-6 max-w-4xl text-balance text-[34px] font-semibold leading-[1.15] tracking-tight md:text-[52px]">
+          <h1 className="fade-up mt-6 max-w-4xl text-balance text-display font-semibold leading-[1.15] tracking-tight md:text-hero">
             把模型、Agent 和 AI 动态
             <br />
             <span className="bg-gradient-to-r from-brand to-brand-2 bg-clip-text text-transparent">
@@ -50,7 +57,7 @@ export default async function HomePage() {
             </span>
           </h1>
 
-          <p className="fade-up mt-5 max-w-2xl text-[14px] leading-relaxed text-muted md:text-[15px]">
+          <p className="fade-up mt-5 max-w-2xl text-body leading-relaxed text-muted">
             按能力、厂商、开源状态查模型，按场景找 Agent 工具，按时间线跟行业变化。
             不做资讯搬运，只做能查、能比、能用的结构化资料。
           </p>
@@ -62,12 +69,12 @@ export default async function HomePage() {
               <input
                 name="q"
                 placeholder="搜模型名、厂商或标签，例如 Claude / 视频 / 开源"
-                className="h-12 w-full rounded-xl border border-line bg-panel pl-10 pr-4 text-[14px] text-fg outline-none transition placeholder:text-dim focus:border-brand/50 focus:bg-panel-2"
+                className="h-12 w-full rounded-xl border border-line bg-panel pl-10 pr-4 text-body text-fg outline-none transition placeholder:text-dim focus:border-brand/50 focus:bg-panel-2"
               />
             </div>
             <button
               type="submit"
-              className="h-12 shrink-0 rounded-xl bg-brand px-5 text-[14px] font-medium text-ink transition hover:bg-brand/85"
+              className="h-12 shrink-0 rounded-xl bg-brand px-5 text-body font-medium text-ink transition hover:bg-brand/85"
             >
               搜索
             </button>
@@ -82,8 +89,8 @@ export default async function HomePage() {
                 className="group rounded-xl border border-line bg-panel/60 p-3.5 transition hover:border-brand/35 hover:bg-panel-2"
               >
                 <e.icon className="h-4 w-4 text-brand/80" />
-                <div className="mt-2.5 text-[13px] font-medium">{e.title}</div>
-                <div className="mt-0.5 text-[11.5px] text-dim">{e.desc}</div>
+                <div className="mt-2.5 text-note font-medium">{e.title}</div>
+                <div className="mt-0.5 text-label text-dim">{e.desc}</div>
               </Link>
             ))}
           </div>
@@ -93,8 +100,8 @@ export default async function HomePage() {
       {/* 模型 */}
       <section className="page-shell">
         <SectionHead
-          title="热门模型"
-          desc="按使用频率与讨论热度挑选，完整列表可筛选对比"
+          title="模型速览"
+          desc="按能力类型各选一个最近更新的代表，完整列表可筛选对比"
           href="/models"
           linkText="全部模型"
         />
@@ -127,18 +134,18 @@ export default async function HomePage() {
           className="group relative flex flex-col justify-between gap-6 overflow-hidden rounded-2xl border border-line bg-gradient-to-br from-panel-2 to-panel p-7 transition hover:border-brand/35 md:flex-row md:items-center"
         >
           <div>
-            <div className="flex items-center gap-1.5 text-[12px] text-brand">
+            <div className="flex items-center gap-1.5 text-label text-brand">
               <LineChart className="h-3.5 w-3.5" />
               横向对比
             </div>
-            <h3 className="mt-2 text-[22px] font-semibold tracking-tight">
+            <h3 className="mt-2 text-title font-semibold tracking-tight">
               一次比清 4 个模型的上下文、价格与定位
             </h3>
-            <p className="mt-2 max-w-lg text-[13px] leading-relaxed text-muted">
+            <p className="mt-2 max-w-lg text-note leading-relaxed text-muted">
               勾选候选模型，按统一维度并排查看，避免被单点营销参数误导。
             </p>
           </div>
-          <span className="inline-flex shrink-0 items-center gap-2 rounded-xl border border-line bg-ink/40 px-4 py-2.5 text-[13px] transition group-hover:border-brand/40 group-hover:text-brand">
+          <span className="inline-flex shrink-0 items-center gap-2 rounded-xl border border-line bg-ink/40 px-4 py-2.5 text-note transition group-hover:border-brand/40 group-hover:text-brand">
             开始对比 <ArrowRight className="h-4 w-4" />
           </span>
         </Link>
@@ -159,16 +166,16 @@ export default async function HomePage() {
               href={`/news?id=${encodeURIComponent(n.id)}`}
               className="group flex flex-col gap-2 px-5 py-4 transition hover:bg-panel-2 md:flex-row md:items-center md:gap-6"
             >
-              <span className="w-24 shrink-0 font-mono text-[11.5px] text-dim">
+              <span className="w-24 shrink-0 font-mono text-label text-dim">
                 {n.date}
               </span>
-              <span className="shrink-0 rounded-md border border-line px-1.5 py-0.5 text-[10.5px] text-muted">
+              <span className="shrink-0 rounded-md border border-line px-1.5 py-0.5 text-caption text-muted">
                 {newsCategoryLabels[n.category]}
               </span>
-              <span className="text-[13.5px] text-fg/90 transition group-hover:text-fg">
+              <span className="text-note text-fg/90 transition group-hover:text-fg">
                 {n.title}
               </span>
-              <span className="ml-auto hidden text-[11px] text-dim lg:block">
+              <span className="ml-auto hidden text-caption text-dim lg:block">
                 {n.source}
               </span>
             </Link>
@@ -178,10 +185,16 @@ export default async function HomePage() {
 
       {/* 数据说明 */}
       <section id="data-note" className="page-shell mt-16">
-        <div className="rounded-xl border border-line/70 bg-panel/40 p-5 text-[12.5px] leading-relaxed text-muted">
+        <div className="rounded-xl border border-line/70 bg-panel/40 p-5 text-note leading-relaxed text-muted">
           <span className="font-medium text-fg">数据说明：</span>
-          当前为种子数据，参数与价格整理自公开信息，可能滞后于厂商最新调整。
-          正式对外发布前请按官网逐条核对，或接入自动采集更新。
+          {`模型参数与价格按厂商公开资料人工整理，统一折算为每百万 tokens；Agent 产品资料核对至 ${agentsVerifiedAt}；资讯由 ${newsStats.totalSources} 个源每天定时采集，`}
+          <Link
+            href="/sources"
+            className="text-brand underline decoration-brand/40 underline-offset-2 hover:text-brand/80"
+          >
+            采集源状态
+          </Link>
+          {`页可查最近跑批与各源健康度。数据可能滞后于厂商调整，商用前请以厂商官网为准。`}
         </div>
       </section>
     </main>
@@ -202,12 +215,12 @@ function SectionHead({
   return (
     <div className="mb-4 flex items-end justify-between gap-4">
       <div>
-        <h2 className="text-[19px] font-semibold tracking-tight">{title}</h2>
-        <p className="mt-1 text-[12.5px] text-muted">{desc}</p>
+        <h2 className="text-section font-semibold tracking-tight">{title}</h2>
+        <p className="mt-1 text-note text-muted">{desc}</p>
       </div>
       <Link
         href={href}
-        className="group inline-flex shrink-0 items-center gap-1 text-[12.5px] text-muted transition hover:text-brand"
+        className="group inline-flex shrink-0 items-center gap-1 text-note text-muted transition hover:text-brand"
       >
         {linkText}
         <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />

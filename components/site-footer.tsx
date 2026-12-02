@@ -34,17 +34,17 @@ export function SiteFooter() {
     <footer className="mt-24 border-t border-line/80 bg-panel/40">
       <div className="page-shell grid gap-10 py-14 md:grid-cols-[1.4fr_repeat(3,1fr)]">
         <div>
-          <div className="text-[15px] font-semibold">模型罗盘 <span className="ml-1 text-xs font-normal text-dim">Model Compass</span></div>
-          <p className="mt-3 max-w-xs text-[13px] leading-relaxed text-muted">
+          <div className="text-body font-semibold">模型罗盘 <span className="ml-1 text-xs font-normal text-dim">Model Compass</span></div>
+          <p className="mt-3 max-w-xs text-note leading-relaxed text-muted">
             收录主流大模型、Agent 产品与 AI 动态，给做产品、做内容、做技术的人一个可以查的地方。
           </p>
-          <p className="mt-4 text-[12px] text-dim">
+          <p className="mt-4 text-label text-dim">
             数据整理自公开信息，仅供检索参考。
           </p>
         </div>
         {cols.map((c) => (
           <div key={c.title}>
-            <div className="text-[12px] uppercase tracking-widest text-dim">
+            <div className="text-label uppercase tracking-widest text-dim">
               {c.title}
             </div>
             <ul className="mt-3 space-y-2">
@@ -52,7 +52,7 @@ export function SiteFooter() {
                 <li key={it.label}>
                   <Link
                     href={it.href}
-                    className="text-[13px] text-muted transition hover:text-fg"
+                    className="text-note text-muted transition hover:text-fg"
                   >
                     {it.label}
                   </Link>
@@ -62,7 +62,7 @@ export function SiteFooter() {
           </div>
         ))}
       </div>
-      <div className="border-t border-line/60 py-5 text-center text-[12px] text-dim">
+      <div className="border-t border-line/60 py-5 text-center text-label text-dim">
         © {new Date().getFullYear()} 模型罗盘 · Model Compass · Next.js + Tailwind CSS
       </div>
     </footer>

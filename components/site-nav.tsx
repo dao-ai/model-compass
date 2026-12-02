@@ -19,7 +19,7 @@ export function SiteNav() {
           <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-brand to-brand-2 text-ink">
             <Sparkles className="h-4 w-4" strokeWidth={2.4} />
           </span>
-          <span className="text-[15px] font-semibold tracking-tight">
+          <span className="text-body font-semibold tracking-tight">
             模型罗盘
             <span className="ml-2 hidden text-xs font-normal text-dim sm:inline">
               Model Compass
@@ -32,7 +32,7 @@ export function SiteNav() {
             <Link
               key={l.href}
               href={l.href}
-              className="rounded-md px-3 py-1.5 text-[13.5px] text-muted transition hover:bg-panel-2 hover:text-fg"
+              className="rounded-md px-3 py-1.5 text-note text-muted transition hover:bg-panel-2 hover:text-fg"
             >
               {l.label}
             </Link>
@@ -42,7 +42,7 @@ export function SiteNav() {
         <div className="ml-auto flex items-center gap-3">
           <Link
             href="/models"
-            className="hidden rounded-lg border border-line px-3 py-1.5 text-[13px] text-muted transition hover:border-brand/40 hover:text-fg sm:block"
+            className="hidden rounded-lg border border-line px-3 py-1.5 text-note text-muted transition hover:border-brand/40 hover:text-fg sm:block"
           >
             搜索模型
           </Link>

@@ -22,7 +22,7 @@ function Row({ m, current, max }: { m: Model; current: boolean; max: number }) {
             {m.name}
           </Link>
         )}
-        <span className="ml-1.5 text-[11px] text-dim">{m.releaseDate}</span>
+        <span className="ml-1.5 text-caption text-dim">{m.releaseDate}</span>
       </td>
       <td className="whitespace-nowrap px-3 py-2.5">
         <PriceCell p={pin} max={max} />
@@ -30,10 +30,10 @@ function Row({ m, current, max }: { m: Model; current: boolean; max: number }) {
       <td className="whitespace-nowrap px-3 py-2.5">
         <PriceCell p={pout} max={max} />
       </td>
-      <td className="whitespace-nowrap px-3 py-2.5 font-mono text-[12px]">
+      <td className="whitespace-nowrap px-3 py-2.5 font-mono text-label">
         {formatContext(m.context)}
       </td>
-      <td className="whitespace-nowrap px-3 py-2.5 text-[12px]">
+      <td className="whitespace-nowrap px-3 py-2.5 text-label">
         {m.openness === "open" ? "开源" : "闭源"}
       </td>
     </tr>
@@ -42,11 +42,11 @@ function Row({ m, current, max }: { m: Model; current: boolean; max: number }) {
 
 function PriceCell({ p, max }: { p: ReturnType<typeof parsePrice>; max: number }) {
   if (p.kind === "other") {
-    return <span className="text-[12px] text-dim">{p.label}</span>;
+    return <span className="text-label text-dim">{p.label}</span>;
   }
   return (
     <span className="inline-flex items-center gap-2">
-      <span className="font-mono text-[12px]">{formatPerMillion(p)}</span>
+      <span className="font-mono text-label">{formatPerMillion(p)}</span>
       <span className="hidden h-1 w-16 overflow-hidden rounded-full bg-line sm:block">
         <span
           className="block h-full rounded-full bg-brand/60"
@@ -73,9 +73,9 @@ export function PriceSpecTable({
 
   return (
     <div className="overflow-x-auto rounded-xl border border-line bg-panel">
-      <table className="w-full min-w-[640px] text-left text-[13px]">
+      <table className="w-full min-w-[640px] text-left text-note">
         <thead>
-          <tr className="border-b border-line text-[11.5px] uppercase tracking-widest text-dim">
+          <tr className="border-b border-line text-label uppercase tracking-widest text-dim">
             <th className="py-2.5 pl-3 pr-4 font-normal">模型</th>
             <th className="px-3 py-2.5 font-normal">输入 / 百万 tokens</th>
             <th className="px-3 py-2.5 font-normal">输出 / 百万 tokens</th>
@@ -89,7 +89,7 @@ export function PriceSpecTable({
           ))}
         </tbody>
       </table>
-      <p className="border-t border-line/60 px-3 py-2 text-[11px] text-dim">
+      <p className="border-t border-line/60 px-3 py-2 text-caption text-dim">
         统一折算为每百万 tokens 便于横向比较；人民币与美元不做汇率换算，条形长度仅在同币种内有意义。
       </p>
     </div>
@@ -123,9 +123,9 @@ export function BenchTable({
 
   return (
     <div className="overflow-x-auto rounded-xl border border-line bg-panel">
-      <table className="w-full min-w-[640px] text-left text-[13px]">
+      <table className="w-full min-w-[640px] text-left text-note">
         <thead>
-          <tr className="border-b border-line text-[11.5px] uppercase tracking-widest text-dim">
+          <tr className="border-b border-line text-label uppercase tracking-widest text-dim">
             <th className="py-2.5 pl-3 pr-4 font-normal">模型</th>
             {names.map((n) => (
               <th key={n} className="whitespace-nowrap px-3 py-2.5 font-normal">
@@ -156,7 +156,7 @@ export function BenchTable({
                 return (
                   <td key={n} className="whitespace-nowrap px-3 py-2.5" title={`${b.source ?? ""}${b.asOf ? " · " + b.asOf : ""}`}>
                     <span className="inline-flex items-center gap-2">
-                      <span className="font-mono text-[12px] text-fg/90">
+                      <span className="font-mono text-label text-fg/90">
                         {b.score}
                         {b.unit && b.unit !== "Elo" ? b.unit : ""}
                       </span>
@@ -174,7 +174,7 @@ export function BenchTable({
           ))}
         </tbody>
       </table>
-      <p className="border-t border-line/60 px-3 py-2 text-[11px] text-dim">
+      <p className="border-t border-line/60 px-3 py-2 text-caption text-dim">
         分数为各评测常用口径，不同来源的题集与版本可能不一致；仅收录有明确出处的数值。
       </p>
     </div>
