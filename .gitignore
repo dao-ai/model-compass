@@ -11,3 +11,8 @@ next-env.d.ts
 ai-hub-source.zip
 .tmp-tool-results/
 preview/
+
+# 本地工作笔记 / 文档转换中间产物
+.workbuddy/
+output/
+工作日志-*.docx

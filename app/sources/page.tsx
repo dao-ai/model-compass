@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowLeft, CheckCircle2, XCircle, MinusCircle, Terminal } from "lucide-react";
 import { collectReport, getNewsStats } from "@/lib/news";
+import { CollectFreshness } from "@/components/collect-freshness";
 import cfg from "@/data/sources.json";
 
 export const metadata = {
@@ -44,7 +45,7 @@ export default async function SourcesPage() {
       <div className="mt-6">
         <h1 className="text-[28px] font-semibold tracking-tight">采集源状态</h1>
         <p className="mt-3 max-w-2xl text-[13.5px] leading-relaxed text-muted">
-          最近一次跑批：<span className="font-mono text-fg/85">{newsStats.lastRun}</span>
+          最近一次跑批：<CollectFreshness updatedAt={newsStats.updatedAt} />
           ，启用 {activeRows.length} 个源，{healthy} 个正常。抓取失败的源不影响其他源，
           下一次跑批会自动重试。
         </p>
@@ -133,6 +134,7 @@ export default async function SourcesPage() {
       <p className="mt-3 text-[11.5px] leading-relaxed text-dim">
         抓到 = 源返回的条目数；新增 = 本次新入库；过滤 = 被关键词门槛拦掉的新闻。
         同一批条目重复跑不会重复入库，所以「新增 0」通常代表已是最新状态。
+        采集计划为每天两次（北京时间 08:10 / 20:10），距上次超过 14 小时变黄、18 小时标红。
       </p>
 
       <section className="mt-10">
