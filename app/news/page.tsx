@@ -13,7 +13,7 @@ export default async function NewsPage() {
   const s = await getNewsStats();
 
   return (
-    <main className="mx-auto max-w-3xl px-5 pb-10 pt-14">
+    <main className="page-prose pb-10 pt-14">
       <div>
         <h1 className="text-[28px] font-semibold tracking-tight md:text-[34px]">资讯动态</h1>
         <p className="mt-3 text-[13.5px] leading-relaxed text-muted">

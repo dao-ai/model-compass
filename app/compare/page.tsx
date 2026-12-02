@@ -9,7 +9,7 @@ export const metadata = {
 export default async function ComparePage() {
   const models = await getModels();
   return (
-    <main className="mx-auto w-full max-w-[1600px] px-6 md:px-10 pb-10 pt-14">
+    <main className="page-shell pb-10 pt-14">
       <div className="max-w-2xl">
         <h1 className="text-[28px] font-semibold tracking-tight md:text-[34px]">
           模型对比

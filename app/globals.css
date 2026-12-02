@@ -9,12 +9,16 @@
   --color-line: #26272e;
   --color-fg: #eceef2;
   --color-muted: #8d919c;
-  --color-dim: #5f636d;
+  /* 原 #5f636d 仅 3.33:1，不达 WCAG AA；提亮后在 ink/panel/panel-2 上为 5.41/5.14/4.84 */
+  --color-dim: #808590;
   --color-brand: #6ee7ff;
   --color-brand-2: #a78bfa;
   --color-open: #4ade80;
   --color-closed: #fbbf24;
   --color-stripe: #0b0c0e;
+  /* 状态语义色：原先 Tag 用 Tailwind 默认 rose/amber 常量，浅色主题下不跟随变量 */
+  --color-retired: #fca5a5;
+  --color-legacy: #fcd34d;
 
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "PingFang SC",
     "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
@@ -39,19 +43,59 @@
   --color-line: #e0e2e9;
   --color-fg: #16181f;
   --color-muted: #585d6b;
-  --color-dim: #8b909d;
-  --color-brand: #0e7c96;
+  /* 原 #8b909d 仅 3.09:1；提亮后在三种背景上为 5.09/5.26/4.70 */
+  --color-dim: #666c7a;
+  /* 三色较原值小幅加深：原值在 panel-2（卡片 hover 背景）上仅 4.32~4.49，未达 AA */
+  --color-brand: #0c7489;
   --color-brand-2: #6d3fd4;
-  --color-open: #15803d;
-  --color-closed: #b45309;
+  --color-open: #127035;
+  --color-closed: #a64a08;
   --color-stripe: #f4f5f8;
+  --color-retired: #b91c1c;
+  --color-legacy: #92400e;
 
   --noise-dot: rgba(16, 24, 40, 0.05);
-  --selection-bg: rgba(14, 124, 150, 0.22);
-  --glow-brand: rgba(14, 124, 150, 0.1);
+  --selection-bg: rgba(12, 116, 137, 0.22);
+  --glow-brand: rgba(12, 116, 137, 0.1);
   --glow-brand-2: rgba(109, 63, 212, 0.07);
-  --hover-border: rgba(14, 124, 150, 0.45);
+  --hover-border: rgba(12, 116, 137, 0.45);
   color-scheme: light;
+}
+
+/* ── 容器 token ───────────────────────────────────────────────
+   page-shell：数据 / 网格型页面，统一 1280px
+   page-prose：阅读 / 提示型页面，768px 控制行长（有意例外，非不一致）
+   移动端内边距 20px，>=768px 为 32px */
+.page-shell,
+.page-prose {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+.page-shell {
+  max-width: 1280px;
+}
+.page-prose {
+  max-width: 768px;
+}
+@media (min-width: 768px) {
+  .page-shell,
+  .page-prose {
+    padding-inline: 32px;
+  }
+}
+
+/* ── 键盘焦点 ─────────────────────────────────────────────────
+   unlayered 规则优先于 Tailwind utilities，可覆盖输入框的 outline-none；
+   :focus-visible 仅在键盘导航时出现，不干扰鼠标点击 */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
 }
 
 * {
@@ -116,12 +160,6 @@ body::before {
   display: none;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  body {
-    transition: none;
-  }
-}
-
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
@@ -153,4 +191,23 @@ body::before {
 }
 .fade-up {
   animation: fade-up 0.5s ease both;
+}
+
+/* 尊重减少动效偏好：关闭平滑滚动、入场动画与卡片位移。
+   放在最后，确保覆盖上方的 .fade-up / .card-hover 声明 */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  body {
+    transition: none;
+  }
+  .fade-up {
+    animation: none;
+  }
+  .card-hover,
+  .card-hover:hover {
+    transition: none;
+    transform: none;
+  }
 }

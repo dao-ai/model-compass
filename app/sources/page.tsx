@@ -33,7 +33,7 @@ export default async function SourcesPage() {
   const healthy = activeRows.filter((r) => r.report?.status !== "error").length;
 
   return (
-    <main className="mx-auto max-w-4xl px-5 pb-10 pt-10">
+    <main className="page-prose pb-10 pt-10">
       <Link
         href="/news"
         className="inline-flex items-center gap-1.5 text-[12.5px] text-muted transition hover:text-fg"

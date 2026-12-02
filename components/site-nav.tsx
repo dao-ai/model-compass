@@ -14,7 +14,7 @@ const links = [
 export function SiteNav() {
   return (
     <header className="sticky top-0 z-50 border-b border-line/80 bg-ink/80 backdrop-blur-xl">
-      <div className="mx-auto flex h-16 max-w-6xl items-center gap-8 px-5">
+      <div className="page-shell flex h-16 items-center gap-8">
         <Link href="/" className="flex items-center gap-2.5">
           <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-brand to-brand-2 text-ink">
             <Sparkles className="h-4 w-4" strokeWidth={2.4} />

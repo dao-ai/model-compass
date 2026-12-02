@@ -32,7 +32,7 @@ const cols = [
 export function SiteFooter() {
   return (
     <footer className="mt-24 border-t border-line/80 bg-panel/40">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[1.4fr_repeat(3,1fr)]">
+      <div className="page-shell grid gap-10 py-14 md:grid-cols-[1.4fr_repeat(3,1fr)]">
         <div>
           <div className="text-[15px] font-semibold">模型罗盘 <span className="ml-1 text-xs font-normal text-dim">Model Compass</span></div>
           <p className="mt-3 max-w-xs text-[13px] leading-relaxed text-muted">

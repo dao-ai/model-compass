@@ -16,7 +16,7 @@ const typeColor: Record<string, string> = {
 export default async function ResourcesPage() {
   const resources = await getResources();
   return (
-    <main className="mx-auto w-full max-w-[1600px] px-6 md:px-10 pb-10 pt-14">
+    <main className="page-shell pb-10 pt-14">
       <div className="max-w-2xl">
         <h1 className="text-[28px] font-semibold tracking-tight md:text-[34px]">
           学习资源

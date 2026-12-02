@@ -36,7 +36,7 @@ export default async function HomePage() {
       {/* Hero */}
       <section className="relative overflow-hidden">
         <div className="glow pointer-events-none absolute inset-x-0 top-0 h-[420px]" />
-        <div className="relative mx-auto w-full max-w-[1600px] px-6 md:px-10 pb-14 pt-16 md:pt-24">
+        <div className="relative page-shell pb-14 pt-16 md:pt-24">
           <div className="fade-up inline-flex items-center gap-2 rounded-full border border-line bg-panel/60 px-3 py-1 text-[12px] text-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-brand" />
             已收录 {models.length} 个模型 · {agents.length} 个 Agent 产品
@@ -91,7 +91,7 @@ export default async function HomePage() {
       </section>
 
       {/* 模型 */}
-      <section className="mx-auto w-full max-w-[1600px] px-6 md:px-10">
+      <section className="page-shell">
         <SectionHead
           title="热门模型"
           desc="按使用频率与讨论热度挑选，完整列表可筛选对比"
@@ -106,7 +106,7 @@ export default async function HomePage() {
       </section>
 
       {/* Agent */}
-      <section className="mx-auto mt-16 max-w-6xl px-5">
+      <section className="page-shell mt-16">
         <SectionHead
           title="Agent 与工具"
           desc="从会聊天到能干活，按场景挑"
@@ -121,7 +121,7 @@ export default async function HomePage() {
       </section>
 
       {/* 对比入口 */}
-      <section className="mx-auto mt-16 max-w-6xl px-5">
+      <section className="page-shell mt-16">
         <Link
           href="/compare"
           className="group relative flex flex-col justify-between gap-6 overflow-hidden rounded-2xl border border-line bg-gradient-to-br from-panel-2 to-panel p-7 transition hover:border-brand/35 md:flex-row md:items-center"
@@ -145,7 +145,7 @@ export default async function HomePage() {
       </section>
 
       {/* 资讯 */}
-      <section className="mx-auto mt-16 max-w-6xl px-5">
+      <section className="page-shell mt-16">
         <SectionHead
           title="最新动态"
           desc={`自动采集 ${newsStats.totalSources} 个源 · 上次跑批 ${newsStats.lastRun}`}
@@ -177,7 +177,7 @@ export default async function HomePage() {
       </section>
 
       {/* 数据说明 */}
-      <section id="data-note" className="mx-auto mt-16 max-w-6xl px-5">
+      <section id="data-note" className="page-shell mt-16">
         <div className="rounded-xl border border-line/70 bg-panel/40 p-5 text-[12.5px] leading-relaxed text-muted">
           <span className="font-medium text-fg">数据说明：</span>
           当前为种子数据，参数与价格整理自公开信息，可能滞后于厂商最新调整。

@@ -7,14 +7,14 @@ export function Tag({ children }: { children: React.ReactNode }) {
   const label = String(children);
   if (label === "已停用") {
     return (
-      <span className="rounded-full border border-rose-400/30 bg-rose-400/10 px-2 py-0.5 text-[11px] text-rose-300">
+      <span className="rounded-full border border-retired/30 bg-retired/10 px-2 py-0.5 text-[11px] text-retired">
         已停用
       </span>
     );
   }
   if (label === "上一代") {
     return (
-      <span className="rounded-full border border-amber-400/30 bg-amber-400/10 px-2 py-0.5 text-[11px] text-amber-300">
+      <span className="rounded-full border border-legacy/30 bg-legacy/10 px-2 py-0.5 text-[11px] text-legacy">
         上一代
       </span>
     );
