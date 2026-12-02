@@ -24,7 +24,6 @@ const cols = [
     items: [
       { label: "学习资源", href: "/resources" },
       { label: "采集源状态", href: "/sources" },
-      { label: "提交收录", href: "/submit" },
       { label: "数据说明", href: "/#data-note" },
     ],
   },

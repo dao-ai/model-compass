@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Sparkles } from "lucide-react";
+import { MobileNav } from "./mobile-nav";
 
 const links = [
   { href: "/models", label: "模型库" },
@@ -44,12 +45,7 @@ export function SiteNav() {
           >
             搜索模型
           </Link>
-          <Link
-            href="/submit"
-            className="rounded-lg bg-brand/10 px-3 py-1.5 text-[13px] font-medium text-brand transition hover:bg-brand/20"
-          >
-            提交收录
-          </Link>
+          <MobileNav />
         </div>
       </div>
     </header>

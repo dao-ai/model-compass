@@ -24,7 +24,6 @@ app/
   news/page.tsx           资讯时间线（按月分组，?cat= 分类筛选）
   compare/page.tsx        模型对比（最多 4 个并排）
   resources/page.tsx      学习资源
-  submit/page.tsx         收录标准与提交说明
 components/
   site-nav.tsx / site-footer.tsx
   model-card.tsx / agent-card.tsx      卡片与 Tag、开源状态点
