@@ -20,9 +20,8 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: `${SITE_NAME} · 模型 / Agent / AI 动态`,
     description: SITE_DESCRIPTION,
-    // 显式指定相对路径：metadataBase 已含 /model-compass，
-    // 让 Next.js 自动拼 OG 图哈希时会重复加一次 basePath，这里绕开
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: SITE_NAME }],
+    // 用绝对 URL：metadataBase 已含 /model-compass，相对路径会被再加一次 basePath 变成双前缀
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: SITE_NAME }],
   },
   twitter: {
     card: "summary_large_image",
