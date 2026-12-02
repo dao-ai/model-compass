@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_ORIGIN, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
+  metadataBase: new URL(SITE_ORIGIN),
   title: {
     default: `${SITE_NAME} · 模型 / Agent / AI 动态`,
     template: `%s · ${SITE_NAME}`,
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: `${SITE_NAME} · 模型 / Agent / AI 动态`,
     description: SITE_DESCRIPTION,
-    // 用绝对 URL：metadataBase 已含 /model-compass，相对路径会被再加一次 basePath 变成双前缀
-    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: SITE_NAME }],
+    // metadataBase 是 origin，Next.js 会自动拼一次 basePath（/model-compass）
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: SITE_NAME }],
   },
   twitter: {
     card: "summary_large_image",
