@@ -157,7 +157,7 @@
       "长文本",
       "研究"
     ],
-    "url": "https://kimi.moonshot.cn"
+    "url": "https://www.kimi.com/"
   },
   {
     "slug": "perplexity",
@@ -596,14 +596,14 @@
   {
     "slug": "windsurf",
     "name": "Windsurf",
-    "vendor": "Windsurf",
+    "vendor": "Cognition",
     "category": "coding",
     "pricing": "freemium",
-    "summary": "带 Agent 模式的 IDE，最大的特点是「Cascade」能跨文件连续改动并自检，对大型重构比较友好。",
+    "summary": "原 Windsurf IDE，2026 年 6 月更名为 Devin Desktop，从 AI 编辑器转为统一管理本地与云端编码 Agent 的桌面工作台。",
     "features": [
-      "Cascade 跨文件改动",
-      "上下文索引",
-      "终端集成",
+      "Devin Local 跨文件改动",
+      "Agent 看板统一管理",
+      "兼容 Windsurf / VS Code 配置",
       "内置预览"
     ],
     "platforms": [
@@ -614,9 +614,9 @@
     "tags": [
       "编码",
       "IDE",
-      "重构"
+      "Agent"
     ],
-    "url": "https://windsurf.com"
+    "url": "https://devin.ai/desktop"
   },
   {
     "slug": "cline",
@@ -767,5 +767,81 @@
       "模板"
     ],
     "url": "https://www.canva.com"
+  },
+  {
+    "slug": "xiezuocat",
+    "name": "秘塔写作猫",
+    "vendor": "秘塔科技",
+    "category": "writing",
+    "pricing": "freemium",
+    "summary": "中文写作辅助平台，以错别字、标点、语法与搭配的分色校对见长，兼具改写润色、续写、中英翻译与自动配图。",
+    "features": [
+      "分色标注中文校对",
+      "全文/单句改写润色",
+      "续写与中英互译",
+      "自动配图与多人协作"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "Word/WPS 插件"
+    ],
+    "releaseDate": "2020",
+    "tags": [
+      "写作",
+      "校对",
+      "中文"
+    ],
+    "url": "https://xiezuocat.com"
+  },
+  {
+    "slug": "ibiling",
+    "name": "笔灵 AI 写作",
+    "vendor": "笔灵",
+    "category": "writing",
+    "pricing": "freemium",
+    "summary": "把中文写作拆成 200 多个可单独调用的场景模板，公文、工作总结、论文大纲与汇报 PPT 都能按模板快速起稿。",
+    "features": [
+      "200+ 中文场景模板",
+      "论文大纲与章节骨架",
+      "汇报 PPT 大纲生成",
+      "智能改写与续写"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseDate": "2023",
+    "tags": [
+      "写作",
+      "模板",
+      "中文"
+    ],
+    "url": "https://ibiling.cn"
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "vendor": "Jasper",
+    "category": "writing",
+    "pricing": "paid",
+    "summary": "面向企业营销团队的 AI 内容平台，用品牌语调与知识资产约束批量产出的广告、邮件、社媒与长文文案，并提供营销 Agent 与工作流。",
+    "features": [
+      "Brand Voice 品牌语调",
+      "营销 Agent 与工作流",
+      "内容与图像批量产出",
+      "27 种语言本地化"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "releaseDate": "2021-01",
+    "tags": [
+      "营销",
+      "文案",
+      "英文"
+    ],
+    "url": "https://www.jasper.ai"
   }
 ]

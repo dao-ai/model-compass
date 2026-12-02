@@ -3,7 +3,14 @@ import type { AgentProduct } from "@/lib/types";
 /** 种子数据：产品形态的 Agent / AI 工具，非底层模型 */
 import raw from "./agents.json";
 
-/** 初始种子数据（JSON）。运行时优先读数据库，见 lib/store.ts */
+/**
+ * 这批 Agent 资料的统一核对月份。
+ * Agent 是在线产品、没有「发布版本」概念，用整批核对月份表达时效，
+ * 供列表页、详情页与 sitemap 的 lastModified 共用。
+ */
+export const agentsVerifiedAt = "2026-12";
+
+/** 初始种子数据（JSON，唯一真源）；读取口径见 lib/store.ts */
 export const agents = raw as unknown as AgentProduct[];
 
 export const categoryLabels: Record<AgentProduct["category"], string> = {

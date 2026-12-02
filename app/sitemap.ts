@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAgents, getModels } from "@/lib/store";
 import { SITE_URL } from "@/lib/site";
+import { agentsVerifiedAt } from "@/data/agents";
 
 // 静态导出要求：Metadata Route 必须显式声明为 force-static
 export const dynamic = "force-static";
@@ -32,9 +33,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
+  // Agent 是在线产品，没有逐条版本日期；用整批资料核对月份作为 lastModified，
+  // 比用产品上线年份更贴近页面内容的实际更新时点。
   const agentRoutes = agents.map((a) => ({
     url: `${SITE_URL}/agents/${a.slug}/`,
-    lastModified: new Date(`${a.releaseDate}-01`),
+    lastModified: new Date(`${agentsVerifiedAt}-01`),
     changeFrequency: "monthly" as const,
     priority: 0.6,
   }));

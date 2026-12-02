@@ -4,7 +4,7 @@ import { AgentsExplorer } from "@/components/agents-explorer";
 
 export const metadata = {
   title: "Agent 库",
-  description: "按使用场景查找 AI Agent 与工具：编程、办公、图像、视频、自动化工作流。",
+  description: "按场景查找可直接使用的 AI Agent 与工具：对话助手、编程开发、研究检索、图像、视频、语音、办公协同、自动化工作流。",
 };
 
 export default async function AgentsPage() {

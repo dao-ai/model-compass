@@ -1,13 +1,12 @@
 import type { Model } from "@/lib/types";
 
 /**
- * 种子数据。
- * 价格与参数为整理参考值，上线前请按厂商官网逐条核对；
- * 后续接入数据库后，此文件可直接作为初始 seed。
+ * 种子数据（data/models.json 是唯一真源）。
+ * 价格与参数为整理参考值，上线前请按厂商官网逐条核对。
  */
 import raw from "./models.json";
 
-/** 初始种子数据（JSON）。运行时优先读数据库，见 lib/store.ts */
+/** 初始种子数据（JSON）；读取口径见 lib/store.ts */
 export const models = raw as unknown as Model[];
 
 export const modelTypeLabels: Record<Model["type"], string> = {

@@ -16,12 +16,19 @@ const entries = [
   { href: "/news", icon: Newspaper, title: "资讯动态", desc: "发布与行业变化" },
 ];
 
+// 首页精选覆盖三类典型场景，各取一个代表；
+// 避免固定取数组前三条导致三张卡都是编程工具
+const FEATURED_AGENT_SCENES = ["chat", "automation", "image"] as const;
+
 export default async function HomePage() {
   const models = await getModels();
   const agents = await getAgents();
   const newsStats = await getNewsStats();
   const featured = models.slice(0, 6);
-  const featuredAgents = agents.slice(0, 3);
+  const featuredAgents = FEATURED_AGENT_SCENES.flatMap((scene) => {
+    const hit = agents.find((a) => a.category === scene);
+    return hit ? [hit] : [];
+  });
   const latestNews = (await getBalancedNews()).slice(0, 4);
 
   return (

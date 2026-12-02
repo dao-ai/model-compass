@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ExternalLink } from "lucide-react";
-import { categoryLabels, pricingLabels } from "@/data/agents";
+import { agentsVerifiedAt, categoryLabels, pricingLabels } from "@/data/agents";
 import { getAgent, getAgents } from "@/lib/store";
 import { AgentCard } from "@/components/agent-card";
 import { Tag } from "@/components/model-card";
@@ -97,6 +97,7 @@ export default async function AgentDetailPage({
                 { label: "付费", value: pricingLabels[agent.pricing] },
                 { label: "平台", value: agent.platforms.join(" / ") },
                 { label: "上线", value: agent.releaseDate },
+                { label: "资料核对", value: agentsVerifiedAt },
               ].map((row) => (
                 <div key={row.label} className="flex items-start justify-between gap-4 py-2.5">
                   <dt className="shrink-0 text-[12px] text-dim">{row.label}</dt>
@@ -114,12 +115,24 @@ export default async function AgentDetailPage({
           >
             访问官网 <ExternalLink className="h-3.5 w-3.5" />
           </a>
+
+          <p className="px-1 text-[11.5px] leading-relaxed text-dim">
+            产品形态与功能持续迭代，本页信息按公开资料整理，请以官网为准。
+          </p>
         </aside>
       </div>
 
       {related.length > 0 && (
         <section className="mt-16">
-          <h2 className="mb-4 text-[16px] font-semibold">同类产品</h2>
+          <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="text-[16px] font-semibold">同类产品</h2>
+            <Link
+              href={`/agents?category=${encodeURIComponent(agent.category)}`}
+              className="text-[11.5px] text-muted hover:text-brand"
+            >
+              查看全部{categoryLabels[agent.category]}产品 →
+            </Link>
+          </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((a) => (
               <AgentCard key={a.slug} agent={a} />

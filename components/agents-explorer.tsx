@@ -3,8 +3,35 @@
 import { useMemo, useState, useEffect } from "react";
 import { Search, X } from "lucide-react";
 import type { AgentProduct } from "@/lib/types";
-import { agentCategoryOptions, categoryLabels, pricingLabels } from "@/data/agents";
+import {
+  agentCategoryOptions,
+  agentsVerifiedAt,
+  categoryLabels,
+  pricingLabels,
+} from "@/data/agents";
 import { AgentCard } from "@/components/agent-card";
+
+/**
+ * 把筛选状态写回地址栏（replaceState，不产生新的历史记录），
+ * 这样分享链接或刷新页面都能保持当前筛选。只覆盖传入的键，其余参数保留。
+ */
+function syncUrl(next: { q?: string; category?: string; pricing?: string }) {
+  if (typeof window === "undefined") return;
+  const url = new URL(window.location.href);
+  const apply = (key: string, value?: string) => {
+    if (!value || value === "all") url.searchParams.delete(key);
+    else url.searchParams.set(key, value);
+  };
+  if ("q" in next) apply("q", next.q);
+  if ("category" in next) apply("category", next.category);
+  if ("pricing" in next) apply("pricing", next.pricing);
+  const qs = url.searchParams.toString();
+  window.history.replaceState(
+    null,
+    "",
+    `${url.pathname}${qs ? `?${qs}` : ""}${url.hash}`,
+  );
+}
 
 export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
   const [q, setQ] = useState("");
@@ -16,9 +43,20 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
     const sp = new URLSearchParams(window.location.search);
     const urlQ = sp.get("q");
     const urlCat = sp.get("category");
+    const urlPricing = sp.get("pricing");
     if (urlQ) setQ(urlQ);
     if (urlCat) setCategory(urlCat);
+    if (urlPricing) setPricing(urlPricing);
   }, []);
+
+  // 只展示数据里实际存在的场景，避免出现点了永远 0 结果的空筛选器
+  const categoryOptions = useMemo(
+    () =>
+      agentCategoryOptions.filter((o) =>
+        agents.some((a) => a.category === o.value),
+      ),
+    [agents],
+  );
 
   const list = useMemo(() => {
     const kw = q.trim().toLowerCase();
@@ -39,19 +77,38 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
     });
   }, [agents, q, category, pricing]);
 
+  const active =
+    (q.trim() ? 1 : 0) +
+    (category !== "all" ? 1 : 0) +
+    (pricing !== "all" ? 1 : 0);
+
+  const resetAll = () => {
+    setQ("");
+    setCategory("all");
+    setPricing("all");
+    syncUrl({ q: "", category: "all", pricing: "all" });
+  };
+
   return (
     <div>
       <div className="relative">
         <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-dim" />
         <input
           value={q}
-          onChange={(e) => setQ(e.target.value)}
+          onChange={(e) => {
+            setQ(e.target.value);
+            syncUrl({ q: e.target.value });
+          }}
           placeholder="搜产品名或场景，例如 剪辑 / 编程 / 工作流…"
           className="h-11 w-full rounded-xl border border-line bg-panel pl-10 pr-9 text-[13.5px] outline-none transition placeholder:text-dim focus:border-brand/50 focus:bg-panel-2"
         />
         {q && (
           <button
-            onClick={() => setQ("")}
+            onClick={() => {
+              setQ("");
+              syncUrl({ q: "" });
+            }}
+            aria-label="清空搜索"
             className="absolute right-3 top-1/2 -translate-y-1/2 text-dim hover:text-fg"
           >
             <X className="h-4 w-4" />
@@ -60,14 +117,23 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
       </div>
 
       <div className="mt-4 flex flex-wrap gap-2">
-        <Chip active={category === "all"} onClick={() => setCategory("all")}>
+        <Chip
+          active={category === "all"}
+          onClick={() => {
+            setCategory("all");
+            syncUrl({ category: "all" });
+          }}
+        >
           全部场景
         </Chip>
-        {agentCategoryOptions.map((o) => (
+        {categoryOptions.map((o) => (
           <Chip
             key={o.value}
             active={category === o.value}
-            onClick={() => setCategory(o.value)}
+            onClick={() => {
+              setCategory(o.value);
+              syncUrl({ category: o.value });
+            }}
           >
             {o.label}
           </Chip>
@@ -76,11 +142,26 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
 
       <div className="mt-2.5 flex flex-wrap items-center gap-2">
         <span className="mr-1 text-[11.5px] text-dim">付费模式</span>
-        <Chip active={pricing === "all"} onClick={() => setPricing("all")} subtle>
+        <Chip
+          active={pricing === "all"}
+          onClick={() => {
+            setPricing("all");
+            syncUrl({ pricing: "all" });
+          }}
+          subtle
+        >
           不限
         </Chip>
         {Object.entries(pricingLabels).map(([k, label]) => (
-          <Chip key={k} active={pricing === k} onClick={() => setPricing(k)} subtle>
+          <Chip
+            key={k}
+            active={pricing === k}
+            onClick={() => {
+              setPricing(k);
+              syncUrl({ pricing: k });
+            }}
+            subtle
+          >
             {label}
           </Chip>
         ))}
@@ -89,10 +170,21 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
       <div className="mt-6 flex flex-wrap items-baseline justify-between gap-2 text-[12px] text-dim">
         <span>
           共 <span className="font-mono text-fg">{list.length}</span> 个产品
+          {active > 0 && ` · ${active} 项筛选生效`}
         </span>
-        <span className="text-[11px]">
-          Agent 是持续迭代的在线产品，不标「上一代 / 已停用」
-        </span>
+        <div className="flex items-baseline gap-3">
+          {active > 0 && (
+            <button
+              onClick={resetAll}
+              className="text-[11.5px] text-muted hover:text-fg"
+            >
+              重置
+            </button>
+          )}
+          <span className="text-[11px]">
+            资料核对 {agentsVerifiedAt} · Agent 持续迭代，不标「上一代 / 已停用」
+          </span>
+        </div>
       </div>
 
       {list.length === 0 ? (
