@@ -918,28 +918,28 @@
       {
         "source": "Google Gemini 4 模型卡 2026-11",
         "name": "AA Index",
-        "asOf": "2026-11",
+        "asOf": "2026-10",
         "score": 59,
         "unit": ""
       },
       {
         "source": "Google Gemini 4 模型卡 2026-11",
         "name": "Terminal-Bench Science 0.1",
-        "asOf": "2026-11",
+        "asOf": "2026-10",
         "score": 64.8,
         "unit": "%"
       },
       {
         "source": "Google Gemini 4 模型卡 2026-11",
         "name": "GraphWalks",
-        "asOf": "2026-11",
+        "asOf": "2026-10",
         "score": 96.2,
         "unit": "%"
       },
       {
         "source": "Google Gemini 4 模型卡 2026-11",
         "name": "Agents' Last Exam",
-        "asOf": "2026-11",
+        "asOf": "2026-10",
         "score": 77.4,
         "unit": "%"
       }
@@ -1063,9 +1063,9 @@
     "url": "https://deepmind.google/models/gemini/",
     "benchmarks": [
       {
-        "source": "Google Gemini 4 模型卡 2026-11",
+        "source": "Google Gemini 4 模型卡 2026-10",
         "name": "DeepSWE",
-        "asOf": "2026-11",
+        "asOf": "2026-10",
         "score": 77.9,
         "unit": "%"
       }
