@@ -843,5 +843,266 @@
       "英文"
     ],
     "url": "https://www.jasper.ai"
+  },
+  {
+    "slug": "muse",
+    "name": "Meta Muse",
+    "vendor": "Meta",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "面向消费者的个人 AI 代理，给出目标后自主拆解任务、操作浏览器与表单、代订旅行与购物，付款或发信等敏感动作前会回来征求确认。每个账号配一台隔离的云端虚拟机，关掉 App 后任务仍在后台继续跑。基础功能免费，另有 Power / Maximum 两档订阅。",
+    "features": [
+      "云端虚拟机常驻执行",
+      "浏览器与表单操作",
+      "Stripe Link 单次卡号结账",
+      "敏感操作逐项授权"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "releaseDate": "2026-09",
+    "tags": [
+      "个人助理",
+      "常驻 Agent",
+      "生活"
+    ],
+    "url": "https://muse.ai"
+  },
+  {
+    "slug": "openai-dots",
+    "name": "OpenAI dots",
+    "vendor": "OpenAI",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "DevDay 2026 发布的常驻型智能体，由 GPT-6 Astra 驱动。每个 dot 拥有独立云电脑与浏览器，通过插件连接 4000 多款应用，可 24/7 在后台推进调研、任务跟进与日程协调，上下文在 ChatGPT、Slack、Teams 之间同步。目前随 Pro、Business Premium、Enterprise 套餐提供，暂无免费版。",
+    "features": [
+      "独立云电脑与浏览器",
+      "4000+ 应用插件生态",
+      "跨渠道上下文同步",
+      "主动调研与自动复核"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端",
+      "移动端",
+      "Slack"
+    ],
+    "releaseDate": "2026-09",
+    "tags": [
+      "常驻 Agent",
+      "工作协作",
+      "企业"
+    ],
+    "url": "https://openai.com/index/introducing-dots/"
+  },
+  {
+    "slug": "grok-bot",
+    "name": "Grok Bot",
+    "vendor": "xAI",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "xAI 推出的「AI 同事」团队，每个 Bot 有自己的持久云电脑，可直接登录用户既有的工具与网站（不依赖 API/MCP），多个 Bot 能并行分工、互相交接，只在需要决策时回来找人。2026-08 以早期 Beta 开放，需 SuperGrok Heavy 或 Cursor Ultra / Premium Teams 订阅。",
+    "features": [
+      "每 Bot 独立持久云电脑",
+      "真实会话登录工具",
+      "多 Bot 并行与交接",
+      "示范一次即可存为例行程序"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "iOS"
+    ],
+    "releaseDate": "2026-08",
+    "tags": [
+      "多智能体",
+      "数字同事",
+      "企业"
+    ],
+    "url": "https://x.ai/bot"
+  },
+  {
+    "slug": "cue",
+    "name": "Cue",
+    "vendor": "Manus",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "与 Manus 2.0 同期发布的个人 Agent 应用，给每个 Agent 配独立邮箱、电话号码、钱包和云电脑，可代接电话、收发邮件、在设定预算内付款，并在用户离线后继续把任务做完。支持把多个 Agent 拉进同一群聊分工协作。目前为邀请制早期体验，正式定价尚未公布。",
+    "features": [
+      "Agent 独立数字身份",
+      "代接电话与通话摘要",
+      "预算内自主付款",
+      "多 Agent 群聊协作"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端",
+      "移动端"
+    ],
+    "releaseDate": "2026-09",
+    "tags": [
+      "个人助理",
+      "数字身份",
+      "多智能体"
+    ],
+    "url": "https://cue.im"
+  },
+  {
+    "slug": "qwen-work",
+    "name": "千问办公 QwenWork",
+    "vendor": "阿里巴巴",
+    "category": "office",
+    "pricing": "freemium",
+    "summary": "阿里整合 QoderWork、MuleRun、悟空推出的一站式办公智能体平台，同时覆盖桌面端、云端与企业协同三类 Agent，已初步打通钉钉。支持把专业流程沉淀为可复用的「组织级 Skill」，并可生成网页应用与多模态内容。采用订阅 + 积分机制，公测期赠送积分。",
+    "features": [
+      "桌面 / 云端 / 企业协同三合一",
+      "组织级 Skill 复用",
+      "钉钉与文档流程打通",
+      "网页与多模态生成"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端"
+    ],
+    "releaseDate": "2026-08",
+    "tags": [
+      "办公",
+      "企业",
+      "钉钉"
+    ],
+    "url": "https://qwenwork.cn"
+  },
+  {
+    "slug": "doubao-work",
+    "name": "豆包工作",
+    "vendor": "字节跳动",
+    "category": "office",
+    "pricing": "freemium",
+    "summary": "字节面向生产力场景推出的独立 Agent 品牌，给目标就自主拆解、调用工具并交付文档、表格、PPT 等成品；可框选局部「指哪改哪」，授权后能操作浏览器与本机，长任务交给云电脑后台继续跑。与飞书深度打通，继承权限范围内的企业上下文。",
+    "features": [
+      "框选局部精准编辑",
+      "电脑与浏览器操作",
+      "云电脑长任务后台执行",
+      "飞书上下文与多 Agents 并行"
+    ],
+    "platforms": [
+      "桌面端",
+      "Web",
+      "移动端"
+    ],
+    "releaseDate": "2026-08",
+    "tags": [
+      "办公",
+      "飞书",
+      "企业"
+    ],
+    "url": "https://www.doubao.com/work"
+  },
+  {
+    "slug": "workbuddy",
+    "name": "WorkBuddy",
+    "vendor": "腾讯",
+    "category": "office",
+    "pricing": "freemium",
+    "summary": "腾讯云推出的全场景 AI 智能体桌面工作台，兼容 OpenClaw 技能体系，免部署安装即用。能理解自然语言、拆解多步任务、读写本地文件并交付可验收成果；支持通过微信、企业微信、QQ、飞书、钉钉远程下发指令，以及定时任务自动化。提供免费体验版与订阅版。",
+    "features": [
+      "本地文件读写与批量处理",
+      "OpenClaw 技能包兼容",
+      "IM 远程下发指令",
+      "定时任务与执行追踪"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "移动端"
+    ],
+    "releaseDate": "2026-03",
+    "tags": [
+      "桌面智能体",
+      "办公",
+      "自动化"
+    ],
+    "url": "https://www.workbuddy.cn"
+  },
+  {
+    "slug": "kimi-hosted-agents",
+    "name": "Kimi Hosted Agents",
+    "vendor": "月之暗面",
+    "category": "automation",
+    "pricing": "api",
+    "summary": "月之暗面 2026-11-05 正式发布的智能体托管服务（Harness as a Service），把 Agent 运行所需的沙箱、会话、工具调用与失败恢复做成云端服务，提供 7×24 托管环境，支持长程任务与多智能体协作。面向企业与开发者，按云沙箱时长 + 模型推理 + 插件调用计费；2026-09 曾面向企业认证用户开放 Beta。",
+    "features": [
+      "7×24 云端托管 Harness",
+      "长程任务与多智能体协作",
+      "独立沙箱 / 网络权限 / 执行审计",
+      "140+ Skills 与 30+ 插件"
+    ],
+    "platforms": [
+      "Web",
+      "API",
+      "CLI"
+    ],
+    "releaseDate": "2026-11",
+    "tags": [
+      "企业服务",
+      "托管运行时",
+      "按量计费"
+    ],
+    "url": "https://platform.kimi.com/docs/hosted-agents/overview"
+  },
+  {
+    "slug": "copilot-today",
+    "name": "Microsoft Copilot Today",
+    "vendor": "Microsoft",
+    "category": "office",
+    "pricing": "paid",
+    "summary": "微软在 Ignite 2026（11-17）推出的工作中枢，整合在 Copilot 应用与 Outlook 中，把邮件、日历、Teams 聊天、会议和任务汇总成统一的「今日待办」，并预先备好邮件草稿、日程调整建议与被遗漏的跟进。由 Today Brief 晨间简报与 Today Feed 实时信息流组成；目前仅为 Frontier 私有预览，价值包含在 Copilot 订阅许可中。",
+    "features": [
+      "Today Brief 个性化晨间简报",
+      "Today Feed 实时信息流",
+      "跨邮件 / 日历 / Teams 汇总",
+      "预生成草稿与日程建议"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端",
+      "移动端"
+    ],
+    "releaseDate": "2026-11",
+    "tags": [
+      "办公",
+      "私有预览",
+      "Microsoft 365"
+    ],
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/"
+  },
+  {
+    "slug": "stitch-loop",
+    "name": "Stitch Loop",
+    "vendor": "Google Labs",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "Google Labs 于 2026-11-18 发布的长程运行产品 Agent，连接 GitHub 代码库与线上实时指标，24/7 持续优化已上线的软件：发现问题、在隔离云沙箱里写代码、开出 PR 供人工审核后才合并。内置安全、延迟、可访问性三类 Loop，支持 180+ 集成与 MCP / CLI。目前为实验项目、全球候补名单制（Google AI Ultra 优先），尚未公布正式定价与 GA 时间。",
+    "features": [
+      "代码库 + 线上指标驱动优化",
+      "内置安全 / 延迟 / 可访问性 Loop",
+      "沙箱写码并开 GitHub PR",
+      "180+ 集成与 MCP / CLI 上下文"
+    ],
+    "platforms": [
+      "Web",
+      "CLI",
+      "Slack"
+    ],
+    "releaseDate": "2026-11",
+    "tags": [
+      "编程",
+      "实验项目",
+      "候补名单"
+    ],
+    "url": "https://stitch.google.com/loop"
   }
 ]

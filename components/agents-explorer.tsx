@@ -60,21 +60,27 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
 
   const list = useMemo(() => {
     const kw = q.trim().toLowerCase();
-    return agents.filter((a) => {
-      if (category !== "all" && a.category !== category) return false;
-      if (pricing !== "all" && a.pricing !== pricing) return false;
-      if (!kw) return true;
-      return [
-        a.name,
-        a.vendor,
-        a.summary,
-        a.tags.join(" "),
-        categoryLabels[a.category],
-      ]
-        .join(" ")
-        .toLowerCase()
-        .includes(kw);
-    });
+    return agents
+      .filter((a) => {
+        if (category !== "all" && a.category !== category) return false;
+        if (pricing !== "all" && a.pricing !== pricing) return false;
+        if (!kw) return true;
+        return [
+          a.name,
+          a.vendor,
+          a.summary,
+          a.tags.join(" "),
+          categoryLabels[a.category],
+        ]
+          .join(" ")
+          .toLowerCase()
+          .includes(kw);
+      })
+      // releaseDate 形如 "2026-09" 或 "2023"，字符串倒序即等价于时间倒序；
+      // 同月的保持稳定排序，不额外打乱录入顺序。
+      .sort((a, b) =>
+        String(b.releaseDate).localeCompare(String(a.releaseDate)),
+      );
   }, [agents, q, category, pricing]);
 
   const active =
@@ -171,6 +177,7 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
         <span>
           共 <span className="font-mono text-fg">{list.length}</span> 个产品
           {active > 0 && ` · ${active} 项筛选生效`}
+          <span className="ml-2 text-dim">· 按上线时间倒序</span>
         </span>
         <div className="flex items-baseline gap-3">
           {active > 0 && (
