@@ -1104,5 +1104,764 @@
       "候补名单"
     ],
     "url": "https://stitch.google.com/loop"
+  },
+  {
+    "slug": "openclaw",
+    "name": "OpenClaw",
+    "vendor": "OpenClaw",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "开源自托管的个人 AI 助理与消息网关（前身 Clawdbot），把 WhatsApp、Telegram、Slack、Discord、飞书等聊天渠道接到本地 Agent；一个 Gateway 统管会话、工具与事件，ClawHub 技能市场收录上万社区技能。MIT 许可。",
+    "features": [
+      "多渠道消息网关",
+      "本地优先常驻运行",
+      "ClawHub 技能市场",
+      "浏览器与画布工具"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Docker"
+    ],
+    "releaseDate": "2026-02",
+    "tags": [
+      "开源",
+      "个人助理",
+      "自托管",
+      "网关"
+    ],
+    "url": "https://openclaw.ai"
+  },
+  {
+    "slug": "hermes-agent",
+    "name": "Hermes Agent",
+    "vendor": "Nous Research",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "Nous Research 开源的自托管个人 Agent，主打持久记忆与自我进化：跨会话记住用户、把解题过程沉淀成可复用技能；内置 40+ 工具，可接 19+ 消息平台与多种隔离执行后端。MIT 许可。",
+    "features": [
+      "持久记忆与用户建模",
+      "自进化技能沉淀",
+      "多消息平台接入",
+      "多种隔离终端后端"
+    ],
+    "platforms": [
+      "Linux",
+      "macOS",
+      "Docker"
+    ],
+    "releaseDate": "2026-02",
+    "tags": [
+      "开源",
+      "个人助理",
+      "长期记忆",
+      "自托管"
+    ],
+    "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "slug": "nanoclaw",
+    "name": "NanoClaw",
+    "vendor": "nanocoai",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "OpenClaw 的轻量容器化替代品，在容器里运行 Agent 以隔离风险，接入 WhatsApp、Telegram、Slack、Discord、Gmail 等渠道，内置记忆与定时任务，基于 Anthropic Agents SDK。",
+    "features": [
+      "容器隔离执行",
+      "多渠道接入",
+      "内置记忆与定时任务",
+      "轻量部署"
+    ],
+    "platforms": [
+      "Linux",
+      "Docker"
+    ],
+    "releaseDate": "2026",
+    "tags": [
+      "开源",
+      "轻量",
+      "容器隔离",
+      "个人助理"
+    ],
+    "url": "https://github.com/nanocoai/nanoclaw"
+  },
+  {
+    "slug": "astrbot",
+    "name": "AstrBot",
+    "vendor": "AstrBotDevs",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "国产开源的一站式 IM Agent 编排平台，把 QQ、企业微信、飞书、钉钉、微信公众号、Telegram、Slack 等统一成事件层；内置 Agent、知识库、MCP 与 1000+ 插件，提供 WebUI 与沙箱执行。AGPL-3.0。",
+    "features": [
+      "十余个 IM 平台适配",
+      "插件市场与知识库",
+      "MCP 与 Agent 沙箱",
+      "WebUI 与桌面端"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Docker"
+    ],
+    "releaseDate": "2023-01",
+    "tags": [
+      "开源",
+      "国产",
+      "IM 机器人",
+      "自托管"
+    ],
+    "url": "https://github.com/AstrBotDevs/AstrBot"
+  },
+  {
+    "slug": "openhands",
+    "name": "OpenHands",
+    "vendor": "All Hands AI",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "开源自主编程平台（原 OpenDevin），把软件开发做成事件流 + Docker 沙箱：Agent 能改代码、跑命令、开浏览器、提 PR，全程可回放；SWE-bench 第一梯队，常被称作「开源 Devin」。",
+    "features": [
+      "仓库级自主开发",
+      "Docker 沙箱执行",
+      "GitHub Action 接入",
+      "会话可回放审计"
+    ],
+    "platforms": [
+      "Web",
+      "Docker",
+      "Linux"
+    ],
+    "releaseDate": "2024-07",
+    "tags": [
+      "开源",
+      "编码",
+      "自主 Agent",
+      "SWE-bench"
+    ],
+    "url": "https://github.com/All-Hands-AI/OpenHands"
+  },
+  {
+    "slug": "openmanus",
+    "name": "OpenManus",
+    "vendor": "MetaGPT 团队",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "MetaGPT 团队开源的通用 Agent，对标 Manus：自主拆解任务、调用工具、执行代码与浏览器操作，无需邀请码即可本地部署，是通用任务代理最活跃的开源复刻之一。",
+    "features": [
+      "任务自主拆解",
+      "代码与浏览器执行",
+      "工具调用",
+      "本地部署"
+    ],
+    "platforms": [
+      "Web",
+      "Linux",
+      "macOS"
+    ],
+    "releaseDate": "2025-03",
+    "tags": [
+      "开源",
+      "通用 Agent",
+      "任务代理",
+      "国产"
+    ],
+    "url": "https://github.com/mannaandpoem/OpenManus"
+  },
+  {
+    "slug": "opencode",
+    "name": "OpenCode",
+    "vendor": "anomalyco",
+    "category": "coding",
+    "pricing": "free",
+    "summary": "终端里的开源 AI 编码 Agent（原 sst/opencode），提供 TUI 界面、会话管理与多模型接入，可在本地或云端运行，主打模型无关与可替换。",
+    "features": [
+      "终端 TUI 界面",
+      "多模型接入",
+      "会话管理",
+      "本地 / 云端运行"
+    ],
+    "platforms": [
+      "CLI",
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "releaseDate": "2025",
+    "tags": [
+      "开源",
+      "编码",
+      "终端",
+      "Agent"
+    ],
+    "url": "https://github.com/anomalyco/opencode"
+  },
+  {
+    "slug": "autogpt",
+    "name": "AutoGPT",
+    "vendor": "Significant Gravitas",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "最早引爆「自主 Agent」概念的开源项目，把目标拆解成 think → plan → act 循环并自动执行；现已演进成带可视化积木编排、定时触发与多步路由的 Platform。",
+    "features": [
+      "目标自主拆解",
+      "可视化积木编排",
+      "定时触发",
+      "多步骤工作流"
+    ],
+    "platforms": [
+      "Web",
+      "Docker",
+      "Linux"
+    ],
+    "releaseDate": "2023-03",
+    "tags": [
+      "开源",
+      "先驱",
+      "任务自动化",
+      "工作流"
+    ],
+    "url": "https://github.com/Significant-Gravitas/AutoGPT"
+  },
+  {
+    "slug": "crewai",
+    "name": "CrewAI",
+    "vendor": "crewAI Inc",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "开源多智能体协作框架，把业务流程建模成一支 AI 团队：每个 Agent 有角色、目标与工具，按 Crew 顺序或层级分工；已摆脱 LangChain 依赖，另有 AMP 托管平台。",
+    "features": [
+      "角色化 Agent 定义",
+      "顺序 / 层级协作",
+      "工具集成",
+      "AMP 托管平台"
+    ],
+    "platforms": [
+      "Linux",
+      "macOS",
+      "Windows",
+      "API"
+    ],
+    "releaseDate": "2023",
+    "tags": [
+      "开源",
+      "多智能体",
+      "协作",
+      "框架"
+    ],
+    "url": "https://www.crewai.com"
+  },
+  {
+    "slug": "browser-use",
+    "name": "Browser Use",
+    "vendor": "Browser Use",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "让 Agent 真正操控浏览器的开源框架，把网页元素识别、点击与表单填写做成可调用能力；常与其他 Agent 组合完成订票、比价、填表等真实网页任务，另有云服务。",
+    "features": [
+      "网页元素语义识别",
+      "点击与表单操作",
+      "多步骤任务执行",
+      "可接入外部 Agent"
+    ],
+    "platforms": [
+      "Web",
+      "Linux",
+      "macOS",
+      "API"
+    ],
+    "releaseDate": "2024",
+    "tags": [
+      "开源",
+      "浏览器自动化",
+      "框架",
+      "工具调用"
+    ],
+    "url": "https://browser-use.com"
+  },
+  {
+    "slug": "gpt-researcher",
+    "name": "GPT Researcher",
+    "vendor": "assafelovic",
+    "category": "research",
+    "pricing": "free",
+    "summary": "开源深度研究 Agent，自主规划检索策略、并行抓取多来源并生成带引用的研究报告，适合做行业综述与事实核查，可配合本地模型与自定义检索源。",
+    "features": [
+      "自主检索规划",
+      "多来源并行抓取",
+      "带引用报告",
+      "可自定义检索源"
+    ],
+    "platforms": [
+      "Web",
+      "Linux",
+      "Docker"
+    ],
+    "releaseDate": "2023",
+    "tags": [
+      "开源",
+      "深度研究",
+      "检索",
+      "报告"
+    ],
+    "url": "https://github.com/assafelovic/gpt-researcher"
+  },
+  {
+    "slug": "open-webui",
+    "name": "Open WebUI",
+    "vendor": "Open WebUI",
+    "category": "chat",
+    "pricing": "freemium",
+    "summary": "最流行的自托管 AI 聊天界面，可接 Ollama、vLLM 与任意 OpenAI 兼容模型；内置 RAG 知识库、多用户管理和可委派后台任务的子代理，自定义许可允许免费自托管。",
+    "features": [
+      "本地 / 云端模型统一入口",
+      "RAG 知识库",
+      "多用户管理",
+      "子代理与工具调用"
+    ],
+    "platforms": [
+      "Web",
+      "Docker",
+      "Linux",
+      "PWA"
+    ],
+    "releaseDate": "2023",
+    "tags": [
+      "开源",
+      "自托管",
+      "本地模型",
+      "聊天界面"
+    ],
+    "url": "https://github.com/open-webui/open-webui"
+  },
+  {
+    "slug": "lobechat",
+    "name": "LobeChat",
+    "vendor": "lobehub",
+    "category": "chat",
+    "pricing": "freemium",
+    "summary": "开源聊天机器人框架与平台，支持多模型接入、插件与知识库，内置 Agent 市场与助手生态；可自托管，也有官方云服务与桌面端。",
+    "features": [
+      "多模型接入",
+      "插件与知识库",
+      "Agent 市场",
+      "自托管与桌面端"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端",
+      "Docker",
+      "移动端"
+    ],
+    "releaseDate": "2023",
+    "tags": [
+      "开源",
+      "聊天框架",
+      "插件生态",
+      "自托管"
+    ],
+    "url": "https://github.com/lobehub/lobe-chat"
+  },
+  {
+    "slug": "flowise",
+    "name": "Flowise",
+    "vendor": "FlowiseAI",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "低代码 AI 工作流与 Agent 构建平台，用拖拽节点串起 LLM、向量库、工具与记忆，快速搭出 RAG 问答和 Agent 流水线；Apache-2.0 开源，另有云服务。",
+    "features": [
+      "拖拽式节点编排",
+      "RAG 与向量库集成",
+      "Agent 流水线",
+      "自托管"
+    ],
+    "platforms": [
+      "Web",
+      "Docker",
+      "Linux"
+    ],
+    "releaseDate": "2023",
+    "tags": [
+      "开源",
+      "低代码",
+      "RAG",
+      "工作流"
+    ],
+    "url": "https://github.com/FlowiseAI/Flowise"
+  },
+  {
+    "slug": "open-interpreter",
+    "name": "Open Interpreter",
+    "vendor": "Open Interpreter",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "开源本地解释器，用自然语言在本机写代码、跑命令、操作文件与浏览器，把模型能力落到真实执行环境；默认展示代码待确认，强调本地优先。",
+    "features": [
+      "自然语言生成并执行代码",
+      "本机文件与命令操作",
+      "浏览器控制",
+      "执行前确认"
+    ],
+    "platforms": [
+      "CLI",
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "releaseDate": "2023",
+    "tags": [
+      "开源",
+      "本地执行",
+      "代码解释器",
+      "工具调用"
+    ],
+    "url": "https://github.com/OpenInterpreter/open-interpreter"
+  },
+  {
+    "slug": "metagpt",
+    "name": "MetaGPT",
+    "vendor": "geekan",
+    "category": "coding",
+    "pricing": "free",
+    "summary": "开源多智能体软件公司框架，把产品、架构、工程、测试等角色分工写进 SOP：一句需求就能驱动多个 Agent 产出 PRD、设计、代码与测试；也是 OpenManus 的底层团队框架。",
+    "features": [
+      "多角色分工协作",
+      "SOP 驱动流程",
+      "一句话生成项目",
+      "可扩展工具链"
+    ],
+    "platforms": [
+      "Linux",
+      "macOS",
+      "Windows",
+      "API"
+    ],
+    "releaseDate": "2023",
+    "tags": [
+      "开源",
+      "多智能体",
+      "软件工程",
+      "框架"
+    ],
+    "url": "https://github.com/geekan/MetaGPT"
+  },
+  {
+    "slug": "baidu-dumate",
+    "name": "百度搭子 DuMate",
+    "vendor": "百度",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "百度推出的通用智能体统一入口，把搜索 API、秒哒、伐谋等能力集成在一个系统里，协同完成搜索、编码、深度研究、数据分析与应用创建；自研 Harness 执行引擎保障长程任务不跑偏，2026-05 Create 大会亮相并同步上线移动端。",
+    "features": [
+      "统一入口通用智能体",
+      "搜索 / 编码 / 研究协同",
+      "自研 Harness 执行引擎",
+      "PC 与移动端实时互通"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端",
+      "iOS",
+      "Android"
+    ],
+    "releaseDate": "2026-05",
+    "tags": [
+      "国产",
+      "通用 Agent",
+      "长程任务",
+      "百度"
+    ],
+    "url": "https://dumate.baidu.com"
+  },
+  {
+    "slug": "miaoda",
+    "name": "秒哒 Miaoda",
+    "vendor": "百度",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "百度 AI 原生无代码应用生成平台，用自然语言直接生成可上线的应用；2026-05 发布 App 与企业版，新增 iOS 打包与投流优化，官方称其 90% 代码由自身自动生成，国内同类平台份额领先。",
+    "features": [
+      "自然语言生成应用",
+      "无代码可视化搭建",
+      "iOS 打包与投流",
+      "企业版团队协作"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "移动端"
+    ],
+    "releaseDate": "2026-05",
+    "tags": [
+      "国产",
+      "无代码",
+      "应用生成",
+      "百度"
+    ],
+    "url": "https://miaoda.baidu.com"
+  },
+  {
+    "slug": "baidu-yijing",
+    "name": "百度一镜",
+    "vendor": "百度",
+    "category": "video",
+    "pricing": "freemium",
+    "summary": "百度数字人智能体平台（原慧播星），从直播带货升级为覆盖直播、视频与实时互动的全场景数字人平台，支持双人对谈播客与 1 秒级微表情调控；海外版同步推出，主攻财经与泛知识赛道。",
+    "features": [
+      "全场景数字人",
+      "双人对谈播客",
+      "1 秒级微表情调控",
+      "海外版出海"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseDate": "2026-05",
+    "tags": [
+      "国产",
+      "数字人",
+      "视频创作",
+      "百度"
+    ],
+    "url": "https://yijing.baidu.com"
+  },
+  {
+    "slug": "codebuddy",
+    "name": "腾讯 CodeBuddy",
+    "vendor": "腾讯",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "腾讯云代码助手，覆盖 IDE 插件、CLI 与 Agent SDK；2026 年上线 Agent Home，支持智能体自主组队、频道任务板与常驻运行，还能通过企业收发消息，把编码 Agent 扩展成多智能体协作工作台。",
+    "features": [
+      "IDE / CLI 双形态",
+      "Agent Home 自主组队",
+      "频道任务板协作",
+      "企微消息联动"
+    ],
+    "platforms": [
+      "VS Code",
+      "JetBrains",
+      "CLI",
+      "Web"
+    ],
+    "releaseDate": "2025",
+    "tags": [
+      "国产",
+      "编码 Agent",
+      "多智能体",
+      "腾讯"
+    ],
+    "url": "https://www.codebuddy.cn"
+  },
+  {
+    "slug": "qoder",
+    "name": "Qoder",
+    "vendor": "阿里巴巴",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "阿里推出的 Coding Agent，面向真实仓库做代码理解、跨文件改动与任务执行；2026 WAIC 作为阿里「Agentic 时代全栈 AI」的编程代表展出，与钉钉 AI、秒悟共同构成办公与开发产品线。",
+    "features": [
+      "仓库级代码理解",
+      "跨文件任务执行",
+      "编程 Agent",
+      "阿里生态集成"
+    ],
+    "platforms": [
+      "桌面端",
+      "Web"
+    ],
+    "releaseDate": "2025-08",
+    "tags": [
+      "国产",
+      "编码 Agent",
+      "仓库理解",
+      "阿里"
+    ],
+    "url": "https://qoder.com"
+  },
+  {
+    "slug": "xingchen-cowork",
+    "name": "讯飞星辰 Cowork",
+    "vendor": "科大讯飞",
+    "category": "office",
+    "pricing": "paid",
+    "summary": "科大讯飞面向企业的协作智能体，2026 WAIC 与星火 AIPC、阡陌智能客服一同作为企业级产品线展出；承接星火大模型的语音与知识能力，落到办公协同与业务流程。",
+    "features": [
+      "企业级协作智能体",
+      "星火模型驱动",
+      "办公流程集成",
+      "私有化部署"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端"
+    ],
+    "releaseDate": "2026-07",
+    "tags": [
+      "国产",
+      "企业办公",
+      "协作",
+      "讯飞"
+    ],
+    "url": "https://www.iflytek.com"
+  },
+  {
+    "slug": "amoo",
+    "name": "阶跃 Amoo",
+    "vendor": "阶跃星辰",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "阶跃星辰的个人智能体，随大模型原生智能体手机 STEPX Neo 于 2026-07 亮相；能识屏理解意图，联动携程规划机酒行程、调用支付宝完成操作，主打本地生活与出行场景的端侧智能体交互。",
+    "features": [
+      "识屏意图理解",
+      "差旅行程规划",
+      "支付宝联动",
+      "端侧智能体"
+    ],
+    "platforms": [
+      "移动端",
+      "iOS",
+      "Android"
+    ],
+    "releaseDate": "2026-07",
+    "tags": [
+      "国产",
+      "个人助理",
+      "端侧 Agent",
+      "阶跃"
+    ],
+    "url": "https://www.stepfun.com"
+  },
+  {
+    "slug": "gemini-agent",
+    "name": "Gemini agent",
+    "vendor": "Google",
+    "category": "office",
+    "pricing": "paid",
+    "summary": "Google Cloud 在 Gemini at Work 2026 推出的企业级通用工作智能体，首次提出「Coworker Agent」概念：可拥有独立企业身份、专属邮箱与日历，充当项目经理或财务分析师，并自动按任务匹配最优模型、控制成本。",
+    "features": [
+      "Coworker 同事智能体",
+      "独立企业身份",
+      "跨模型自动选择",
+      "Workspace 深度集成"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "releaseDate": "2026-10",
+    "tags": [
+      "企业办公",
+      "通用 Agent",
+      "数字同事",
+      "Google"
+    ],
+    "url": "https://cloud.google.com/gemini-enterprise"
+  },
+  {
+    "slug": "claude-duet",
+    "name": "Claude Duet",
+    "vendor": "Anthropic",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "Anthropic 2026-10 发布的主动式智能体，基于 Opus 5.5 驱动；不等用户下指令就能主动推进工作，Claude Cowork 的沙箱与推理随后迁到云端，让长任务不再因本机休眠中断。",
+    "features": [
+      "主动式任务推进",
+      "Opus 5.5 驱动",
+      "云端沙箱运行",
+      "长任务后台续跑"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端"
+    ],
+    "releaseDate": "2026-10",
+    "tags": [
+      "主动 Agent",
+      "长程任务",
+      "Anthropic",
+      "云端运行"
+    ],
+    "url": "https://claude.ai"
+  },
+  {
+    "slug": "perplexity-comet",
+    "name": "Perplexity Comet",
+    "vendor": "Perplexity",
+    "category": "research",
+    "pricing": "freemium",
+    "summary": "Perplexity 推出的 AI 原生浏览器，2026-03 全球免费开放；把带引用的问答与多智能体研究能力直接嵌进浏览过程，边看网页边做调研、总结与比价。",
+    "features": [
+      "AI 原生浏览器",
+      "多智能体调研",
+      "带引用问答",
+      "网页内总结"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端",
+      "iOS",
+      "Android"
+    ],
+    "releaseDate": "2026-03",
+    "tags": [
+      "浏览器",
+      "研究检索",
+      "多智能体",
+      "免费"
+    ],
+    "url": "https://www.perplexity.ai/comet"
+  },
+  {
+    "slug": "chatgpt-space",
+    "name": "ChatGPT Space",
+    "vendor": "OpenAI",
+    "category": "office",
+    "pricing": "paid",
+    "summary": "OpenAI 在 DevDay 2026 推出的生产力平台，面向办公场景，与全天候个人助手 dots 结合后可把 Agent 嵌进日常工作流的文档、邮件与日程中。",
+    "features": [
+      "办公生产力平台",
+      "与 dots 联动",
+      "工作流嵌入",
+      "跨应用上下文"
+    ],
+    "platforms": [
+      "Web",
+      "桌面端"
+    ],
+    "releaseDate": "2026-09",
+    "tags": [
+      "办公",
+      "工作流",
+      "OpenAI",
+      "Agent 平台"
+    ],
+    "url": "https://openai.com"
+  },
+  {
+    "slug": "agent-365",
+    "name": "Microsoft Agent 365",
+    "vendor": "Microsoft",
+    "category": "office",
+    "pricing": "paid",
+    "summary": "微软 2026 年推出的智能体治理层，面向 Microsoft 365 体系集中管理、监控与保护组织内的 Agent；按用户席位计费，把分散的助手纳入统一身份、权限与审计框架。",
+    "features": [
+      "Agent 统一治理",
+      "身份与权限管理",
+      "运行审计监控",
+      "M365 生态集成"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "releaseDate": "2026-04",
+    "tags": [
+      "企业",
+      "Agent 治理",
+      "Microsoft 365",
+      "安全合规"
+    ],
+    "url": "https://www.microsoft.com/en-us/microsoft-365/agent-365"
   }
 ]

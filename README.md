@@ -43,7 +43,7 @@ components/
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
   models.json        51 个模型（价格、上下文、标签；21 个带出处的跑分）
-  agents.json        43 个 Agent 产品
+  agents.json        71 个 Agent 产品
   news.json          人工资讯条目
   news.auto.json     采集器产出（配置每天 08:10 / 20:10 跑批）
   news.zh.json       英文资讯的中文译稿字典
@@ -116,6 +116,8 @@ npm run collect && npm run build                     # 正式采集并重建
 - 设计系统三期：对比度 / 语义色 / 键盘焦点 / 容器统一 → 字号体系与内容层级 → 筛选器、卡片密度、对比表移动端与 a11y
 - 移动端汉堡导航、深浅主题切换（记住选择）、采集超时提示、SEO 基建（sitemap / robots / OG）
 - 筛选状态回写 URL、排序下拉、`?pricing=` 恢复、Agent 写作类目与 2026 新品
+- 补齐 16 个开源 Agent：OpenClaw / Hermes Agent / NanoClaw / AstrBot / OpenHands / OpenManus / OpenCode / AutoGPT / CrewAI / Browser Use / GPT Researcher / Open WebUI / LobeChat / Flowise / Open Interpreter / MetaGPT
+- 再补 12 个国产与 2026 新品：百度搭子 DuMate / 秒哒 / 百度一镜 / 腾讯 CodeBuddy / Qoder / 讯飞星辰 Cowork / 阶跃 Amoo / Gemini agent / Claude Duet / Perplexity Comet / ChatGPT Space / Microsoft Agent 365
 
 ## 下一步（可选）
 
