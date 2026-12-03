@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "note": "英文来源条目的中文译稿，按条目 id 索引；采集新增条目未收录时页面回落显示英文原文。",
   "items": {
     "56ed04547c65": {
@@ -237,6 +237,86 @@
     "61c7fab078a9": {
       "titleZh": "面向复杂性偏移下涌现语言的测试时适应",
       "summaryZh": "arXiv:2611.37985v1 关注涌现通信研究：指称游戏已实现高度协调并诱导出类语言的离散协议，本文探索复杂性偏移下的测试时适应。"
+    },
+    "cf4c73d79350": {
+      "titleZh": "Intuit 与 OpenAI 打造 NightFalcon 保障复杂工作流安全",
+      "summaryZh": "NightFalcon 结合 Intuit 的业务上下文与 OpenAI 的网络能力，实现调查自动化并指导修复。"
+    },
+    "89c5d2b005a4": {
+      "titleZh": "VisionPsy2：推动端侧 VLM 迈向 10 亿参数以下新前沿",
+      "summaryZh": "旗舰模型 VisionPsy2-850M 在 26 个多模态基准上平均得分 69.30，为参数量低于 4B 的 VLM 中最高。"
+    },
+    "7aa504d0fd74": {
+      "titleZh": "在受损语言模型中将词汇提取与语义控制分离",
+      "summaryZh": "该研究探讨语义痴呆与语义失语症在相同语义任务上受损时，其临床标志反映的是知识丧失还是其他机制。"
+    },
+    "00762f252219": {
+      "titleZh": "DualBO：面向提示搜索的多样性感知候选生成与语义-行为耦合贝叶斯优化",
+      "summaryZh": "针对黑盒提示优化中候选生成质量与候选选择可靠性两大限制，提出多样性感知生成与语义-行为耦合的贝叶斯优化方法。"
+    },
+    "2b0f76eeba36": {
+      "titleZh": "先想象再回答：多轮对话的推理时规划",
+      "summaryZh": "针对经 RLHF 训练的语言模型在固定参数部署下难以优化多轮对话整体质量的问题，提出推理时规划方法。"
+    },
+    "ba5eb089af4c": {
+      "titleZh": "DR Tulu 2：为深度研究智能体扩展模拟环境",
+      "summaryZh": "针对深度研究智能体长程强化学习难以扩展、实时网络搜索 API 调用拖慢长回合的问题，扩展模拟环境以支持训练。"
+    },
+    "76ef34384ea1": {
+      "titleZh": "面向德语的 Coh-Metrix：多层级文本分析资源的开发、验证与跨语言评估",
+      "summaryZh": "arXiv:2612.02824v1 新论文，介绍德语版 Coh-Metrix 多层级文本分析资源的开发、验证与跨语言评估。"
+    },
+    "52b056092bd1": {
+      "titleZh": "虚假 Lean 4 报告下的语言模型：初始决策与最终证明",
+      "summaryZh": "arXiv:2612.02471v1 新论文研究当证明助手校验正确但界面显示错误结果时，语言模型如何应对这类虚假 Lean 4 报告。"
+    },
+    "7191a56825b2": {
+      "titleZh": "通往智能的一条可能路径",
+      "summaryZh": "arXiv:2612.02533v1 新论文探讨神经架构如何同时支持连贯计算与远距离概念关联，并提出一条可能路径。"
+    },
+    "4cb3ea124cec": {
+      "titleZh": "语言模型作为真实世界健康数据的盲估计器",
+      "summaryZh": "arXiv:2612.02538v1 新论文测试大语言模型在缺乏可查数字时对定量健康事实的估计能力，而非仅考察对已发表数值的回忆。"
+    },
+    "a5aeccc31464": {
+      "titleZh": "仅看答案准确率测错了构念：面向可信奥数评测的反猜测验证缺口协议",
+      "summaryZh": "arXiv:2612.02543v1 新论文指出仅看答案准确率在奥数题上测错了构念，并提出反猜测的验证缺口协议以提升评测可信度。"
+    },
+    "21a9f7417293": {
+      "titleZh": "两个词看多模态 AI 检测",
+      "summaryZh": "arXiv:2612.02621v1 新论文关注 AI 生成的文本、图像、音频与视频难以被人工识别，使自动化检测成为实际需求。"
+    },
+    "f2921a416040": {
+      "titleZh": "对前沿智能的需求",
+      "summaryZh": "OpenAI Economic Research 探讨了企业对前沿推理模型的使用如何增长，以及使用情况在不同角色和能力之间的差异。"
+    },
+    "94e1925493f4": {
+      "titleZh": "Leave a Nest 的 CIO 如何用他的 dot 发现过时的幻灯片",
+      "summaryZh": "研讨会前一天，George Yoshida 的 dot 发现了一张过时的幻灯片。这位 Leave a Nest 的 CIO 分享了 dot 如何帮助他处理 Slack 中的 IT 请求。"
+    },
+    "a7ba952ed867": {
+      "titleZh": "OpenAI 与 Salesforce 扩大合作，将 Salesforce 工作流引入 ChatGPT 和 dots",
+      "summaryZh": "OpenAI 与 Salesforce 扩大合作，通过更新后的插件将销售、营销和收入运营工作流引入 ChatGPT 和 dots。"
+    },
+    "97eeb16efc6f": {
+      "titleZh": "关于向后量子密码学过渡的联合声明",
+      "summaryZh": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 支持美国呼吁加快采用 NIST 的后量子密码学标准。"
+    },
+    "257bab04e1f6": {
+      "titleZh": "GoDaddy 如何将 OpenAI Daybreak 融入日常安全工作",
+      "summaryZh": "GoDaddy 使用 OpenAI Daybreak 加速代码审查和漏洞分类，加强红队测试，并将安全测试整合到产品开发中。"
+    },
+    "472e764eb88a": {
+      "titleZh": "将 dots 带给更多 ChatGPT 用户",
+      "summaryZh": "dots 现已面向全球 ChatGPT Plus 用户开放。获得一个主动式助手，处理日常任务、跨应用工作，并在家中和工作中提供帮助。"
+    },
+    "f9f78bf75028": {
+      "titleZh": "Momentic 构建随产品变化而调整的软件测试",
+      "summaryZh": "Momentic 的智能体使用 GPT-6.2 Sol 和 GPT-6 Luna 测试工作流、排查应用缺陷、诊断故障等，让工程师腾出精力专注于构建。"
+    },
+    "622a06fa28d8": {
+      "titleZh": "推出 MolmoWeb 2：通过强化学习推进开放视觉网页智能体",
+      "summaryZh": "MolmoWeb 2 是一系列视觉网页智能体，可直接处理长周期浏览任务，并为开发者构建自己的智能体提供起点。"
     }
   }
 }

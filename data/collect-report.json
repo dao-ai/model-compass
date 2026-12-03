@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:45:33.421Z",
+  "updatedAt": "2026-12-03T15:01:21.353Z",
   "sources": [
     {
       "id": "openai",
@@ -7,9 +7,9 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "fetched": 8,
-      "kept": 4,
+      "kept": 8,
       "filtered": 0,
-      "ms": 204
+      "ms": 286
     },
     {
       "id": "deepmind",
@@ -19,7 +19,7 @@
       "fetched": 6,
       "kept": 4,
       "filtered": 0,
-      "ms": 139
+      "ms": 109
     },
     {
       "id": "huggingface",
@@ -27,9 +27,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
       "fetched": 6,
-      "kept": 2,
+      "kept": 4,
       "filtered": 0,
-      "ms": 225
+      "ms": 195
     },
     {
       "id": "simonwillison",
@@ -39,7 +39,7 @@
       "fetched": 4,
       "kept": 0,
       "filtered": 4,
-      "ms": 111
+      "ms": 136
     },
     {
       "id": "arxiv-cl",
@@ -49,7 +49,7 @@
       "fetched": 5,
       "kept": 5,
       "filtered": 0,
-      "ms": 118
+      "ms": 94
     },
     {
       "id": "arxiv-ai",
@@ -59,7 +59,7 @@
       "fetched": 5,
       "kept": 5,
       "filtered": 0,
-      "ms": 82
+      "ms": 83
     },
     {
       "id": "qbitai",
@@ -67,9 +67,9 @@
       "url": "https://www.qbitai.com/wp-json/wp/v2/posts?per_page=8&_fields=id,link,title,excerpt,content,date",
       "status": "ok",
       "fetched": 6,
-      "kept": 5,
+      "kept": 6,
       "filtered": 0,
-      "ms": 2064
+      "ms": 2063
     },
     {
       "id": "infoq-cn",
@@ -77,9 +77,9 @@
       "url": "https://www.infoq.cn/feed",
       "status": "ok",
       "fetched": 4,
-      "kept": 4,
-      "filtered": 0,
-      "ms": 938
+      "kept": 3,
+      "filtered": 1,
+      "ms": 1213
     }
   ]
 }
