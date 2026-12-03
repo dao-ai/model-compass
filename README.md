@@ -11,39 +11,55 @@ npm run build    # 生产构建（会做类型检查 + 静态生成）
 npm run start    # 启动生产服务
 ```
 
+静态导出（GitHub Pages 实际用的产物）：
+
+```bash
+NEXT_EXPORT=1 npx next build   # 生成 out/
+```
+
+> 本机构建前先把 `.next` / `out` **移动归档到 /tmp（不要删除）**：Next 清理旧产物时会触发环境的批量删除保护而失败。
+
 ## 目录结构
 
 ```
 app/
-  layout.tsx              全局布局：导航 + 页脚 + 元信息
-  page.tsx                首页：Hero / 搜索 / 热门模型 / Agent / 对比入口 / 动态
-  models/page.tsx         模型库（筛选 + 搜索，客户端交互）
-  models/[slug]/page.tsx  模型详情（SSG，build 时生成全部页面）
-  agents/page.tsx         Agent 库（按场景 + 付费模式筛选）
+  layout.tsx              全局布局：导航 + 页脚 + 深浅主题 + 元信息
+  page.tsx                首页：Hero / 搜索 / 模型速览 / Agent / 对比入口 / 动态 / 数据说明
+  models/page.tsx         模型库（筛选 + 搜索 + 排序，客户端交互）
+  models/[slug]/page.tsx  模型详情（SSG：价格卡 + 跑分 + 价格规格对比 + 竞品）
+  agents/page.tsx         Agent 库（场景 + 付费模式筛选、排序）
   agents/[slug]/page.tsx  Agent 详情
-  news/page.tsx           资讯时间线（按月分组，?cat= 分类筛选）
-  compare/page.tsx        模型对比（最多 4 个并排）
+  news/page.tsx           资讯时间线（按月分组，?cat= / ?src= / ?order= 筛选）
+  compare/page.tsx        模型对比（最多 4 个并排，可导出 PNG）
   resources/page.tsx      学习资源
+  sources/page.tsx        采集源健康状态 + 跑批时效提示
+  sitemap.ts / robots.ts / opengraph-image.tsx / not-found.tsx   SEO 与 404
 components/
-  site-nav.tsx / site-footer.tsx
-  model-card.tsx / agent-card.tsx      卡片与 Tag、开源状态点
-  models-explorer.tsx / agents-explorer.tsx   列表页交互
-  compare-board.tsx                    对比面板
+  site-nav.tsx / site-footer.tsx          桌面导航与页脚
+  mobile-nav.tsx / theme-toggle.tsx       移动端汉堡导航、深浅主题切换
+  model-card.tsx / agent-card.tsx         同构卡片（Tag、开源状态点、两格数据）
+  models-explorer.tsx / agents-explorer.tsx   列表页交互（筛选 / 排序 / URL 回写）
+  compare-board.tsx / model-matrix.tsx / peer-strip.tsx   对比面板与竞品条
+  news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
-  models.json        51 个模型（含价格、上下文、标签、部分跑分 benchmarks）
-  agents.json        30 个 Agent 产品
+  models.json        51 个模型（价格、上下文、标签；21 个带出处的跑分）
+  agents.json        43 个 Agent 产品
   news.json          人工资讯条目
-  news.auto.json     采集器产出（每 12 小时更新）
+  news.auto.json     采集器产出（配置每天 08:10 / 20:10 跑批）
   news.zh.json       英文资讯的中文译稿字典
+  collect-report.json 每个源的成功 / 失败 / 耗时
   resources.json     学习资源
-  sources.json       采集源配置
+  sources.json       采集源配置（12 个源，8 启用 / 4 停用）
+  *.ts               类型与字典（models / agents / resources / news）
 lib/
   types.ts       全部数据结构定义
   format.ts      上下文长度、日期格式化
-  store.ts       读 data/*.json 的薄封装（页面只依赖这里）
   price.ts       价格归一成「每百万 tokens」
+  store.ts       读 data/*.json 的薄封装（页面只依赖这里）
   peers.ts       同代竞品口径（详情页与对比页共用）
-  news.ts        人工 + 自动资讯合并，按日期倒序
+  news.ts        人工 + 自动资讯合并、均衡版与统计
+  balance.ts     来源 / 分类均衡排序（news-view 与首页共用）
+  site.ts        站点常量（SITE_ORIGIN 等，SEO 基建）
 ```
 
 ## 资讯自动采集
@@ -53,9 +69,11 @@ data/sources.json        源配置：url、kind、关键词门槛、每源条数
 scripts/collect.mjs      采集器：拉取 → 关键词过滤 → 归类 → 去重 → 写文件
 data/news.auto.json      自动条目（采集产物，可提交进 git）
 data/collect-report.json 每个源的成功/失败/无更新与耗时
-lib/news.ts              人工条目 + 自动条目合并，按日期倒序
+lib/news.ts              人工条目 + 自动条目合并、均衡版与统计
 app/sources/page.tsx     采集源健康状态页
 .github/workflows/collect.yml  每天 08:10 / 20:10 自动跑批并提交
+.github/workflows/deploy-pages.yml  push 或 collect-news 完成后重新发布 Pages
+                                   （采集由 GITHUB_TOKEN 推送，不会触发 push 事件，故需 workflow_run 跟随）
 ```
 
 ```bash
@@ -73,7 +91,7 @@ npm run collect && npm run build                     # 正式采集并重建
 5. 适配器：RSS/Atom 与 WordPress REST（`type: "wp"`，量子位用这条，直接拿正文首段做摘要）
 6. 摘要补全：源不提供摘要时回原文取 meta description 或正文首段，并过滤导航、cookie、署名等套话
 7. UA 策略：`userAgent: "browser"` 用于只认浏览器 UA 的站点（InfoQ 中文站），其余默认带 Bot 标识
-8. 单源失败不影响其他源，失败会记进 report 并在 /sources 页面显示
+8. 单源失败不影响其他源，失败会记进 report 并在 /sources 页面显示；跑批超时会由 `components/collect-freshness.tsx` 在页面上标黄 / 标红提示
 
 ## 怎么新增一条数据
 
@@ -81,21 +99,31 @@ npm run collect && npm run build                     # 正式采集并重建
    `slug` 用英文短横线命名，它同时是详情页 URL。
 2. 存盘后 dev 刷新就能看到，`npm run build` 会自动为新条目生成详情页，不用改页面代码。
 3. 发布：`.\deploy.ps1 -Message "add: xxx" -Include "data/models.json"`。
-4. 新增类型/场景时，同步更新 `data/models.ts`（字典所在处）里的 `modelTypeLabels` / `categoryLabels`，
+4. 新增类型 / 场景时同步更新字典：模型类型 `modelTypeLabels` 在 `data/models.ts`，场景 `categoryLabels` 在 `data/agents.ts`；
    筛选器会自动多出一个按钮。
 
 ## 设计约定
 
-- 暗色优先：`--color-ink` 打底，`--color-panel` 承载卡片，`--color-brand` 只用于强调。
-- 每个卡片只放能帮助决策的信息：定位、关键规格、标签，不放营销语。
-- 价格一律标注「参考值」，避免被当成实时报价。
+- 深浅双主题：默认深色（`app/layout.tsx` 的 `data-theme="dark"`），`app/globals.css` 用 CSS 变量切换；`theme-toggle.tsx` 把选择存 localStorage，首屏有防闪烁脚本。
+- 色彩：`--color-ink` 打底，`--color-panel` 承载卡片，`--color-brand` 只用于强调；状态用语义色 `--color-retired` / `--color-legacy`，跟随主题变化，不用硬编码的 Tailwind 常量色。
+- 字号只用 7 级语义 token（`caption / label / note / body / section / title / display`）＋ 首页 Hero 专用的 `hero`，不写任意 px；容器统一 `.page-shell`（1280px）/ `.page-prose`（768px）。
+- 可访问性：全局 `:focus-visible` 焦点环、表格 `scope` 与 `sr-only` caption、`prefers-reduced-motion`；卡片 hover 只在 `@media (hover: hover)` 生效，避免触屏点击后粘住。
+- 每个卡片只放能帮助决策的信息：定位、关键规格、标签，不放营销语；模型卡与 Agent 卡结构同构。
+- 价格一律标注「整理参考值」，按「原始写法 + 每百万 tokens 折算」双轨呈现，并提示以厂商官网为准，避免被当成实时报价。
+
+## 近期已完成
+
+- 设计系统三期：对比度 / 语义色 / 键盘焦点 / 容器统一 → 字号体系与内容层级 → 筛选器、卡片密度、对比表移动端与 a11y
+- 移动端汉堡导航、深浅主题切换（记住选择）、采集超时提示、SEO 基建（sitemap / robots / OG）
+- 筛选状态回写 URL、排序下拉、`?pricing=` 恢复、Agent 写作类目与 2026 新品
 
 ## 下一步（可选）
 
-- 接更多厂商 changelog 源，扩大自动资讯覆盖
-- 模型数据刷新：部分条目的 `updated` 还停在 2025 年（带「上一代」标签），只有 13/51 有跑分
+- 接更多厂商 changelog 源，扩大自动资讯覆盖；4 个停用源里有 2 个因反爬需自建 RSSHub 路由
+- 模型数据刷新：**24/51** 个模型 `updated` 停在 2025 年，**21/51** 有带出处的跑分（image / video / audio / code / embedding 五类暂无统一基准）
+- 2 个 Agent 的 `releaseDate` 只写了年份（`xiezuocat: 2020`、`ibiling: 2023`），格式待统一
+- 采集调度实测常有延迟 / 漏跑，可继续观察稳定性；翻译 API 未配置时新增英文条目会回落显示原文
 - 搜索换 Fuse.js 或 Meilisearch，支持模糊与拼音
-- 移动端导航：`site-nav.tsx` 在小屏隐藏了菜单，缺汉堡入口
 - 绑自有域名 + CDN（现已部署在 GitHub Pages：`dao-ai.github.io/model-compass`）
 
 ### 资讯排序：来源 + 分类均衡
