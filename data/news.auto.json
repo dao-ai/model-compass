@@ -1,6 +1,183 @@
 {
-  "updatedAt": "2026-12-04T13:26:01.166Z",
+  "updatedAt": "2026-12-05T07:33:42.887Z",
   "items": [
+    {
+      "id": "54e552dc6a9e",
+      "date": "2026-12-05",
+      "title": "最新研究：失眠怕不是缺维D了",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "晚上翻来覆去总睡不着？你可能是缺维D了。 全球顶尖的公共卫生学院、约翰斯·霍普金斯大学布隆伯格公共卫生学院最新公布的一项研究发现： 体内维生素D水平越高的人，通常睡得越久；而且就算半夜醒了，也能更快重新入睡。 相反，那些缺乏维D的人，睡眠质量可能会更差。 该研究由长期深耕认知衰老研究的约翰斯·霍普金斯大学博士生 Diefei Chen， 与长期研究睡眠及阿尔茨海默病的知名教授…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515422.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "f1ef9dab3b44",
+      "date": "2026-12-05",
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "黄仁勋复职，硅谷一片叫好。 之前就签过请愿书、力挺老黄回归的马斯克说，「错误已经纠正」。 奥特曼更省事，直接喊了一声「Jensen！」。 但就在英伟达宣布黄仁勋复职的前一天，《华盛顿邮报》翻出了一笔旧账。 据一名前员工回忆， Anthropic联合创始人兼CEO达里奥·阿莫代伊（Dario Amodei）曾在全员会上说黄仁勋「贪婪」。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515393.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "49e8d2e4f10f",
+      "date": "2026-12-05",
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "现在的人形机器人，不仅不是未来的最终形态，甚至最好的宿命就是「进火炉」！ 这话可不是外行说的，已经有具身智能第一梯队的明星玩家这么做了。 美国人形机器人公司Figure AI，今年10月退役了一批第二代机器人。 退役方式致敬电影《终结者》：让机器人自己走到芬兰一家钢厂的电弧炉边，纵身跳进约1500℃的滚滚钢水中。 Figure AI官网 而在刚刚过去的 LIMX DAY 上，…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515122.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "531481236de3",
+      "date": "2026-12-05",
+      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "说好的千禧年大奖100万美元，如今黎曼猜想被Claude证明了，钱该发吗？ 克雷数学研究所正在为此头疼。 对于这个问题，所长Martin Bridson在最新的访谈节目上表示研究所需要先确认问题是否真正解决，再讨论成果归属。 但无论如何， 只要难题解决，钱就会发出去 。 不过，他也为AI参与解决黎曼猜想感到失落。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515109.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "191b5d7a6dcd",
+      "date": "2026-12-05",
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "category": "release",
+      "source": "量子位",
+      "summary": "炸裂，就在英伟达身处全球科技舆论风暴最中心的节骨眼上—— 老黄最值钱的护城河 CUDA ，在Github上被开源了…… 更准确说，是 英伟达、高通、博通 三家的GPU，都被一次性被开源，甚至还原生兼容。 这个名为EwokOS的项目，这两天在多个开发者社区曝出。 连带着的，还有一套名字相当贴脸开大的CUDA兼容框架：KUDA。（杀人诛心.jpg）…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515097.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "d9656ea49755",
+      "date": "2026-12-05",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "7b2b052ce752",
+      "date": "2026-12-05",
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "f276aad86765",
+      "date": "2026-12-05",
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "京东零售高级算法专家刘聪聪已确认出席 “ Post-Training Engineering｜数据、奖励与模型能力塑造 ” 专题，并发表题为 《 电商广告模型的生成式演进与后训练实践 》 的主题分享。电商广告模型在规模化过程中面临反馈噪声大、显式偏好难构造、长短期兴趣建模复杂，以及语义共享不足、长期价值难对齐等问题。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "bfdb976022f1",
+      "date": "2026-12-05",
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "Anthropic 在 Claude Code 中推出实验性功能 Code Mode（代码模式）：模型不再依次单独发起 Bash、读取、编辑等工具调用，而是通过编写 JavaScript 来驱动工具执行。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "9d2088865661",
+      "date": "2026-12-04",
+      "title": "Expanding AI access for California’s public servants",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "6c7d117aaa8b",
+      "date": "2026-12-04",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "category": "tool",
+      "source": "OpenAI News",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "ebae6aa04aa0",
+      "date": "2026-12-04",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "The best open robot models were built on large GPUs. π0.5, released by Physical Intelligence, has 3.62 billion parameters in its released checkpoint. That is a lot to fit on embedded hardware, and…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
     {
       "id": "dbb2285f26a4",
       "date": "2026-12-04",
@@ -701,179 +878,6 @@
       "link": "https://openai.com/index/expanding-our-salesforce-partnership",
       "auto": true,
       "sourceId": "openai"
-    },
-    {
-      "id": "97eeb16efc6f",
-      "date": "2026-12-02",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "257bab04e1f6",
-      "date": "2026-12-02",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/godaddy",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "472e764eb88a",
-      "date": "2026-12-02",
-      "title": "Bringing dots to more people in ChatGPT",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "f9f78bf75028",
-      "date": "2026-12-02",
-      "title": "Momentic builds software tests that adapt as products change",
-      "category": "tool",
-      "source": "OpenAI News",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/momentic",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "622a06fa28d8",
-      "date": "2026-12-02",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "category": "release",
-      "source": "Hugging Face Blog",
-      "summary": "Today, we’re introducing MolmoWeb 2 , a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own.",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/allenai/molmoweb2",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "76730bfe097e",
-      "date": "2026-12-02",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Multilingual Challenges for Voice Agents Some voice agent challenges are language-agnostic, such as calling the correct tools and managing turn-taking. Others, however, depend on the language being…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "d477ee79a8a9",
-      "date": "2026-12-02",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/voice-code-bench",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "16ff9e68f22e",
-      "date": "2026-12-02",
-      "title": "Benchmarking Neural Networks on Formal Language Classes",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.00199v1 Announce Type: new Abstract: Understanding the computational abilities of neural networks is key to predicting their performance on real-world tasks, and formal language theory…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.00199",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "2d8b6ca5fe42",
-      "date": "2026-12-02",
-      "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.00242v1 Announce Type: new Abstract: Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.00242",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "7781d1aa03c6",
-      "date": "2026-12-02",
-      "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.00254v1 Announce Type: new Abstract: Defenses against jailbreak and prompt injection attacks on large language models are compared by their attack success rates, which mean little if the…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.00254",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "0dab86c80a0e",
-      "date": "2026-12-02",
-      "title": "Trustworthy AI for Aviation Safety: Ontology-Defined Graph Learning, Cross-Dataset Reliability, and Confidence-Based Human Oversight",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.00376v1 Announce Type: new Abstract: Reliable artificial intelligence (AI) for safety-critical engineering requires accurate predictions and uncertainty-aware decision mechanisms that…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.00376",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "575ffc8c6034",
-      "date": "2026-12-02",
-      "title": "Do LLMs Know What They Have Seen?",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.00380v1 Announce Type: new Abstract: When a language model says a claim sounds familiar, has it learned the fact? This matters whenever a system lets that judgment decide whether to trust…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.00380",
-      "auto": true,
-      "sourceId": "arxiv-cl"
     }
   ]
 }

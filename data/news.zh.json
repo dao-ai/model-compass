@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "note": "英文来源条目的中文译稿，按条目 id 索引；采集新增条目未收录时页面回落显示英文原文。",
   "items": {
     "56ed04547c65": {
@@ -381,6 +381,18 @@
     "d477ee79a8a9": {
       "titleZh": "Voice Code Bench 加入 Open ASR 排行榜",
       "summaryZh": "我们正通过开源和开放科学推动人工智能的进步与民主化。"
+    },
+    "9d2088865661": {
+      "titleZh": "扩大加州公务员的 AI 使用权限",
+      "summaryZh": "符合条件的加州州级和地方机构可免费获得 ChatGPT Enterprise，无需为每位用户支付月度平台费，使用费还可享受五折优惠。"
+    },
+    "6c7d117aaa8b": {
+      "titleZh": "Sierra 借助 Codex 两天完成三个月的工作",
+      "summaryZh": "Sierra 使用 Codex 构建并扩展内部 AI 平台，帮助员工查找答案、准备会议、交付代码等。"
+    },
+    "ebae6aa04aa0": {
+      "titleZh": "Ash：为边缘设备打造的前沿物理 AI 模型",
+      "summaryZh": "现有最好的开源机器人模型都基于大型 GPU 构建；Physical Intelligence 发布的 π0.5 检查点拥有 36.2 亿参数，难以适配嵌入式硬件。"
     }
   }
 }
