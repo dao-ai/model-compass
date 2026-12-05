@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-05T07:33:42.887Z",
+  "updatedAt": "2026-12-05T20:22:20.734Z",
   "items": [
+    {
+      "id": "819f28e69b8a",
+      "date": "2026-12-05",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "52020ef06e93",
+      "date": "2026-12-05",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "41fc9f5eef6a",
+      "date": "2026-12-05",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么？ 答案是：同样循环 8轮 ，每个token的全局KV占用，只有此前的 1/36.8 ！ 这一结果，就来自加州大学圣迭戈分校、清华大学和南京大学等机构的最新研究： 研究中，团队在DeepSeek…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515552.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "5e637bc432df",
+      "date": "2026-12-05",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "A社这波啊，是真把自家历代Claude的训练底牌给大曝特曝了。 从2022年的早期模型，到最新旗舰，甚至连尚未对外发布的内部模型，预训练损失曲线都被一口气晒了出来。 而主动放出这些重磅数据的，正是 Anthropic联合创始人、Scaling Law奠基人之一Jared Kaplan 。 整篇报告信息量可谓相当大，贴心的我，也直接给大家浅浅梳理一波重点：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515539.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "978c38b9bdf2",
+      "date": "2026-12-05",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "AI圈吭哧吭哧研究多Agent，谁曾想网友一铲子下去，挖出了中国研究人员25年前的论文。 自主行动、任务拆解、学习与记忆、多Agent协作…… 现在AI圈天天挂在嘴边的课题，当年就已经研究上了？？？ 这篇论文名叫 《基于多Agent技术的CAPP系统体系结构的研究》 ，作者是 盛步云、杨明忠 。 论文发表在2001年的《中国机械工程》上，收稿日期为1999年11月10日——…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515519.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "a3523a556e68",
+      "date": "2026-12-05",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "又一个困扰人类数学家数十年的顶级难题，被AI宣称攻破了！ 刚刚，OpenAI在GitHub上一口气甩出6篇数学论文，剑指低维拓扑学中最著名的未解难题之一—— 四维光滑庞加莱猜想。 打头阵的论文足足177页，摘要第一句话就直接把结论拍在了桌面上：我们证伪了四维光滑庞加莱猜想。 要知道当年 佩雷尔曼 凭借攻克三维庞加莱猜想一战封神，菲尔兹奖、百万美元千禧年大奖纷纷送上门啊！！！…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515507.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "de945fa65a8a",
+      "date": "2026-12-05",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "category": "release",
+      "source": "量子位",
+      "summary": "达到IMO、CMO 双奥数金牌 水平，原来 15B 大小就可以！ 这就是 国产AI 最新解锁的新成就。 例如CMO（全国中学生数学奥林匹克竞赛），就得到了 官方盖章认可 ： 据了解，这个AI和人类选手一样，每天有4.5小时的答题时间，全程无人干预。 作答的六道题目也都是 证明题 ，答案也是需要阅卷人逐步查看推导过程是否正确。 最终，这个AI在满分126分的情况下，拿到了 123分！…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515458.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
     {
       "id": "54e552dc6a9e",
       "date": "2026-12-05",
@@ -776,108 +879,6 @@
       "link": "https://www.qbitai.com/2026/12/514618.html",
       "auto": true,
       "sourceId": "qbitai"
-    },
-    {
-      "id": "2628c935a660",
-      "date": "2026-12-03",
-      "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "刚刚，中国自研数据库传来振奋人心的消息： 超40亿元！ OceanBase完成首轮融资，刷新国内数据库行业单轮融资纪录。 更重要的是这笔融资背后的信号—— 全球AI数据基础设施的竞争中，跑出了一个值得关注的 中国样本 。 这家数十年来在幕后支撑双11的数据库公司，把AI数据平台做成了新增量。 这也是OceanBase 首次 正式对外披露融资信息。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/514561.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "1e9f00c797bb",
-      "date": "2026-12-03",
-      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "openJiuwen 社区近期对 JiuwenSwarm 企业版（下称“企业版”）完成新一轮架构演进与深度升级：高可用多副本能力落地 ，多路并发场景秒级响应，长对话时延体验始终稳定流畅，纵深安全体系覆盖全链路，承载能力可持续水平扩展；底层通过 A+K（昇腾 + 鲲鹏）算力亲和与通智网存亲和，让推理、沙箱执行、网络和存储协同调度。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "4d43d20fdee8",
-      "date": "2026-12-03",
-      "title": "企业 AI 的下一场硬仗，在数据层",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "231638ea0363",
-      "date": "2026-12-03",
-      "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "我长期做机器人，从硕博到创业，几乎没离开过这个行业。几年前，我们开始研究机器人智能化，至今发现离真正的应用还有一段距离，尤其是工业落地。机缘巧合接触到 OceanBase 团队，就一起探索一件事：Agent 能不能真正用到机器人上？我们把 PowerContext 与 seekdb 接进机器人系统，一起探索了两个多月。下面按企业实践的方式，讲讲这段路。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "f2921a416040",
-      "date": "2026-12-02",
-      "title": "The demand for frontier intelligence",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "94e1925493f4",
-      "date": "2026-12-02",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "a7ba952ed867",
-      "date": "2026-12-02",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "category": "tool",
-      "source": "OpenAI News",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "auto": true,
-      "sourceId": "openai"
     }
   ]
 }

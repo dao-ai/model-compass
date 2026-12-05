@@ -393,6 +393,14 @@
     "ebae6aa04aa0": {
       "titleZh": "Ash：为边缘设备打造的前沿物理 AI 模型",
       "summaryZh": "现有最好的开源机器人模型都基于大型 GPU 构建；Physical Intelligence 发布的 π0.5 检查点拥有 36.2 亿参数，难以适配嵌入式硬件。"
+    },
+    "819f28e69b8a": {
+      "titleZh": "OpenAI 与 Anthropic 就密码学最新进展发表联合声明",
+      "summaryZh": "OpenAI 与 Anthropic 报告称，互联网上使用的一些密码学方法存在弱点，并支持加快采用不受影响的 NIST 后量子标准。"
+    },
+    "52020ef06e93": {
+      "titleZh": "引用 OpenAI 与 Anthropic 的联合声明",
+      "summaryZh": "近几个月，OpenAI 与 Anthropic 的研究人员在测试未发布模型时，各自发现了保护互联网的部分密码学方法存在弱点。"
     }
   }
 }

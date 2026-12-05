@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:33:42.887Z",
+  "updatedAt": "2026-12-05T20:22:20.734Z",
   "sources": [
     {
       "id": "openai",
@@ -7,9 +7,9 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "fetched": 8,
-      "kept": 2,
+      "kept": 1,
       "filtered": 0,
-      "ms": 225
+      "ms": 233
     },
     {
       "id": "deepmind",
@@ -19,7 +19,7 @@
       "fetched": 6,
       "kept": 6,
       "filtered": 0,
-      "ms": 107
+      "ms": 219
     },
     {
       "id": "huggingface",
@@ -27,9 +27,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
       "fetched": 6,
-      "kept": 1,
+      "kept": 2,
       "filtered": 0,
-      "ms": 176
+      "ms": 181
     },
     {
       "id": "simonwillison",
@@ -37,9 +37,9 @@
       "url": "https://simonwillison.net/atom/everything/",
       "status": "ok",
       "fetched": 4,
-      "kept": 0,
-      "filtered": 4,
-      "ms": 86
+      "kept": 1,
+      "filtered": 3,
+      "ms": 88
     },
     {
       "id": "arxiv-cl",
@@ -49,7 +49,7 @@
       "fetched": 0,
       "kept": 0,
       "filtered": 0,
-      "ms": 64
+      "ms": 43
     },
     {
       "id": "arxiv-ai",
@@ -59,7 +59,7 @@
       "fetched": 0,
       "kept": 0,
       "filtered": 0,
-      "ms": 11
+      "ms": 10
     },
     {
       "id": "qbitai",
@@ -69,7 +69,7 @@
       "fetched": 6,
       "kept": 5,
       "filtered": 0,
-      "ms": 3802
+      "ms": 1929
     },
     {
       "id": "infoq-cn",
@@ -77,9 +77,9 @@
       "url": "https://www.infoq.cn/feed",
       "status": "ok",
       "fetched": 4,
-      "kept": 4,
+      "kept": 0,
       "filtered": 0,
-      "ms": 1408
+      "ms": 1226
     }
   ]
 }
