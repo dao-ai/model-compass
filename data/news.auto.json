@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-05T20:22:20.734Z",
+  "updatedAt": "2026-12-06T07:20:55.263Z",
   "items": [
+    {
+      "id": "d2969712c869",
+      "date": "2026-12-06",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "category": "release",
+      "source": "量子位",
+      "summary": "把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！ 最近，来自微软亚洲研究院 （MSRA） 联合西安交通大学、浙江大学、复旦大学的研究团队，推出了一款开源Agent Harness —— Freehand 。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515599.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "71174e4ef883",
+      "date": "2026-12-06",
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "老黄回了英伟达。 有变化的是穿搭：皮衣换成了夹克。没变的是面临的危机。 12月3日黄仁勋出席直播的听证会后，英伟达股价大跌7.8%，盘后又跌了3.5%。 预测市场Polymarket上，黄仁勋在2027年底前再次失去CEO之位的概率 又飙到了50% 。 不是没可能。抛开眼下的危机不谈，老黄在英伟达的「根基」一直以来都太过脆弱了。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515585.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "68cba956d010",
+      "date": "2026-12-06",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "8f894e01a021",
+      "date": "2026-12-06",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "Vercel 推出实验性看板，一个无界面消息存储服务，人类与代码智能体可在其上认领租借任务、声明依赖关系，并将会话线程与 Slack、GitHub、Linear 同步。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "c21b1ad5f4be",
+      "date": "2026-12-06",
+      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "支付宝高级技术专家苏乐已确认出席 “ Post-Training Engineering｜数据、奖励与模型能力塑造 ” 专题，并发表题为 《 大模型后训练：AReno 训推一体架构设计 》 的主题分享。大模型后训练面临训练与推理衔接复杂、显存占用高及计算路径差异影响策略优化等问题。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "c8e95f0d66c8",
+      "date": "2026-12-05",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "a3e0cb11f00b",
+      "date": "2026-12-05",
+      "title": "datasette-llm 0.2a0",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
     {
       "id": "819f28e69b8a",
       "date": "2026-12-05",
@@ -776,109 +879,6 @@
       "link": "https://arxiv.org/abs/2612.02538",
       "auto": true,
       "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "a5aeccc31464",
-      "date": "2026-12-03",
-      "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.02543",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "21a9f7417293",
-      "date": "2026-12-03",
-      "title": "Multimodal AI Detection In Two Words",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.02621v1 Announce Type: new Abstract: AI-generated text, images, audio, and video are now ubiquitous and difficult for humans to reliably identify, making automated detection a practical…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.02621",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "7d7be1632475",
-      "date": "2026-12-03",
-      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "Anthropic刚刚又扔出了一颗数学重磅炸弹！ 他们宣布，内部Claude研究模型直接攻克了困扰数学界数十年的 希尔伯特空间不变子空间问题 （ISP） 。 不仅如此，Claude给出的答案是干脆利落的 「否」 。 它在 ℓ² （平方可和序列空间） 空间中亲手构造出了首个 没有任何非平凡闭不变子空间的有界线性算子 。 整套证明被写成了一篇仅5页的论文，由 Claude独立署名发表 。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/514860.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "06bbda4d4c78",
-      "date": "2026-12-03",
-      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "连世界顶级黑客George Hotz （geohot） ，都低头认输了！ 这位曾破解初代iPhone、创立自动驾驶公司comma.ai和深度学习框架tinygrad的技术狂人—— 刚刚在个人博客抛出一篇名为 《AI现在比我更聪明》 的文章。 在微代码编写、GPU内核优化和服务器开发这三项他最引以为傲的硬核编程领域， 最新一代大模型首次全面击败了他 。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/514845.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "4d79e70777ae",
-      "date": "2026-12-03",
-      "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "2026 AI最大烫门——非 物理AI 和 世界模型 莫属。 从年初一路热到年末，Waymo用它模拟逆行险情，英伟达拿它为机器人生成训练数据……世界模型的花活越整越多，落点也愈发具体。 结果谁曾想！ 临近年底，一家从造车起步的公司，反而呢，把世界模型做到了多榜第一。 不是别人，正是 小鹏 。 一年一度的小鹏科技日上，今年它把通往物理AI的Scaling路径讲得很具体：…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/514773.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "50827b6c8d0c",
-      "date": "2026-12-03",
-      "title": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "做AI视频最让人破防的瞬间：画面好不容易抽到了超绝SSR，一开声音，天塌了。。。 重抽，舍不得画面；自己改，又得在时间轴上苦苦挣扎；想做个长音频，还得疯狂拼接。 受够了声音后期的苦，如今还真有懂行的AI，专挑这些祖传老bug下手了。 大家瞧我随手搓的这支科幻大片，画面的史诗感倒是拉满了。 但…男主一开口，连带着环境音，这超绝大片还是差了点意思，sad：…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/514731.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "0e115e1d3fdd",
-      "date": "2026-12-03",
-      "title": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "11月28日至29日，北京亦创国际会展中心直接变身大型“AI创造力现场”， 北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官！ 如果说过去的AI大会，大多是台上PPT轮番轰炸、台下默默听讲，那这一次，在“AI 派生万物”的主题与 “Open、Partner、Create” 的理念下，现场主打一个： 能聊、能逛、能上手、能搞钱 。 活动期间，大会冲上 活动行实时人气榜全国总榜第一…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/514618.html",
-      "auto": true,
-      "sourceId": "qbitai"
     }
   ]
 }

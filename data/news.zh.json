@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "note": "英文来源条目的中文译稿，按条目 id 索引；采集新增条目未收录时页面回落显示英文原文。",
   "items": {
     "56ed04547c65": {
@@ -401,6 +401,14 @@
     "52020ef06e93": {
       "titleZh": "引用 OpenAI 与 Anthropic 的联合声明",
       "summaryZh": "近几个月，OpenAI 与 Anthropic 的研究人员在测试未发布模型时，各自发现了保护互联网的部分密码学方法存在弱点。"
+    },
+    "c8e95f0d66c8": {
+      "titleZh": "Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent 第 4 天）",
+      "summaryZh": "Datasette Advent 第 4 天发布视频介绍 Datasette Agent，这是 Datasette 的 AI 助手，可帮助分析和探索数据。"
+    },
+    "a3e0cb11f00b": {
+      "titleZh": "datasette-llm 0.2a0",
+      "summaryZh": "datasette-llm 0.2a0 发布：安装 Datasette Agent 会引入 datasette-llm 依赖，后者又引入 LLM；datasette-llm 现为 Datasette 新增 datasette llm 子命令。"
     }
   }
 }
