@@ -1,6 +1,329 @@
 {
-  "updatedAt": "2026-12-06T20:23:26.958Z",
+  "updatedAt": "2026-12-07T07:55:29.559Z",
   "items": [
+    {
+      "id": "3be820f27b4c",
+      "date": "2026-12-07",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "a17e105b2fa2",
+      "date": "2026-12-07",
+      "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.06444v1 Announce Type: new Abstract: Large language models can solve multi-step problems with explicit chain-of-thought reasoning, but generating these extra tokens makes inference slow…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.06444",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "d9fc9d8a0d17",
+      "date": "2026-12-07",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.06456v1 Announce Type: new Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.06456",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "61612f98502a",
+      "date": "2026-12-07",
+      "title": "AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.06464v1 Announce Type: new Abstract: The Grapheme-to-Phoneme (G2P) conversion task, which entails transforming a written text into its corresponding phonemic representation, is integral to…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.06464",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "405605675096",
+      "date": "2026-12-07",
+      "title": "Beyond Translation: Testing When Culturally Adapted Bias and Toxicity Benchmarks Remain Comparable",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.06498v1 Announce Type: new Abstract: Bias and toxicity benchmarks are often adapted to new languages and cultures, and researchers compare scores from the original and adapted benchmarks.…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.06498",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "e6a78c58a569",
+      "date": "2026-12-07",
+      "title": "What Does Cross-Source On-Policy Distillation Transfer?",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.06556v1 Announce Type: new Abstract: On-policy distillation trains a student on its own samples using a teacher's token distributions. Recent studies show that out-of-domain prompts can…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.06556",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "5a0e934a8430",
+      "date": "2026-12-07",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.06323",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "ce96d387f385",
+      "date": "2026-12-07",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.06327",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "b9b8f94e0c93",
+      "date": "2026-12-07",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.06334",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "41199a7d1882",
+      "date": "2026-12-07",
+      "title": "OwnPI: Your Own Principal Investigator",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.06341",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "d5677cb17efc",
+      "date": "2026-12-07",
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.06345",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "9d8c0b3624c2",
+      "date": "2026-12-07",
+      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "12月5日，由云南省人民政府、中国科学技术协会共同主办的2026腾冲科学家论坛在云南腾冲盛大开幕。本届论坛以“科学·智创世界 绿引未来”为主题，诺贝尔化学奖获得者奥马尔·亚吉、图灵奖获得者约翰·霍普克罗夫特，120余位院士、98位国内外大学校长、480多位专家学者和720多名企业家齐聚“极边第一城”，共同探索科技创新与产业创新深度融合的未来。开幕式上，论坛集中公布了五周年“十大国际科技合作成果”“…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515803.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "3b30009f58b6",
+      "date": "2026-12-07",
+      "title": "就在周三！MEET2027就要来了！",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！ 如果你也想在年终岁末看清技术收敛的方向、摸准明年AI商业化的真脉搏，那MEET2027这趟车你真的不能错过！ 三大硬核亮点，带你洞悉本届MEET2027智能未来大会！ 亮点一：两大篇章高能输出，直击「智行合一」落地现场 如果说过去大家还在讨论大模型有多能对话，那么2026年，AI领域最显著的变化已经发生在 真实交付现场 ：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515731.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "a5f5c3f4a122",
+      "date": "2026-12-07",
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "category": "release",
+      "source": "量子位",
+      "summary": "那个纯用 8192张昇腾 训出来的285B大模型，正式发布了。 它，就是前不久在AI圈引发不少关注的中国电信星辰大模型—— Xing4.1-Preview 。 这款模型总参数量为2850亿，其中激活参数量为170亿，支持百万Token上下文，主打的就是Coding和长程Agent任务。 根据此前SuperCLUE发布的成绩，它在代码和智能体场景中，都挤进了 前三名 ：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515753.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "bea038384b30",
+      "date": "2026-12-07",
+      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "亏贼！ 以后给朋友转发个新闻，都得防着点自家AI了。 一不留神，它可能就去刷新个世界纪录。 这不，奥特曼只是随手给同事Tibo转发了一条数学新闻，自家常驻后台的个人Agent Dot看见了，居然悄咪咪地下场搞起了科研。 等它再来找奥特曼时，是带着题目的新世界纪录来的…… 完整的研究成果、用于离线验算的Python脚本，统统打包奉上—— 甚至奥特曼全程连Prompt都没写。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515687.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "f3e30d8cdb28",
+      "date": "2026-12-07",
+      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "过去一周，一个全新的开源模型持续在圈内引发关注。 InfiX-V1 、 209B总参数 （14B激活参数） 、 百万美元级预训练成本 。 这几个关键词搁在一起，直接把原本一线基座大模型动辄数千万美元的从零训练门槛，硬生生拽到了百万美元区间。 不仅账单够狠，晒出来的成绩也相当能打： 在覆盖语言推理、知识、数学与代码的23项中英文基准测试中，基座模型InfiX-V1-base拿下…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515669.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "2c1811272b1b",
+      "date": "2026-12-07",
+      "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+      "category": "release",
+      "source": "量子位",
+      "summary": "继“词元”之后，中文社区再一次为一种新的计算方式命名。 12月6日 ，脸谱心智（FaceMind）正式发布面向回环模型的公开基准 LoopBench（回环基准） ，同步提出一套中文术语与型号命名规范。首个大规模回环DiT视频生成模型 Dragon-1.0也即将发布 。 脸谱心智创始人陆弘远，也是「 回环模型 」这一中文命名的率先提出者，他表示：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515661.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "e1a155d277a5",
+      "date": "2026-12-07",
+      "title": "当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "TensorOrbit 是一款端到端物理模拟器，支持从真实图像/视频直接构建可推演的物理场景，无需手工建模与参数标定。它将机械臂动作指令映射为物体接触、运动与变形预测，支持持续数据驱动优化。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/ju8sOzNkWTcT4AKELt0c?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "473c2173d184",
+      "date": "2026-12-07",
+      "title": "AI 写代码越来越快，真正的交付到底卡在哪里？| 直播回顾",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/tuGDftFkQW34dzqhZhYF?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "e42d4a3a31e2",
+      "date": "2026-12-07",
+      "title": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "当 AI 开始承担更多研发任务之后，我们不仅需要更强大的 Agent，也需要一个管理 Agent 的工作台。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "b355dbe803ea",
+      "date": "2026-12-07",
+      "title": "Personal Agent 的下一站是人身上：认知共生体需要怎样的系统架构",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "一个全天在场、跨设备、主动开口又懂得沉默的 AI，对系统架构提出了与任务型 Agent 很不一样的要求。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "b8e45a5763b0",
+      "date": "2026-12-06",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
     {
       "id": "d2969712c869",
       "date": "2026-12-06",
@@ -557,328 +880,6 @@
       "link": "https://www.qbitai.com/2026/12/515055.html",
       "auto": true,
       "sourceId": "qbitai"
-    },
-    {
-      "id": "727d1d5a7e43",
-      "date": "2026-12-04",
-      "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
-      "category": "release",
-      "source": "量子位",
-      "summary": "国模厂终于舍得放大招了。 MiniMax上演背水一战，甩出了一个超级水桶模型—— M4，3T级开源旗舰。 分数啥的简单看看就行，大家有目共睹，当之无愧的国模最强。 Design Arena和Agent Arena，开源第一。 性价比也是开源第一，斩杀线的镰刀这次放在了SOTA脖子上。 这点我在实测时也有所感知，明明都到了3T这个量级，M4输出速度依然非常优秀，能跑到120TPS及以上。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515034.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "7cd71d057c45",
-      "date": "2026-12-04",
-      "title": "坏了，现在连OpenAI也融不到钱了。。。",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "AI资本市场对烧钱的容忍度正在持续下降。 因为，就连OpenAI现在也开始融不到钱了…… 据《金融时报》最新消息，即便将融资目标 从300亿美元下调至200亿美元 ，目标估值 从1.4万亿美元降至1.25万亿美元 ，OpenAI仍未能完成新一轮融资，不得不延长投资者的认购期限。 要知道，今年3月OpenAI才刚宣布获得 1220亿美元 融资，一举创下科技行业融资纪录。 并且，据The…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515022.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "520a950a4b60",
-      "date": "2026-12-04",
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-      "category": "tool",
-      "source": "量子位",
-      "summary": "硅谷老冤家奥特曼和马斯克突然握手言和了？？ 就在刚刚，OpenAI官宣撤回对AI编程神器Grok Build （原名Cursor） 的断供决定，与SpaceX签下一纸全新合作协议。 不仅原有的模型直连服务全部恢复，OpenAI甚至把前几天刚发布的看家旗舰GPT-6.2 Astra，连同6.2 Sol在内的全系GPT-6模型，一股脑塞进了死对头的工具箱里。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515018.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "4e882dc0d985",
-      "date": "2026-12-04",
-      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "豆包工作可以在飞书里变成「AI同事」了！ 不是那种藏在独立对话框里、问一句答一句的聊天机器人，而是能直接融入整个团队、和大家并肩协同干活的全新形态！ 有自己的专属工牌、部门和直属上级，能进企业通讯录，权限可按需配置。 它能干的活也远不止回消息： 群里被@直接接任务、跨群找同事对齐进度、读写云文档和多维表格，甚至还能直接钻进业务系统里查数、填台账、走审批～…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/514978.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "50d431bdee0e",
-      "date": "2026-12-04",
-      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行。千余位一线投资人、前沿科技创业者与产业先锋齐聚一堂，围绕股权投资、人工智能、未来产业、创新医疗及新一代创业者等核心议题展开深度对话，打造聚焦核心圈层的创投对接平台。 两天时间里，第二十六届中国股权投资年度大会、AI大会、创新医疗大会、LOOK大会、未来产业大会、VENTURE50…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/514970.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "d3e6a4853fd8",
-      "date": "2026-12-04",
-      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "1b3a1403d469",
-      "date": "2026-12-04",
-      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "当 AI Agent 开始进入企业的研发、运维和安全流程，一个新的问题逐渐浮现：系统运行正常，不代表 Agent 完成了正确的任务；工具调用没有报错，也不意味着最终结果符合业务预期。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "5824b8e6e8a3",
-      "date": "2026-12-04",
-      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "e1be14507fb2",
-      "date": "2026-12-04",
-      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "本文整理自 EvoMap 创始人 张昊阳 在 8 月 AICon 2026 深圳站 的分享《从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验》。他围绕“把控制权交还给进化”这一主题，系统梳理了传统 Multi-Agent 编排框架的失效机制，还深入讨论了经验基因、失败记录与群体免疫，以及人类在其中生态位的变化。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "ec02305e0a9f",
-      "date": "2026-12-03",
-      "title": "How we measure alignment",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "66a22631f353",
-      "date": "2026-12-03",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/pillsbury",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "c794660dc50f",
-      "date": "2026-12-03",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "We're introducing Molmo 3 , a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/allenai/molmo3",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "cf4c73d79350",
-      "date": "2026-12-03",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "category": "tool",
-      "source": "OpenAI News",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "89c5d2b005a4",
-      "date": "2026-12-03",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Key Highlights VisionPsy2-850M punches far above its weight: Our flagship model VisionPsy2-850M averages 69.30 across 26 multimodal benchmarks¹, the highest score of any VLM below 4B parameters we…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "7aa504d0fd74",
-      "date": "2026-12-03",
-      "title": "Dissociating word retrieval from semantic control in lesioned language models",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.02466",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "00762f252219",
-      "date": "2026-12-03",
-      "title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.02673v1 Announce Type: new Abstract: Black-box prompt optimization is limited by both the quality of generated candidates and the reliability of candidate selection. Direct…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.02673",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "2b0f76eeba36",
-      "date": "2026-12-03",
-      "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.02814v1 Announce Type: new Abstract: RLHF-trained language models are typically optimized during training for the quality of individual responses and deployed with fixed parameters,…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.02814",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "ba5eb089af4c",
-      "date": "2026-12-03",
-      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.02821v1 Announce Type: new Abstract: Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.02821",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "76ef34384ea1",
-      "date": "2026-12-03",
-      "title": "Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a Multilevel Text Analysis Resource",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.02824v1 Announce Type: new Abstract: Computational text analysis requires linguistic measurement instruments whose validity, interpretability, and cross-linguistic comparability can be…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.02824",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "52b056092bd1",
-      "date": "2026-12-03",
-      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.02471",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "7191a56825b2",
-      "date": "2026-12-03",
-      "title": "A possible path towards intelligence",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.02533",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "4cb3ea124cec",
-      "date": "2026-12-03",
-      "title": "Language models as blind estimators of real-world health data",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.02538",
-      "auto": true,
-      "sourceId": "arxiv-ai"
     }
   ]
 }
