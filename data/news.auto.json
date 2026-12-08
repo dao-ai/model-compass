@@ -1,6 +1,168 @@
 {
-  "updatedAt": "2026-12-07T07:55:29.559Z",
+  "updatedAt": "2026-12-08T01:52:22.371Z",
   "items": [
+    {
+      "id": "e9ca8dc5406f",
+      "date": "2026-12-08",
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "一个中国模型，把来自微软、谷歌和斯坦福一水儿的医学影像模型，全部甩在了身后。 来者何人？ 就在这周，哈佛医学院发起的国际医学影像AI评测榜单ReXrank更新了排名， 科大讯飞旗下讯飞医疗科技研发的医学影像大模型XONE ，在胸部X光影像所见生成任务的四大数据集上均位列第一。 大家可能对这个榜单不太熟悉，…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515891.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "5fb3341c1a0d",
+      "date": "2026-12-08",
+      "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "MiniMax M4还在发力。 深夜，MiniMax官宣 开源 M4背后核心基础设施组件： MFlashKV 。 一出手，直接把AI推理对昂贵显存的依赖，又撕开一道口子： 把长上下文推理的KV Cache存储成本 砍掉了约99.4% 。 简单来说，MFlashKV干了这么一件事： 把原本需要存放在GPU高带宽显存 （HBM） 中的KV Cache，大规模转移到便宜的固态硬盘…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515883.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "40bcf391c440",
+      "date": "2026-12-07",
+      "title": "Harness Adapters for All, Now!",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "Harness adapters are small sets of weights that you add to a language model to help it use a particular harness. They can improve performance in specific domains and help the model use the harness’s…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/harness-adapters-for-all",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "6efee48bd70a",
+      "date": "2026-12-07",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/7/llm/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "4072fa258d4c",
+      "date": "2026-12-07",
+      "title": "datasette-llm 0.3a0",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "18cd3fb0e4dd",
+      "date": "2026-12-07",
+      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+      "category": "tool",
+      "source": "量子位",
+      "summary": "高考志愿填报中，家长真正头疼的，往往不是找不到大学信息，而是 如何把零散的数据和家庭意愿，最终变成一张可以直接使用的志愿表 。 如今，家长已经习惯向AI咨询：孩子这个分数能上什么大学？某个专业到底学什么？毕业后有哪些就业方向？…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515849.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "6fab677482ae",
+      "date": "2026-12-07",
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "category": "release",
+      "source": "量子位",
+      "summary": "AI大模型对现有密码体系安全性的潜在挑战，正引发全行业广泛关注。 近期，Anthropic公布了一项借助Claude模型发现的量子算法研究成果，引发行业对现代互联网密码安全基础的担忧。由于RSA、椭圆曲线等主流密码算法均依赖特定代数结构的计算复杂性，一旦这些难题被有效攻破，现有互联网安全体系将面临根本性挑战。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515845.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "0df766f50b80",
+      "date": "2026-12-07",
+      "title": "评测，正在成为端侧AI的“最后一公里”",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "2025年，中国AI手机、AI电脑等智能终端的年出货量首次突破1亿台；国家发展改革委在2026年7月进一步预测，这两类AI产品的销量将首次超过对应的非AI产品。同期，我国大模型日均调用量已达到“数百万亿次”量级。按Counterpoint的统计口径，2025年全球具备生成式AI能力的手机占比约36%，2026年将升至45%。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515814.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "cf5ccad7bc7f",
+      "date": "2026-12-07",
+      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "2026 年 12 月 5 日， 在 2026 OpenCloudOS 生态大会上，Arm 分享了智能体 AI 基础设施的发展趋势，并宣布 Arm AGI CPU 与 OpenCloudOS 9 完成相互兼容性测试认证。该合作进一步将 Arm 与 OpenCloudOS 的开源生态合作延伸至面向智能体 AI…",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "cac0dc6e1b71",
+      "date": "2026-12-07",
+      "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "37f923326bc3",
+      "date": "2026-12-07",
+      "title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "2026 年 12 月 2 日至 3 日，由阿里云、Qoder、InfoQ 联合主办的码上有「解」开发者挑战赛，在“码上 2027”AI Coding 嘉年华期间成功举办。赛事围绕 REBUILD、DELIVER、RECOVER 三大赛道，聚焦企业真实工程问题，参赛团队以 Qoder 为核心开发工具，在 20 小时内完成开发与成果展示，共同探索 AI Coding 从代码生成走向工程交付的更多可能",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "3be820f27b4c",
       "date": "2026-12-07",
@@ -720,166 +882,6 @@
       "link": "https://huggingface.co/blog/qwen4",
       "auto": true,
       "sourceId": "huggingface"
-    },
-    {
-      "id": "32d906247a97",
-      "date": "2026-12-04",
-      "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.04365v1 Announce Type: new Abstract: Synthetic data now supplies much of the instruction tuning of language models, and it is usually written by another language model with the goal of…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.04365",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "458e19f38d12",
-      "date": "2026-12-04",
-      "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.04461v1 Announce Type: new Abstract: In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.04461",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "e8d54cf5bed4",
-      "date": "2026-12-04",
-      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.04520v1 Announce Type: new Abstract: Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.04520",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "5a8d79bf534d",
-      "date": "2026-12-04",
-      "title": "Architectural Limits on Working Memory Make LLMs More Human-Like",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.04579v1 Announce Type: new Abstract: Large language models (LLMs) consistently outperform humans on tasks that strain working memory, a gap commonly attributed to their far larger working…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.04579",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "fd636e1388be",
-      "date": "2026-12-04",
-      "title": "US Triage Bench: Models Answer the Question Asked and Miss the One That Matters",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.04587v1 Announce Type: new Abstract: In a 2026 KFF poll, 16% of U.S. adults said they had used an AI tool in the past year to help decide whether to see a doctor or seek medical care. The…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.04587",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "f6b7c3234ef8",
-      "date": "2026-12-04",
-      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.04372v1 Announce Type: new Abstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.04372",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "6cf8383edeab",
-      "date": "2026-12-04",
-      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.04420v1 Announce Type: new Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.04420",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "ee5abeb14712",
-      "date": "2026-12-04",
-      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML)…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.04441",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "ff14d9a65555",
-      "date": "2026-12-04",
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.04464",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "c02898117d66",
-      "date": "2026-12-04",
-      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.04470v1 Announce Type: new Abstract: AI agents often run in restricted sessions where some tools must stay off, like a temporary chat without memory or a read-only mode. Banning an…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.04470",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "0505a76e57d2",
-      "date": "2026-12-04",
-      "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "香港科技大学（广州）人工智能学域 全奖博士招生 持续进行中！ 目前，学域仍有多位导师开放 2026/27春季及2027/28秋季入学博士名额 全日制博士生可获 18万/年助学金 支持。 如果你的研究兴趣与以下导师方向契合， 欢迎主动联系导师， 进一步了解研究机会及招生要求。 导师名单一览 柏舸 助理教授 ：AI for Science、量子纠错、量子信息、量子机器学习 陈昶昊…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515055.html",
-      "auto": true,
-      "sourceId": "qbitai"
     }
   ]
 }
