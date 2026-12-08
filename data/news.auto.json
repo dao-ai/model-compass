@@ -1,6 +1,384 @@
 {
-  "updatedAt": "2026-12-08T01:52:22.371Z",
+  "updatedAt": "2026-12-08T23:28:53.951Z",
   "items": [
+    {
+      "id": "32a73805d662",
+      "date": "2026-12-08",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "cc87b25e8611",
+      "date": "2026-12-08",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "category": "tool",
+      "source": "OpenAI News",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "9d8294588bf0",
+      "date": "2026-12-08",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "dae8af6d8553",
+      "date": "2026-12-08",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "category": "release",
+      "source": "Google DeepMind Blog",
+      "summary": "Google introduces Nano Banana 3, enabling precise image edits with transparent backgrounds and multi-turn consistency. See what’s new.",
+      "tags": [
+        "Google"
+      ],
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "auto": true,
+      "sourceId": "deepmind"
+    },
+    {
+      "id": "7f54199f24ce",
+      "date": "2026-12-08",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "Off-the-shelf embedding models built on large language models now outperform SPECTER2 on scientific retrieval, but they’re trained on general-purpose queries rather than the actual tasks scientific…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/allenai/specter3",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "58b934a41ffd",
+      "date": "2026-12-08",
+      "title": "Post-quantum SSH on the Hub",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "Who is affected You are affected if you connect to the Hub over SSH, on your machine or in CI:",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "40a665b651ca",
+      "date": "2026-12-08",
+      "title": "Quoting Anthropic",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "08c2d60ca56d",
+      "date": "2026-12-08",
+      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.07999v1 Announce Type: new Abstract: Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.07999",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "5517d543b0b2",
+      "date": "2026-12-08",
+      "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.08000v1 Announce Type: new Abstract: Many applications in natural language processing require semantic relatedness between words to be quantified. Existing WordNet based approaches fail in…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.08000",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "1606d3a94d2a",
+      "date": "2026-12-08",
+      "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.08167v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models through outcome-based supervision…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.08167",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "c385a9732a2e",
+      "date": "2026-12-08",
+      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.08248v1 Announce Type: new Abstract: Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.08248",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "bf9f82825894",
+      "date": "2026-12-08",
+      "title": "Corpora Generation for Urdu Grammatical Error Correction",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.08272v1 Announce Type: new Abstract: Grammatical Error Correction (GEC) for Urdu remains an under-researched area due to the lack of annotated datasets. This paper addresses the challenge…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.08272",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "4bb387ccff0f",
+      "date": "2026-12-08",
+      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.08011",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "b8658899747d",
+      "date": "2026-12-08",
+      "title": "State Tokens for Learning Agents: Steering Values After Training",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.08012v1 Announce Type: new Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me),…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.08012",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "9cf7978225ce",
+      "date": "2026-12-08",
+      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.08013v1 Announce Type: new Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.08013",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "9eb146efaf08",
+      "date": "2026-12-08",
+      "title": "Answer Set Programs with Intensional Functions and Aggregates",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches.…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.08207",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "8822ad2f64d6",
+      "date": "2026-12-08",
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines.…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.08225",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "409f0cd55d9b",
+      "date": "2026-12-08",
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "自AI后端网络市场兴起，短短三年， AI加速服务器之间的通信 ，就催生了比传统数据中心前端网络还大的交换机市场。 据市场研究机构Dell’Oro Group今年9月统计，今年二季度，负责AI加速服务器互联的 后端网络交换机 销售额，已首次超过支撑日常互联网业务的 传统前端网络 销售额。 该机构11月报告进一步显示，三季度AI后端网络中， 1.6Tb/s以太网交换机端口…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516051.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "137d5263da91",
+      "date": "2026-12-08",
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "“Agent的执行速度很快，但人的输入有点跟不上。” 开发者WquGuru就有这样的体会。如今，他在和AI协作写代码时，大概 一半的输入 都通过语音完成，日常文字交流中，这个比例更是占到了八成。 最近，他作为一名用户，甚至 亲自参与了一款AI语音输入法的产品设计，还拿到了5万元奖金 。 事情源于 网易有道 前段时间发起的一项 用户荣誉联创计划…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516032.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "71ac3d06f1d2",
+      "date": "2026-12-08",
+      "title": "倒计时1天！明天一起MEET2027！",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "家人们，明天量子位MEET2027智能未来大会喊你来参会啦！ 记好时间和地点，与1500+科技从业者一起共话AI新篇 大会时间 ：2026年12月9日（周三） 08:30签到 / 09:15正式开场 大会地址 ：北京金茂万丽酒店 现在观众报名通道还可以报名！期待 明天 与你线下见面啦~ 观众电子手册也奉上，带你快速了解大会完整信息，也欢迎加入现场群，互换资源、组队面基，即刻开飙…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515992.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "cd6cb2a72245",
+      "date": "2026-12-08",
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "category": "release",
+      "source": "量子位",
+      "summary": "就在几天前，科技圈出现了罕见的一幕。 12月2日，Amazon、Anthropic、Apple、Google、Microsoft、OpenAI等多家科技巨头发布联合声明， 呼吁各类组织尽快完成向后量子密码（PQC）的迁移，加速现有密码体系升级。 △图源：Anthropic官网 声明的措辞很克制，但释放的信号却不容忽视：留给现有公钥密码体系升级的时间，可能没有想象中那么充裕。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515980.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "148bcaa6503c",
+      "date": "2026-12-08",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "2026年只剩最后不到一个月了，本以为新模型都发得差不多了… 谁曾想「年终大戏」才刚拉开帷幕！ 就在这两天，OpenAI与Anthropic的新一代王牌模型几乎在同一时间点被曝出灰度路由。 先是有眼尖的网友发现，OpenAI开发者官方账号转发了一段 GPT-6.3 Astra实测视频 ，随后又火速删除。 效果be like： 视频来源…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515954.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "c52c54c43db9",
+      "date": "2026-12-08",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "当一座 1GW 的 AI 工厂全速运转，它的电力都去了哪里？ 在算力需求狂飙的今天，真正的问题不仅仅是机房“太热”。随着单机柜功率飙升至 200KW乃至更高，新建算力中心PUE 审批红线低至 1.19，存量项目改造要求越来越高。 高能耗、低能效、高折旧率，成为了悬在所有算力中心头顶的“三条红线” 。 “算、电、热、冷”割裂的算力中心 需要一个“顶层运营大脑”…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/515936.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "24f5fe46b52f",
+      "date": "2026-12-08",
+      "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "面向 Seedance Space 生成的沉浸式内容，火山引擎通过 8K 超分、人脸精修、画质细节生成和 VR 多平面生成式处理，进一步提升内容在 PICO Space Pro 上的清晰度、真实感与空间连续性。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "bda4650ff54d",
+      "date": "2026-12-08",
+      "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "本文将介绍如何利用 Strands Evals 中记录的 Agent 执行轨迹评估技能选择与指令遵循情况，如何在测试套件中加入确定性的技能路由检查，以及如何通过 AgentCore Evaluations 基于 OpenTelemetry Trace 评估 Skill 的实际执行行为。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "1b5f142f3d99",
+      "date": "2026-12-08",
+      "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "e9ca8dc5406f",
       "date": "2026-12-08",
@@ -500,388 +878,6 @@
       "link": "https://www.qbitai.com/2026/12/515599.html",
       "auto": true,
       "sourceId": "qbitai"
-    },
-    {
-      "id": "71174e4ef883",
-      "date": "2026-12-06",
-      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "老黄回了英伟达。 有变化的是穿搭：皮衣换成了夹克。没变的是面临的危机。 12月3日黄仁勋出席直播的听证会后，英伟达股价大跌7.8%，盘后又跌了3.5%。 预测市场Polymarket上，黄仁勋在2027年底前再次失去CEO之位的概率 又飙到了50% 。 不是没可能。抛开眼下的危机不谈，老黄在英伟达的「根基」一直以来都太过脆弱了。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515585.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "68cba956d010",
-      "date": "2026-12-06",
-      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
-      "category": "release",
-      "source": "InfoQ 中文站",
-      "summary": "谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "8f894e01a021",
-      "date": "2026-12-06",
-      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
-      "category": "release",
-      "source": "InfoQ 中文站",
-      "summary": "Vercel 推出实验性看板，一个无界面消息存储服务，人类与代码智能体可在其上认领租借任务、声明依赖关系，并将会话线程与 Slack、GitHub、Linear 同步。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "c21b1ad5f4be",
-      "date": "2026-12-06",
-      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "支付宝高级技术专家苏乐已确认出席 “ Post-Training Engineering｜数据、奖励与模型能力塑造 ” 专题，并发表题为 《 大模型后训练：AReno 训推一体架构设计 》 的主题分享。大模型后训练面临训练与推理衔接复杂、显存占用高及计算路径差异影响策略优化等问题。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "c8e95f0d66c8",
-      "date": "2026-12-05",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "a3e0cb11f00b",
-      "date": "2026-12-05",
-      "title": "datasette-llm 0.2a0",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "819f28e69b8a",
-      "date": "2026-12-05",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "52020ef06e93",
-      "date": "2026-12-05",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "41fc9f5eef6a",
-      "date": "2026-12-05",
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么？ 答案是：同样循环 8轮 ，每个token的全局KV占用，只有此前的 1/36.8 ！ 这一结果，就来自加州大学圣迭戈分校、清华大学和南京大学等机构的最新研究： 研究中，团队在DeepSeek…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515552.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "5e637bc432df",
-      "date": "2026-12-05",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "A社这波啊，是真把自家历代Claude的训练底牌给大曝特曝了。 从2022年的早期模型，到最新旗舰，甚至连尚未对外发布的内部模型，预训练损失曲线都被一口气晒了出来。 而主动放出这些重磅数据的，正是 Anthropic联合创始人、Scaling Law奠基人之一Jared Kaplan 。 整篇报告信息量可谓相当大，贴心的我，也直接给大家浅浅梳理一波重点：…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515539.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "978c38b9bdf2",
-      "date": "2026-12-05",
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "AI圈吭哧吭哧研究多Agent，谁曾想网友一铲子下去，挖出了中国研究人员25年前的论文。 自主行动、任务拆解、学习与记忆、多Agent协作…… 现在AI圈天天挂在嘴边的课题，当年就已经研究上了？？？ 这篇论文名叫 《基于多Agent技术的CAPP系统体系结构的研究》 ，作者是 盛步云、杨明忠 。 论文发表在2001年的《中国机械工程》上，收稿日期为1999年11月10日——…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515519.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "a3523a556e68",
-      "date": "2026-12-05",
-      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "又一个困扰人类数学家数十年的顶级难题，被AI宣称攻破了！ 刚刚，OpenAI在GitHub上一口气甩出6篇数学论文，剑指低维拓扑学中最著名的未解难题之一—— 四维光滑庞加莱猜想。 打头阵的论文足足177页，摘要第一句话就直接把结论拍在了桌面上：我们证伪了四维光滑庞加莱猜想。 要知道当年 佩雷尔曼 凭借攻克三维庞加莱猜想一战封神，菲尔兹奖、百万美元千禧年大奖纷纷送上门啊！！！…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515507.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "de945fa65a8a",
-      "date": "2026-12-05",
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "category": "release",
-      "source": "量子位",
-      "summary": "达到IMO、CMO 双奥数金牌 水平，原来 15B 大小就可以！ 这就是 国产AI 最新解锁的新成就。 例如CMO（全国中学生数学奥林匹克竞赛），就得到了 官方盖章认可 ： 据了解，这个AI和人类选手一样，每天有4.5小时的答题时间，全程无人干预。 作答的六道题目也都是 证明题 ，答案也是需要阅卷人逐步查看推导过程是否正确。 最终，这个AI在满分126分的情况下，拿到了 123分！…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515458.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "54e552dc6a9e",
-      "date": "2026-12-05",
-      "title": "最新研究：失眠怕不是缺维D了",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "晚上翻来覆去总睡不着？你可能是缺维D了。 全球顶尖的公共卫生学院、约翰斯·霍普金斯大学布隆伯格公共卫生学院最新公布的一项研究发现： 体内维生素D水平越高的人，通常睡得越久；而且就算半夜醒了，也能更快重新入睡。 相反，那些缺乏维D的人，睡眠质量可能会更差。 该研究由长期深耕认知衰老研究的约翰斯·霍普金斯大学博士生 Diefei Chen， 与长期研究睡眠及阿尔茨海默病的知名教授…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515422.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "f1ef9dab3b44",
-      "date": "2026-12-05",
-      "title": "Claude之父：黄仁勋是个贪婪的人",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "黄仁勋复职，硅谷一片叫好。 之前就签过请愿书、力挺老黄回归的马斯克说，「错误已经纠正」。 奥特曼更省事，直接喊了一声「Jensen！」。 但就在英伟达宣布黄仁勋复职的前一天，《华盛顿邮报》翻出了一笔旧账。 据一名前员工回忆， Anthropic联合创始人兼CEO达里奥·阿莫代伊（Dario Amodei）曾在全员会上说黄仁勋「贪婪」。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515393.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "49e8d2e4f10f",
-      "date": "2026-12-05",
-      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "现在的人形机器人，不仅不是未来的最终形态，甚至最好的宿命就是「进火炉」！ 这话可不是外行说的，已经有具身智能第一梯队的明星玩家这么做了。 美国人形机器人公司Figure AI，今年10月退役了一批第二代机器人。 退役方式致敬电影《终结者》：让机器人自己走到芬兰一家钢厂的电弧炉边，纵身跳进约1500℃的滚滚钢水中。 Figure AI官网 而在刚刚过去的 LIMX DAY 上，…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515122.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "531481236de3",
-      "date": "2026-12-05",
-      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "说好的千禧年大奖100万美元，如今黎曼猜想被Claude证明了，钱该发吗？ 克雷数学研究所正在为此头疼。 对于这个问题，所长Martin Bridson在最新的访谈节目上表示研究所需要先确认问题是否真正解决，再讨论成果归属。 但无论如何， 只要难题解决，钱就会发出去 。 不过，他也为AI参与解决黎曼猜想感到失落。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515109.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "191b5d7a6dcd",
-      "date": "2026-12-05",
-      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
-      "category": "release",
-      "source": "量子位",
-      "summary": "炸裂，就在英伟达身处全球科技舆论风暴最中心的节骨眼上—— 老黄最值钱的护城河 CUDA ，在Github上被开源了…… 更准确说，是 英伟达、高通、博通 三家的GPU，都被一次性被开源，甚至还原生兼容。 这个名为EwokOS的项目，这两天在多个开发者社区曝出。 连带着的，还有一套名字相当贴脸开大的CUDA兼容框架：KUDA。（杀人诛心.jpg）…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515097.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "d9656ea49755",
-      "date": "2026-12-05",
-      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "7b2b052ce752",
-      "date": "2026-12-05",
-      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "f276aad86765",
-      "date": "2026-12-05",
-      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "京东零售高级算法专家刘聪聪已确认出席 “ Post-Training Engineering｜数据、奖励与模型能力塑造 ” 专题，并发表题为 《 电商广告模型的生成式演进与后训练实践 》 的主题分享。电商广告模型在规模化过程中面临反馈噪声大、显式偏好难构造、长短期兴趣建模复杂，以及语义共享不足、长期价值难对齐等问题。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "bfdb976022f1",
-      "date": "2026-12-05",
-      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "Anthropic 在 Claude Code 中推出实验性功能 Code Mode（代码模式）：模型不再依次单独发起 Bash、读取、编辑等工具调用，而是通过编写 JavaScript 来驱动工具执行。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "9d2088865661",
-      "date": "2026-12-04",
-      "title": "Expanding AI access for California’s public servants",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "6c7d117aaa8b",
-      "date": "2026-12-04",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "category": "tool",
-      "source": "OpenAI News",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "ebae6aa04aa0",
-      "date": "2026-12-04",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "The best open robot models were built on large GPUs. π0.5, released by Physical Intelligence, has 3.62 billion parameters in its released checkpoint. That is a lot to fit on embedded hardware, and…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "dbb2285f26a4",
-      "date": "2026-12-04",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/qwen4",
-      "auto": true,
-      "sourceId": "huggingface"
     }
   ]
 }
