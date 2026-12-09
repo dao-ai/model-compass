@@ -1,5 +1,47 @@
 [
   {
+    "slug": "muse-video",
+    "name": "Muse Video",
+    "vendor": "Meta",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "官方未公布（预览阶段）",
+    "priceOut": "官方未公布；第三方托管约 $0.1–0.2 / 秒",
+    "releaseDate": "2026-07",
+    "updated": "2026-12",
+    "tags": ["视频生成", "原生音频", "10 秒", "预览"],
+    "summary": "Meta 超级智能实验室 7 月 7 日预览的首个视频模型，与 Muse Image 共用预训练底座，单次最长 10 秒、720P 生成可导 1080P，最多 4 张参考图；登场时 Arena 文生视频第 3（1459 Elo），Meta 自己承认音画同步和高速运动物理是短板，至今未公布正式发布与定价。",
+    "strengths": ["原生音频同轨生成", "时序稳定性", "提示词遵循", "接入 Meta 全家桶分发"],
+    "url": "https://ai.meta.com/blog/muse-image-video/",
+    "benchmarks": [
+      {
+        "name": "Arena 文生视频",
+        "score": 1459,
+        "unit": "Elo",
+        "source": "Arena 榜单 2026-07-05（第 3 名，2152 票）",
+        "asOf": "2026-07"
+      }
+    ]
+  },
+  {
+    "slug": "muse-image",
+    "name": "Muse Image",
+    "vendor": "Meta",
+    "type": "image",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "在 Meta AI / Instagram / WhatsApp 内免费使用",
+    "priceOut": "超出额度后走订阅",
+    "releaseDate": "2026-07",
+    "updated": "2026-12",
+    "tags": ["图像生成", "Agent 式工具", "多图参考", "隐形水印"],
+    "summary": "7 月 7 日上线的 Meta 首个图像模型，不走「提示词直出」，而是当 Agent 用：会搜网页找事实参考、写代码画准确的图表和二维码、自我反思重绘；支持多轮精修与多图融合，发布时 Arena 文生图与单/多图编辑三项均列第 2，自带抗裁剪压缩的隐形水印 Content Seal。",
+    "strengths": ["指令遵循与精确局部编辑", "多参考图融合", "图表 / 二维码准确", "AI 内容溯源水印"],
+    "url": "https://ai.meta.com/blog/muse-image-video/",
+    "benchmarks": []
+  },
+  {
     "slug": "muse-wonder",
     "name": "Muse Wonder",
     "vendor": "Meta",
