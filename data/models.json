@@ -1,5 +1,47 @@
 [
   {
+    "slug": "muse-wonder",
+    "name": "Muse Wonder",
+    "vendor": "Meta",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": 1048576,
+    "priceIn": "约 $4 / 百万 tokens",
+    "priceOut": "约 $20 / 百万 tokens",
+    "releaseDate": "2026-10",
+    "updated": "2026-12",
+    "tags": ["Agent 专用", "主动记忆", "1M 上下文", "旗舰"],
+    "summary": "Meta 超级智能实验室 10 月 12 日发布的首个「前沿级」模型，主打个人与专业 Agent 任务；1M 上下文，支持文本、图像、视频、音频与 PDF 输入，靠「主动记忆」跨天周月记住偏好、「主动专注」在卡住时自己改路子。更强的 Wonder Full 只在 Muse Code 订阅里给。",
+    "strengths": ["长程 Agent 任务", "跨会话记忆", "法律 / 金融 / 健康专业任务", "多模态与 PDF 输入"],
+    "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+    "benchmarks": [
+      {
+        "name": "AA Intelligence Index",
+        "score": 50.1,
+        "unit": "",
+        "source": "Artificial Analysis v5.0.1，2026-11",
+        "asOf": "2026-11"
+      }
+    ]
+  },
+  {
+    "slug": "muse-spark-open",
+    "name": "Muse Spark Open",
+    "vendor": "Meta",
+    "type": "llm",
+    "openness": "open",
+    "context": null,
+    "priceIn": "开源权重（自托管，无官方 API 价）",
+    "priceOut": null,
+    "releaseDate": "2026-10",
+    "updated": "2026-12",
+    "tags": ["开源权重", "MoE", "可本地部署", "Muse Model License"],
+    "summary": "Meta 转型后的首个大号开放权重模型，10 月 15 日放出：816B 总参数、42B 激活，走自家 Muse Model License（不是 Apache），是 Llama 线终止后 Meta 唯一可自托管的大模型；同门小号的 Muse Glimmer 30B 是 Apache 2.0。",
+    "strengths": ["私有化部署", "大参数开放权重", "Agent 与长任务", "替代原 Llama 生态"],
+    "url": "https://ai.meta.com/muse/",
+    "benchmarks": []
+  },
+  {
     "slug": "magi-2",
     "name": "MAGI-2",
     "vendor": "Sand.ai",
@@ -736,14 +778,14 @@
     "priceIn": "自建部署（无 API 费用）",
     "priceOut": "自建部署（无 API 费用）",
     "releaseDate": "2025-04",
-    "updated": "2025-08",
+    "updated": "2026-12",
     "tags": [
-      "上一代",
+      "已停用",
       "开源",
       "MoE",
       "英文"
     ],
-    "summary": "Meta 开源 MoE 模型，英文能力与生态兼容性好，适合作为本地实验与微调的基线。",
+    "summary": "Meta 开源 MoE 模型，英文能力与生态兼容性好；Meta 已于 2026 年 4 月终止 Llama 线，后续模型改走 Muse 系列（闭源旗舰 Muse Wonder、开放权重 Muse Spark Open），本条仅作存量部署参考。",
     "strengths": [
       "开源许可宽松",
       "英文任务",
@@ -2030,13 +2072,14 @@
     "priceIn": null,
     "priceOut": null,
     "releaseDate": "2025-04",
-    "updated": "2026-06",
+    "updated": "2026-12",
     "tags": [
+      "已停用",
       "开源",
       "MoE",
       "Meta"
     ],
-    "summary": "Meta 开源阵营的代表之一，与 Maverick 同代（Behemoth 已搁置）；2026 年 Meta 重心转向闭源旗舰 Muse，Llama 的迭代节奏明显放缓。",
+    "summary": "Meta 开源阵营的代表之一，与 Maverick 同代（Behemoth 已搁置）；Llama 线已于 2026 年 4 月终止，Meta 全线转入 Muse 系列，本条只作存量部署参考。",
     "strengths": [
       "开放权重",
       "社区生态",

@@ -850,10 +850,11 @@
     "vendor": "Meta",
     "category": "automation",
     "pricing": "freemium",
-    "summary": "面向消费者的个人 AI 代理，给出目标后自主拆解任务、操作浏览器与表单、代订旅行与购物，付款或发信等敏感动作前会回来征求确认。每个账号配一台隔离的云端虚拟机，关掉 App 后任务仍在后台继续跑。基础功能免费，另有 Power / Maximum 两档订阅。",
+    "summary": "面向消费者的个人 AI 代理，给出目标后自主拆解任务、操作浏览器与表单、代订旅行与购物，付款或发信等敏感动作前会回来征求确认。每个账号配一台隔离的云端虚拟机，关掉 App 后任务仍在后台继续跑。底层由 Muse Wonder 系列模型驱动（更强的 Wonder Full 仅 Muse Code 订阅可用），基础功能免费，另有 Power / Maximum 两档订阅。",
     "features": [
       "云端虚拟机常驻执行",
       "浏览器与表单操作",
+      "跨会话主动记忆",
       "Stripe Link 单次卡号结账",
       "敏感操作逐项授权"
     ],
@@ -868,7 +869,7 @@
       "常驻 Agent",
       "生活"
     ],
-    "url": "https://muse.ai"
+    "url": "https://ai.meta.com/muse/"
   },
   {
     "slug": "openai-dots",
