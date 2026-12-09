@@ -42,7 +42,7 @@ components/
   compare-board.tsx / model-matrix.tsx / peer-strip.tsx   对比面板与竞品条
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
-  models.json        51 个模型（价格、上下文、标签；21 个带出处的跑分）
+  models.json        60 个模型（价格、上下文、标签；28 个带出处的跑分）
   agents.json        71 个 Agent 产品
   news.json          人工资讯条目
   news.auto.json     采集器产出（配置每天 08:10 / 20:10 跑批）
