@@ -1,5 +1,30 @@
 [
   {
+    "slug": "happywan",
+    "name": "HappyWan",
+    "vendor": "阿里云（通义万相）",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "视频输入 ¥0.3 / ¥0.6 / ¥1.2 每秒（480P / 720P / 1080P）",
+    "priceOut": "视频生成 ¥0.3 / ¥0.6 / ¥1.2 每秒（480P / 720P / 1080P）",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["视频生成", "45 秒直出", "全模态参考", "原生音画同步"],
+    "summary": "12 月 8 日发布的一体化参考生视频模型，单次原生最长 45 秒，支持最多 70 组参考素材（50 张图 + 10 段视频 + 10 段音频），可按时间戳改指定镜头；同批上线提速版 happywan-prime，视频编辑的输入价低于输出价 40%。",
+    "strengths": ["45 秒长镜头叙事", "多素材人物一致性", "时间戳精准编辑", "同档价格最低一档"],
+    "url": "https://help.aliyun.com/zh/model-studio/happywan",
+    "benchmarks": [
+      {
+        "name": "Higgsfield Arena 文生视频",
+        "score": 1195,
+        "unit": "Elo",
+        "source": "Higgsfield Arena 2026-12（匿名 Black Falcon 即 HappyWan，胜率 64.9%）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
     "slug": "qwen4-35b-a3b",
     "name": "Qwen4-35B-A3B",
     "vendor": "阿里云",
