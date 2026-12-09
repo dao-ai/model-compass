@@ -1,5 +1,22 @@
 [
   {
+    "slug": "magi-2",
+    "name": "MAGI-2",
+    "vendor": "Sand.ai",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 ¥0.5 / 秒（1080P 刊例；海外 API $0.08 / 秒）",
+    "priceOut": "同左，声音与参考素材不额外计费",
+    "releaseDate": "2026-11",
+    "updated": "2026-12",
+    "tags": ["视频生成", "30 秒直出", "计划开源", "超低价"],
+    "summary": "11 月 24 日发布的旗舰视频模型，480B 总参数 / 约 28B 激活，单次原生 4–30 秒 1080P 有声视频，最多 20 份素材混合参考、可切镜与局部编辑；AA 图生视频榜登顶，1080P 只卖 0.5 元/秒（约 Seedance 2.5 的 1/10），权重承诺近期开放。",
+    "strengths": ["30 秒音画同步直出", "多素材混合参考", "切镜与局部编辑", "同画质最低单价"],
+    "url": "https://sand.ai/",
+    "benchmarks": []
+  },
+  {
     "slug": "gemini-omni-1-2-flash",
     "name": "Gemini Omni 1.2 Flash",
     "vendor": "Google DeepMind",
