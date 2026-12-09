@@ -1,5 +1,113 @@
 [
   {
+    "slug": "gemini-omni-1-2-flash",
+    "name": "Gemini Omni 1.2 Flash",
+    "vendor": "Google DeepMind",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "文本 / 图像 / 视频输入 $1.5 / 百万 tokens",
+    "priceOut": "360P $0.023、720P $0.07、1080P $0.104、4K $0.209 每秒",
+    "releaseDate": "2026-11",
+    "updated": "2026-12",
+    "tags": ["视频生成", "原生音频", "对话式改片", "低价"],
+    "summary": "11 月 5 日发布的视频模型，单条原生 3–15 秒，720P 单价从 1.1 版的 $0.10 降到 $0.07；最大的变化是能在同一段视频上多轮对话修改背景、光线、画幅，不用每次重抽。",
+    "strengths": ["15 秒直出", "对话式多轮编辑", "角色与商品参考一致性", "360P 打样成本极低"],
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+    "benchmarks": [
+      {
+        "name": "Arena.ai 文生视频",
+        "score": 1541,
+        "unit": "Elo",
+        "source": "Arena.ai 榜单 2026-12（榜首）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "kling-video-4-0",
+    "name": "Kling Video 4.0",
+    "vendor": "快手",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "参考 ¥1 / 秒（720P 刊例）",
+    "priceOut": "720P ¥1、1080P ¥1.5 每秒（会员价可低至 0.5 元档）",
+    "releaseDate": "2026-10",
+    "updated": "2026-12",
+    "tags": ["视频生成", "4K", "10-bit HDR", "多关键帧"],
+    "summary": "10 月 15 日上线的第四代视频模型，单次原生 3–30 秒，最高 1080P/4K、10-bit HDR 与双声道立体声，支持 15 项参考、10 张关键帧与全能参考；同代还有只出 720P、更快的 4.0 Flash。",
+    "strengths": ["30 秒长镜头", "多关键帧控制", "多语种口型匹配", "1080P 价格比 3.0 腰斩"],
+    "url": "https://klingai.com",
+    "benchmarks": []
+  },
+  {
+    "slug": "vidu-q4-preview",
+    "name": "Vidu Q4 Preview",
+    "vendor": "生数科技",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "540P $0.045 / 秒（折合 ¥0.09 起）",
+    "priceOut": "720P $0.095、1080P $0.12、2K $0.19、4K $0.39 每秒",
+    "releaseDate": "2026-10",
+    "updated": "2026-12",
+    "tags": ["视频生成", "4K", "人物表演", "低价"],
+    "summary": "10 月 8 日开放的 Q4 系列首个预览版，主打人物表演、镜头张力与复杂视效；最多 15 张参考图 + 3 段参考音频，单次最长 16 秒，支持 2K/4K 与 10bit 色深，首发价 0.09 元/秒把入门价拉进「分」档。",
+    "strengths": ["人物表情与动作", "声音参考统一音色", "2K/4K 交付", "极低试拍成本"],
+    "url": "https://www.shengshu.com/zh/vidu-q4-preview/",
+    "benchmarks": []
+  },
+  {
+    "slug": "seedance-2-5",
+    "name": "Seedance 2.5",
+    "vendor": "字节跳动",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "含视频输入 ¥42 / 百万 tokens 起",
+    "priceOut": "720P 约 ¥1.51、1080P 约 ¥3.74 每秒（无视频输入）",
+    "releaseDate": "2026-07",
+    "updated": "2026-12",
+    "tags": ["视频生成", "MoE 团队", "30 秒叙事", "全模态参考"],
+    "summary": "豆包团队 7 月 31 日上线的专业级视频模型，单次 30 秒连贯直出、最多 50 个多模态参考，支持编辑、延长与首尾帧；1080P 按秒折算约 3.74 元，是这批里唯一逆势涨价的国产模型，但 AI 短剧/漫剧市场占有率约 69%。",
+    "strengths": ["30 秒长叙事", "参考素材一致性", "精准编辑与延长", "短剧量产生态"],
+    "url": "https://ark.volcengine.com/region:cn-beijing/model/detail?name=doubao-seedance-2-5",
+    "benchmarks": []
+  },
+  {
+    "slug": "wan-3-0",
+    "name": "Wan 3.0",
+    "vendor": "阿里云（通义万相）",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "480P ¥0.3 / 720P ¥0.6 / 1080P ¥1.2 每秒",
+    "priceOut": "同左（输入视频按同分辨率秒数计费）",
+    "releaseDate": "2026-08",
+    "updated": "2026-12",
+    "tags": ["视频生成", "30 秒直出", "文档输入", "原生音画"],
+    "summary": "8 月 7 日发布、8 月 24 日正式开放的视频模型，单次 30 秒、最高 1080P，是这批里最早支持文档（doc/xls/ppt/pdf/md）与网页输入的生视频模型；11 月 AA 文生视频榜以 1174 分居首。",
+    "strengths": ["30 秒一镜到底", "文档/网页转视频", "10 图 + 5 视频 + 5 音频参考", "按秒计费便宜"],
+    "url": "https://help.aliyun.com/zh/model-studio/wan3.0-video",
+    "benchmarks": [
+      {
+        "name": "AA 文生视频（含音频）",
+        "score": 1174,
+        "unit": "Elo",
+        "source": "Artificial Analysis 2026-11（榜首）",
+        "asOf": "2026-11"
+      },
+      {
+        "name": "LMArena 文生视频",
+        "score": 1476,
+        "unit": "Elo",
+        "source": "LMArena 2026-12",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
     "slug": "happywan",
     "name": "HappyWan",
     "vendor": "阿里云（通义万相）",
@@ -802,16 +910,16 @@
     "type": "video",
     "openness": "closed",
     "context": null,
-    "priceIn": "订阅制（按秒消耗）",
-    "priceOut": null,
+    "priceIn": "已停用（原 $0.10 / 秒起）",
+    "priceOut": "已停用（原 Pro 1080P $0.70 / 秒）",
     "releaseDate": "2025-10",
-    "updated": "2025-11",
+    "updated": "2026-12",
     "tags": [
+      "已停用",
       "文生视频",
-      "图生视频",
       "音画同步"
     ],
-    "summary": "支持原生音频与较长镜头连贯性的视频模型，叙事型短片表现突出，生成成本较高。",
+    "summary": "曾以原生音频和镜头连贯性领先的视频模型，OpenAI 已于 2026 年 4 月 26 日关停 Sora 应用、9 月 24 日下线 Sora 2 的 API，没有直接替代品，视频选题请转 Veo / Seedance / 可灵。",
     "strengths": [
       "镜头连贯",
       "原生音效",
@@ -826,16 +934,16 @@
     "type": "video",
     "openness": "closed",
     "context": null,
-    "priceIn": "订阅制 / API 按秒计费",
-    "priceOut": null,
+    "priceIn": "带音频 $0.40 / 秒（720P、1080P）；Lite $0.05 起",
+    "priceOut": "4K 带音频 $0.60 / 秒；Fast $0.10–0.30 / 秒",
     "releaseDate": "2025-10",
-    "updated": "2025-11",
+    "updated": "2026-12",
     "tags": [
-      "文生视频",
+      "视频生成",
       "电影感",
       "音效"
     ],
-    "summary": "画面质感与光影最接近影视工业标准的视频模型，支持首尾帧与多镜头控制。",
+    "summary": "画面质感与光影最接近影视工业标准的视频模型，单条 4–8 秒，支持首尾帧与多镜头控制；Google 已明确不会有 Veo 4，后续接棒的是 Gemini Omni 系列，Veo 仍在 Cloud 按秒售卖。",
     "strengths": [
       "电影级质感",
       "运镜控制",
@@ -853,13 +961,13 @@
     "priceIn": "按秒计费（参考 ¥0.5 / 秒起）",
     "priceOut": null,
     "releaseDate": "2025-09",
-    "updated": "2025-11",
+    "updated": "2026-12",
     "tags": [
+      "上一代",
       "图生视频",
-      "多镜头",
-      "性价比"
+      "多镜头"
     ],
-    "summary": "国产视频模型里的性价比选择，图生视频稳定、支持多镜头叙事，中文场景理解好。",
+    "summary": "国产视频模型里早期的性价比选择，图生视频稳定、支持多镜头叙事；已被 Seedance 2.5 接棒，新项目建议直接看 2.5。",
     "strengths": [
       "图生视频一致性",
       "多镜头叙事",
