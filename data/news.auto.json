@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-12-09T11:07:33.356Z",
+  "updatedAt": "2026-12-10T02:54:46.519Z",
   "items": [
+    {
+      "id": "5087b1ee1f74",
+      "date": "2026-12-10",
+      "title": "AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "董江 已确认出席 “ AI 原生架构的演进与治理 ” 专题，并发表题为 《 AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座 》 的主题分享。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/0VoMNfWX443xsH9bkoO9?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "83ca15a7fcb2",
+      "date": "2026-12-10",
+      "title": "AI Infra 的下一场效率革命：从极致优化到自我进化",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "550e879ddd76",
+      "date": "2026-12-09",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "cb517d005a38",
+      "date": "2026-12-09",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "e76431827bf2",
+      "date": "2026-12-09",
+      "title": "How much water and electricity does AI use?",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "8851edc9f64b",
+      "date": "2026-12-09",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "On November 28 and 29, five of us from Dharma spent the weekend at Lenovo's factory for a hackathon run by Lenovo and NVIDIA. The brief was to build something on the ThinkStation PGX, Lenovo's…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "ea9365aaf40a",
+      "date": "2026-12-09",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "One day with the GitHub Watcher The Watcher monitors the CUGA repositories and sends reports to a Discord server with three channels. It only reads GitHub. It does not comment, add labels or merge.…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "26005cd2c688",
+      "date": "2026-12-09",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "category": "release",
+      "source": "Hugging Face Blog",
+      "summary": "So we built huggingface/recall-eval , a dataset for measuring how well memory tools find answers in real coding-agent transcripts. The dataset includes standard session traces in Parquet,…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/recall-eval",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "dc8bd3b21fea",
+      "date": "2026-12-09",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "46f4c986d108",
+      "date": "2026-12-09",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "d9dcf8e77445",
+      "date": "2026-12-09",
+      "title": "datasette-llama-server 0.1a0",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "225819438e51",
+      "date": "2026-12-09",
+      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "成立不到半年的国产灵巧手公司，已经跑到迪拜抢生意了！ 刚刚，在迪拜举办的全球科技盛会GITEX Global 2026上，中国科学院背景的灵巧手出海品牌Hyperhands （中科慧思） ，迎来海外首秀。 △ Hyperhands展台 这次，Hyperhands正式发布了旗舰产品F1，一款在仿生上追求极致的腱绳驱动灵巧手。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516225.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "40e5b3b576d1",
+      "date": "2026-12-09",
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "不er，原来现在做AI视频已经这么便宜了吗？？ 今天下午闲来无事，搞了个整活视频——让Sam Altman穿上6套首尔先锋高定，拍一支13个快切镜头的K-pop回归概念预告片： 你猜猜，生成这样一条带全套动态平面排版的15秒2K视频，需要花多少钱？ 10块？50块？全都不对。 答案是—— 2毛。 就在刚刚，秘塔自主部署的MiniMax H3视频生成服务迎来了一轮史诗级降价：大客户生成768p视频…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516214.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
     {
       "id": "051a08813405",
       "date": "2026-12-09",
@@ -688,197 +874,6 @@
       "link": "https://www.qbitai.com/2026/12/515891.html",
       "auto": true,
       "sourceId": "qbitai"
-    },
-    {
-      "id": "5fb3341c1a0d",
-      "date": "2026-12-08",
-      "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "MiniMax M4还在发力。 深夜，MiniMax官宣 开源 M4背后核心基础设施组件： MFlashKV 。 一出手，直接把AI推理对昂贵显存的依赖，又撕开一道口子： 把长上下文推理的KV Cache存储成本 砍掉了约99.4% 。 简单来说，MFlashKV干了这么一件事： 把原本需要存放在GPU高带宽显存 （HBM） 中的KV Cache，大规模转移到便宜的固态硬盘…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515883.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "40bcf391c440",
-      "date": "2026-12-07",
-      "title": "Harness Adapters for All, Now!",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Harness adapters are small sets of weights that you add to a language model to help it use a particular harness. They can improve performance in specific domains and help the model use the harness’s…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/harness-adapters-for-all",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "6efee48bd70a",
-      "date": "2026-12-07",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/7/llm/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "4072fa258d4c",
-      "date": "2026-12-07",
-      "title": "datasette-llm 0.3a0",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "18cd3fb0e4dd",
-      "date": "2026-12-07",
-      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-      "category": "tool",
-      "source": "量子位",
-      "summary": "高考志愿填报中，家长真正头疼的，往往不是找不到大学信息，而是 如何把零散的数据和家庭意愿，最终变成一张可以直接使用的志愿表 。 如今，家长已经习惯向AI咨询：孩子这个分数能上什么大学？某个专业到底学什么？毕业后有哪些就业方向？…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515849.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "6fab677482ae",
-      "date": "2026-12-07",
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "category": "release",
-      "source": "量子位",
-      "summary": "AI大模型对现有密码体系安全性的潜在挑战，正引发全行业广泛关注。 近期，Anthropic公布了一项借助Claude模型发现的量子算法研究成果，引发行业对现代互联网密码安全基础的担忧。由于RSA、椭圆曲线等主流密码算法均依赖特定代数结构的计算复杂性，一旦这些难题被有效攻破，现有互联网安全体系将面临根本性挑战。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515845.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "0df766f50b80",
-      "date": "2026-12-07",
-      "title": "评测，正在成为端侧AI的“最后一公里”",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "2025年，中国AI手机、AI电脑等智能终端的年出货量首次突破1亿台；国家发展改革委在2026年7月进一步预测，这两类AI产品的销量将首次超过对应的非AI产品。同期，我国大模型日均调用量已达到“数百万亿次”量级。按Counterpoint的统计口径，2025年全球具备生成式AI能力的手机占比约36%，2026年将升至45%。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515814.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "cf5ccad7bc7f",
-      "date": "2026-12-07",
-      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "2026 年 12 月 5 日， 在 2026 OpenCloudOS 生态大会上，Arm 分享了智能体 AI 基础设施的发展趋势，并宣布 Arm AGI CPU 与 OpenCloudOS 9 完成相互兼容性测试认证。该合作进一步将 Arm 与 OpenCloudOS 的开源生态合作延伸至面向智能体 AI…",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "cac0dc6e1b71",
-      "date": "2026-12-07",
-      "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
-      "category": "release",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "37f923326bc3",
-      "date": "2026-12-07",
-      "title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "2026 年 12 月 2 日至 3 日，由阿里云、Qoder、InfoQ 联合主办的码上有「解」开发者挑战赛，在“码上 2027”AI Coding 嘉年华期间成功举办。赛事围绕 REBUILD、DELIVER、RECOVER 三大赛道，聚焦企业真实工程问题，参赛团队以 Qoder 为核心开发工具，在 20 小时内完成开发与成果展示，共同探索 AI Coding 从代码生成走向工程交付的更多可能",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "3be820f27b4c",
-      "date": "2026-12-07",
-      "title": "LLM UI Smells & How to Avoid Them",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "a17e105b2fa2",
-      "date": "2026-12-07",
-      "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.06444v1 Announce Type: new Abstract: Large language models can solve multi-step problems with explicit chain-of-thought reasoning, but generating these extra tokens makes inference slow…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.06444",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "d9fc9d8a0d17",
-      "date": "2026-12-07",
-      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.06456v1 Announce Type: new Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.06456",
-      "auto": true,
-      "sourceId": "arxiv-cl"
     }
   ]
 }
