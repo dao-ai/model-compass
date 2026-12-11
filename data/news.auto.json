@@ -1,6 +1,467 @@
 {
-  "updatedAt": "2026-12-10T02:54:46.519Z",
+  "updatedAt": "2026-12-11T05:48:04.844Z",
   "items": [
+    {
+      "id": "246982eb155e",
+      "date": "2026-12-11",
+      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.15506v1 Announce Type: new Abstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.15506",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "1cb048ba5fe5",
+      "date": "2026-12-11",
+      "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.15508v1 Announce Type: new Abstract: Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem. We show it is not, on a…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.15508",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "b5a8f93887bb",
+      "date": "2026-12-11",
+      "title": "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.15511v1 Announce Type: new Abstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.15511",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "6dd38cde2600",
+      "date": "2026-12-11",
+      "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.15514v1 Announce Type: new Abstract: During crisis events, large volumes of situational awareness (SA) information are shared across heterogeneous platforms, providing valuable insights…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.15514",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "7d373dab3261",
+      "date": "2026-12-11",
+      "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.15517v1 Announce Type: new Abstract: Many of the most useful benchmarks for evaluating large language models on clinical tasks are private, because they are built from protected health…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.15517",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "5f3bbff17d39",
+      "date": "2026-12-11",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.15599",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "8b483920e327",
+      "date": "2026-12-11",
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.15625",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "2c61b796a68c",
+      "date": "2026-12-11",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.15631",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "0c6b7b7f8fa6",
+      "date": "2026-12-11",
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.15677",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "099f8dfab737",
+      "date": "2026-12-11",
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training,…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.15697",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "da265506425a",
+      "date": "2026-12-11",
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "刚刚，OpenAI数学团队流出解散风声。 据X博主@nihilunbounded最新爆料： OpenAI已经解散数学团队，成员被通知「去做对模型更有用的事」（go make them useful）。 与此同时，在爆料末尾，@nihilunbounded还顺带cue了一下Anthropic研究员、哈佛休假数学家 Levent Alpöge ，并在文末感慨「Levent赢了」。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516523.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "043929fbd304",
+      "date": "2026-12-11",
+      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "category": "release",
+      "source": "量子位",
+      "summary": "唉，A社正式下场斩杀Personal Agent了。 刚刚，Anthropic宣布旗下主动式工作智能体 Claude Duet 全面结束研究预览 （Research Preview） ，向Pro、Max、Ultra以及Team订阅用户开放， 彻底取消排队等待名单 。 入口方面，它直接作为一个 独立应用…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516515.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "0ac64a8a873d",
+      "date": "2026-12-11",
+      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "12月8日，GITEX Global 2026在迪拜开幕。超聚变以“共建智能体时代”为主题连续第四年亮相大会，围绕智能体时代企业AI落地与智企进化，发布FusionServer V9系列、TokenBox™本地AI超级工作站、FusionXpark M495桌面AI超级计算机、FusionXtation X3 8000…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516501.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "f6caafb612ec",
+      "date": "2026-12-11",
+      "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "杰西卡 发自 ROBO-车 量子位ROBO | 公众号 AI4ROBO 智己今年的压轴旗舰，还是 LS9 。 7月，智己拿掉方向盘与前轮之间的机械连接，把线控转向做成了LS9的全系标配。不到半年，同一款大六座又一次站到台前。 刚刚， 智己LS9 2.0开启预售 ，智己将它列为今年最重磅的一款车。 新车外观几乎没变，但仔细看，前翼子板两侧各多了一颗 激光雷达…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516470.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "ffb7b29c78a7",
+      "date": "2026-12-11",
+      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "编辑部 整理自 MEET2027 当大模型在云端不断攻克复杂的数学、编程难题，通用智能的另一条演进路径也在加速：从数字空间走向物理世界。 但物理世界不会等待AI完成思考，目标在移动、环境在变化，风险也在实时发生。 如何让AI在有限的端侧算力下，持续感知环境、快速决策并实时执行，成为物理AI规模化落地的关键。 在本次量子位MEET2027智能未来大会上，OmAI联汇CEO兼首席科学家 赵天成…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516452.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "492604fceb0c",
+      "date": "2026-12-11",
+      "title": "开源社区骂开了！****“开源模型下载要实名登记”",
+      "category": "release",
+      "source": "量子位",
+      "summary": "🙂一睁眼就给老娘气笑了，以后下个开源大模型，还搞起实名制那一套了？！ 美国国会刚刚联合提出一项名为TRACE Act的法案， 要求Hugging Face、GitHub等平台对上传和下载特定开源AI模型的用户实行实名登记， 一众前沿开源大模型们赫然在列。 除了登记个人身份，平台还得记录每次上传、下载模型的时间、IP地址和具体模型…… 你就说无语不无语吧…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516434.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "8493c592e978",
+      "date": "2026-12-11",
+      "title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "做语音交互，科大讯飞是国内绕不开的技术厂商。除了近年来备受关注的语音大模型，讯飞在离线语音技术上也有多年的积累。最近，讯飞开放平台推出了 年终钜惠专场 ，我也借此机会，上手体验了 AIKit 的三项离线语音能力：唤醒、命令词识别和语音合成。完成资源准备和首次联网激活后，这三项语音运算均可在本地完成。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "2cdd33bf490d",
+      "date": "2026-12-11",
+      "title": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "许锡彬已确认出席 “ Agentic Software Engineering｜从代码生成到软件交付 ” 专题，并发表题为 《 SDDAutopilot：让Agent端到端交付可验收软件的工程范式 》 的主题分享。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "6038bf24f14a",
+      "date": "2026-12-10",
+      "title": "Investing in San Francisco",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "26704865ba4f",
+      "date": "2026-12-10",
+      "title": "Honoring human rights defenders",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "869e6acd58c4",
+      "date": "2026-12-10",
+      "title": "Additional privacy information for Australian users",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/policies/au-privacy-information",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "f21ee4ef23ad",
+      "date": "2026-12-10",
+      "title": "Reconstructing molecular structures with AI",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "2ec9060bd953",
+      "date": "2026-12-10",
+      "title": "Accurate, robust transcription for real-world audio",
+      "category": "release",
+      "source": "Google DeepMind Blog",
+      "summary": "Google releases Gemini Transcribe 1 and Live 1, offering high-accuracy streaming, 8-hour batch audio, and custom biasing. Get the details.",
+      "tags": [
+        "Google"
+      ],
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "auto": true,
+      "sourceId": "deepmind"
+    },
+    {
+      "id": "309d0c9ecfc1",
+      "date": "2026-12-10",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "category": "release",
+      "source": "Google DeepMind Blog",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "tags": [
+        "Google"
+      ],
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "auto": true,
+      "sourceId": "deepmind"
+    },
+    {
+      "id": "d144f5d457de",
+      "date": "2026-12-10",
+      "title": "The Open Data Behind Nemotron Models",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "Independent assessments reflect our commitment to openness. Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83 out of 100 on the Artificial Analysis Openness Index , which evaluates…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "cf110853a2fa",
+      "date": "2026-12-10",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "Since the first Olmo in February 2024, every Olmo release has included its weights, training data, and code. That openness has enabled an entire ecosystem of AI researchers to find and fix problems…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "2a964702e794",
+      "date": "2026-12-10",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "Key Highlights Two models, one family. TranscribePsy2-0.6B covers 25 European languages; TranscribePsy2-250M-EU-sub covers the 8 languages of Multilingual LibriSpeech at 254M parameters. Both run on…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "349bca1a08cc",
+      "date": "2026-12-10",
+      "title": "Phonon TTS now speaks 15 languages",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "Accuracy on the Open TTS Leaderboard The Open TTS Leaderboard now covers 35 languages. It ranks models by intelligibility: it transcribes what each model says and computes the word error rate. So the…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/phonon-15-languages",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "f213d469e569",
+      "date": "2026-12-10",
+      "title": "Accelerating Color’s beta development with open models",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/color-speech",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "3b535143f8aa",
+      "date": "2026-12-10",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "8b6eeb66d84b",
+      "date": "2026-12-10",
+      "title": "Quoting Claude Model 4",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "c20d2a8ce34c",
+      "date": "2026-12-10",
+      "title": "PSF Fundraiser campaign for 2026",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/10/donate/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
     {
       "id": "5087b1ee1f74",
       "date": "2026-12-10",
@@ -404,474 +865,6 @@
         "AI"
       ],
       "link": "https://www.qbitai.com/2026/12/516144.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "be5b1495ce6a",
-      "date": "2026-12-09",
-      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
-      "category": "release",
-      "source": "量子位",
-      "summary": "12月9日，昆仑万维正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio 。它把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种 音频编辑功能、 支持 400多种语言和26 种中文方言 。 过去做一段声音，要在配音、音效、配乐几个工具之间来回切换，改一句台词往往要重录整段。SkyAudio…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516116.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "ff16d57a12fe",
-      "date": "2026-12-09",
-      "title": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日AI 已经很强，为什么还要跟真人学？",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/video/JJBsjGzOD2UJawUwCYer?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "6739104bfacd",
-      "date": "2026-12-09",
-      "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "这家公司曾一度是 Vibe Coding 赛道的明星。Anything 由 Dhruv Amin 和 Marcus Lowe 创立，总部位于美国旧金山，目标是让没有编程经验的人也能开发自己的软件产品。用户只需用自然语言描述需求，平台就能生成网页或移动应用，并提供数据库、身份认证、文件存储和支付等基础设施。创始人曾把这一目标比作“软件领域的 Shopify”。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/21oodbFCfk9S5Hm8GRxK?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "97a1a1a27e8a",
-      "date": "2026-12-09",
-      "title": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "3a0cedc5d047",
-      "date": "2026-12-09",
-      "title": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "宋毅梁已确认出席 “ AI × Industries ｜产业智能化 ” 专题，并发表题为 《 从单点提效到组织效能：企业服务运营的 Agent 规模化实践 》 的主题分享。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "32a73805d662",
-      "date": "2026-12-08",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "cc87b25e8611",
-      "date": "2026-12-08",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "category": "tool",
-      "source": "OpenAI News",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "9d8294588bf0",
-      "date": "2026-12-08",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "dae8af6d8553",
-      "date": "2026-12-08",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "Google introduces Nano Banana 3, enabling precise image edits with transparent backgrounds and multi-turn consistency. See what’s new.",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "auto": true,
-      "sourceId": "deepmind"
-    },
-    {
-      "id": "7f54199f24ce",
-      "date": "2026-12-08",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Off-the-shelf embedding models built on large language models now outperform SPECTER2 on scientific retrieval, but they’re trained on general-purpose queries rather than the actual tasks scientific…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/allenai/specter3",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "58b934a41ffd",
-      "date": "2026-12-08",
-      "title": "Post-quantum SSH on the Hub",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Who is affected You are affected if you connect to the Hub over SSH, on your machine or in CI:",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/ssh-post-quantum",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "40a665b651ca",
-      "date": "2026-12-08",
-      "title": "Quoting Anthropic",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "08c2d60ca56d",
-      "date": "2026-12-08",
-      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.07999v1 Announce Type: new Abstract: Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.07999",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "5517d543b0b2",
-      "date": "2026-12-08",
-      "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.08000v1 Announce Type: new Abstract: Many applications in natural language processing require semantic relatedness between words to be quantified. Existing WordNet based approaches fail in…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.08000",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "1606d3a94d2a",
-      "date": "2026-12-08",
-      "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.08167v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models through outcome-based supervision…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.08167",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "c385a9732a2e",
-      "date": "2026-12-08",
-      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.08248v1 Announce Type: new Abstract: Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.08248",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "bf9f82825894",
-      "date": "2026-12-08",
-      "title": "Corpora Generation for Urdu Grammatical Error Correction",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.08272v1 Announce Type: new Abstract: Grammatical Error Correction (GEC) for Urdu remains an under-researched area due to the lack of annotated datasets. This paper addresses the challenge…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.08272",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "4bb387ccff0f",
-      "date": "2026-12-08",
-      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.08011",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "b8658899747d",
-      "date": "2026-12-08",
-      "title": "State Tokens for Learning Agents: Steering Values After Training",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.08012v1 Announce Type: new Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me),…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.08012",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "9cf7978225ce",
-      "date": "2026-12-08",
-      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.08013v1 Announce Type: new Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.08013",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "9eb146efaf08",
-      "date": "2026-12-08",
-      "title": "Answer Set Programs with Intensional Functions and Aggregates",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches.…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.08207",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "8822ad2f64d6",
-      "date": "2026-12-08",
-      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines.…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.08225",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "409f0cd55d9b",
-      "date": "2026-12-08",
-      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "自AI后端网络市场兴起，短短三年， AI加速服务器之间的通信 ，就催生了比传统数据中心前端网络还大的交换机市场。 据市场研究机构Dell’Oro Group今年9月统计，今年二季度，负责AI加速服务器互联的 后端网络交换机 销售额，已首次超过支撑日常互联网业务的 传统前端网络 销售额。 该机构11月报告进一步显示，三季度AI后端网络中， 1.6Tb/s以太网交换机端口…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516051.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "137d5263da91",
-      "date": "2026-12-08",
-      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "“Agent的执行速度很快，但人的输入有点跟不上。” 开发者WquGuru就有这样的体会。如今，他在和AI协作写代码时，大概 一半的输入 都通过语音完成，日常文字交流中，这个比例更是占到了八成。 最近，他作为一名用户，甚至 亲自参与了一款AI语音输入法的产品设计，还拿到了5万元奖金 。 事情源于 网易有道 前段时间发起的一项 用户荣誉联创计划…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516032.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "71ac3d06f1d2",
-      "date": "2026-12-08",
-      "title": "倒计时1天！明天一起MEET2027！",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "家人们，明天量子位MEET2027智能未来大会喊你来参会啦！ 记好时间和地点，与1500+科技从业者一起共话AI新篇 大会时间 ：2026年12月9日（周三） 08:30签到 / 09:15正式开场 大会地址 ：北京金茂万丽酒店 现在观众报名通道还可以报名！期待 明天 与你线下见面啦~ 观众电子手册也奉上，带你快速了解大会完整信息，也欢迎加入现场群，互换资源、组队面基，即刻开飙…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515992.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "cd6cb2a72245",
-      "date": "2026-12-08",
-      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-      "category": "release",
-      "source": "量子位",
-      "summary": "就在几天前，科技圈出现了罕见的一幕。 12月2日，Amazon、Anthropic、Apple、Google、Microsoft、OpenAI等多家科技巨头发布联合声明， 呼吁各类组织尽快完成向后量子密码（PQC）的迁移，加速现有密码体系升级。 △图源：Anthropic官网 声明的措辞很克制，但释放的信号却不容忽视：留给现有公钥密码体系升级的时间，可能没有想象中那么充裕。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515980.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "148bcaa6503c",
-      "date": "2026-12-08",
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "2026年只剩最后不到一个月了，本以为新模型都发得差不多了… 谁曾想「年终大戏」才刚拉开帷幕！ 就在这两天，OpenAI与Anthropic的新一代王牌模型几乎在同一时间点被曝出灰度路由。 先是有眼尖的网友发现，OpenAI开发者官方账号转发了一段 GPT-6.3 Astra实测视频 ，随后又火速删除。 效果be like： 视频来源…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515954.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "c52c54c43db9",
-      "date": "2026-12-08",
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "当一座 1GW 的 AI 工厂全速运转，它的电力都去了哪里？ 在算力需求狂飙的今天，真正的问题不仅仅是机房“太热”。随着单机柜功率飙升至 200KW乃至更高，新建算力中心PUE 审批红线低至 1.19，存量项目改造要求越来越高。 高能耗、低能效、高折旧率，成为了悬在所有算力中心头顶的“三条红线” 。 “算、电、热、冷”割裂的算力中心 需要一个“顶层运营大脑”…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515936.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "24f5fe46b52f",
-      "date": "2026-12-08",
-      "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "面向 Seedance Space 生成的沉浸式内容，火山引擎通过 8K 超分、人脸精修、画质细节生成和 VR 多平面生成式处理，进一步提升内容在 PICO Space Pro 上的清晰度、真实感与空间连续性。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "bda4650ff54d",
-      "date": "2026-12-08",
-      "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "本文将介绍如何利用 Strands Evals 中记录的 Agent 执行轨迹评估技能选择与指令遵循情况，如何在测试套件中加入确定性的技能路由检查，以及如何通过 AgentCore Evaluations 基于 OpenTelemetry Trace 评估 Skill 的实际执行行为。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "1b5f142f3d99",
-      "date": "2026-12-08",
-      "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "e9ca8dc5406f",
-      "date": "2026-12-08",
-      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "一个中国模型，把来自微软、谷歌和斯坦福一水儿的医学影像模型，全部甩在了身后。 来者何人？ 就在这周，哈佛医学院发起的国际医学影像AI评测榜单ReXrank更新了排名， 科大讯飞旗下讯飞医疗科技研发的医学影像大模型XONE ，在胸部X光影像所见生成任务的四大数据集上均位列第一。 大家可能对这个榜单不太熟悉，…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/515891.html",
       "auto": true,
       "sourceId": "qbitai"
     }
