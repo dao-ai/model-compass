@@ -1,6 +1,239 @@
 {
-  "updatedAt": "2026-12-11T05:48:04.844Z",
+  "updatedAt": "2026-12-12T05:47:24.983Z",
   "items": [
+    {
+      "id": "1f0b40ac3e39",
+      "date": "2026-12-12",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "编辑部 整理自MEET2027 当通用大模型能够直接操控机器人，一个足够强的模型配上一具机械躯体，能解决机器人在物理世界中遇到的所有问题吗？ 过去几个月，AI连续把能力推到新的边界： AI正接连在数学、密码学等领域长期悬而未决的难题上取得突破。 同时，通用智能正在向机器人专用模型承担的领域延伸 。 数字空间的智能正在向物理世界外溢，这已是行业共识。 这些进展引发了具身行业的新一轮讨论：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516713.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "9615094b8e14",
+      "date": "2026-12-12",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "过去两年，AI基础设施的叙事主线只有一句话： 把Token做便宜 。 据国家数据局数据，2024到2026年，中国日均Token调用量两年增长1400倍，推理取代训练成为主战场；在Agentic （智能体） 推理中，解码环节占到全部工作量的75%–97%。 围绕这条主线，产业的注意力高度集中在超节点、集群、互联与光模块上——这些主要解决的是Token的 生产端 问题。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516705.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "b9e4a669246d",
+      "date": "2026-12-12",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "如果要给今年的AI圈评一个年度热门定语，咱Personal高低得有个提名！！ （开玩笑啦.jpg） 讲真，其实自打 Personal Agent 概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent。 直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我 尽孝 了。。。 本来年底写稿忙到飞起的我，突然接到母亲大人发来的北京到访预告，我：？？？…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516677.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "5b20964f9ae2",
+      "date": "2026-12-12",
+      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "胡朋已确认出席 “ Multi-Agent Systems ” 专题，并发表题为 《 面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践 》 的主题分享。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "6861c00ff81b",
+      "date": "2026-12-12",
+      "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "b7bfa5dfc07b",
+      "date": "2026-12-12",
+      "title": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "基于腾讯云 CubeSandbox 支撑云函数与元宝等 Agent 业务的生产实践分享经验。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "a0beaac744c1",
+      "date": "2026-12-11",
+      "title": "Introducing GPT‑6.3 Astra",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "e9e709dd7903",
+      "date": "2026-12-11",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "dd771960aa9c",
+      "date": "2026-12-11",
+      "title": "Easing power grid congestion",
+      "category": "release",
+      "source": "Google DeepMind Blog",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "tags": [
+        "Google"
+      ],
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "auto": true,
+      "sourceId": "deepmind"
+    },
+    {
+      "id": "51f2b3cffcab",
+      "date": "2026-12-11",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "In this series, we want to train agents to collaborate in multi-agent systems. We want to do it locally, and we want to do it cheaply, so that it can be fun! In Part 1, each of four small agents…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "347d71f1c41d",
+      "date": "2026-12-11",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "When to use hf-s3ream Say your data is in S3 and you want it in a Hugging Face Bucket . Today there are three common ways to move it:",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "1f39090db6af",
+      "date": "2026-12-11",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "5125e4a8225d",
+      "date": "2026-12-11",
+      "title": "GPT-6.3 Astra",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "d857315e05b9",
+      "date": "2026-12-11",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "category": "release",
+      "source": "量子位",
+      "summary": "我们美国「豆包」，有他自己的节奏！ 就在今天，眼瞅着OpenAI和Anthropic谣传已久的新旗舰双双开鸽，谷歌也是直接大胆放心开更，一口气端出来三样新东西： 两款语音模型 Gemini Transcribe 1 和 Gemini Transcribe Live 1 （分别负责录音文件转写和实时语音转录） ，以及DeepMind的新分子生物学模型 AlphaFold…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516661.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "c7cf57931213",
+      "date": "2026-12-11",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "AI生成视频 这事儿，现在都已经可以 边播边改 了！ 就比如下面这段视频，坐在咖啡厅里的小姐姐，从开口说话到做各种肢体动作，都是AI实时生成的。 而我们一开始交给AI的，也就只有一张照片。 视频地址： https://mp.weixin.qq.com/s/vKaHYWAEEVmQquNjZESFgA 更有意思的是，在她说话的过程中，我们还能随时给AI发去新的动作指令——…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516571.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "141e939dbc39",
+      "date": "2026-12-11",
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "合着让MiniMax打了场翻身仗的M4，居然还是“收着打”的版本？ MiniMax刚刚宣布， 开启内部模型MIM （MiniMax Internal Model） 的小范围内测，仅向受信任的科研机构、企业和研究人员等开放。 在研发M4的过程中，MiniMax发现模型在部分前沿研究中展现出了超出团队预期的能力。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516558.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
     {
       "id": "246982eb155e",
       "date": "2026-12-11",
@@ -630,241 +863,6 @@
         "AI"
       ],
       "link": "https://www.qbitai.com/2026/12/516225.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "40e5b3b576d1",
-      "date": "2026-12-09",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "不er，原来现在做AI视频已经这么便宜了吗？？ 今天下午闲来无事，搞了个整活视频——让Sam Altman穿上6套首尔先锋高定，拍一支13个快切镜头的K-pop回归概念预告片： 你猜猜，生成这样一条带全套动态平面排版的15秒2K视频，需要花多少钱？ 10块？50块？全都不对。 答案是—— 2毛。 就在刚刚，秘塔自主部署的MiniMax H3视频生成服务迎来了一轮史诗级降价：大客户生成768p视频…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516214.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "051a08813405",
-      "date": "2026-12-09",
-      "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.11742v1 Announce Type: new Abstract: Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.11742",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "37ef355da384",
-      "date": "2026-12-09",
-      "title": "Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.11743v1 Announce Type: new Abstract: An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layers.…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.11743",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "ad7dea88ed16",
-      "date": "2026-12-09",
-      "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.11744",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "104d90dd833d",
-      "date": "2026-12-09",
-      "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.11745v1 Announce Type: new Abstract: Decision models answer a typed question in one forward pass and return a probability for every option. I tested one hosted decision model, Jev, ten…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.11745",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "89bc062bd57e",
-      "date": "2026-12-09",
-      "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.11747v1 Announce Type: new Abstract: Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.11747",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "610b0155c102",
-      "date": "2026-12-09",
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic,…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.11759",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "397b93882283",
-      "date": "2026-12-09",
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.11765",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "b82c40f62662",
-      "date": "2026-12-09",
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery:…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.11766",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "b698096323fe",
-      "date": "2026-12-09",
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.11771",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "0357812ed795",
-      "date": "2026-12-09",
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.11820",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "079455330fb8",
-      "date": "2026-12-09",
-      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
-      "category": "tool",
-      "source": "量子位",
-      "summary": "当AI4S成为科学研发的新范式，超算与智算的融合，又该如何为它的落地提供更强劲的算力底座？ 过去，传统超算（HPC，高性能计算）擅长通过严格的数学建模与求解器进行可被证明、可信的科学计算，但受限于物理定律与通信瓶颈，大规模并行计算的效率已经接近上限。 AI计算虽然能实现快速求解与大规模加速，却面临「黑箱」，难以反向证明、计算与显存带宽差距拉大等难题。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516191.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "4c72fda9bd24",
-      "date": "2026-12-09",
-      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "咱普通人真的需要一个能解决纳维-斯托克斯方程，或者证明黎曼猜想的模型吗？ 前沿模型没完没了地迭代更新，除了带来瘫坐和焦虑以外，技术的红利怎么能真正改善我们的生活？ 我想，这是最近大家在看到AI最近接连在数学、密码学等领域取得重大突破时，心里都会浮现的疑问。 就在刚刚，微软CEO萨提亚·纳德拉 （Satya Nadella） 发表了一篇题为《智能的两条前沿》 （ The Two…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516185.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "bb96d857b9d4",
-      "date": "2026-12-09",
-      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
-      "category": "release",
-      "source": "量子位",
-      "summary": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕 henry 发自 凹非寺 整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。 刚刚， NeurIPS 2026 （第40届神经信息处理系统大会） 揭晓主赛道四篇最佳论文。 英伟达凭借开源推理模型工作 《Nemotron-Cascade》 ，从 30709篇 有效投稿中杀出重围，夺得一席。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516163.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "e3b2acd81bcb",
-      "date": "2026-12-09",
-      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "今天，工信部直属单位中国信息通信研究院 （以下简称“中国信通院”） 发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，Anthropic的Claude Fable 5.2位居综合能力榜单首位。 前十排名中，MiniMax M4成为唯一一款上榜的国产大模型。 M4冲进前十，为综合榜唯一国模…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516148.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "48fc2c34b419",
-      "date": "2026-12-09",
-      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "今天，工信部直属单位中国信息通信研究院（以下简称“中国信通院”）发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，国外最新旗舰模型整体表现突出，基本占据了榜单前列，Anthropic的Claude Fable 5.2位居综合能力榜单首位。而在前十排名中，不久前刚刚发布的MiniMax M4成为唯一一款上榜的国产大模型。 M4冲进前十…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516144.html",
       "auto": true,
       "sourceId": "qbitai"
     }
