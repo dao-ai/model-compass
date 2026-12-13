@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-12T05:47:24.983Z",
+  "updatedAt": "2026-12-13T04:19:14.258Z",
   "items": [
+    {
+      "id": "b8f90c705667",
+      "date": "2026-12-13",
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "编辑部 整理自 MEET2027 从卖商品、卖制造，到卖故事，中国出海正在进入3.0时代。 而这一次，内容生产迎来了一个前所未有的变量： AI正在以数量级的速度降低创作成本。 在昆仑万维董事长兼CEO方汉看来，短视频已经完成了对全球用户注意力的重塑，AI则进一步解决了内容供给的问题。当制作、翻译、配音的门槛被大幅拉低，短剧有望继好莱坞电影、日本动画、韩剧之后，成为全球第四大视听形态。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516815.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "10f494f37ac0",
+      "date": "2026-12-13",
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "太魔幻了，谁懂啊！！！ 人类苦苦研究了167年的 黎曼猜想 ，被AI一题多解了…… OpenAI也带着自己的证明杀过来了，走的还是一条不同的证明路线。 祭出了一套AI自己发展出来的新数学理论，从研究矩阵乘法的计算复杂度，一路干到了黎曼猜想。 145页论文、近20万行Lean形式化证明代码，统统公开。 MIT数学家火速下场验货，直接动用了一台192核CPU的云服务器。 一通验证下来，…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516751.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "0c4ee0a0049a",
+      "date": "2026-12-13",
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "category": "release",
+      "source": "量子位",
+      "summary": "回应了，OpenAI对6.2翻车的回应来了—— 刚刚，OpenAI正式发布新一代旗舰模型 GPT-6.3 Astra ！ 官方号称迄今为止 最强的端到端任务模型 ，主打编程、视觉设计和专业工作。 甚至！这次放出的整条宣传片，从头到尾都是Astra自己 独立制作 完成的。 单说这细节这光影，好好好，最强全能模型没跑了。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516739.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "68fe93b3de28",
+      "date": "2026-12-13",
+      "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "谭宇已确认出席 “ AI 时代的组织重构 ” 专题，并发表题为 《 用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构 》 的主题分享。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "69d15f18845a",
+      "date": "2026-12-13",
+      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "CircleCI 升级 Smarter Testing 智能测试能力，帮助团队在 AI 代码智能体大量生成代码的情况下缩减 CI/CD 流水线耗时、降低计算成本。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "7eacf97d4a5f",
+      "date": "2026-12-13",
+      "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "e340c38e87f4",
+      "date": "2026-12-13",
+      "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "微软近日宣布 Azure HorizonDB 正式可用，这是一款兼容 PostgreSQL 的托管数据库，采用计算存储分离架构，支持在数据库引擎内直接执行向量检索、混合检索与模型调用。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "184f8807af67",
+      "date": "2026-12-12",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "这帮搞AI的，是真能整活儿啊！！！ 来，先把音量调大，看段视频。 视频地址：https://mp.weixin.qq.com/s/i_Aay28_WOHp0T0UdXr-xA 猜猜，这里面哪些东西是AI写代码生成的？ 答案是，全部。 从星空下的小熊、旁边跳动的篝火，到小熊的动作、画面下方的字幕，甚至你耳朵听到的声音，都是AI靠一行行代码手搓出来的。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516721.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
     {
       "id": "1f0b40ac3e39",
       "date": "2026-12-12",
@@ -752,119 +872,6 @@
       "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "auto": true,
       "sourceId": "openai"
-    },
-    {
-      "id": "e76431827bf2",
-      "date": "2026-12-09",
-      "title": "How much water and electricity does AI use?",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "8851edc9f64b",
-      "date": "2026-12-09",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "On November 28 and 29, five of us from Dharma spent the weekend at Lenovo's factory for a hackathon run by Lenovo and NVIDIA. The brief was to build something on the ThinkStation PGX, Lenovo's…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "ea9365aaf40a",
-      "date": "2026-12-09",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "One day with the GitHub Watcher The Watcher monitors the CUGA repositories and sends reports to a Discord server with three channels. It only reads GitHub. It does not comment, add labels or merge.…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "26005cd2c688",
-      "date": "2026-12-09",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "category": "release",
-      "source": "Hugging Face Blog",
-      "summary": "So we built huggingface/recall-eval , a dataset for measuring how well memory tools find answers in real coding-agent transcripts. The dataset includes standard session traces in Parquet,…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/recall-eval",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "dc8bd3b21fea",
-      "date": "2026-12-09",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "46f4c986d108",
-      "date": "2026-12-09",
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "d9dcf8e77445",
-      "date": "2026-12-09",
-      "title": "datasette-llama-server 0.1a0",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "225819438e51",
-      "date": "2026-12-09",
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "成立不到半年的国产灵巧手公司，已经跑到迪拜抢生意了！ 刚刚，在迪拜举办的全球科技盛会GITEX Global 2026上，中国科学院背景的灵巧手出海品牌Hyperhands （中科慧思） ，迎来海外首秀。 △ Hyperhands展台 这次，Hyperhands正式发布了旗舰产品F1，一款在仿生上追求极致的腱绳驱动灵巧手。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516225.html",
-      "auto": true,
-      "sourceId": "qbitai"
     }
   ]
 }
