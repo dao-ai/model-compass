@@ -1,6 +1,184 @@
 {
-  "updatedAt": "2026-12-13T04:19:14.258Z",
+  "updatedAt": "2026-12-14T03:44:09.389Z",
   "items": [
+    {
+      "id": "b54095ee2cf3",
+      "date": "2026-12-14",
+      "title": "OpenAI好大的瓜，奥特曼又要失位CEO了…",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "啥情况？OpenAI又要换CEO了？？ 这两天，硅谷突然传起了这么一个惊天大瓜： 昔日《硅谷版熹妃回宫》主角奥特曼可能又要下台了，而且连接班人的名字都有了。 没错，正是OpenAI联创兼总裁 Greg Brockman ——一个长期以奥特曼左膀右臂示人的男人。 要我说，这剧情多少有点戏剧性。 还记得三年前那场轰动硅谷的OpenAI宫斗吗？…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516972.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "4230a5d4f4f4",
+      "date": "2026-12-14",
+      "title": "百度集团副总裁王颖：从个人到组织，迈向超级智能｜MEET2027",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "编辑部 整理自MEET2027 AI应用正加速越过单点工具阶段，向能够自主规划、调用工具并持续行动的超级智能演进。 从百度文库、百度网盘推出“库库”独立端，到库库企业版与库库海外版KOOKO的同步落地，个人资产与专业知识正在同一个智能底座上加速融合。 真正的超级智能，必须扎根于真实的数据与生活场景。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516965.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "d6a4dd53f2a2",
+      "date": "2026-12-14",
+      "title": "IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "JetBrains CEO 承认 IDE 将退居二线，开发进入多 Harness 时代。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "7171bd936b18",
+      "date": "2026-12-14",
+      "title": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "今年，王晓刚曾在多个场合预测，人形机器人的“ChatGPT 时刻”将在 2027 年底到来。而在近日举行的 WAIC HONG KONG 期间，面对 InfoQ 等媒体，他给出了一个更加乐观的判断： 这个时间点可能还会大幅提前。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "d102e8609438",
+      "date": "2026-12-14",
+      "title": "“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "当 AI Agent 正在从辅助工具走向自主执行，这些发现提出了一个值得重新审视的问题：如果 AI 已经能够独立完成越来越多的工作，人类究竟应该如何参与，才能真正提高整体效率和质量？",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "6d2613aadca2",
+      "date": "2026-12-14",
+      "title": "企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "聚焦企业 Agent 的构建、运行、协作与治理，结合 AgentCore 落地业务最佳实践，介绍 Agent 规模化落地中的架构设计与工程取舍。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "8ca0747017ce",
+      "date": "2026-12-13",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "ac62eb738f93",
+      "date": "2026-12-13",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "ab4a661aebfb",
+      "date": "2026-12-13",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "category": "release",
+      "source": "量子位",
+      "summary": "组委会 发自 MEET2027 刚刚，《2026年度AI十大趋势报告》在量子位主办的MEET2027智能未来大会上正式发布。 报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。 报告认为，2026年，AI开始从单一模型的能力突破，走向技术与产业体系的协同进化。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516918.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "33305f9d3314",
+      "date": "2026-12-13",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "编辑部 整理自MEET2027 从方程驱动的CPU时代，到数据驱动的AI大模型时代，经典算力走过了半个多世纪的异构协同演进。 然而面对大型蛋白质分子结构模拟、超大规模供应链组合寻优以及密码学底层的大数分解，经典计算正撞上一道算力难以逾越的“物理墙”。 当问题的搜索空间呈指数级爆炸，算力的下一场破局必须回到物理底层。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516805.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "65ef49363a6e",
+      "date": "2026-12-13",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。 随着多模态模型与Agent应用进入高频并发阶段，推理侧对Token吞吐量的渴求呈指数级爆发；与此同时，国际高端算力增量受限，各类国产万卡集群开始成建制走向一线。 算力基建的胜负手，正在从单纯的硬件囤积转向大规模工程化生产。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516849.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "1bd890979664",
+      "date": "2026-12-13",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "圆周率π 与 自然常数e， 终于被证明是 代数独立的 （Algebraically Independent） 。 人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。 自19世纪林德曼与埃尔米特分别证明π和e是超越数以来，整整一百多年里，全世界的数学家竟然都无法排除一个荒诞的可能性： 万一 π+e 或者 π*e 其实是一个伪装极深的有理数呢？…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/516837.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
     {
       "id": "b8f90c705667",
       "date": "2026-12-13",
@@ -702,176 +880,6 @@
       "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "auto": true,
       "sourceId": "deepmind"
-    },
-    {
-      "id": "d144f5d457de",
-      "date": "2026-12-10",
-      "title": "The Open Data Behind Nemotron Models",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Independent assessments reflect our commitment to openness. Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83 out of 100 on the Artificial Analysis Openness Index , which evaluates…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "cf110853a2fa",
-      "date": "2026-12-10",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Since the first Olmo in February 2024, every Olmo release has included its weights, training data, and code. That openness has enabled an entire ecosystem of AI researchers to find and fix problems…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "2a964702e794",
-      "date": "2026-12-10",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Key Highlights Two models, one family. TranscribePsy2-0.6B covers 25 European languages; TranscribePsy2-250M-EU-sub covers the 8 languages of Multilingual LibriSpeech at 254M parameters. Both run on…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "349bca1a08cc",
-      "date": "2026-12-10",
-      "title": "Phonon TTS now speaks 15 languages",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Accuracy on the Open TTS Leaderboard The Open TTS Leaderboard now covers 35 languages. It ranks models by intelligibility: it transcribes what each model says and computes the word error rate. So the…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/phonon-15-languages",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "f213d469e569",
-      "date": "2026-12-10",
-      "title": "Accelerating Color’s beta development with open models",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/color-speech",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "3b535143f8aa",
-      "date": "2026-12-10",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "8b6eeb66d84b",
-      "date": "2026-12-10",
-      "title": "Quoting Claude Model 4",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "c20d2a8ce34c",
-      "date": "2026-12-10",
-      "title": "PSF Fundraiser campaign for 2026",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/10/donate/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "5087b1ee1f74",
-      "date": "2026-12-10",
-      "title": "AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "董江 已确认出席 “ AI 原生架构的演进与治理 ” 专题，并发表题为 《 AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座 》 的主题分享。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/0VoMNfWX443xsH9bkoO9?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "83ca15a7fcb2",
-      "date": "2026-12-10",
-      "title": "AI Infra 的下一场效率革命：从极致优化到自我进化",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "550e879ddd76",
-      "date": "2026-12-09",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "cb517d005a38",
-      "date": "2026-12-09",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "auto": true,
-      "sourceId": "openai"
     }
   ]
 }
