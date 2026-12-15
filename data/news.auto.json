@@ -1,6 +1,413 @@
 {
-  "updatedAt": "2026-12-14T03:44:09.389Z",
+  "updatedAt": "2026-12-15T09:59:42.814Z",
   "items": [
+    {
+      "id": "8b5513b6943c",
+      "date": "2026-12-15",
+      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.19047v1 Announce Type: new Abstract: Standard approaches to benchmark redundancy rely on Spearman correlation, which implicitly treats dependence as uniform across the performance…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.19047",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "60d392c16687",
+      "date": "2026-12-15",
+      "title": "HOJO-ASR Technical Report",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.19049v1 Announce Type: new Abstract: Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.19049",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "e8f765e366bf",
+      "date": "2026-12-15",
+      "title": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.19050v1 Announce Type: new Abstract: Streaming foreign accent conversion systems choose a lookahead budget and report a single end-to-end latency, but to our knowledge no prior work…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.19050",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "74682b6d3292",
+      "date": "2026-12-15",
+      "title": "Source inversion: finding sources through internal language-model representations",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.19088v1 Announce Type: new Abstract: When language models are used to predict continuations of a provided prompt, there is no natural mechanism to reference their training data directly in…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.19088",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "80b033061a71",
+      "date": "2026-12-15",
+      "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.19103v1 Announce Type: new Abstract: TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.19103",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "b7e79d8a7c8b",
+      "date": "2026-12-15",
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.19048",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "299b6b98a19f",
+      "date": "2026-12-15",
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.19057",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "96b0f98fe457",
+      "date": "2026-12-15",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.19067",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "2cef7356d2f2",
+      "date": "2026-12-15",
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.19157",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "e5525d798b5d",
+      "date": "2026-12-15",
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.19200",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "50f353ef4be5",
+      "date": "2026-12-15",
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "category": "release",
+      "source": "量子位",
+      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。新版本提升了实时生成视频的画质与动态表现，长程空间记忆能力也显著增强；同时，新增实时文本指令功能，画面1秒响应，用户可以一边观看数字世界生成，一边用文本指令改变角色、行为、剧情或场景，实时交互生成更沉浸。HappyOyster 1.5 支持文本、图像和语音输入，模型可持续实时生成 3 分钟以上的 720p…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517377.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "43b4ec8eb046",
+      "date": "2026-12-15",
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "category": "release",
+      "source": "量子位",
+      "summary": "三个月河东，三个月河西～ 用这句话形容具身数据可太合适了。 今年以来，真机数据、Ego数据、UMI数据轮番被追捧，每隔几个月，「共识」就要切换一次。 而眼下，之前都快没人信的仿真数据，又支棱起来了。 大家都在琢磨，如果能解决Real2Sim2Real的Gap，在仿真环境里做强化学习，轻松积累百万乃至千万小时的数据量，那不就好起来了吗！ 但重要前提是：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517350.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "09910f55c7f5",
+      "date": "2026-12-15",
+      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+      "category": "release",
+      "source": "量子位",
+      "summary": "12月14日，正行创新（Striding AI）联合清华大学、无问芯穹正式开源新一代实时具身System 2模型Lento 1.0及首个具身智能体推理基础设施RUAInfer，将场景理解、任务规划到运动控制的真机端到端闭环决策时延压缩到亚秒级： 单卡部署下仿真端到端中位时延0.57秒，真实机械臂上的端到端闭环决策时延0.89秒，较闭源旗舰模型GPT-6 Astra分别提速18.1倍和12.5倍。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517336.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "c8a243d85509",
+      "date": "2026-12-15",
+      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "上周刚刚官宣完成超亿元天使轮融资并公开核心团队阵容，仅隔数日，这家具身智能新锐，便在全球公开榜单上交出了一份技术验证答卷。 12月10日，成立仅两个月的LogicOrigin（逻辑起源）发布 Logic-S0.5 。 这是该团队为机器人设计的闭环执行系统System 0.5的首个原型。Logic-S0.5一举突破平均成功率40%大关，以…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517316.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "fbccf9875331",
+      "date": "2026-12-15",
+      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "12月15日，华为云、上海任意门科技有限公司 （以下简称“Soul”） 、上海元汐星频通信科技有限公司 （以下简称“元汐”） 联合发布了多场景交互AI硬件解决方案。三方通过云端基础设施、模型交互、智能体平台与终端硬件的能力协同，为文娱、消费品牌、文旅、汽车等行业构建全链路解决方案。活动现场还正式推出了该方案的首款终端产品——AI硬件“元力星星”。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517305.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "ebb6fbfe2436",
+      "date": "2026-12-15",
+      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+      "category": "release",
+      "source": "量子位",
+      "summary": "编程智能体（Coding Agent）能根据用户提供的文字要求和参考图，编写可运行的代码，生成 3D 资产。比如，给它一张摆满罐子的货架照片，请它照着建模，它就会编写一段程序，在三维建模软件 Blender 里生成货架、搁板和罐子。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517293.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "a3cece796cf3",
+      "date": "2026-12-15",
+      "title": "从一次越界实验，看亚马逊云科技如何重做 AI 安全",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/KGm06vkagxOf2EVT4ucN?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "600462018495",
+      "date": "2026-12-15",
+      "title": "AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "在 QCon 全球软件开发大会 2026 上海站 上，货拉拉技术总监亓隆基以 《AI Agent 如何进入货拉拉实时交易系统：从 AI 下单、持续撮合到运营闭环》 为题，分享了货拉拉在实时交易场景中的 Agent 生产实践。本文根据此次演讲整理。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/9SfwDvwAAcryld3A08d8?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "794fcfaa7776",
+      "date": "2026-12-15",
+      "title": "谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "谷歌生成式 UI 开放协议 A2UI 推出 1.0 稳定版，支持 AI 智能体直接输出表单、图表、选择器等交互界面，不再局限于纯文本回复。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "78771cf3d992",
+      "date": "2026-12-15",
+      "title": "“黄仁勋、扎克伯格不懂AI”，Amodei把硅谷仇恨值拉满了，但他不在乎",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "片段里，Amodei 犀利表示，黄仁勋、扎克伯格这类人不理解 AI 系统的本质。他认为，他们往往倾向于将 AI 安全问题视为一个可以通过工程手段解决的问题，但这种理解忽略了 AI 技术本身的复杂性和不可预测性。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/RPMz84PtrU38XctDIx0E?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "596894ac2d3e",
+      "date": "2026-12-14",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "250fe17bbcbb",
+      "date": "2026-12-14",
+      "title": "Meet Skydive",
+      "category": "tool",
+      "source": "OpenAI News",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/meet-skydive",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "763f7b94f118",
+      "date": "2026-12-14",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "6b47347d51fb",
+      "date": "2026-12-14",
+      "title": "Is insurance the answer?",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "b14c2b6f4293",
+      "date": "2026-12-14",
+      "title": "How teams across MIXI build software with Codex",
+      "category": "tool",
+      "source": "OpenAI News",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "9c6dcac455d4",
+      "date": "2026-12-14",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "e7d1442e1656",
+      "date": "2026-12-14",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "category": "tool",
+      "source": "OpenAI News",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "91f25bb73689",
+      "date": "2026-12-14",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "At IBM Research, we built Programmatic Inference ( ProgInf ) to address this (Figure 1). It has two parts: a Program Generator that writes a request-specific Python program, and an Executor that…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
     {
       "id": "b54095ee2cf3",
       "date": "2026-12-14",
@@ -472,414 +879,6 @@
       "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
       "auto": true,
       "sourceId": "simonwillison"
-    },
-    {
-      "id": "5125e4a8225d",
-      "date": "2026-12-11",
-      "title": "GPT-6.3 Astra",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "d857315e05b9",
-      "date": "2026-12-11",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "category": "release",
-      "source": "量子位",
-      "summary": "我们美国「豆包」，有他自己的节奏！ 就在今天，眼瞅着OpenAI和Anthropic谣传已久的新旗舰双双开鸽，谷歌也是直接大胆放心开更，一口气端出来三样新东西： 两款语音模型 Gemini Transcribe 1 和 Gemini Transcribe Live 1 （分别负责录音文件转写和实时语音转录） ，以及DeepMind的新分子生物学模型 AlphaFold…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516661.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "c7cf57931213",
-      "date": "2026-12-11",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "AI生成视频 这事儿，现在都已经可以 边播边改 了！ 就比如下面这段视频，坐在咖啡厅里的小姐姐，从开口说话到做各种肢体动作，都是AI实时生成的。 而我们一开始交给AI的，也就只有一张照片。 视频地址： https://mp.weixin.qq.com/s/vKaHYWAEEVmQquNjZESFgA 更有意思的是，在她说话的过程中，我们还能随时给AI发去新的动作指令——…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516571.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "141e939dbc39",
-      "date": "2026-12-11",
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "合着让MiniMax打了场翻身仗的M4，居然还是“收着打”的版本？ MiniMax刚刚宣布， 开启内部模型MIM （MiniMax Internal Model） 的小范围内测，仅向受信任的科研机构、企业和研究人员等开放。 在研发M4的过程中，MiniMax发现模型在部分前沿研究中展现出了超出团队预期的能力。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516558.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "246982eb155e",
-      "date": "2026-12-11",
-      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.15506v1 Announce Type: new Abstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.15506",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "1cb048ba5fe5",
-      "date": "2026-12-11",
-      "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.15508v1 Announce Type: new Abstract: Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem. We show it is not, on a…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.15508",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "b5a8f93887bb",
-      "date": "2026-12-11",
-      "title": "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.15511v1 Announce Type: new Abstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.15511",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "6dd38cde2600",
-      "date": "2026-12-11",
-      "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.15514v1 Announce Type: new Abstract: During crisis events, large volumes of situational awareness (SA) information are shared across heterogeneous platforms, providing valuable insights…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.15514",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "7d373dab3261",
-      "date": "2026-12-11",
-      "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.15517v1 Announce Type: new Abstract: Many of the most useful benchmarks for evaluating large language models on clinical tasks are private, because they are built from protected health…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.15517",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "5f3bbff17d39",
-      "date": "2026-12-11",
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.15599",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "8b483920e327",
-      "date": "2026-12-11",
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.15625",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "2c61b796a68c",
-      "date": "2026-12-11",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.15631",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "0c6b7b7f8fa6",
-      "date": "2026-12-11",
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.15677",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "099f8dfab737",
-      "date": "2026-12-11",
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training,…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.15697",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "da265506425a",
-      "date": "2026-12-11",
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "刚刚，OpenAI数学团队流出解散风声。 据X博主@nihilunbounded最新爆料： OpenAI已经解散数学团队，成员被通知「去做对模型更有用的事」（go make them useful）。 与此同时，在爆料末尾，@nihilunbounded还顺带cue了一下Anthropic研究员、哈佛休假数学家 Levent Alpöge ，并在文末感慨「Levent赢了」。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516523.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "043929fbd304",
-      "date": "2026-12-11",
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "category": "release",
-      "source": "量子位",
-      "summary": "唉，A社正式下场斩杀Personal Agent了。 刚刚，Anthropic宣布旗下主动式工作智能体 Claude Duet 全面结束研究预览 （Research Preview） ，向Pro、Max、Ultra以及Team订阅用户开放， 彻底取消排队等待名单 。 入口方面，它直接作为一个 独立应用…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516515.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "0ac64a8a873d",
-      "date": "2026-12-11",
-      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "12月8日，GITEX Global 2026在迪拜开幕。超聚变以“共建智能体时代”为主题连续第四年亮相大会，围绕智能体时代企业AI落地与智企进化，发布FusionServer V9系列、TokenBox™本地AI超级工作站、FusionXpark M495桌面AI超级计算机、FusionXtation X3 8000…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516501.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "f6caafb612ec",
-      "date": "2026-12-11",
-      "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "杰西卡 发自 ROBO-车 量子位ROBO | 公众号 AI4ROBO 智己今年的压轴旗舰，还是 LS9 。 7月，智己拿掉方向盘与前轮之间的机械连接，把线控转向做成了LS9的全系标配。不到半年，同一款大六座又一次站到台前。 刚刚， 智己LS9 2.0开启预售 ，智己将它列为今年最重磅的一款车。 新车外观几乎没变，但仔细看，前翼子板两侧各多了一颗 激光雷达…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516470.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "ffb7b29c78a7",
-      "date": "2026-12-11",
-      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "编辑部 整理自 MEET2027 当大模型在云端不断攻克复杂的数学、编程难题，通用智能的另一条演进路径也在加速：从数字空间走向物理世界。 但物理世界不会等待AI完成思考，目标在移动、环境在变化，风险也在实时发生。 如何让AI在有限的端侧算力下，持续感知环境、快速决策并实时执行，成为物理AI规模化落地的关键。 在本次量子位MEET2027智能未来大会上，OmAI联汇CEO兼首席科学家 赵天成…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516452.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "492604fceb0c",
-      "date": "2026-12-11",
-      "title": "开源社区骂开了！****“开源模型下载要实名登记”",
-      "category": "release",
-      "source": "量子位",
-      "summary": "🙂一睁眼就给老娘气笑了，以后下个开源大模型，还搞起实名制那一套了？！ 美国国会刚刚联合提出一项名为TRACE Act的法案， 要求Hugging Face、GitHub等平台对上传和下载特定开源AI模型的用户实行实名登记， 一众前沿开源大模型们赫然在列。 除了登记个人身份，平台还得记录每次上传、下载模型的时间、IP地址和具体模型…… 你就说无语不无语吧…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/516434.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "8493c592e978",
-      "date": "2026-12-11",
-      "title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "做语音交互，科大讯飞是国内绕不开的技术厂商。除了近年来备受关注的语音大模型，讯飞在离线语音技术上也有多年的积累。最近，讯飞开放平台推出了 年终钜惠专场 ，我也借此机会，上手体验了 AIKit 的三项离线语音能力：唤醒、命令词识别和语音合成。完成资源准备和首次联网激活后，这三项语音运算均可在本地完成。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "2cdd33bf490d",
-      "date": "2026-12-11",
-      "title": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "许锡彬已确认出席 “ Agentic Software Engineering｜从代码生成到软件交付 ” 专题，并发表题为 《 SDDAutopilot：让Agent端到端交付可验收软件的工程范式 》 的主题分享。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "6038bf24f14a",
-      "date": "2026-12-10",
-      "title": "Investing in San Francisco",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "26704865ba4f",
-      "date": "2026-12-10",
-      "title": "Honoring human rights defenders",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "869e6acd58c4",
-      "date": "2026-12-10",
-      "title": "Additional privacy information for Australian users",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/policies/au-privacy-information",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "f21ee4ef23ad",
-      "date": "2026-12-10",
-      "title": "Reconstructing molecular structures with AI",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "2ec9060bd953",
-      "date": "2026-12-10",
-      "title": "Accurate, robust transcription for real-world audio",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "Google releases Gemini Transcribe 1 and Live 1, offering high-accuracy streaming, 8-hour batch audio, and custom biasing. Get the details.",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "auto": true,
-      "sourceId": "deepmind"
-    },
-    {
-      "id": "309d0c9ecfc1",
-      "date": "2026-12-10",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "auto": true,
-      "sourceId": "deepmind"
     }
   ]
 }
