@@ -1,6 +1,210 @@
 {
-  "updatedAt": "2026-12-16T05:53:35.946Z",
+  "updatedAt": "2026-12-16T21:00:05.512Z",
   "items": [
+    {
+      "id": "bab42aca1526",
+      "date": "2026-12-16",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "4c652b419848",
+      "date": "2026-12-16",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "057414f2b5dc",
+      "date": "2026-12-16",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "category": "release",
+      "source": "Google DeepMind Blog",
+      "summary": "Google launches Gemini Live 1 and Gemini Live Duplex 1 to power real-time, full-duplex audio and video conversations. Get the details.",
+      "tags": [
+        "Google"
+      ],
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "auto": true,
+      "sourceId": "deepmind"
+    },
+    {
+      "id": "23695ecd0b83",
+      "date": "2026-12-16",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "category": "release",
+      "source": "Google DeepMind Blog",
+      "summary": "Google introduces Gemini Titanium, a frontier cybersecurity model for vulnerability discovery, patching, and red teaming. See what's new.",
+      "tags": [
+        "Google"
+      ],
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "auto": true,
+      "sourceId": "deepmind"
+    },
+    {
+      "id": "19e31c1d63ba",
+      "date": "2026-12-16",
+      "title": "Hugging Face Memo Series",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "A Blog post by Hugging Face on Hugging Face",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "f258e33b5eb5",
+      "date": "2026-12-16",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "Three months after the first release candidate, we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23 , with the same token ids in 99.99% of…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "5a63369f1e55",
+      "date": "2026-12-16",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "没想到，再次见到 李连杰 的身影，竟然是跟Seedance有关。 就在刚刚，字节在今年的火山引擎FORCE大会上，正式发布了新一代视频生成模型—— Seedance 2.6 。 而这次负责给新模型打头阵的，正是这位曾经凭借一身真功夫，从少林寺一路打到好莱坞的功夫巨星。 先来看看他的身手如何。 视频地址：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517567.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "8e5e5fdfd5ad",
+      "date": "2026-12-16",
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "谷歌Nano Banana 3一发，设计群全在刷：“PS要凉了，AI终于会拆图层了。” 单看官方放出的街景演示，确实丝滑得挑不出什么毛病。毕竟过去一年里，AI海报再惊艳，运营一句“换道菜、改个价”，就得推倒重抽。 真掏钱调通谷歌官方API，把一张 21道菜的真实早午餐菜单 甩进去，拉上早跑通4个月的工具同图硬测——测完只能说，真到复杂商业图实战，这场对决还是国产更稳。 直接看图：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517585.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "acd62dc992a1",
+      "date": "2026-12-16",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "芯片行业有句行话：流片之前，所有的钱都还在纸上。 这句话的背后是芯片制造的高风险与高门槛。一颗先进制程芯片，流片一次上千万美元，周期几个月。前期设计出错，这批几千万美元的晶圆可能就直接变成了一堆“昂贵的沙子”，只能推倒重来，很多初创企业就是因为一次流片失败而资金链断裂，直接倒闭。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517538.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "ed0c767e01fe",
+      "date": "2026-12-16",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "category": "release",
+      "source": "量子位",
+      "summary": "12 月 14 日，模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1。在原有实时视听理解、全双工语音交互及任务执行能力的基础上，新版本进一步升级了视觉主动交互、多人对话识别及场景化接话策略，并新增面向 Always On（持续在线）场景的待机模式。 在此前公布的两项公开基准测试中，MOSS-Live…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517531.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "1f6938fe0d0f",
+      "date": "2026-12-16",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "category": "release",
+      "source": "量子位",
+      "summary": "华为云与上海任意门科技有限公司（简称“任意门”）、上海元汐星频通信科技有限公司（简称“元汐”）联合发布多场景交互AI硬件解决方案，该方案落地的首款AI硬件“元力星星”在发布会上亮相。 多场景交互AI硬件解决方案发布 目前，AI眼镜、AI陪伴等新型智能硬件正在加速普及，成为人们工作与生活中的随身智能帮手。但AI硬件在语音交互中仍存在响应延迟、语气生硬等问题，影响用户体验。例如AI对话的角色、形象与实…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517527.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "312be55160e8",
+      "date": "2026-12-16",
+      "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "Kiro 将 Coding Agent 从单点 IDE 工具升级为支持长期任务执行、多 Agent 协作与知识沉淀的 Software Factory 工程系统，当前 85% 待办任务已生成 PR。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "64b219c495db",
+      "date": "2026-12-16",
+      "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "亚马逊发布 1.1T 参数 MoE 开放权重智能体模型 Ergo，在多项编码基准测试中表现领先，七项指标优于其他美国开放权重模型，四项指标领跑全部开放权重模型。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "8dacac0de7e5",
+      "date": "2026-12-16",
+      "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "分享 LingDT-Decision 模型在 System-1 范式下的后训练工程路径与能力塑造方法。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "03a33aaad045",
       "date": "2026-12-16",
@@ -665,209 +869,6 @@
       "link": "https://www.qbitai.com/2026/12/517336.html",
       "auto": true,
       "sourceId": "qbitai"
-    },
-    {
-      "id": "c8a243d85509",
-      "date": "2026-12-15",
-      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "上周刚刚官宣完成超亿元天使轮融资并公开核心团队阵容，仅隔数日，这家具身智能新锐，便在全球公开榜单上交出了一份技术验证答卷。 12月10日，成立仅两个月的LogicOrigin（逻辑起源）发布 Logic-S0.5 。 这是该团队为机器人设计的闭环执行系统System 0.5的首个原型。Logic-S0.5一举突破平均成功率40%大关，以…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517316.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "fbccf9875331",
-      "date": "2026-12-15",
-      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "12月15日，华为云、上海任意门科技有限公司 （以下简称“Soul”） 、上海元汐星频通信科技有限公司 （以下简称“元汐”） 联合发布了多场景交互AI硬件解决方案。三方通过云端基础设施、模型交互、智能体平台与终端硬件的能力协同，为文娱、消费品牌、文旅、汽车等行业构建全链路解决方案。活动现场还正式推出了该方案的首款终端产品——AI硬件“元力星星”。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517305.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "ebb6fbfe2436",
-      "date": "2026-12-15",
-      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-      "category": "release",
-      "source": "量子位",
-      "summary": "编程智能体（Coding Agent）能根据用户提供的文字要求和参考图，编写可运行的代码，生成 3D 资产。比如，给它一张摆满罐子的货架照片，请它照着建模，它就会编写一段程序，在三维建模软件 Blender 里生成货架、搁板和罐子。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517293.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "a3cece796cf3",
-      "date": "2026-12-15",
-      "title": "从一次越界实验，看亚马逊云科技如何重做 AI 安全",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/KGm06vkagxOf2EVT4ucN?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "600462018495",
-      "date": "2026-12-15",
-      "title": "AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "在 QCon 全球软件开发大会 2026 上海站 上，货拉拉技术总监亓隆基以 《AI Agent 如何进入货拉拉实时交易系统：从 AI 下单、持续撮合到运营闭环》 为题，分享了货拉拉在实时交易场景中的 Agent 生产实践。本文根据此次演讲整理。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/9SfwDvwAAcryld3A08d8?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "794fcfaa7776",
-      "date": "2026-12-15",
-      "title": "谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用",
-      "category": "release",
-      "source": "InfoQ 中文站",
-      "summary": "谷歌生成式 UI 开放协议 A2UI 推出 1.0 稳定版，支持 AI 智能体直接输出表单、图表、选择器等交互界面，不再局限于纯文本回复。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "78771cf3d992",
-      "date": "2026-12-15",
-      "title": "“黄仁勋、扎克伯格不懂AI”，Amodei把硅谷仇恨值拉满了，但他不在乎",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "片段里，Amodei 犀利表示，黄仁勋、扎克伯格这类人不理解 AI 系统的本质。他认为，他们往往倾向于将 AI 安全问题视为一个可以通过工程手段解决的问题，但这种理解忽略了 AI 技术本身的复杂性和不可预测性。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/RPMz84PtrU38XctDIx0E?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "596894ac2d3e",
-      "date": "2026-12-14",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "250fe17bbcbb",
-      "date": "2026-12-14",
-      "title": "Meet Skydive",
-      "category": "tool",
-      "source": "OpenAI News",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/meet-skydive",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "763f7b94f118",
-      "date": "2026-12-14",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/preserving-human-understanding",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "6b47347d51fb",
-      "date": "2026-12-14",
-      "title": "Is insurance the answer?",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/is-insurance-the-answer",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "b14c2b6f4293",
-      "date": "2026-12-14",
-      "title": "How teams across MIXI build software with Codex",
-      "category": "tool",
-      "source": "OpenAI News",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/mixi-codex",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "9c6dcac455d4",
-      "date": "2026-12-14",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "e7d1442e1656",
-      "date": "2026-12-14",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "category": "tool",
-      "source": "OpenAI News",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "auto": true,
-      "sourceId": "openai"
     }
   ]
 }
