@@ -1,5 +1,91 @@
 [
   {
+    "slug": "gemini-agent-personal",
+    "name": "Gemini agent（个人版）",
+    "vendor": "Google",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "2026-12-14 在美、加、澳、韩四国免费开放的个人智能体，把提问、做计划和交办任务收进同一条不断线的对话；每天早上按邮箱和日历生成简报，白天只在账单逾期、日程撞车、紧急邮件这类节点主动提醒，还能在后台代打电话询价、比价，并用 Google Pay 结账（限美国）。全程免费，是谷歌拿来对标 Claude Duet 和 dots 的入口级产品。",
+    "features": [
+      "单一连续对话不换模式",
+      "每日个性化简报",
+      "代打电话询价预约",
+      "Google Pay 后台结账",
+      "后台进度可视化接管",
+      "Gmail/日历/云端硬盘联动"
+    ],
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web",
+      "macOS",
+      "Windows"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "个人助理",
+      "主动 Agent",
+      "免费",
+      "Google"
+    ],
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
+  {
+    "slug": "gemini-minis",
+    "name": "Gemini minis",
+    "vendor": "Google",
+    "category": "office",
+    "pricing": "paid",
+    "summary": "2026-12-09 随企业版 Gemini agent 全球开放一起推出的子智能体：用大白话设定职责，就能派给它长期任务（客户简报、费用跟踪、周报）。团队版 mini 会分到独立的 Workspace 账号、邮箱和日历，可以像同事一样在 Gmail、Chat、Docs 里 @ 它，启动时对你的数据零访问权，权限由你逐项授予。",
+    "features": [
+      "个人 / 团队两种 mini",
+      "团队 mini 自带邮箱与日历",
+      "群聊与文档里 @ 协作",
+      "按凭据最小授权",
+      "零代码配置职责"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "数字同事",
+      "企业办公",
+      "子智能体",
+      "Google"
+    ],
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+  },
+  {
+    "slug": "trae-agent-team",
+    "name": "TRAE Agent Team",
+    "vendor": "字节跳动",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "2026-12-14 全量开放的「多角色开发团队」：只需描述项目目标和验收标准，团队助理（Super Agent）就给出分工方案，调度产品、设计、开发、测试等角色智能体接力推进，上一步的产出自动传给下一步。Agent Flow 可把角色串成固定工作流，支持定时或事件触发，无需人工确认的步骤在你离线时继续在云端跑。",
+    "features": [
+      "Super Agent 统筹分工",
+      "角色化子智能体接力",
+      "Agent Flow 工作流编排",
+      "云端离线续跑",
+      "接飞书群查看进度",
+      "流程可复用"
+    ],
+    "platforms": [
+      "桌面端",
+      "Web"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "多智能体",
+      "编码",
+      "工作流",
+      "国产"
+    ],
+    "url": "https://trae.ai"
+  },
+  {
     "slug": "chatgpt",
     "name": "ChatGPT",
     "vendor": "OpenAI",
@@ -850,18 +936,20 @@
     "vendor": "Meta",
     "category": "automation",
     "pricing": "freemium",
-    "summary": "面向消费者的个人 AI 代理，给出目标后自主拆解任务、操作浏览器与表单、代订旅行与购物，付款或发信等敏感动作前会回来征求确认。每个账号配一台隔离的云端虚拟机，关掉 App 后任务仍在后台继续跑。底层由 Muse Wonder 系列模型驱动（更强的 Wonder Full 仅 Muse Code 订阅可用），基础功能免费，另有 Power / Maximum 两档订阅。",
+    "summary": "面向消费者的个人 AI 代理，给出目标后自主拆解任务、操作浏览器与表单、代订旅行与购物，付款或发信等敏感动作前会回来征求确认。每个账号配一台隔离的云端虚拟机，关掉 App 后任务仍在后台继续跑。底层由 Muse Wonder 系列模型驱动（更强的 Wonder Full 仅 Muse Code 订阅可用），基础功能免费，另有 Power / Maximum 两档订阅。2026-12 起加速出海：12-10 落地阿联酋（支持阿拉伯语等 40 多种语言，接入 Careem、家乐福、Noon 等本地品牌），12-15 上线印度，并提供 iOS 与 WhatsApp 双入口，Android 稍后。",
     "features": [
       "云端虚拟机常驻执行",
       "浏览器与表单操作",
       "跨会话主动记忆",
-      "Stripe Link 单次卡号结账",
+      "Spaces 自建小应用",
+      "WhatsApp 内直接派活",
       "敏感操作逐项授权"
     ],
     "platforms": [
       "Web",
       "iOS",
-      "Android"
+      "Android",
+      "WhatsApp"
     ],
     "releaseDate": "2026-09",
     "tags": [
@@ -1739,12 +1827,13 @@
     "vendor": "Google",
     "category": "office",
     "pricing": "paid",
-    "summary": "Google Cloud 在 Gemini at Work 2026 推出的企业级通用工作智能体，首次提出「Coworker Agent」概念：可拥有独立企业身份、专属邮箱与日历，充当项目经理或财务分析师，并自动按任务匹配最优模型、控制成本。",
+    "summary": "Google Cloud 在 Gemini at Work 2026 推出的企业级通用工作智能体，首次提出「Coworker Agent」概念：可拥有独立企业身份、专属邮箱与日历，充当项目经理或财务分析师，并自动按任务匹配最优模型、控制成本。2026-12-09 起全球开放，直接嵌进 Gmail、Docs、Sheets、Slides、Chat，打通 Jira、Microsoft 365、Salesforce、ServiceNow、Slack；管理员可同时挂 Anthropic Claude Opus/Sonnet 5.5 与 OpenAI 模型，做多模型编排。",
     "features": [
       "Coworker 同事智能体",
       "独立企业身份",
-      "跨模型自动选择",
-      "Workspace 深度集成"
+      "跨模型编排（Claude/OpenAI）",
+      "Workspace 深度集成",
+      "企业数据接地与权限边界"
     ],
     "platforms": [
       "Web",
@@ -1765,16 +1854,20 @@
     "vendor": "Anthropic",
     "category": "automation",
     "pricing": "paid",
-    "summary": "Anthropic 2026-10 发布的主动式智能体，基于 Opus 5.5 驱动；不等用户下指令就能主动推进工作，Claude Cowork 的沙箱与推理随后迁到云端，让长任务不再因本机休眠中断。",
+    "summary": "Anthropic 2026-10 发布、12-10 结束研究预览并取消等候名单的主动式智能体，基于 Opus 5.5 运行在自有云端电脑上；会每隔几小时巡检连接的邮箱、日历和 Slack，主动认领任务，早晨推一份带优先事项和夜间进展的简报。正式版把审批打扰减少约三分之一，号称能自主完成更多环节再交人复核，付款、发信、删除仍走独立安全分类器与人工确认。现随 Pro、Max、Ultra、Team 套餐提供，覆盖 153 个国家，欧洲经济区、英国、瑞士尚未开放。",
     "features": [
       "主动式任务推进",
       "Opus 5.5 驱动",
-      "云端沙箱运行",
+      "独立云电脑与浏览器",
+      "晨间简报与定时巡检",
+      "浏览器可实时接管",
       "长任务后台续跑"
     ],
     "platforms": [
       "Web",
-      "桌面端"
+      "iOS",
+      "Android",
+      "macOS"
     ],
     "releaseDate": "2026-10",
     "tags": [
