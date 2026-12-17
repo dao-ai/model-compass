@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-16T21:00:05.512Z",
+  "updatedAt": "2026-12-17T05:41:41.017Z",
   "items": [
+    {
+      "id": "931a5c2679d3",
+      "date": "2026-12-17",
+      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.25259v1 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.25259",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "6d0f8cd8161b",
+      "date": "2026-12-17",
+      "title": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.25428v1 Announce Type: new Abstract: Open language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.25428",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "d8a19cb41482",
+      "date": "2026-12-17",
+      "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.25438v1 Announce Type: new Abstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.25438",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "d9a9aaecac31",
+      "date": "2026-12-17",
+      "title": "Auditing Recall of Named Entity Recognition Systems via Representative Sentence Sampling",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.25443v1 Announce Type: new Abstract: A deployed named entity recognition (NER) system's misses leave no trace in its output, so its recall on a new, unlabeled corpus cannot be measured…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.25443",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "a1b16386abcc",
+      "date": "2026-12-17",
+      "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.25450v1 Announce Type: new Abstract: Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.25450",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "19ec5b89925c",
+      "date": "2026-12-17",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging,…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.25152",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "266c64539698",
+      "date": "2026-12-17",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.25160",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "e617365201db",
+      "date": "2026-12-17",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.25177",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "79a1e89b9da7",
+      "date": "2026-12-17",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress.…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.25198",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "caa4b0f5df49",
+      "date": "2026-12-17",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.25217",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "e785fa94e5a3",
+      "date": "2026-12-17",
+      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
+      "category": "release",
+      "source": "量子位",
+      "summary": "12 月 16 日，AI 搜索产品 AnySearch 宣布代码搜索能力全面升级，进一步扩展技术文档、工程问答及真实源码的搜索覆盖，优化搜索质量，并推出 Two-hop Reading（二跳读取）能力，为 AI 编程助手、企业 Agent 及研发工作流提供更全面、深入的技术信息支持。 AI…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517687.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "eaa2f2c85500",
+      "date": "2026-12-17",
+      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "category": "release",
+      "source": "量子位",
+      "summary": "12月17日，腾讯混元正式发布混元图像3.5（Hy Image3.5）。这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升。腾讯内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%，处于国内第一梯队。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517675.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "0405eebd6913",
+      "date": "2026-12-17",
+      "title": "浙大博士的JEPA还没发，开源复现版本都有2个了",
+      "category": "release",
+      "source": "量子位",
+      "summary": "好家伙，原版还没露面， 民间已经搞出俩版JEPA了？？ 前几天，浙大博士 孙俊涵 （Junhan Sun） 在X上的一句豪言，引爆了全球AI社区： 我已经彻底解决了JEPA。一个全新的时代——多模态时代即将到来。我会把它开源。 一鸣惊人，甚至连JEPA提出者Yann LeCun本尊都一线围观，留下一双耐人寻味的「👀」。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517659.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "a06ed531d36b",
+      "date": "2026-12-17",
+      "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "奶奶，您等的Physical Intelligence （以下简称PI） 终于发新模型了！ 今晨，硅谷具身智能明星公司PI发布了 新一代机器人基础模型π₁。 这一次，PI对沿用两年多的VLA训练范式动了刀。 在π₁这儿，机器人动作被直接纳入多模态预训练阶段 ，与文本、图像、视频一起参与模型的知识学习；而此前几代模型均以预训练好的视觉语言模型 （VLM）…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517636.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "3eac06535341",
+      "date": "2026-12-17",
+      "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "Google DeepMind 近日 推出了 Gemini Decisions API 及其底层模型 Gemini Decision 1（ gemini-decision-1 ）。该模型可以在一次请求中回答多达 1,000 个判断题、选择题和评分题，所有问题均基于同一份输入进行评估，输入内容可以包含文本、图像、音频、视频和 PDF。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "517c6091f9ff",
+      "date": "2026-12-17",
+      "title": "re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅两场比赛，让两位中国 Builder 来到 re:Invent 2026。一位带着网球机器人项目中的产品问题，走进大会寻找答案；一位带着五名 Agent，走上 AI League 全球总决赛的赛场。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "0e3678ee0a07",
+      "date": "2026-12-17",
+      "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "CellGemma 是 Google DeepMind 开源的轻量级生物学基础模型，专用于预测多种干预下细胞基因表达变化，支持单卡 GPU 部署。其核心创新在于扩展分词器以完整编码近 2 万个基因符号，将细胞建模为“基因序列”并利用注意力机制处理。模型基于 Gemma 4 架构，训练数据覆盖超 5.64 亿细胞状态，统一支持小分子、CRISPR、细胞因子及临床治疗等多类扰动预测。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "bab42aca1526",
       "date": "2026-12-16",
@@ -620,255 +870,6 @@
       "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
       "auto": true,
       "sourceId": "simonwillison"
-    },
-    {
-      "id": "d86a8d41c41d",
-      "date": "2026-12-15",
-      "title": "datasette-agent-sandbox 0.1a0",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "4003730d8f91",
-      "date": "2026-12-15",
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "GPT-6.3 Astra一记闪亮登场，又给AI圈带火了一个新玩法—— 让大模型写代码，重建世界著名建筑。 比如X上这位老哥，直接让GPT-6.3 Astra自己去找参考资料，然后在Blender里，把已经消失的英国伦敦水晶宫给重新盖了起来。 而且老哥玩得还挺细，觉得里面指挥家和观众的动作不够自然，又让AI自己去找真人视频，学习一下人家是怎么挥手的，回来再改一遍。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517454.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "4a688ecfa686",
-      "date": "2026-12-15",
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "过去一年，物理AI的训练路线正在发生变化。 上个月，伯克利拿下CoRL 2026最佳论文的 SuperMimic ，将人形机器人的训练算力需求降低了约1000倍，也把具身智能圈对仿真训练的关注推到了一个前所未有的高度。 既然机器人在虚拟世界里练功如此高效，甚至通过大规模并行训练获得复杂动作能力，那么，供机器人训练的大规模数字世界该怎么造？…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517395.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "daf3681d2e58",
-      "date": "2026-12-15",
-      "title": "国产超节点，“旗舰”来了！",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "AI已经可以连续工作24小时了。 就在几天前，OpenAI发布新一代旗舰模型GPT-6.3 Astra，将单项任务的持续工作时间延长至24小时。在复杂编程、科学研究等任务中，AI可以自主调用工具、验证结果、调整方案，持续推进任务。 大模型又一次突破能力边界，也给AI Infra行业抛出了一道新题。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517388.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "8b5513b6943c",
-      "date": "2026-12-15",
-      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.19047v1 Announce Type: new Abstract: Standard approaches to benchmark redundancy rely on Spearman correlation, which implicitly treats dependence as uniform across the performance…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.19047",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "60d392c16687",
-      "date": "2026-12-15",
-      "title": "HOJO-ASR Technical Report",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.19049v1 Announce Type: new Abstract: Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.19049",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "e8f765e366bf",
-      "date": "2026-12-15",
-      "title": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.19050v1 Announce Type: new Abstract: Streaming foreign accent conversion systems choose a lookahead budget and report a single end-to-end latency, but to our knowledge no prior work…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.19050",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "74682b6d3292",
-      "date": "2026-12-15",
-      "title": "Source inversion: finding sources through internal language-model representations",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.19088v1 Announce Type: new Abstract: When language models are used to predict continuations of a provided prompt, there is no natural mechanism to reference their training data directly in…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.19088",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "80b033061a71",
-      "date": "2026-12-15",
-      "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.19103v1 Announce Type: new Abstract: TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.19103",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "b7e79d8a7c8b",
-      "date": "2026-12-15",
-      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.19048",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "299b6b98a19f",
-      "date": "2026-12-15",
-      "title": "The Last Mile of Model Safety: Targeted Model Repair",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.19057",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "96b0f98fe457",
-      "date": "2026-12-15",
-      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.19067",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "2cef7356d2f2",
-      "date": "2026-12-15",
-      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.19157",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "e5525d798b5d",
-      "date": "2026-12-15",
-      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.19200",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "50f353ef4be5",
-      "date": "2026-12-15",
-      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-      "category": "release",
-      "source": "量子位",
-      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。新版本提升了实时生成视频的画质与动态表现，长程空间记忆能力也显著增强；同时，新增实时文本指令功能，画面1秒响应，用户可以一边观看数字世界生成，一边用文本指令改变角色、行为、剧情或场景，实时交互生成更沉浸。HappyOyster 1.5 支持文本、图像和语音输入，模型可持续实时生成 3 分钟以上的 720p…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517377.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "43b4ec8eb046",
-      "date": "2026-12-15",
-      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-      "category": "release",
-      "source": "量子位",
-      "summary": "三个月河东，三个月河西～ 用这句话形容具身数据可太合适了。 今年以来，真机数据、Ego数据、UMI数据轮番被追捧，每隔几个月，「共识」就要切换一次。 而眼下，之前都快没人信的仿真数据，又支棱起来了。 大家都在琢磨，如果能解决Real2Sim2Real的Gap，在仿真环境里做强化学习，轻松积累百万乃至千万小时的数据量，那不就好起来了吗！ 但重要前提是：…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517350.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "09910f55c7f5",
-      "date": "2026-12-15",
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "category": "release",
-      "source": "量子位",
-      "summary": "12月14日，正行创新（Striding AI）联合清华大学、无问芯穹正式开源新一代实时具身System 2模型Lento 1.0及首个具身智能体推理基础设施RUAInfer，将场景理解、任务规划到运动控制的真机端到端闭环决策时延压缩到亚秒级： 单卡部署下仿真端到端中位时延0.57秒，真实机械臂上的端到端闭环决策时延0.89秒，较闭源旗舰模型GPT-6 Astra分别提速18.1倍和12.5倍。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517336.html",
-      "auto": true,
-      "sourceId": "qbitai"
     }
   ]
 }
