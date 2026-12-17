@@ -1,6 +1,211 @@
 {
-  "updatedAt": "2026-12-17T05:41:41.017Z",
+  "updatedAt": "2026-12-17T17:53:26.128Z",
   "items": [
+    {
+      "id": "7379159793ef",
+      "date": "2026-12-17",
+      "title": "Global post-election report",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/global-post-election-report",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "3bf7f4bcfffb",
+      "date": "2026-12-17",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "f4110be563fa",
+      "date": "2026-12-17",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "A Blog post by IBM Granite on Hugging Face",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "2521eacaea28",
+      "date": "2026-12-17",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "We introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "824bc9422260",
+      "date": "2026-12-17",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/smolswarm",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "117e77df9afb",
+      "date": "2026-12-17",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "软件世界的每一次跃迁，都受益于载体的统一。文本与代码抹平了硬件差异，一个基础模型的突破，几乎可以零边际成本地流向全球数亿台终端。 物理世界却很难做到这一点。机械臂的自由度、夹爪尺寸、相机机位和伺服频率各不相同。模型在A机器人上学会的动作，换到B机器人上，往往就得重新适配。一旦要重新采数、调试，机器人公司能同时交付多少个项目，就取决于能派出多少名工程师。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517829.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "757e7b3e0a7d",
+      "date": "2026-12-17",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "你平时会用AI做什么？ 整理会议纪要、润色工作邮件、写写文案稿子，省出十几分钟时间，觉得自己似乎跟上了时代。 但有一群人，现在已经把AI变成了 24小时连轴转的科研机器 。 三个月时间，他们用它啃下了 2800多个 学术界悬而未决的开放问题，而且已经从 数学 一路做进了 量子物理领域 。 别人的AI，已经在改写顶刊结论…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517821.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "3d57441a6211",
+      "date": "2026-12-17",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "category": "release",
+      "source": "量子位",
+      "summary": "进入12月，国产算力产业接连迎来几个值得关注的信号。 一边是海外算力供给的不确定性仍在加剧。另一边，国产模型与国产芯片的协同正在不断深入。 12月初，DeepSeek开源了其在华为昇腾平台上的生产级推理代码，并披露国产算力已在真实生产环境中承接大规模用户流量。随后，MiniMax、Kimi等多家国产大模型厂商与国产芯片的技术合作也传出新进展。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517805.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "8353171cdda1",
+      "date": "2026-12-17",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "12月12日至13日，2026亚太科研与工程智能大会在上海科学会堂举行。大会以「智启科研全新范式·共筑亚太创新生态」为主题，聚焦 AI for Science、物理 AI与具身智能、AI 赋能医疗健康与科学研究等领域，汇聚亚太地区顶尖院士、学者与产业专家，共议科研范式变革。威云创达COO兼CMO高天昊受邀出席大会，并以《空间感知智能体：让AI看见、理解并连接物理世界》为主题发表演讲。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517786.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "866e9d20a061",
+      "date": "2026-12-17",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "12月17日，在火山引擎FORCE原动力大会上，赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相。作为一款定位为“全能物理AI助手”的产品，Brio打破了传统四足机器人侧重运动性能的局限，以自主智能为支撑，主动参与生活。它不再只是等待指令执行的机器，而是能够在真实场景中理解人的意图、主动介入日常事务的伙伴。 跨越屏幕，开启主动陪伴新阶段…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517780.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "5ecab2cb2bd7",
+      "date": "2026-12-17",
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "乔不迟 发自ROBO-人量子位ROBO | 公众号AI4ROBO 具身模型，又被创飞了？ OpenAI12月14日发布了Skydive，这是一个替人操作电脑的 AI智能体助手 ，速度和交互方式都有了新升级。 但让人惊讶的是，一群开发者给它接上摄像头和控制界面后，机械臂也开始听指挥了。 抓东西、装礼盒、扫桌子，甚至发现操作失误后自己调整。 演示者声称， 没有针对当前机器人和任务重新训练 。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517765.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "f293fd15bc51",
+      "date": "2026-12-17",
+      "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "Meta 把一部 9 分 23 秒的短片放在了发布页最前面，但新模型的单次生成上限只有 30 秒。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "fba557b3224f",
+      "date": "2026-12-17",
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "d976aebd9fdc",
+      "date": "2026-12-17",
+      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "热门航班快满了，调一架宽体客机过去，原来用这架飞机的航班又该怎么补位？中国国际航空网络收益部用飞书妙搭和豆包工作搭建航班调整平台。国航自研算法先算出飞机怎么调配，豆包工作 AI 同事再校验方案、说明换机理由和影响，交由业务和运行人员确认。在一次基于真实航班计划的测试中，平台在 3 分钟内完成了 22 张调整单的测算，涉及 18 条航线。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "931a5c2679d3",
       "date": "2026-12-17",
@@ -674,202 +879,6 @@
       "link": "https://www.infoq.cn/article/csClJCxLQQba7FeLymTO?utm_source=rss&utm_medium=article",
       "auto": true,
       "sourceId": "infoq-cn"
-    },
-    {
-      "id": "3234257a61f6",
-      "date": "2026-12-15",
-      "title": "The judgement bubble",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "4474ad40f155",
-      "date": "2026-12-15",
-      "title": "Dynamic Weird Machine Programming",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "6276ecf02783",
-      "date": "2026-12-15",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/enterprise-ai-in-2027",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "b998739adf02",
-      "date": "2026-12-15",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "ae32fbd774cb",
-      "date": "2026-12-15",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "Google introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new.",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "auto": true,
-      "sourceId": "deepmind"
-    },
-    {
-      "id": "175c6ba53705",
-      "date": "2026-12-15",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "Gemini 4 in Google Antigravity speeds up scientific research across quantum physics, protein design, and simulation. Read the full report.",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "auto": true,
-      "sourceId": "deepmind"
-    },
-    {
-      "id": "547eb3e54a83",
-      "date": "2026-12-15",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "category": "release",
-      "source": "Google DeepMind Blog",
-      "summary": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new.",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "auto": true,
-      "sourceId": "deepmind"
-    },
-    {
-      "id": "0eed3d618a97",
-      "date": "2026-12-15",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Kumo-Labs TLP was pre-trained on synthetic data only and is available through our open-source library under the OpenMDW-1.1 license for commercial use. Part of the NVIDIA Kumo Structured model…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "5850961fc961",
-      "date": "2026-12-15",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person. We did no teleoperation ourselves: the two tasks…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "7b1a45eb0a6a",
-      "date": "2026-12-15",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Overview Tabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually trained models with a single, general-purpose foundation…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "1c1029e3ac6a",
-      "date": "2026-12-15",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "category": "release",
-      "source": "Hugging Face Blog",
-      "summary": "TL;DR Eight model families, running locally: images with Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite, Bonsai Image and Kandinsky ImageSR 2.0; video with Wan 2.1; music with ACE-Step 1.5.…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/diffusersjs",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "a914997cff1f",
-      "date": "2026-12-15",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/phonon-small",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "dba75b9070ec",
-      "date": "2026-12-15",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "7ef66ed8ecfe",
-      "date": "2026-12-15",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "auto": true,
-      "sourceId": "simonwillison"
     }
   ]
 }
