@@ -1,5 +1,94 @@
 [
   {
+    "slug": "mochi-2",
+    "name": "Mochi 2",
+    "vendor": "Genmo",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "未开放（无 API、无权重、无定价）",
+    "priceOut": "未开放；需自备 B200 级算力",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["世界模型", "机器人控制", "45B", "MoE"],
+    "summary": "12 月 14 日发布的世界模型，450 亿稀疏 MoE、在 70 多种人和机器人形态的视频上做因果「下一帧预测」：既能按给定动作模拟物理后果（含失败），也能用轻量动作头直接从特征解出机器人指令，不需要逐任务微调。单张 B200 可实时跑，MolmoSpaces 零样本成功率 59.6%。",
+    "strengths": ["零样本机器人控制", "动作条件物理仿真", "双臂与 G1 人形通吃", "失败样本也能学"],
+    "url": "https://www.genmo.ai/blog/mochi2",
+    "benchmarks": [
+      {
+        "name": "MolmoSpaces（零样本）",
+        "score": 59.6,
+        "unit": "%",
+        "source": "Genmo 自测 2026-12（榜单上最佳学习策略 49.5%）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "WorldJudge 盲评",
+        "score": 1154.2,
+        "unit": "Elo",
+        "source": "Genmo WorldJudge 2026-12（9 个前沿视频模型第 1）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "gemini-transcribe-1",
+    "name": "Gemini Transcribe 1",
+    "vendor": "Google DeepMind",
+    "type": "audio",
+    "openness": "closed",
+    "context": 1048576,
+    "priceIn": "约 $1.25 / 百万音频 tokens（≈$0.003 / 分钟）",
+    "priceOut": "约 $7.50 / 百万文本 tokens（≈$0.002 / 分钟）",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["语音转写", "93 语种", "8 小时长音频", "说话人分离"],
+    "summary": "12 月 10 日发布的批量语音转文字模型，单次可吃 8 小时音频、支持 93 种语言、字词级时间戳，15 分钟内录音可区分最多 8 个说话人，还能挂 1000 个自定义术语纠正专有名词；单价比上代 3.5 Transcribe 降了 37.5%，转写一小时音频约 0.19 美元。",
+    "strengths": ["长音频批量转写", "说话人分离与时间戳", "粤语等方言支持", "自定义词表纠错"],
+    "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+    "benchmarks": [
+      {
+        "name": "词错误率 WER（离线）",
+        "score": 2.2,
+        "unit": "%",
+        "source": "Google 模型卡 2026-12（3.5 Transcribe 为 2.6%）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "clef-2",
+    "name": "Clef 2",
+    "vendor": "Cloudflare",
+    "type": "multimodal",
+    "openness": "open",
+    "context": 65536,
+    "priceIn": "约 $0.24 / 百万 tokens（Workers AI，图片按输入计）",
+    "priceOut": "输出 token 免费",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["决策模型", "开源权重", "Apache 2.0", "32 图输入"],
+    "summary": "12 月 11 日上线的第二代决策模型，基底换成 Qwen4-35B-A3B 稀疏 MoE 再挂分类头：读文本、JSON 和图片，一次前向对最多 64 个问题给出各选项概率，典型请求约 100ms、长输入快 2.7 倍；权重以 Apache 2.0 开在 Hugging Face，自托管约需 76GB 显存（4bit 约 30GB）。",
+    "strengths": ["工单分类与路由", "单请求 32 张图判定", "可私有化部署", "无需解析自由文本"],
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+    "benchmarks": [
+      {
+        "name": "BFCL（case exact）",
+        "score": 99.4,
+        "unit": "%",
+        "source": "Cloudflare 发布博客 2026-12-11",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "API-Bank",
+        "score": 94.9,
+        "unit": "%",
+        "source": "Cloudflare 发布博客 2026-12-11",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
     "slug": "seedance-2-6",
     "name": "Seedance 2.6",
     "vendor": "字节跳动",
