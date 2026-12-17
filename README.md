@@ -43,7 +43,7 @@ components/
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
   models.json        85 个模型（价格、上下文、标签；40 个带出处的跑分）
-  agents.json        74 个 Agent 产品
+  agents.json        79 个 Agent 产品
   news.json          人工资讯条目
   news.auto.json     采集器产出（配置每天 08:10 / 20:10 跑批）
   news.zh.json       英文资讯的中文译稿字典

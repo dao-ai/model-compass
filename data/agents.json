@@ -1,5 +1,142 @@
 [
   {
+    "slug": "skydive",
+    "name": "Skydive",
+    "vendor": "OpenAI",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "2026-12-14 发布的桌面操作界面，藏在 ChatGPT macOS 客户端里：说话或打字，它就实时读屏、点击、输入、跨应用操作。和以前「截图—思考—点击」的回合制不同，它把屏幕视频流和麦克风音频流直接喂给模型（GPT-6.1 Terra），你话还没说完它已经开始第一步，官方称比既有计算机使用能力快 10 倍以上，最快档 26 倍；OSWorld 2.1 上准确率持平，平均任务耗时从约 11 分钟压到约 2 分钟。仅 Pro（Pro 100/200/500，欧洲经济区、英国、瑞士除外）与全球 Business Premium 可用，操作和静默聆听都吃周额度。",
+    "features": [
+      "连续屏幕视频流输入",
+      "说话中即刻开工",
+      "屏幕叠加标注与绘图",
+      "随时接管或喊停",
+      "发送/删除前停顿确认"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "桌面操作",
+      "实时 Agent",
+      "语音控制",
+      "OpenAI"
+    ],
+    "url": "https://openai.com/index/meet-skydive/"
+  },
+  {
+    "slug": "freefall",
+    "name": "Freefall",
+    "vendor": "walidboulanouar",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "开源（MIT）的语音 + 屏幕 Agent，替代 Skydive 的 macOS 方案：流式画面只传变化帧、语音边说边解析，你话说到一半它已经开始执行。模型随便挑——OpenAI、Anthropic、Gemini、OpenRouter，或本机 Ollama / LM Studio / vLLM；还支持本机 Whisper 做离线语音、Codex CLI 复用已有 ChatGPT 订阅、另有大模型规划 + 小模型快速判定的双模型分工。2026-12-15 建仓，一周内 2.1 万星，中文语音指令也认。",
+    "features": [
+      "任意模型后端",
+      "本机 Whisper 离线语音",
+      "四种模式（演练/后台/驾驶/指导）",
+      "安全闸与二次确认",
+      "MCP 供其他 Agent 调用",
+      "Esc 两下立即停止"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "开源",
+      "桌面操作",
+      "语音控制",
+      "本地优先"
+    ],
+    "url": "https://github.com/walidboulanouar/freefall"
+  },
+  {
+    "slug": "opensky",
+    "name": "OpenSky",
+    "vendor": "saadkamal",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "跨平台的 Skydive 开源替代：macOS、Windows、Linux 都能用，语音或文字下指令去点、打字、切应用。可以接 ChatGPT 或 Gemini Live 走云端，也可以用 Ollama + Whisper 全离线跑，是这批桌面 Agent 里唯一三端齐备的方案。2026-12-14 建仓，三天 3700+ 星。",
+    "features": [
+      "三平台覆盖",
+      "Gemini Live / ChatGPT 接入",
+      "Ollama + Whisper 全离线",
+      "语音或文字双入口",
+      "多模型可切换"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "开源",
+      "桌面操作",
+      "跨平台",
+      "离线可用"
+    ],
+    "url": "https://github.com/saadkamal/opensky"
+  },
+  {
+    "slug": "linger",
+    "name": "Linger",
+    "vendor": "SimplexAI Labs",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "完全跑在自己电脑上的开源个人 Agent：靠自研的 PolyStrata 推理引擎把 125B 的 MoE 模型塞进 12GB 显存（专家分层放 GPU、内存、SSD），推理不花 token 费。会记住邮件、聊天、会议里的关键信息，主动推进事项，能临时组一支 Agent 团队分工，操作浏览器前先征求授权。2026-11-10 建仓，近 7000 星，仍在高速迭代。",
+    "features": [
+      "125B 模型跑在 12GB 显卡",
+      "零 token 费本地推理",
+      "跨应用共享记忆",
+      "按需组建 Agent 团队",
+      "浏览器操作前授权"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "releaseDate": "2026-11",
+    "tags": [
+      "开源",
+      "本地优先",
+      "个人助理",
+      "隐私"
+    ],
+    "url": "https://github.com/simplexai-labs/linger"
+  },
+  {
+    "slug": "omega",
+    "name": "Omega",
+    "vendor": "Future AGI",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "Apache-2.0 的开源 TypeScript 框架，专做「长跑型」Agent 团队：给一个目标、预算和护栏，它自己拆成并行任务、派给不同角色，按 webhook、Slack/WhatsApp 事件或定时唤醒，崩溃后靠持久化工作流续上，还能按验证过的结果自我改进。自带记忆层（30 种存储、1000 万 token 视界、不依赖向量库）、400 个连接器与 MCP 路由、Docker 隔离执行和 33 家模型供应商。2026-12-10 建仓，1600 星。",
+    "features": [
+      "目标驱动自治",
+      "多角色 Agent 团队",
+      "持久化与崩溃续跑",
+      "事件/定时唤醒",
+      "内置长程记忆",
+      "Docker 隔离执行"
+    ],
+    "platforms": [
+      "API",
+      "CLI",
+      "Web"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "开源",
+      "多智能体",
+      "框架",
+      "长程任务"
+    ],
+    "url": "https://github.com/future-agi/omega"
+  },
+  {
     "slug": "gemini-agent-personal",
     "name": "Gemini agent（个人版）",
     "vendor": "Google",
