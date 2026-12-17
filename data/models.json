@@ -1,5 +1,273 @@
 [
   {
+    "slug": "seedance-2-6",
+    "name": "Seedance 2.6",
+    "vendor": "字节跳动",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "官方规则未公布；BytePlus 刊例 720P $11.30 / 1080P $12.40 每百万 tokens",
+    "priceOut": "约 $0.244 / 秒（720P 折算），5 秒 720P 约 $1.22",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["视频生成", "45 秒直出", "70 组参考", "旗舰 + Flash"],
+    "summary": "12 月 16 日火山引擎 FORCE 大会发布的视频模型，单次连续镜头从 30 秒拉到 45 秒，参考素材上限从 50 组提到 70 组（50 图 + 10 视频 + 10 音频），主打高速动作物理稳定性与多步指令编排；分旗舰和 Flash 两档，企业 API 当周经 ModelArk 放出，官方零售价尚未公布。",
+    "strengths": ["45 秒一镜到底", "70 组多模态参考", "高速运动稳定性", "剪辑与延长"],
+    "url": "https://www.volcengine.com/product/seedance",
+    "benchmarks": []
+  },
+  {
+    "slug": "pixverse-v7",
+    "name": "PixVerse V7",
+    "vendor": "爱诗科技",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "480P $0.036、720P $0.071、1080P $0.142、2K $0.267 每秒",
+    "priceOut": "同左（含原生音频，图/音频参考不额外计费）",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["视频生成", "60 秒", "2K", "0.1 秒时间戳"],
+    "summary": "12 月 15 日发布的旗舰视频模型，Beta 模式一次直出最长 60 秒、最多 40 个镜头、最高 2K，能用 0.1 秒粒度的时间戳卡点排动作和对白；官方称生成耗时约为同类旗舰的五分之一、成本低约 75%，发布当日 AA 文生视频第一、图生视频并列第一。",
+    "strengths": ["60 秒连续叙事", "0.1 秒级时间控制", "商品细节还原", "同档最快出片"],
+    "url": "https://pixverse.ai/zh/blog/pixverse-unveils-v7",
+    "benchmarks": []
+  },
+  {
+    "slug": "kling-video-4-5-preview",
+    "name": "Kling 4.5 Preview",
+    "vendor": "快手",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "会员价 480P ¥0.11、1080P ¥0.57 每秒（折扣至 12-21）；海外 $0.014 / $0.072",
+    "priceOut": "样片模式 fal.ai 报价 480P $0.049、1080P $0.197 每秒",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["视频生成", "45 秒直出", "样片模式", "26 语种对白"],
+    "summary": "12 月 14 日晚向会员开放的预览版，单次 45 秒、提示词上限 16000 tokens，可同时指定镜头顺序、动作与叙事节奏；新增 480P 样片模式（先验证再出 1080P 正片）、18 种新语种对白与方言口音、双声道立体声音乐，1080P 会员价 0.57 元/秒低于 HappyWan 一半。",
+    "strengths": ["45 秒 + 精准模式", "样片模式省试错成本", "多语种对白与口型", "复杂运镜稳定"],
+    "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+    "benchmarks": []
+  },
+  {
+    "slug": "lyria-4",
+    "name": "Lyria 4",
+    "vendor": "Google DeepMind",
+    "type": "audio",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "$0.10 / 次请求（每次编辑另计一次）",
+    "priceOut": "同左；无免费额度",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["音乐生成", "分轨编辑", "48kHz", "SynthID"],
+    "summary": "12 月 15 日发布的音乐模型，先写带时间戳的曲式规划（段落、节拍、配器、歌词）再出声，时长 45 秒到 5 分钟、48kHz 立体声；可以围绕你上传的乐段编曲，单独改某一段、换某件乐器或整体转风格，还能在保留音色的前提下把歌词译成六种语言。",
+    "strengths": ["分轨 / 分段精修", "按自己的录音编曲", "5 分钟长曲", "歌词多语翻译保音色"],
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/lyria-4/",
+    "benchmarks": []
+  },
+  {
+    "slug": "gemini-decision-2",
+    "name": "Gemini Decision 2",
+    "vendor": "Google DeepMind",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": 262144,
+    "priceIn": "约 $0.10 / 百万 tokens",
+    "priceOut": "输出 token 免费（决策模型不生成文本）",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["决策模型", "打分 / 路由", "低延迟", "多模态输入"],
+    "summary": "12 月 15 日发布的前沿决策模型：不写文字，而是接一段共享输入（文本、图像、音频、视频、PDF，单请求 256K）+ 最多 1000 个是非 / 多选 / 评分标准问题，一次前向直接给出每个选项的校准概率；端到端延迟 120–170ms，AA 决策指数 79 并列第一。",
+    "strengths": ["毫秒级批量判定", "视频 / 图像打分", "合规与 rubric 质检", "无输出 token 费用"],
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "benchmarks": [
+      {
+        "name": "AA Decision Index",
+        "score": 79,
+        "unit": "",
+        "source": "Artificial Analysis 2026-12-15（并列第 1）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "nemotron-3-5-decision",
+    "name": "Nemotron 3.5 Decision",
+    "vendor": "NVIDIA",
+    "type": "llm",
+    "openness": "open",
+    "context": 131072,
+    "priceIn": "开源权重（OpenMDW 1.1，可商用自托管）",
+    "priceOut": "托管渠道按 token 计费（OpenRouter / Bedrock 等）",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["开源权重", "决策模型", "8B", "低延迟"],
+    "summary": "12 月 15 日发布的首个开放权重决策模型，8.49B 参数、基于 Ministral 3 的双向注意力稠密架构，128K 上下文；不生成文本，给定状态与选项后单次前向返回各选项概率，RTX PRO 6000 上中位延迟约 18ms，适合做提示注入筛查、模型路由与工单分诊。",
+    "strengths": ["单卡本地跑", "18ms 级判定", "可微调后训练", "商用许可宽松"],
+    "url": "https://huggingface.co/nvidia/Nemotron-3.5-Decision",
+    "benchmarks": []
+  },
+  {
+    "slug": "seed3d-3-0",
+    "name": "Seed3D 3.0",
+    "vendor": "字节跳动",
+    "type": "3d",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "即梦网页端按积分；火山 API 排期开放，价格未公布",
+    "priceOut": null,
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["3D 生成", "4K 几何", "8K PBR", "部件级精修"],
+    "summary": "12 月 14 日 Seed 团队发布的 3D 生成模型，最高 4K 几何分辨率配 Low 到 Ultra 五档精度，4K/8K 两档 PBR 材质，支持 1–6 张多视角参考图，并能把复杂物体按语义拆分后单独锁定某部件精修；生成的资产可直接转成机器人仿真用的 Sim-Ready 模型。",
+    "strengths": ["单图补全背面", "部件级局部重 roll", "8K 物理材质", "仿真资产交付"],
+    "url": "https://seed.bytedance.com/seed3d",
+    "benchmarks": []
+  },
+  {
+    "slug": "sensenova-6-9-flash",
+    "name": "SenseNova 6.9 Flash",
+    "vendor": "商汤",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "约 ¥1 / 百万 tokens（缓存命中 ¥0.1）",
+    "priceOut": "约 ¥4 / 百万 tokens",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["3D 场景", "Code2Video", "国产算力", "轻量旗舰"],
+    "summary": "12 月 14 日发布的日日新 Flash 档模型，走理解生成统一架构：能和 Blender 协同按描述搭三维场景、处理建筑结构、空间关系与视角变化，还支持用代码直接生成视频（Code2Video）；官方称在 DeepSWE、AutomationBench 等评测领先 1T 以内模型，部分超过 3T 旗舰，训练已用上摩尔线程、寒武纪、沐曦国产芯片。",
+    "strengths": ["3D 场景搭建", "代码生成视频", "办公与长程 Agent", "国产芯片适配"],
+    "url": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
+    "benchmarks": []
+  },
+  {
+    "slug": "deepseek-v4-1-flash-1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "vendor": "深度求索",
+    "type": "multimodal",
+    "openness": "open",
+    "context": 1048576,
+    "priceIn": "约 ¥1 / 百万 tokens（闲时），忙时 ¥2；缓存命中 ¥0.02",
+    "priceOut": "约 ¥4 / 百万 tokens（闲时），忙时 ¥8",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["开源权重", "MIT", "电脑操作", "1M 上下文"],
+    "summary": "12 月 14 日上线的 V4.1-Flash 迭代版，552B MoE、MIT 许可，原生桌面 Computer Use + 并行工具调用，1M 上下文、384K 最大输出；Terminal-Bench 4.1 从 39.2 跳到 61.1、OSWorld V2.1 83.3，价格与调用方式完全不变，英伟达 GPU 与昇腾 950DT 联合训练。",
+    "strengths": ["自主电脑操作", "并行工具调用省等待", "1M 上下文低成本", "免迁移直接换"],
+    "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+    "benchmarks": [
+      {
+        "name": "Terminal-Bench 4.1",
+        "score": 61.1,
+        "unit": "%",
+        "source": "官方发布数据 2026-12-14",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "OSWorld V2.1",
+        "score": 83.3,
+        "unit": "%",
+        "source": "官方发布数据 2026-12-14",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "THU-ResearchMath",
+        "score": 65.7,
+        "unit": "%",
+        "source": "官方发布数据 2026-12-14",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "vendor": "OpenAI",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": 1050000,
+    "priceIn": "约 $8 / 百万 tokens（缓存命中 $0.40）",
+    "priceOut": "约 $40 / 百万 tokens",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["旗舰", "原生音视频", "常驻模式", "1M 上下文"],
+    "summary": "12 月 11 日发布的旗舰模型，吨位没涨价格也没涨：$8/$40 与 6.2 持平，1.05M 上下文、128K 输出，首次原生听懂音频与视频，并新增常驻模式（Responses API 里可指定最长 24 小时自主迭代）；ChatGPT Plus/Pro/Business 额度提升到 3 倍。",
+    "strengths": ["长程自主执行", "音视频原生理解", "代码迁移与前端", "单任务成本下降"],
+    "url": "https://openai.com/index/gpt-6-3-astra/",
+    "benchmarks": [
+      {
+        "name": "AA Intelligence Index",
+        "score": 64.0,
+        "unit": "",
+        "source": "Artificial Analysis v5.0.2，2026-12",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "Terminal-Bench 4.1",
+        "score": 67.3,
+        "unit": "%",
+        "source": "OpenAI 发布页 2026-12-11",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "Vals Index v2.3",
+        "score": 71.7,
+        "unit": "%",
+        "source": "OpenAI 发布页 2026-12-11",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "FrontierCode-AA 2.0",
+        "score": 48.4,
+        "unit": "%",
+        "source": "OpenAI 发布页 2026-12-11",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "muse-ember-1-1",
+    "name": "Muse Ember 1.1",
+    "vendor": "Meta",
+    "type": "multimodal",
+    "openness": "closed",
+    "context": 1048576,
+    "priceIn": "约 $0.07 / 百万 tokens（缓存 $0.002）",
+    "priceOut": "约 $0.35 / 百万 tokens",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["轻量", "子智能体", "1M 上下文", "低价"],
+    "summary": "12 月 8 日发布的 Meta 最小多模态模型，专做「规划交给 Wonder、执行交给 Ember」里的执行侧：1M 上下文、512K 输出，换成稀疏注意力后取消长上下文溢价，单价降 30%、缓存降 50%，AA 智能指数 40.8、单任务成本 $0.077，编程分甚至反超自家旗舰 Muse Wonder。",
+    "strengths": ["高频子任务批量执行", "百万上下文不加价", "图片与长 PDF 阅读", "每任务成本最低档"],
+    "url": "https://ai.meta.com/blog/muse-ember-1-1/",
+    "benchmarks": [
+      {
+        "name": "AA Intelligence Index",
+        "score": 40.8,
+        "unit": "",
+        "source": "Artificial Analysis v5.0.2，2026-12",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "Terminal-Bench 4.1-AA",
+        "score": 54.0,
+        "unit": "%",
+        "source": "Meta 发布数据 2026-12-08",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "AutomationBench-AA",
+        "score": 42.2,
+        "unit": "%",
+        "source": "Meta 发布数据 2026-12-08",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
     "slug": "muse-video",
     "name": "Muse Video",
     "vendor": "Meta",

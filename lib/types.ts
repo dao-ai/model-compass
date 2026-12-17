@@ -3,6 +3,7 @@ export type ModelType =
   | "multimodal"
   | "image"
   | "video"
+  | "3d"
   | "audio"
   | "code"
   | "embedding";
