@@ -29,6 +29,9 @@ app/
   models/[slug]/page.tsx  模型详情（SSG：价格卡 + 跑分 + 价格规格对比 + 竞品）
   agents/page.tsx         Agent 库（场景 + 付费模式筛选、排序）
   agents/[slug]/page.tsx  Agent 详情
+  mcp/page.tsx            MCP 服务：三步上手 + 新手首选 + 筛选列表（新手向「照着装就能用」）
+  mcp/[slug]/page.tsx     MCP 服务详情：能干什么 + 安装配置 Tab（Claude Desktop / Cursor / Cline / VS Code，一键复制）
+  mcp/guide/page.tsx      MCP 上手指南：是什么、怎么装、各客户端配置位置、安全与 FAQ
   news/page.tsx           资讯时间线（按月分组，?cat= / ?src= / ?order= 筛选）
   compare/page.tsx        模型对比（最多 4 个并排，可导出 PNG）
   resources/page.tsx      学习资源
@@ -39,18 +42,21 @@ components/
   mobile-nav.tsx / theme-toggle.tsx       移动端汉堡导航、深浅主题切换
   model-card.tsx / agent-card.tsx         同构卡片（Tag、开源状态点、两格数据）
   models-explorer.tsx / agents-explorer.tsx   列表页交互（筛选 / 排序 / URL 回写）
+  mcp-card.tsx / mcp-explorer.tsx         MCP 服务卡片与列表筛选（用途 / 免 Key / 排序）
+  mcp-install.tsx                         MCP 安装配置面板（客户端 Tab + 一键复制）
   compare-board.tsx / model-matrix.tsx / peer-strip.tsx   对比面板与竞品条
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
   models.json        85 个模型（价格、上下文、标签；40 个带出处的跑分）
   agents.json        79 个 Agent 产品
+  mcp-servers.json   25 个 MCP 服务（元数据取自官方 MCP Registry，2026-12 查询）
   news.json          人工资讯条目
   news.auto.json     采集器产出（配置每天 08:10 / 20:10 跑批）
   news.zh.json       英文资讯的中文译稿字典
   collect-report.json 每个源的成功 / 失败 / 耗时
   resources.json     学习资源
   sources.json       采集源配置（12 个源，8 启用 / 4 停用）
-  *.ts               类型与字典（models / agents / resources / news）
+  *.ts               类型与字典（models / agents / resources / news / mcp）
 lib/
   types.ts       全部数据结构定义
   format.ts      上下文长度、日期格式化
@@ -59,8 +65,18 @@ lib/
   peers.ts       同代竞品口径（详情页与对比页共用）
   news.ts        人工 + 自动资讯合并、均衡版与统计
   balance.ts     来源 / 分类均衡排序（news-view 与首页共用）
+  mcp.ts         MCP 安装配置生成（远程优先，否则 npm→npx / pypi→uvx / oci→docker），四个客户端同一份数据推导
   site.ts        站点常量（SITE_ORIGIN 等，SEO 基建）
 ```
+
+## MCP 服务（/mcp）
+
+面向新手：「照着装就能用」。每个服务给一句话说明、能干什么、以及按客户端生成的配置 JSON（复制粘贴即可）。
+
+- 数据真源 `data/mcp-servers.json`，字段见 `lib/types.ts` 的 `McpServer`；字典在 `data/mcp.ts`。
+- 配置不手写：`lib/mcp.ts` 的 `buildConfig(server, client)` 从同一条数据推导四种客户端（Claude Desktop / Cursor / Cline / VS Code）的写法。有 `remote` 就远程优先（Claude Desktop 走 `mcp-remote` 桥接），否则按 `package.registryType` 生成本地命令（npm→npx、pypi→uvx、oci→docker）。
+- 新增一个服务：往 `data/mcp-servers.json` 追加一个对象，`category` 取 `dev / docs / search / browser / data / design / office / cloud / media / biz / utility`，`access: "read-write"` 的会在卡片和详情页自动打「可读写」警示，`starter: true` 的进首页「新手先装这几个」。
+- 元数据来源：官方 MCP Registry 公开 API `https://registry.modelcontextprotocol.io/v0.1/servers?search=…&version=latest`（免 key，只读）。页面底部标注资料核对月份 `mcpVerifiedAt`（`data/mcp.ts`）。
 
 ## 资讯自动采集
 

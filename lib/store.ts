@@ -9,7 +9,8 @@ import models from "@/data/models.json";
 import agents from "@/data/agents.json";
 import news from "@/data/news.json";
 import resources from "@/data/resources.json";
-import type { AgentProduct, Model, NewsItem, Resource } from "@/lib/types";
+import mcpServers from "@/data/mcp-servers.json";
+import type { AgentProduct, McpServer, Model, NewsItem, Resource } from "@/lib/types";
 
 export type Kind = "model" | "agent" | "news" | "resource";
 
@@ -42,4 +43,12 @@ export async function getManualNews(): Promise<NewsItem[]> {
 
 export async function getResources(): Promise<Resource[]> {
   return resources as Resource[];
+}
+
+export async function getMcpServers(): Promise<McpServer[]> {
+  return mcpServers as McpServer[];
+}
+
+export async function getMcpServer(slug: string): Promise<McpServer | undefined> {
+  return (mcpServers as McpServer[]).find((s) => s.slug === slug);
 }

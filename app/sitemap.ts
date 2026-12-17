@@ -1,20 +1,27 @@
 import type { MetadataRoute } from "next";
-import { getAgents, getModels } from "@/lib/store";
+import { getAgents, getMcpServers, getModels } from "@/lib/store";
 import { SITE_URL } from "@/lib/site";
 import { agentsVerifiedAt } from "@/data/agents";
+import { mcpVerifiedAt } from "@/data/mcp";
 
 // 静态导出要求：Metadata Route 必须显式声明为 force-static
 export const dynamic = "force-static";
 
 /** 静态 sitemap：主导航页 + 全部模型/Agent 详情页（构建时生成） */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [models, agents] = await Promise.all([getModels(), getAgents()]);
+  const [models, agents, mcp] = await Promise.all([
+    getModels(),
+    getAgents(),
+    getMcpServers(),
+  ]);
   const lastModified = new Date();
 
   const staticRoutes = [
     { path: "", changeFrequency: "daily" as const, priority: 1 },
     { path: "/models", changeFrequency: "daily" as const, priority: 0.9 },
     { path: "/agents", changeFrequency: "weekly" as const, priority: 0.8 },
+    { path: "/mcp", changeFrequency: "weekly" as const, priority: 0.8 },
+    { path: "/mcp/guide", changeFrequency: "monthly" as const, priority: 0.6 },
     { path: "/news", changeFrequency: "daily" as const, priority: 0.8 },
     { path: "/compare", changeFrequency: "weekly" as const, priority: 0.7 },
     { path: "/resources", changeFrequency: "monthly" as const, priority: 0.6 },
@@ -42,5 +49,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...modelRoutes, ...agentRoutes];
+  const mcpRoutes = mcp.map((s) => ({
+    url: `${SITE_URL}/mcp/${s.slug}/`,
+    lastModified: new Date(`${mcpVerifiedAt}-01`),
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
+  return [...staticRoutes, ...modelRoutes, ...agentRoutes, ...mcpRoutes];
 }

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Search, Layers, Bot, Newspaper, LineChart } from "lucide-react";
+import { ArrowRight, Search, Layers, Bot, Plug, Newspaper, LineChart } from "lucide-react";
 import { agentsVerifiedAt } from "@/data/agents";
 import { getBalancedNews, getNewsStats, newsCategoryLabels } from "@/lib/news";
 import { getAgents, getModels } from "@/lib/store";
@@ -13,6 +13,7 @@ const entries = [
   { href: "/models?type=image", icon: Layers, title: "图像生成", desc: "文生图 / 编辑" },
   { href: "/models?type=video", icon: Layers, title: "视频生成", desc: "短片与多镜头" },
   { href: "/agents", icon: Bot, title: "Agent 产品", desc: "编程 / 办公 / 工作流" },
+  { href: "/mcp", icon: Plug, title: "MCP 服务", desc: "照着装就能用" },
   { href: "/news", icon: Newspaper, title: "资讯动态", desc: "发布与行业变化" },
 ];
 
@@ -81,7 +82,7 @@ export default async function HomePage() {
           </form>
 
           {/* 分类入口 */}
-          <div className="fade-up mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+          <div className="fade-up mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-7">
             {entries.map((e) => (
               <Link
                 key={e.title}

@@ -108,6 +108,63 @@ export interface CollectReport {
   sources: SourceReport[];
 }
 
+export type McpCategory =
+  | "dev"
+  | "docs"
+  | "search"
+  | "browser"
+  | "data"
+  | "design"
+  | "office"
+  | "cloud"
+  | "media"
+  | "biz"
+  | "utility";
+
+export type McpAuth = "none" | "optional" | "api-key" | "oauth";
+
+/** read-only：只查不改；read-write：会改动你的数据（页面上给醒目提示） */
+export type McpAccess = "read-only" | "read-write";
+
+export interface McpPackage {
+  /** npm / pypi / oci */
+  registryType: "npm" | "pypi" | "oci";
+  /** 包名，如 @upstash/context7-mcp、ghcr.io/github/github-mcp-server */
+  identifier: string;
+}
+
+export interface McpServer {
+  slug: string;
+  name: string;
+  publisher: string;
+  /** 官方 MCP Registry 全名，用于回查；没有上架则为 null */
+  registryName: string | null;
+  /** 上架版本（2026-12 查询时） */
+  version: string;
+  category: McpCategory;
+  /** 一句话：它能帮你干什么 */
+  summary: string;
+  useCases: string[];
+  transport: ("http" | "stdio")[];
+  package?: McpPackage;
+  remote?: { url: string };
+  /** 远程调用需要的请求头（如 Authorization: Bearer <Key>） */
+  headers?: Record<string, string>;
+  /** 本地启动需要额外传的参数（如 filesystem 要授权的目录） */
+  args?: string[];
+  /** 本地启动需要的环境变量占位 */
+  env?: Record<string, string>;
+  auth: McpAuth;
+  access: McpAccess;
+  official: boolean;
+  /** 新手首选 */
+  starter: boolean;
+  setupNote?: string;
+  tags: string[];
+  repo: string;
+  website: string;
+}
+
 export interface Resource {
   id: string;
   title: string;
