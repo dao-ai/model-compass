@@ -1,0 +1,46 @@
+name: mcp-refresh
+
+on:
+  schedule:
+    # 每周一 09:20（UTC+8）：刷新版本号 / GitHub Stars / 最近提交，并跑一遍实测
+    - cron: "20 1 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # 本地 MCP 包里有 pypi 的（mcp-server-fetch / mcp-server-time），实测需要 uvx
+      - uses: astral-sh/setup-uv@v5
+
+      - run: npm ci
+
+      - name: 刷新版本 / Stars / 最近提交
+        run: node scripts/mcp-refresh.mjs --write
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 实测（远程可达 + 本地包握手）
+        run: node scripts/mcp-verify.mjs
+
+      - name: 提交数据变更
+        run: |
+          git config user.name "ai-hub-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/mcp-servers.json data/mcp-verify-report.json
+          if git diff --cached --quiet; then
+            echo "无变更"
+          else
+            git commit -m "chore: 更新 MCP 服务数据 $(date -u +%Y-%m-%d)"
+            git push
+          fi
