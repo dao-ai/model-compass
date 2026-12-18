@@ -1,6 +1,93 @@
 {
-  "updatedAt": "2026-12-17T17:53:26.128Z",
+  "updatedAt": "2026-12-18T05:08:09.426Z",
   "items": [
+    {
+      "id": "e86c773126ef",
+      "date": "2026-12-18",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "Why does instruction language matter for Arabic ASR? Nemotron 3.5 Transcribe is an instruction-following speech model. As described in the technical report , the model combines a speech encoder that…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "c631d7ed2579",
+      "date": "2026-12-18",
+      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "杰西卡 发自 ROBO-车 量子位ROBO | 公众号 AI4ROBO 智己今年最看重的一款车—— 智己LS9 2.0 ，押上了自家最新一批成果，刚刚上市了。 为了把这台压轴旗舰推向更大的家庭市场，智己调动了上汽核心的底盘技术，外部供应链也选了一批当下高规格的方案： 全线控灵蜥底盘、双向24度后轮转向、英伟达Thor芯片、高通骁龙8797芯片 ，加上车顶520线激光雷达和两侧两颗固态激光雷达，…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517852.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "618f55fe0e12",
+      "date": "2026-12-18",
+      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "Cloudflare 推出了 Search for Agents 功能。该功能通过其 AI 搜索服务对网站进行索引，并在网站自有域名的 /.well-known/search 路径下提供一个搜索端点，从而使 AI 代理能够直接查询内容，而不需要逐页爬取。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "772407515268",
+      "date": "2026-12-18",
+      "title": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "Hugging Face 推出了“容器仓库（Container Repos）”。这是 Hub 上的一种新型仓库类型，用于存储 Docker 及其他 OCI 镜像。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "826ff95d406e",
+      "date": "2026-12-17",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "Typical VLMs point by outputting image coordinates in literal text (e.g., generating “x=64.2, y=45.2”). In MolmoPoint we argued that this is an inherently clunky and inefficient approach, and found…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "e8252ddabdbf",
+      "date": "2026-12-17",
+      "title": "UK mountains in the Grand Canyon",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
     {
       "id": "7379159793ef",
       "date": "2026-12-17",
@@ -790,95 +877,6 @@
       "link": "https://arxiv.org/abs/2612.22994",
       "auto": true,
       "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "6f063dad7e18",
-      "date": "2026-12-16",
-      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.22997",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "0d594a80eba8",
-      "date": "2026-12-16",
-      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "Skydive：计算机操控被我解决了！ 一个新时代——能实时听你说话、看你屏幕、替你操作电脑的AI智能体——钢铁侠里贾维斯正在到来。 社区：我将开源！ 就在昨儿，OpenAI发布全新电脑操作Agent Skydive 刚爆火不到24小之际，复制忍者们就火速到达现场了： 有老哥直接 用Skydive自己逆向了Skydive ，花了 30分钟 就搓出一个完全开源的平替—— Freefall ！…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517519.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "5f77e90727d0",
-      "date": "2026-12-16",
-      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "OpenAI自研芯片，性能真超过英伟达了。 刚刚，SemiAnalysis公布了OpenAI首款自研AI芯片Jalapeño （墨西哥辣椒） 的首份AgentX成绩。 在Meta的8160亿参数模型Muse Spark Open上，两套系统的P90端到端延迟只差了0.03秒。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517511.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "24f8da0b746e",
-      "date": "2026-12-16",
-      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "编辑部 整理自MEET2027 过去十年，大模型习惯用堆叠参数回答一切。 参数量，似乎就是一切。 但如今，随着Scaling边际成本逐渐增加，一些藏在神经网络底层的Trick开始浮出水面。 2026年，OpenAI在 GPT-6 Astra 中引入循环深度；智谱也在11月23日发布的 GLM-5.4 中，将 LoopTransformer 放进750B模型。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517503.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "7813db7a96f2",
-      "date": "2026-12-16",
-      "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
-      "category": "release",
-      "source": "InfoQ 中文站",
-      "summary": "OpenAI 开发了一个自主性能工程系统，使用 Codex 智能体来排查并协助解决 ChatGPT 的性能回退问题。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "de479a0b1a57",
-      "date": "2026-12-16",
-      "title": "构建开放式 Personal Agent：CowAgent 的开源架构实践｜AICon北京",
-      "category": "release",
-      "source": "InfoQ 中文站",
-      "summary": "结合 CowAgent 的架构演进与社区实践，介绍开放式 Personal Agent 在长期记忆、自进化、多 Agent 协作、多端协同、开放集成和权限安全上的架构设计与取舍。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/csClJCxLQQba7FeLymTO?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
     }
   ]
 }
