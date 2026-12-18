@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:08:09.426Z",
+  "updatedAt": "2026-12-18T17:40:16.680Z",
   "sources": [
     {
       "id": "openai",
@@ -9,7 +9,7 @@
       "fetched": 8,
       "kept": 4,
       "filtered": 0,
-      "ms": 273
+      "ms": 205
     },
     {
       "id": "deepmind",
@@ -19,7 +19,7 @@
       "fetched": 6,
       "kept": 4,
       "filtered": 0,
-      "ms": 142
+      "ms": 419
     },
     {
       "id": "huggingface",
@@ -27,9 +27,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
       "fetched": 6,
-      "kept": 2,
+      "kept": 1,
       "filtered": 0,
-      "ms": 125
+      "ms": 112
     },
     {
       "id": "simonwillison",
@@ -38,28 +38,28 @@
       "status": "ok",
       "fetched": 4,
       "kept": 1,
-      "filtered": 3,
-      "ms": 101
+      "filtered": 2,
+      "ms": 124
     },
     {
       "id": "arxiv-cl",
       "name": "arXiv cs.CL",
       "url": "https://rss.arxiv.org/rss/cs.CL",
-      "status": "empty",
-      "fetched": 0,
-      "kept": 0,
+      "status": "ok",
+      "fetched": 5,
+      "kept": 5,
       "filtered": 0,
-      "ms": 85
+      "ms": 115
     },
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
       "url": "https://rss.arxiv.org/rss/cs.AI",
-      "status": "empty",
-      "fetched": 0,
-      "kept": 0,
+      "status": "ok",
+      "fetched": 5,
+      "kept": 5,
       "filtered": 0,
-      "ms": 39
+      "ms": 126
     },
     {
       "id": "qbitai",
@@ -67,9 +67,9 @@
       "url": "https://www.qbitai.com/wp-json/wp/v2/posts?per_page=8&_fields=id,link,title,excerpt,content,date",
       "status": "ok",
       "fetched": 6,
-      "kept": 1,
+      "kept": 5,
       "filtered": 0,
-      "ms": 3350
+      "ms": 2502
     },
     {
       "id": "infoq-cn",
@@ -77,9 +77,9 @@
       "url": "https://www.infoq.cn/feed",
       "status": "ok",
       "fetched": 4,
-      "kept": 2,
-      "filtered": 2,
-      "ms": 1297
+      "kept": 1,
+      "filtered": 3,
+      "ms": 1238
     }
   ]
 }
