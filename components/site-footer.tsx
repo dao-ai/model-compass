@@ -30,7 +30,7 @@ const cols: { title: string; items: FooterItem[] }[] = [
       { label: "学习资源", href: "/resources" },
       { label: "采集源状态", href: "/sources" },
       { label: "数据说明", href: "/#data-note" },
-      { label: "豆包工作", href: "https://www.doubao.com/work", external: true },
+      { label: "用豆包工作制作", href: "https://www.doubao.com/work", external: true },
     ],
   },
 ];

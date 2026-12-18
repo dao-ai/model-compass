@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Sparkles } from "lucide-react";
+import { Github, Sparkles } from "lucide-react";
 import { MobileNav } from "./mobile-nav";
 import { ThemeToggle } from "./theme-toggle";
 
@@ -48,6 +48,16 @@ export function SiteNav() {
           >
             搜索模型
           </Link>
+          <a
+            href="https://github.com/dao-ai/model-compass"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub 仓库"
+            title="GitHub 仓库"
+            className="flex h-9 w-9 items-center justify-center rounded-lg border border-line text-muted transition hover:border-brand/40 hover:text-fg"
+          >
+            <Github className="h-4 w-4" />
+          </a>
           <ThemeToggle />
           <MobileNav />
         </div>
