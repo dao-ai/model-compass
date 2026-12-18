@@ -54,7 +54,7 @@ data/
   models.json        85 个模型（价格、上下文、标签；40 个带出处的跑分）
   agents.json        79 个 Agent 产品
   mcp-servers.json   25 个 MCP 服务（元数据取自官方 MCP Registry，2026-12 查询）
-  skills.json        20 个热门 Agent Skills（官方 + 社区高星，2026-12-18 核对）
+  skills.json        20 个热门 Agent Skills（官方 + 社区高星，2026-12-18 核对；Stars 每周一自动刷新）
   news.json          人工资讯条目
   news.auto.json     采集器产出（配置每天 08:10 / 20:10 跑批）
   news.zh.json       英文资讯的中文译稿字典
@@ -108,7 +108,18 @@ node scripts/mcp-verify.mjs --no-stdio       # 只测远程可达（快）
 - 大多数技能用开源 skills CLI 安装：`lib/skills.ts` 的 `buildSkillCommand(skill, client)` 按客户端拼出 `npx skills add <repo> --skill <name> -g -a <agent>`。
 - 少数技能有作者自己的安装方式（插件市场 / 专用 CLI），数据里写 `install.via: "custom"` 并列出 `command` 与 `alt`。
 - `risk` 标 `scripts`（会运行仓库脚本或钩子）/ `network`（访问外部数据源），卡片与详情页会给醒目提示；空数组即纯文本。
-- 新增一个 Skill：往 `data/skills.json` 追加对象，`slug` 即详情页 URL；`stars` / `repoPushedAt` / `starsAsOf` 记录 GitHub 公开数据及日期，`summary` / `useCases` / `triggers` 为人工编目，不交给脚本覆盖。
+- 新增一个 Skill：往 `data/skills.json` 追加对象，`slug` 即详情页 URL；`stars` / `repoPushedAt` / `starsAsOf` / `archived` 记录 GitHub 公开数据，由脚本刷新；`summary` / `useCases` / `triggers` 为人工编目，不交给脚本覆盖。
+
+### 数据维护脚本
+
+```bash
+node scripts/skills-refresh.mjs                    # dry-run：对比 Stars / 最近提交 / 归档状态
+node scripts/skills-refresh.mjs --write            # 写回 stars / repoPushedAt / starsAsOf / archived
+node scripts/skills-refresh.mjs --only=pdf,humanizer  # 只刷新指定 slug
+```
+
+- 本地跑可先 `$env:GITHUB_TOKEN = gh auth token`（匿名额度 60 次/小时，20 条里只有 15 个不同仓库，够用但紧）。
+- `.github/workflows/skills-refresh.yml` 每周一 09:40 自动跑 refresh 并提交 `data/skills.json`；`deploy-pages.yml` 的 `workflow_run` 已跟随它重新部署。
 
 ## 资讯自动采集
 

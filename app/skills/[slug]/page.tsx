@@ -196,6 +196,13 @@ export default async function SkillDetailPage({
             </dl>
           </div>
 
+          {skill.archived && (
+            <div className="mt-4 rounded-xl border border-retired/30 bg-retired/5 p-4 text-note leading-relaxed text-fg/85">
+              <span className="font-medium text-retired">仓库已归档：</span>
+              作者已停止维护，建议换用同类 Skills 里的其他选项。
+            </div>
+          )}
+
           <div className="rounded-xl border border-line bg-panel p-4">
             <div className="text-label uppercase tracking-widest text-dim">兼容客户端</div>
             <div className="mt-2.5 flex flex-wrap gap-1.5">

@@ -29,10 +29,23 @@
       ],
       "note": "处理文档时会在本机运行仓库自带的 Python 脚本，首次使用可能提示安装依赖。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["办公", "文档", "OCR"],
-    "stars": 209113,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "办公",
+      "文档",
+      "OCR"
+    ],
+    "stars": 209126,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -66,10 +79,23 @@
       ],
       "note": "处理文档时会在本机运行仓库自带的 Python 脚本。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["办公", "Word", "文档"],
-    "stars": 209113,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "办公",
+      "Word",
+      "文档"
+    ],
+    "stars": 209126,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -103,10 +129,23 @@
       ],
       "note": "处理文档时会在本机运行仓库自带的 Python 脚本。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["办公", "PPT", "演示"],
-    "stars": 209113,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "办公",
+      "PPT",
+      "演示"
+    ],
+    "stars": 209126,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -140,10 +179,23 @@
       ],
       "note": "处理表格时会在本机运行仓库自带的 Python 脚本。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["办公", "Excel", "数据清洗"],
-    "stars": 209113,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "办公",
+      "Excel",
+      "数据清洗"
+    ],
+    "stars": 209126,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -177,10 +229,22 @@
       ],
       "note": "创建和评测技能时会用到仓库自带的脚本。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["造 Skill", "元技能"],
-    "stars": 209113,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "造 Skill",
+      "元技能"
+    ],
+    "stars": 209126,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -214,10 +278,21 @@
       ],
       "note": "纯文本指导，不附带可执行脚本。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
     "risk": [],
-    "tags": ["前端", "UI", "审美"],
-    "stars": 209113,
+    "tags": [
+      "前端",
+      "UI",
+      "审美"
+    ],
+    "stars": 209126,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -251,10 +326,23 @@
       ],
       "note": "需要本机有 Python 和 Playwright；第一次运行会启动浏览器。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["测试", "Playwright", "前端"],
-    "stars": 209113,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "测试",
+      "Playwright",
+      "前端"
+    ],
+    "stars": 209126,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -288,10 +376,23 @@
       ],
       "note": "以开发指南为主，仓库里附带用于校验的脚本。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["MCP", "开发", "规范"],
-    "stars": 209113,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "MCP",
+      "开发",
+      "规范"
+    ],
+    "stars": 209126,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -333,10 +434,22 @@
       ],
       "note": "安装方式按客户端不同，上面是 Claude Code 的官方插件市场命令；它会在会话开始时注入引导规则并附带若干钩子脚本。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["编程", "方法论", "TDD"],
-    "stars": 339851,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "编程",
+      "方法论",
+      "TDD"
+    ],
+    "stars": 339880,
     "repoPushedAt": "2026-12-18",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -374,10 +487,23 @@
       ],
       "note": "装完在项目里运行一次 /setup-matt-pocock-skills 做初始化。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["编程", "TDD", "需求分析"],
-    "stars": 350975,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "编程",
+      "TDD",
+      "需求分析"
+    ],
+    "stars": 351031,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -404,10 +530,23 @@
       "via": "skills-cli",
       "note": "加 --list 可以先看全部 26 个技能；加 --skill <名字> 只装其中一个。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["编程", "代码审查", "性能"],
-    "stars": 125501,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "编程",
+      "代码审查",
+      "性能"
+    ],
+    "stars": 125509,
     "repoPushedAt": "2026-12-03",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -440,10 +579,23 @@
       ],
       "note": "仓库附带文字检查脚本，核心是一套改写规则。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["写作", "去 AI 味", "润色"],
-    "stars": 81871,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "写作",
+      "去 AI 味",
+      "润色"
+    ],
+    "stars": 81884,
     "repoPushedAt": "2026-12-13",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -477,10 +629,24 @@
       ],
       "note": "Reddit、HN、Polymarket、GitHub 零配置可用；X、YouTube、TikTok、arXiv 等按首次运行向导启用。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts", "network"],
-    "tags": ["调研", "社媒", "热点"],
-    "stars": 85406,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts",
+      "network"
+    ],
+    "tags": [
+      "调研",
+      "社媒",
+      "热点"
+    ],
+    "stars": 85419,
     "repoPushedAt": "2026-12-18",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -514,10 +680,22 @@
       ],
       "note": "默认会连带装 archify-pr（提 PR 时可选生成说明图）；不需要可以在技能里关掉。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["图表", "架构", "可视化"],
-    "stars": 111901,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "图表",
+      "架构",
+      "可视化"
+    ],
+    "stars": 111918,
     "repoPushedAt": "2026-12-18",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -550,10 +728,23 @@
       ],
       "note": "导出图片时会调用仓库附带的渲染脚本。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["图表", "设计", "汇报"],
-    "stars": 82713,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "图表",
+      "设计",
+      "汇报"
+    ],
+    "stars": 82724,
     "repoPushedAt": "2026-12-16",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -591,10 +782,20 @@
       ],
       "note": "上面是 Claude Code 插件市场的装法；其他客户端可以用 GitHub CLI 或 npm CLI。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor"],
-    "risk": ["scripts"],
-    "tags": ["UI", "设计系统", "前端"],
-    "stars": 165019,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "UI",
+      "设计系统",
+      "前端"
+    ],
+    "stars": 165035,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -628,10 +829,23 @@
       ],
       "note": "浏览器自检环节会打开本地页面截图检查效果。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["前端", "审美", "网页"],
-    "stars": 130453,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "前端",
+      "审美",
+      "网页"
+    ],
+    "stars": 130468,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -665,10 +879,23 @@
       ],
       "note": "装完在项目里运行一次 /impeccable init（Codex 里是 $impeccable init）；检测器用本机 Chrome/Edge，不需要 API Key。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["设计审查", "无障碍", "前端"],
-    "stars": 127810,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "设计审查",
+      "无障碍",
+      "前端"
+    ],
+    "stars": 127828,
     "repoPushedAt": "2026-12-18",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -710,10 +937,23 @@
       ],
       "note": "需要本机有 uv 或 pipx；代码用本地 AST 解析，文档和 PDF 的语义补充可能会调用模型。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["代码理解", "知识图谱", "架构"],
-    "stars": 162178,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "代码理解",
+      "知识图谱",
+      "架构"
+    ],
+    "stars": 162190,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"
@@ -747,10 +987,23 @@
       ],
       "note": "加 --all 一次装全套；去掉 --all 会在终端里让你勾选单个技能。"
     },
-    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
-    "risk": ["scripts"],
-    "tags": ["营销", "SEO", "文案"],
-    "stars": 66927,
+    "compatibility": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "risk": [
+      "scripts"
+    ],
+    "tags": [
+      "营销",
+      "SEO",
+      "文案"
+    ],
+    "stars": 66933,
     "repoPushedAt": "2026-12-17",
     "starsAsOf": "2026-12-18",
     "verifiedAt": "2026-12-18"

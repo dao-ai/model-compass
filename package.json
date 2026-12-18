@@ -11,6 +11,7 @@
     "collect:dry": "node scripts/collect.mjs --dry",
     "mcp:refresh": "node scripts/mcp-refresh.mjs",
     "mcp:verify": "node scripts/mcp-verify.mjs",
+    "skills:refresh": "node scripts/skills-refresh.mjs",
     "export:site": "node scripts/export-site.mjs"
   },
   "dependencies": {

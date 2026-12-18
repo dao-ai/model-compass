@@ -43,6 +43,11 @@ export function SkillCard({ skill }: { skill: Skill }) {
       </div>
 
       <div className="mt-3 flex flex-wrap gap-1.5">
+        {skill.archived && (
+          <span className="rounded-full border border-retired/30 bg-retired/10 px-2 py-0.5 text-caption text-retired">
+            已归档
+          </span>
+        )}
         {skill.starter && (
           <span className="rounded-full border border-brand/30 bg-brand/10 px-2 py-0.5 text-caption text-brand">
             新手首选

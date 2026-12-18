@@ -242,6 +242,7 @@ export interface Skill {
   stars?: number;
   repoPushedAt?: string;
   starsAsOf?: string;
+  archived?: boolean;
   verifiedAt: string;
 }
 
