@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ExternalLink, Globe, ShieldAlert, Terminal } from "lucide-react";
-import { getMcpServer, getMcpServers } from "@/lib/store";
+import { getMcpServer, getMcpServers, getMcpVerifyReport } from "@/lib/store";
 import {
   mcpAccessLabels,
   mcpAuthLabels,
@@ -41,6 +41,7 @@ export default async function McpDetailPage({
   if (!server) notFound();
 
   const servers = await getMcpServers();
+  const verify = (await getMcpVerifyReport()).results[server.slug];
   const related = servers
     .filter((s) => s.slug !== server.slug && s.category === server.category)
     .slice(0, 3);
@@ -178,6 +179,12 @@ export default async function McpDetailPage({
                 { label: "鉴权", value: mcpAuthLabels[server.auth] },
                 { label: "权限", value: mcpAccessLabels[server.access] },
                 { label: "版本", value: `v${server.version}` },
+                ...(typeof server.stars === "number"
+                  ? [{ label: "仓库 Stars", value: server.stars.toLocaleString("en-US") }]
+                  : []),
+                ...(server.repoPushedAt
+                  ? [{ label: "仓库最近提交", value: server.repoPushedAt }]
+                  : []),
                 { label: "上架名", value: server.registryName ?? "未上架官方 Registry" },
                 { label: "资料核对", value: mcpVerifiedAt },
               ].map((row) => (
@@ -187,6 +194,53 @@ export default async function McpDetailPage({
                 </div>
               ))}
             </dl>
+          </div>
+
+          {server.archived && (
+            <div className="rounded-xl border border-retired/30 bg-retired/5 p-4 text-note leading-relaxed text-fg/85">
+              <span className="font-medium text-retired">仓库已归档：</span>
+              作者已停止维护，建议换用同类服务里的其他选项。
+            </div>
+          )}
+
+          <div className="rounded-xl border border-line bg-panel p-4">
+            <div className="text-label uppercase tracking-widest text-dim">自动实测</div>
+            {verify ? (
+              <>
+                <div className="mt-2.5 flex items-center gap-2 text-note">
+                  <span
+                    className={
+                      verify.result === "ok"
+                        ? "h-1.5 w-1.5 rounded-full bg-open"
+                        : verify.result === "fail"
+                          ? "h-1.5 w-1.5 rounded-full bg-retired"
+                          : "h-1.5 w-1.5 rounded-full bg-dim"
+                    }
+                  />
+                  <span
+                    className={
+                      verify.result === "ok"
+                        ? "text-open"
+                        : verify.result === "fail"
+                          ? "text-retired"
+                          : "text-muted"
+                    }
+                  >
+                    {verify.result === "ok"
+                      ? "通过"
+                      : verify.result === "fail"
+                        ? "未通过"
+                        : "未实测"}
+                  </span>
+                </div>
+                <p className="mt-1.5 text-label leading-relaxed text-muted">{verify.detail}</p>
+                <p className="mt-1.5 text-caption text-dim">
+                  实测日期 {verify.date} · 脚本自动探测一次的结果，不代表功能全部可用
+                </p>
+              </>
+            ) : (
+              <p className="mt-2 text-label text-muted">还没有实测记录</p>
+            )}
           </div>
 
           <a

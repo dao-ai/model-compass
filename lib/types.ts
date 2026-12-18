@@ -163,6 +163,26 @@ export interface McpServer {
   tags: string[];
   repo: string;
   website: string;
+  /** 以下为 scripts/mcp-refresh.mjs 自动刷新的字段，人工不填 */
+  stars?: number;
+  /** 仓库最近一次推送日期 */
+  repoPushedAt?: string;
+  archived?: boolean;
+}
+
+/** scripts/mcp-verify.mjs 的实测结果（data/mcp-verify-report.json） */
+export interface McpVerifyResult {
+  mode: "remote" | "stdio";
+  result: "ok" | "fail" | "skipped";
+  detail: string;
+  tools?: number;
+  ms?: number;
+  date: string;
+}
+
+export interface McpVerifyReport {
+  updatedAt: string;
+  results: Record<string, McpVerifyResult>;
 }
 
 export interface Resource {

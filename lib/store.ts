@@ -10,7 +10,15 @@ import agents from "@/data/agents.json";
 import news from "@/data/news.json";
 import resources from "@/data/resources.json";
 import mcpServers from "@/data/mcp-servers.json";
-import type { AgentProduct, McpServer, Model, NewsItem, Resource } from "@/lib/types";
+import mcpVerifyReport from "@/data/mcp-verify-report.json";
+import type {
+  AgentProduct,
+  McpServer,
+  McpVerifyReport,
+  Model,
+  NewsItem,
+  Resource,
+} from "@/lib/types";
 
 export type Kind = "model" | "agent" | "news" | "resource";
 
@@ -51,4 +59,8 @@ export async function getMcpServers(): Promise<McpServer[]> {
 
 export async function getMcpServer(slug: string): Promise<McpServer | undefined> {
   return (mcpServers as McpServer[]).find((s) => s.slug === slug);
+}
+
+export async function getMcpVerifyReport(): Promise<McpVerifyReport> {
+  return mcpVerifyReport as McpVerifyReport;
 }

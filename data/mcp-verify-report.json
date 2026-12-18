@@ -1,0 +1,187 @@
+{
+  "updatedAt": "2026-12-18",
+  "results": {
+    "github": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 401，服务在线，需要授权登录",
+      "ms": 1161,
+      "date": "2026-12-18"
+    },
+    "context7": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 200，initialize 有响应",
+      "ms": 753,
+      "date": "2026-12-18"
+    },
+    "chrome-devtools": {
+      "mode": "stdio",
+      "result": "ok",
+      "detail": "握手成功，工具 38 个",
+      "tools": 38,
+      "ms": 13015,
+      "date": "2026-12-18"
+    },
+    "playwright": {
+      "mode": "stdio",
+      "result": "ok",
+      "detail": "握手成功，工具 25 个",
+      "tools": 25,
+      "ms": 9409,
+      "date": "2026-12-18"
+    },
+    "filesystem": {
+      "mode": "stdio",
+      "result": "ok",
+      "detail": "握手成功，工具 14 个",
+      "tools": 14,
+      "ms": 51677,
+      "date": "2026-12-18"
+    },
+    "fetch": {
+      "mode": "stdio",
+      "result": "ok",
+      "detail": "握手成功，工具 1 个",
+      "tools": 1,
+      "ms": 44028,
+      "date": "2026-12-18"
+    },
+    "sequential-thinking": {
+      "mode": "stdio",
+      "result": "ok",
+      "detail": "握手成功，工具 1 个",
+      "tools": 1,
+      "ms": 28139,
+      "date": "2026-12-18"
+    },
+    "memory": {
+      "mode": "stdio",
+      "result": "ok",
+      "detail": "握手成功，工具 9 个",
+      "tools": 9,
+      "ms": 18326,
+      "date": "2026-12-18"
+    },
+    "time": {
+      "mode": "stdio",
+      "result": "ok",
+      "detail": "握手成功，工具 3 个",
+      "tools": 3,
+      "ms": 18685,
+      "date": "2026-12-18"
+    },
+    "notion": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 401，服务在线，需要授权登录",
+      "ms": 861,
+      "date": "2026-12-18"
+    },
+    "supabase": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 401，服务在线，需要授权登录",
+      "ms": 982,
+      "date": "2026-12-18"
+    },
+    "stripe": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 401，服务在线，需要授权登录",
+      "ms": 666,
+      "date": "2026-12-18"
+    },
+    "linear": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 401，服务在线，需要授权登录",
+      "ms": 1154,
+      "date": "2026-12-18"
+    },
+    "figma": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 401，服务在线，需要授权登录",
+      "ms": 730,
+      "date": "2026-12-18"
+    },
+    "exa": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 200，initialize 有响应",
+      "ms": 729,
+      "date": "2026-12-18"
+    },
+    "tavily": {
+      "mode": "stdio",
+      "result": "skipped",
+      "detail": "需要 API Key，未实测",
+      "ms": 0,
+      "date": "2026-12-18"
+    },
+    "firecrawl": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 200，initialize 有响应",
+      "ms": 1109,
+      "date": "2026-12-18"
+    },
+    "brave-search": {
+      "mode": "stdio",
+      "result": "skipped",
+      "detail": "需要 API Key，未实测",
+      "ms": 0,
+      "date": "2026-12-18"
+    },
+    "cloudflare": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 200，initialize 有响应",
+      "ms": 1057,
+      "date": "2026-12-18"
+    },
+    "vercel": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 401，服务在线，需要授权登录",
+      "ms": 4315,
+      "date": "2026-12-18"
+    },
+    "elevenlabs": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 401，服务在线，需要授权登录",
+      "ms": 1535,
+      "date": "2026-12-18"
+    },
+    "huggingface": {
+      "mode": "remote",
+      "result": "fail",
+      "detail": "请求失败：UND_ERR_CONNECT_TIMEOUT",
+      "ms": 23232,
+      "date": "2026-12-18"
+    },
+    "paypal": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 401，服务在线，需要授权登录",
+      "ms": 1539,
+      "date": "2026-12-18"
+    },
+    "atlassian": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 401，服务在线，需要授权登录",
+      "ms": 565,
+      "date": "2026-12-18"
+    },
+    "browser-use": {
+      "mode": "remote",
+      "result": "ok",
+      "detail": "HTTP 200，initialize 有响应",
+      "ms": 1457,
+      "date": "2026-12-18"
+    }
+  }
+}

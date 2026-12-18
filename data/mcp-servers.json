@@ -12,17 +12,33 @@
       "帮你起草 Issue、查看并点评 PR",
       "在多个仓库之间搜代码、找实现"
     ],
-    "transport": ["http", "stdio"],
-    "package": { "registryType": "oci", "identifier": "ghcr.io/github/github-mcp-server" },
-    "remote": { "url": "https://api.githubcopilot.com/mcp/" },
+    "transport": [
+      "http",
+      "stdio"
+    ],
+    "package": {
+      "registryType": "oci",
+      "identifier": "ghcr.io/github/github-mcp-server"
+    },
+    "remote": {
+      "url": "https://api.githubcopilot.com/mcp/"
+    },
     "auth": "oauth",
     "access": "read-write",
     "official": true,
     "starter": true,
-    "env": { "GITHUB_PERSONAL_ACCESS_TOKEN": "<你的 GitHub 个人访问令牌>" },
-    "tags": ["代码托管", "PR", "Issue"],
+    "env": {
+      "GITHUB_PERSONAL_ACCESS_TOKEN": "<你的 GitHub 个人访问令牌>"
+    },
+    "tags": [
+      "代码托管",
+      "PR",
+      "Issue"
+    ],
     "repo": "https://github.com/github/github-mcp-server",
-    "website": "https://github.com/github/github-mcp-server"
+    "website": "https://github.com/github/github-mcp-server",
+    "stars": 35352,
+    "repoPushedAt": "2026-12-17"
   },
   {
     "slug": "context7",
@@ -37,16 +53,29 @@
       "查框架 / SDK / 脚手架的最新文档和示例",
       "减少 AI 编造过时 API 的情况"
     ],
-    "transport": ["http", "stdio"],
-    "package": { "registryType": "npm", "identifier": "@upstash/context7-mcp" },
-    "remote": { "url": "https://mcp.context7.com/mcp" },
+    "transport": [
+      "http",
+      "stdio"
+    ],
+    "package": {
+      "registryType": "npm",
+      "identifier": "@upstash/context7-mcp"
+    },
+    "remote": {
+      "url": "https://mcp.context7.com/mcp"
+    },
     "auth": "optional",
     "access": "read-only",
     "official": true,
     "starter": true,
-    "tags": ["文档检索", "编程"],
+    "tags": [
+      "文档检索",
+      "编程"
+    ],
     "repo": "https://github.com/upstash/context7",
-    "website": "https://github.com/upstash/context7"
+    "website": "https://github.com/upstash/context7",
+    "stars": 66567,
+    "repoPushedAt": "2026-12-17"
   },
   {
     "slug": "chrome-devtools",
@@ -61,15 +90,26 @@
       "抓控制台报错和网络请求，定位前端 bug",
       "做页面性能分析并给出优化建议"
     ],
-    "transport": ["stdio"],
-    "package": { "registryType": "npm", "identifier": "chrome-devtools-mcp" },
+    "transport": [
+      "stdio"
+    ],
+    "package": {
+      "registryType": "npm",
+      "identifier": "chrome-devtools-mcp"
+    },
     "auth": "none",
     "access": "read-write",
     "official": true,
     "starter": true,
-    "tags": ["浏览器", "前端调试", "需要 Node.js"],
+    "tags": [
+      "浏览器",
+      "前端调试",
+      "需要 Node.js"
+    ],
     "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "website": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    "website": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "stars": 63871,
+    "repoPushedAt": "2026-12-17"
   },
   {
     "slug": "playwright",
@@ -84,15 +124,26 @@
       "自动截图并核对页面内容",
       "生成或执行浏览器端到端测试脚本"
     ],
-    "transport": ["stdio"],
-    "package": { "registryType": "npm", "identifier": "@playwright/mcp" },
+    "transport": [
+      "stdio"
+    ],
+    "package": {
+      "registryType": "npm",
+      "identifier": "@playwright/mcp"
+    },
     "auth": "none",
     "access": "read-write",
     "official": true,
     "starter": false,
-    "tags": ["浏览器", "自动化", "需要 Node.js"],
+    "tags": [
+      "浏览器",
+      "自动化",
+      "需要 Node.js"
+    ],
     "repo": "https://github.com/microsoft/playwright-mcp",
-    "website": "https://github.com/microsoft/playwright-mcp"
+    "website": "https://github.com/microsoft/playwright-mcp",
+    "stars": 41178,
+    "repoPushedAt": "2026-12-17"
   },
   {
     "slug": "filesystem",
@@ -107,17 +158,29 @@
       "读取文件夹里的文档并做总结或改写",
       "在本地文件里按关键词搜索"
     ],
-    "transport": ["stdio"],
-    "package": { "registryType": "npm", "identifier": "@modelcontextprotocol/server-filesystem" },
-    "args": ["C:\\Users\\你的用户名\\Documents"],
+    "transport": [
+      "stdio"
+    ],
+    "package": {
+      "registryType": "npm",
+      "identifier": "@modelcontextprotocol/server-filesystem"
+    },
+    "args": [
+      "C:\\Users\\你的用户名\\Documents"
+    ],
     "auth": "none",
     "access": "read-write",
     "official": true,
     "starter": true,
     "setupNote": "把 args 里的路径换成你要授权的文件夹（示例是 Windows 的文档目录）。只授权必要的目录，别直接给整个盘。",
-    "tags": ["本地文件", "需要 Node.js"],
+    "tags": [
+      "本地文件",
+      "需要 Node.js"
+    ],
     "repo": "https://github.com/modelcontextprotocol/servers",
-    "website": "https://github.com/modelcontextprotocol/servers"
+    "website": "https://github.com/modelcontextprotocol/servers",
+    "stars": 92975,
+    "repoPushedAt": "2026-12-13"
   },
   {
     "slug": "fetch",
@@ -132,15 +195,25 @@
       "抓取官方文档页面，整理成笔记",
       "对比多个网页上的内容"
     ],
-    "transport": ["stdio"],
-    "package": { "registryType": "pypi", "identifier": "mcp-server-fetch" },
+    "transport": [
+      "stdio"
+    ],
+    "package": {
+      "registryType": "pypi",
+      "identifier": "mcp-server-fetch"
+    },
     "auth": "none",
     "access": "read-only",
     "official": true,
     "starter": true,
-    "tags": ["网页抓取", "需要 Python / uv"],
+    "tags": [
+      "网页抓取",
+      "需要 Python / uv"
+    ],
     "repo": "https://github.com/modelcontextprotocol/servers",
-    "website": "https://github.com/modelcontextprotocol/servers"
+    "website": "https://github.com/modelcontextprotocol/servers",
+    "stars": 92975,
+    "repoPushedAt": "2026-12-13"
   },
   {
     "slug": "sequential-thinking",
@@ -155,15 +228,25 @@
       "做需要反复推敲的方案设计",
       "复杂问题分步推理，减少漏步"
     ],
-    "transport": ["stdio"],
-    "package": { "registryType": "npm", "identifier": "@modelcontextprotocol/server-sequential-thinking" },
+    "transport": [
+      "stdio"
+    ],
+    "package": {
+      "registryType": "npm",
+      "identifier": "@modelcontextprotocol/server-sequential-thinking"
+    },
     "auth": "none",
     "access": "read-only",
     "official": true,
     "starter": false,
-    "tags": ["推理", "需要 Node.js"],
+    "tags": [
+      "推理",
+      "需要 Node.js"
+    ],
     "repo": "https://github.com/modelcontextprotocol/servers",
-    "website": "https://github.com/modelcontextprotocol/servers"
+    "website": "https://github.com/modelcontextprotocol/servers",
+    "stars": 92975,
+    "repoPushedAt": "2026-12-13"
   },
   {
     "slug": "memory",
@@ -178,15 +261,25 @@
       "记录项目里的关键事实和人名",
       "下次聊天直接接着用之前的上下文"
     ],
-    "transport": ["stdio"],
-    "package": { "registryType": "npm", "identifier": "@modelcontextprotocol/server-memory" },
+    "transport": [
+      "stdio"
+    ],
+    "package": {
+      "registryType": "npm",
+      "identifier": "@modelcontextprotocol/server-memory"
+    },
     "auth": "none",
     "access": "read-write",
     "official": true,
     "starter": false,
-    "tags": ["记忆", "需要 Node.js"],
+    "tags": [
+      "记忆",
+      "需要 Node.js"
+    ],
     "repo": "https://github.com/modelcontextprotocol/servers",
-    "website": "https://github.com/modelcontextprotocol/servers"
+    "website": "https://github.com/modelcontextprotocol/servers",
+    "stars": 92975,
+    "repoPushedAt": "2026-12-13"
   },
   {
     "slug": "time",
@@ -201,15 +294,25 @@
       "把会议时间换算到别的时区",
       "计算两个时间点之间的间隔"
     ],
-    "transport": ["stdio"],
-    "package": { "registryType": "pypi", "identifier": "mcp-server-time" },
+    "transport": [
+      "stdio"
+    ],
+    "package": {
+      "registryType": "pypi",
+      "identifier": "mcp-server-time"
+    },
     "auth": "none",
     "access": "read-only",
     "official": true,
     "starter": false,
-    "tags": ["时间", "需要 Python / uv"],
+    "tags": [
+      "时间",
+      "需要 Python / uv"
+    ],
     "repo": "https://github.com/modelcontextprotocol/servers",
-    "website": "https://github.com/modelcontextprotocol/servers"
+    "website": "https://github.com/modelcontextprotocol/servers",
+    "stars": 92975,
+    "repoPushedAt": "2026-12-13"
   },
   {
     "slug": "notion",
@@ -224,13 +327,20 @@
       "把聊天里整理好的内容写成一篇 Notion 文档",
       "读取指定页面的数据库条目并做汇总"
     ],
-    "transport": ["http"],
-    "remote": { "url": "https://mcp.notion.com/mcp" },
+    "transport": [
+      "http"
+    ],
+    "remote": {
+      "url": "https://mcp.notion.com/mcp"
+    },
     "auth": "oauth",
     "access": "read-write",
     "official": true,
     "starter": true,
-    "tags": ["笔记", "知识库"],
+    "tags": [
+      "笔记",
+      "知识库"
+    ],
     "repo": "",
     "website": "https://developers.notion.com/docs/mcp"
   },
@@ -247,16 +357,29 @@
       "查看数据库报错日志并定位原因",
       "生成并执行迁移 SQL（注意有写权限）"
     ],
-    "transport": ["http", "stdio"],
-    "package": { "registryType": "npm", "identifier": "@supabase/mcp-server-supabase" },
-    "remote": { "url": "https://mcp.supabase.com/mcp" },
+    "transport": [
+      "http",
+      "stdio"
+    ],
+    "package": {
+      "registryType": "npm",
+      "identifier": "@supabase/mcp-server-supabase"
+    },
+    "remote": {
+      "url": "https://mcp.supabase.com/mcp"
+    },
     "auth": "oauth",
     "access": "read-write",
     "official": true,
     "starter": false,
-    "tags": ["数据库", "后端"],
+    "tags": [
+      "数据库",
+      "后端"
+    ],
     "repo": "https://github.com/supabase/mcp",
-    "website": "https://supabase.com/mcp"
+    "website": "https://supabase.com/mcp",
+    "stars": 3062,
+    "repoPushedAt": "2026-12-17"
   },
   {
     "slug": "stripe",
@@ -271,15 +394,24 @@
       "按条件筛选客户和订阅",
       "整理收入报表数据"
     ],
-    "transport": ["http"],
-    "remote": { "url": "https://mcp.stripe.com" },
+    "transport": [
+      "http"
+    ],
+    "remote": {
+      "url": "https://mcp.stripe.com"
+    },
     "auth": "oauth",
     "access": "read-write",
     "official": true,
     "starter": false,
-    "tags": ["支付", "财务"],
+    "tags": [
+      "支付",
+      "财务"
+    ],
     "repo": "https://github.com/stripe/agent-toolkit",
-    "website": "https://docs.stripe.com/mcp"
+    "website": "https://docs.stripe.com/mcp",
+    "stars": 2140,
+    "repoPushedAt": "2026-12-16"
   },
   {
     "slug": "linear",
@@ -294,13 +426,20 @@
       "按负责人或状态筛选当前迭代的任务",
       "汇总本周完成与阻塞项"
     ],
-    "transport": ["http"],
-    "remote": { "url": "https://mcp.linear.app/mcp" },
+    "transport": [
+      "http"
+    ],
+    "remote": {
+      "url": "https://mcp.linear.app/mcp"
+    },
     "auth": "oauth",
     "access": "read-write",
     "official": true,
     "starter": false,
-    "tags": ["任务管理", "协作"],
+    "tags": [
+      "任务管理",
+      "协作"
+    ],
     "repo": "",
     "website": "https://linear.app/docs/mcp"
   },
@@ -317,15 +456,24 @@
       "把设计稿实现成 React / HTML 页面",
       "核对代码实现与设计稿的差异"
     ],
-    "transport": ["http"],
-    "remote": { "url": "https://mcp.figma.com/mcp" },
+    "transport": [
+      "http"
+    ],
+    "remote": {
+      "url": "https://mcp.figma.com/mcp"
+    },
     "auth": "oauth",
     "access": "read-only",
     "official": true,
     "starter": false,
-    "tags": ["设计", "设计转代码"],
+    "tags": [
+      "设计",
+      "设计转代码"
+    ],
     "repo": "https://github.com/figma/mcp-server-guide",
-    "website": "https://github.com/figma/mcp-server-guide"
+    "website": "https://github.com/figma/mcp-server-guide",
+    "stars": 2642,
+    "repoPushedAt": "2026-12-17"
   },
   {
     "slug": "exa",
@@ -340,15 +488,24 @@
       "找某个主题的优质文章与来源",
       "做带出处的调研"
     ],
-    "transport": ["http"],
-    "remote": { "url": "https://mcp.exa.ai/mcp?exaApiKey=<你的 Exa API Key>" },
+    "transport": [
+      "http"
+    ],
+    "remote": {
+      "url": "https://mcp.exa.ai/mcp?exaApiKey=<你的 Exa API Key>"
+    },
     "auth": "api-key",
     "access": "read-only",
     "official": true,
     "starter": false,
-    "tags": ["联网搜索", "需要 API Key"],
+    "tags": [
+      "联网搜索",
+      "需要 API Key"
+    ],
     "repo": "https://github.com/exa-labs/exa-mcp-server",
-    "website": "https://exa.ai"
+    "website": "https://exa.ai",
+    "stars": 5345,
+    "repoPushedAt": "2026-12-13"
   },
   {
     "slug": "tavily",
@@ -363,16 +520,29 @@
       "抓取搜索结果网页的正文内容",
       "做需要多来源比对的检索任务"
     ],
-    "transport": ["stdio"],
-    "package": { "registryType": "npm", "identifier": "tavily-mcp" },
+    "transport": [
+      "stdio"
+    ],
+    "package": {
+      "registryType": "npm",
+      "identifier": "tavily-mcp"
+    },
     "auth": "api-key",
     "access": "read-only",
     "official": true,
     "starter": false,
-    "env": { "TAVILY_API_KEY": "tvly-你的Key" },
-    "tags": ["联网搜索", "需要 Node.js", "需要 API Key"],
+    "env": {
+      "TAVILY_API_KEY": "tvly-你的Key"
+    },
+    "tags": [
+      "联网搜索",
+      "需要 Node.js",
+      "需要 API Key"
+    ],
     "repo": "https://github.com/tavily-ai/tavily-mcp",
-    "website": "https://tavily.com"
+    "website": "https://tavily.com",
+    "stars": 2531,
+    "repoPushedAt": "2026-12-12"
   },
   {
     "slug": "firecrawl",
@@ -387,17 +557,32 @@
       "批量抓取某个站的多个页面",
       "给 AI 喂干净的网页正文"
     ],
-    "transport": ["http", "stdio"],
-    "package": { "registryType": "npm", "identifier": "firecrawl-mcp" },
-    "remote": { "url": "https://mcp.firecrawl.dev/v2/mcp" },
+    "transport": [
+      "http",
+      "stdio"
+    ],
+    "package": {
+      "registryType": "npm",
+      "identifier": "firecrawl-mcp"
+    },
+    "remote": {
+      "url": "https://mcp.firecrawl.dev/v2/mcp"
+    },
     "auth": "api-key",
     "access": "read-only",
     "official": true,
     "starter": false,
-    "env": { "FIRECRAWL_API_KEY": "fc-你的Key" },
-    "tags": ["网页抓取", "需要 API Key"],
+    "env": {
+      "FIRECRAWL_API_KEY": "fc-你的Key"
+    },
+    "tags": [
+      "网页抓取",
+      "需要 API Key"
+    ],
     "repo": "https://github.com/firecrawl/firecrawl-mcp-server",
-    "website": "https://firecrawl.dev"
+    "website": "https://firecrawl.dev",
+    "stars": 8088,
+    "repoPushedAt": "2026-12-17"
   },
   {
     "slug": "brave-search",
@@ -412,16 +597,29 @@
       "搜图片或视频素材",
       "给回答补充最新来源"
     ],
-    "transport": ["stdio"],
-    "package": { "registryType": "npm", "identifier": "@brave/brave-search-mcp-server" },
+    "transport": [
+      "stdio"
+    ],
+    "package": {
+      "registryType": "npm",
+      "identifier": "@brave/brave-search-mcp-server"
+    },
     "auth": "api-key",
     "access": "read-only",
     "official": true,
     "starter": false,
-    "env": { "BRAVE_API_KEY": "你的 Brave Search API Key" },
-    "tags": ["联网搜索", "需要 Node.js", "需要 API Key"],
+    "env": {
+      "BRAVE_API_KEY": "你的 Brave Search API Key"
+    },
+    "tags": [
+      "联网搜索",
+      "需要 Node.js",
+      "需要 API Key"
+    ],
     "repo": "https://github.com/brave/brave-search-mcp-server",
-    "website": "https://brave.com/search/api/"
+    "website": "https://brave.com/search/api/",
+    "stars": 1642,
+    "repoPushedAt": "2026-12-16"
   },
   {
     "slug": "cloudflare",
@@ -436,16 +634,25 @@
       "查看 Worker 的日志、请求和错误",
       "排查 DNS / 域名 / 流量配置"
     ],
-    "transport": ["http"],
-    "remote": { "url": "https://docs.mcp.cloudflare.com/mcp" },
+    "transport": [
+      "http"
+    ],
+    "remote": {
+      "url": "https://docs.mcp.cloudflare.com/mcp"
+    },
     "auth": "oauth",
     "access": "read-write",
     "official": true,
     "starter": false,
     "setupNote": "Cloudflare 按产品提供了多个远程地址（docs / observability / bindings / dns-analytics 等），这里给的是文档地址，完整列表见官方仓库。",
-    "tags": ["云服务", "运维"],
+    "tags": [
+      "云服务",
+      "运维"
+    ],
     "repo": "https://github.com/cloudflare/mcp-server-cloudflare",
-    "website": "https://developers.cloudflare.com/agents/model-context-protocol/"
+    "website": "https://developers.cloudflare.com/agents/model-context-protocol/",
+    "stars": 4545,
+    "repoPushedAt": "2026-10-22"
   },
   {
     "slug": "vercel",
@@ -460,15 +667,24 @@
       "读构建日志定位报错",
       "管理项目和环境变量（注意有写权限）"
     ],
-    "transport": ["http"],
-    "remote": { "url": "https://mcp.vercel.com" },
+    "transport": [
+      "http"
+    ],
+    "remote": {
+      "url": "https://mcp.vercel.com"
+    },
     "auth": "oauth",
     "access": "read-write",
     "official": true,
     "starter": false,
-    "tags": ["云服务", "部署"],
+    "tags": [
+      "云服务",
+      "部署"
+    ],
     "repo": "https://github.com/vercel/vercel-mcp-overview",
-    "website": "https://vercel.com/docs/mcp"
+    "website": "https://vercel.com/docs/mcp",
+    "stars": 22,
+    "repoPushedAt": "2026-01-14"
   },
   {
     "slug": "elevenlabs",
@@ -483,16 +699,28 @@
       "生成短视频用的音效",
       "查或试听账号里的语音"
     ],
-    "transport": ["http"],
-    "remote": { "url": "https://api.us.elevenlabs.io/v1/mcp" },
-    "headers": { "Authorization": "Bearer <你的 ElevenLabs API Key>" },
+    "transport": [
+      "http"
+    ],
+    "remote": {
+      "url": "https://api.us.elevenlabs.io/v1/mcp"
+    },
+    "headers": {
+      "Authorization": "Bearer <你的 ElevenLabs API Key>"
+    },
     "auth": "api-key",
     "access": "read-write",
     "official": true,
     "starter": false,
-    "tags": ["配音", "音频", "需要 API Key"],
+    "tags": [
+      "配音",
+      "音频",
+      "需要 API Key"
+    ],
     "repo": "https://github.com/elevenlabs/plugin",
-    "website": "https://elevenlabs.io/docs"
+    "website": "https://elevenlabs.io/docs",
+    "stars": 17,
+    "repoPushedAt": "2026-12-15"
   },
   {
     "slug": "huggingface",
@@ -507,13 +735,20 @@
       "找适合某任务的开源模型或数据集",
       "读 Hugging Face 上的论文与模型卡"
     ],
-    "transport": ["http"],
-    "remote": { "url": "https://huggingface.co/mcp" },
+    "transport": [
+      "http"
+    ],
+    "remote": {
+      "url": "https://huggingface.co/mcp"
+    },
     "auth": "oauth",
     "access": "read-only",
     "official": true,
     "starter": false,
-    "tags": ["模型库", "数据集"],
+    "tags": [
+      "模型库",
+      "数据集"
+    ],
     "repo": "",
     "website": "https://huggingface.co/mcp"
   },
@@ -530,13 +765,20 @@
       "生成收款链接或发票",
       "汇总某段时间的收款记录"
     ],
-    "transport": ["http"],
-    "remote": { "url": "https://mcp.paypal.com/mcp" },
+    "transport": [
+      "http"
+    ],
+    "remote": {
+      "url": "https://mcp.paypal.com/mcp"
+    },
     "auth": "oauth",
     "access": "read-write",
     "official": true,
     "starter": false,
-    "tags": ["支付", "财务"],
+    "tags": [
+      "支付",
+      "财务"
+    ],
     "repo": "",
     "website": "https://developer.paypal.com"
   },
@@ -553,15 +795,24 @@
       "把会议纪要写进 Confluence 页面",
       "按需求拆分并创建 Jira 工单"
     ],
-    "transport": ["http"],
-    "remote": { "url": "https://mcp.atlassian.com/v2/mcp" },
+    "transport": [
+      "http"
+    ],
+    "remote": {
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    },
     "auth": "oauth",
     "access": "read-write",
     "official": true,
     "starter": false,
-    "tags": ["任务管理", "文档协作"],
+    "tags": [
+      "任务管理",
+      "文档协作"
+    ],
     "repo": "https://github.com/atlassian/atlassian-mcp-server",
-    "website": "https://www.atlassian.com/platform/remote-mcp-server"
+    "website": "https://www.atlassian.com/platform/remote-mcp-server",
+    "stars": 1220,
+    "repoPushedAt": "2026-12-01"
   },
   {
     "slug": "browser-use",
@@ -576,15 +827,28 @@
       "抓取需要点击才能看到的内容",
       "重复性的网页录入工作"
     ],
-    "transport": ["http", "stdio"],
-    "package": { "registryType": "pypi", "identifier": "browser-use" },
-    "remote": { "url": "https://api.browser-use.com/v3/mcp" },
+    "transport": [
+      "http",
+      "stdio"
+    ],
+    "package": {
+      "registryType": "pypi",
+      "identifier": "browser-use"
+    },
+    "remote": {
+      "url": "https://api.browser-use.com/v3/mcp"
+    },
     "auth": "api-key",
     "access": "read-write",
     "official": true,
     "starter": false,
-    "tags": ["浏览器", "自动化"],
+    "tags": [
+      "浏览器",
+      "自动化"
+    ],
     "repo": "https://github.com/browser-use/browser-use",
-    "website": "https://browser-use.com"
+    "website": "https://browser-use.com",
+    "stars": 123776,
+    "repoPushedAt": "2026-12-16"
   }
 ]

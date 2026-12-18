@@ -78,6 +78,22 @@ lib/
 - 新增一个服务：往 `data/mcp-servers.json` 追加一个对象，`category` 取 `dev / docs / search / browser / data / design / office / cloud / media / biz / utility`，`access: "read-write"` 的会在卡片和详情页自动打「可读写」警示，`starter: true` 的进首页「新手先装这几个」。
 - 元数据来源：官方 MCP Registry 公开 API `https://registry.modelcontextprotocol.io/v0.1/servers?search=…&version=latest`（免 key，只读）。页面底部标注资料核对月份 `mcpVerifiedAt`（`data/mcp.ts`）。
 
+### 数据维护脚本
+
+```bash
+node scripts/mcp-refresh.mjs                 # dry-run：对比版本 / GitHub Stars / 最近提交差异
+node scripts/mcp-refresh.mjs --write         # 写回 version / stars / repoPushedAt / archived（只改这 4 个自动字段）
+node scripts/mcp-refresh.mjs --search 浏览器  # 在 Registry 搜候选服务，供人工挑新条目
+node scripts/mcp-verify.mjs                  # 实测：远程发一次 initialize 看是否在线，本地包起进程做握手并数工具数
+node scripts/mcp-verify.mjs --only=github,context7
+node scripts/mcp-verify.mjs --no-stdio       # 只测远程可达（快）
+```
+
+- 实测结果写 `data/mcp-verify-report.json`（`{ updatedAt, results: { slug: { mode, result: ok|fail|skipped, detail, tools?, ms?, date } } }`），详情页侧栏「自动实测」读它；需要 API Key 的本地包、本机缺 uvx / Docker 的包标 `skipped`，不冒充测过。
+- 本地跑 `mcp-refresh` 可先 `$env:GITHUB_TOKEN = gh auth token`（GitHub 匿名额度只有 60 次/小时，21 个仓库刚好够用但紧）。
+- `.github/workflows/mcp-refresh.yml` 每周一 09:20 自动跑 refresh + verify 并提交数据；`deploy-pages.yml` 的 `workflow_run` 已跟随它重新部署。
+- 字段映射：`stars` / `repoPushedAt` / `archived` 只由脚本写；`version` 由 Registry 自动刷新；`summary` / `useCases` / `tags` / `remote` 等是人工编目，脚本只报告不覆盖。
+
 ## 资讯自动采集
 
 ```
