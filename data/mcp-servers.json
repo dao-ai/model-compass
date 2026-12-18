@@ -38,7 +38,7 @@
     "repo": "https://github.com/github/github-mcp-server",
     "website": "https://github.com/github/github-mcp-server",
     "stars": 35352,
-    "repoPushedAt": "2026-12-17"
+    "repoPushedAt": "2026-12-18"
   },
   {
     "slug": "context7",
@@ -74,7 +74,7 @@
     ],
     "repo": "https://github.com/upstash/context7",
     "website": "https://github.com/upstash/context7",
-    "stars": 66567,
+    "stars": 66572,
     "repoPushedAt": "2026-12-17"
   },
   {
@@ -108,7 +108,7 @@
     ],
     "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "website": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "stars": 63871,
+    "stars": 63879,
     "repoPushedAt": "2026-12-17"
   },
   {
@@ -142,7 +142,7 @@
     ],
     "repo": "https://github.com/microsoft/playwright-mcp",
     "website": "https://github.com/microsoft/playwright-mcp",
-    "stars": 41178,
+    "stars": 41182,
     "repoPushedAt": "2026-12-17"
   },
   {
@@ -179,7 +179,7 @@
     ],
     "repo": "https://github.com/modelcontextprotocol/servers",
     "website": "https://github.com/modelcontextprotocol/servers",
-    "stars": 92975,
+    "stars": 92978,
     "repoPushedAt": "2026-12-13"
   },
   {
@@ -212,7 +212,7 @@
     ],
     "repo": "https://github.com/modelcontextprotocol/servers",
     "website": "https://github.com/modelcontextprotocol/servers",
-    "stars": 92975,
+    "stars": 92978,
     "repoPushedAt": "2026-12-13"
   },
   {
@@ -245,7 +245,7 @@
     ],
     "repo": "https://github.com/modelcontextprotocol/servers",
     "website": "https://github.com/modelcontextprotocol/servers",
-    "stars": 92975,
+    "stars": 92978,
     "repoPushedAt": "2026-12-13"
   },
   {
@@ -278,7 +278,7 @@
     ],
     "repo": "https://github.com/modelcontextprotocol/servers",
     "website": "https://github.com/modelcontextprotocol/servers",
-    "stars": 92975,
+    "stars": 92978,
     "repoPushedAt": "2026-12-13"
   },
   {
@@ -311,7 +311,7 @@
     ],
     "repo": "https://github.com/modelcontextprotocol/servers",
     "website": "https://github.com/modelcontextprotocol/servers",
-    "stars": 92975,
+    "stars": 92978,
     "repoPushedAt": "2026-12-13"
   },
   {
@@ -411,7 +411,7 @@
     "repo": "https://github.com/stripe/agent-toolkit",
     "website": "https://docs.stripe.com/mcp",
     "stars": 2140,
-    "repoPushedAt": "2026-12-16"
+    "repoPushedAt": "2026-12-18"
   },
   {
     "slug": "linear",
@@ -582,7 +582,7 @@
     "repo": "https://github.com/firecrawl/firecrawl-mcp-server",
     "website": "https://firecrawl.dev",
     "stars": 8088,
-    "repoPushedAt": "2026-12-17"
+    "repoPushedAt": "2026-12-18"
   },
   {
     "slug": "brave-search",
@@ -848,7 +848,7 @@
     ],
     "repo": "https://github.com/browser-use/browser-use",
     "website": "https://browser-use.com",
-    "stars": 123776,
+    "stars": 123786,
     "repoPushedAt": "2026-12-16"
   }
 ]
