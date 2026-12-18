@@ -1,11 +1,16 @@
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 
-const cols = [
+type FooterItem = { label: string; href: string; external?: boolean };
+
+const cols: { title: string; items: FooterItem[] }[] = [
   {
     title: "浏览",
     items: [
       { label: "模型库", href: "/models" },
       { label: "Agent 库", href: "/agents" },
+      { label: "MCP 服务", href: "/mcp" },
+      { label: "热门 Skills", href: "/skills" },
       { label: "模型对比", href: "/compare" },
       { label: "最新资讯", href: "/news" },
     ],
@@ -25,6 +30,7 @@ const cols = [
       { label: "学习资源", href: "/resources" },
       { label: "采集源状态", href: "/sources" },
       { label: "数据说明", href: "/#data-note" },
+      { label: "豆包工作", href: "https://www.doubao.com/work", external: true },
     ],
   },
 ];
@@ -50,12 +56,24 @@ export function SiteFooter() {
             <ul className="mt-3 space-y-2">
               {c.items.map((it) => (
                 <li key={it.label}>
-                  <Link
-                    href={it.href}
-                    className="text-note text-muted transition hover:text-fg"
-                  >
-                    {it.label}
-                  </Link>
+                  {it.external ? (
+                    <a
+                      href={it.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1 text-note text-muted transition hover:text-fg"
+                    >
+                      {it.label}
+                      <ArrowUpRight className="h-3 w-3 text-dim" />
+                    </a>
+                  ) : (
+                    <Link
+                      href={it.href}
+                      className="text-note text-muted transition hover:text-fg"
+                    >
+                      {it.label}
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>
