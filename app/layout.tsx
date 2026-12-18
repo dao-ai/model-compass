@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: `%s · ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
-  keywords: ["大模型", "AI Agent", "模型对比", "AI 工具", "LLM"],
+  keywords: ["大模型", "AI Agent", "模型对比", "AI 工具", "LLM", "Agent Skills", "Claude Skills", "SKILL.md"],
   applicationName: SITE_NAME,
   openGraph: {
     type: "website",

@@ -7,6 +7,7 @@ const links = [
   { href: "/models", label: "模型库" },
   { href: "/agents", label: "Agent 库" },
   { href: "/mcp", label: "MCP 服务" },
+  { href: "/skills", label: "Skills" },
   { href: "/news", label: "资讯" },
   { href: "/compare", label: "对比" },
   { href: "/resources", label: "资源" },

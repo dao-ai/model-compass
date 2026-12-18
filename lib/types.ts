@@ -185,6 +185,66 @@ export interface McpVerifyReport {
   results: Record<string, McpVerifyResult>;
 }
 
+export type SkillCategory =
+  | "docs"
+  | "coding"
+  | "design"
+  | "writing"
+  | "research"
+  | "marketing"
+  | "meta";
+
+/** scripts：会运行仓库里的脚本 / 钩子；network：会访问外部数据源 */
+export type SkillRisk = "scripts" | "network";
+
+export interface SkillInstallAlt {
+  label: string;
+  command: string;
+}
+
+export interface SkillInstall {
+  /** skills-cli：用 npx skills add 装；custom：用仓库自己的安装命令 */
+  via: "skills-cli" | "custom";
+  /** skills-cli 的来源，默认与 repo 相同 */
+  source?: string;
+  /** 只装指定子技能时传给 --skill 的名字 */
+  skill?: string;
+  /** 额外参数，如 --all */
+  extraArgs?: string;
+  /** custom 方式的主命令（可多行） */
+  command?: string;
+  /** 是否默认全局安装（-g）；默认 true */
+  global?: boolean;
+  alt?: SkillInstallAlt[];
+  note?: string;
+}
+
+export interface Skill {
+  slug: string;
+  name: string;
+  /** owner/repo */
+  repo: string;
+  author: string;
+  official: boolean;
+  /** 新手首选 */
+  starter: boolean;
+  category: SkillCategory;
+  /** 一句话：它能帮你干什么 */
+  summary: string;
+  useCases: string[];
+  /** 示例触发话术：照这样跟 AI 说就会命中 */
+  triggers: string[];
+  install: SkillInstall;
+  compatibility: string[];
+  risk: SkillRisk[];
+  tags: string[];
+  /** 以下为 GitHub 自动字段，由 scripts/skills-refresh.mjs 写入，人工不填 */
+  stars?: number;
+  repoPushedAt?: string;
+  starsAsOf?: string;
+  verifiedAt: string;
+}
+
 export interface Resource {
   id: string;
   title: string;

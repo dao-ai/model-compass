@@ -1,0 +1,758 @@
+[
+  {
+    "slug": "pdf",
+    "name": "PDF 处理",
+    "repo": "anthropics/skills",
+    "author": "Anthropic",
+    "official": true,
+    "starter": true,
+    "category": "docs",
+    "summary": "读、改、填 PDF 的官方技能：提取文字表格、合并拆分、加水印、填表单、扫描件 OCR。",
+    "useCases": [
+      "把 PDF 里的文字和表格提取出来，整理成可编辑文件",
+      "合并、拆分、旋转页面，给 PDF 加水印或密码",
+      "填写 PDF 表单、提取内嵌图片、对扫描件做 OCR 变成可搜索文本"
+    ],
+    "triggers": [
+      "帮我把这份财报 PDF 里的表格提取出来",
+      "把这两个 PDF 合并并加上水印",
+      "这份 PDF 表单帮我填一下"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "skill": "pdf",
+      "alt": [
+        {
+          "label": "Claude Code 官方插件市场（一次装整套文档技能）",
+          "command": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
+        }
+      ],
+      "note": "处理文档时会在本机运行仓库自带的 Python 脚本，首次使用可能提示安装依赖。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["办公", "文档", "OCR"],
+    "stars": 209113,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "docx",
+    "name": "Word 文档",
+    "repo": "anthropics/skills",
+    "author": "Anthropic",
+    "official": true,
+    "starter": false,
+    "category": "docs",
+    "summary": "创建、读取和修改 .docx：排版、目录、页眉页脚、修订与批注都按规范处理。",
+    "useCases": [
+      "生成排版规范的 Word 报告、合同、信函，带目录和页码",
+      "读取已有 .docx 并重组内容、插入或替换图片",
+      "处理查找替换、修订记录和批注"
+    ],
+    "triggers": [
+      "把这份材料整理成一份正式的 Word 报告",
+      "帮我改一下这份 .docx 的目录和页码"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "skill": "docx",
+      "alt": [
+        {
+          "label": "Claude Code 官方插件市场（一次装整套文档技能）",
+          "command": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
+        }
+      ],
+      "note": "处理文档时会在本机运行仓库自带的 Python 脚本。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["办公", "Word", "文档"],
+    "stars": 209113,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pptx",
+    "name": "PPT 演示文稿",
+    "repo": "anthropics/skills",
+    "author": "Anthropic",
+    "official": true,
+    "starter": false,
+    "category": "docs",
+    "summary": "从零做幻灯片、解析和改写现有 .pptx，支持模板、版式、演讲者备注和合并拆分。",
+    "useCases": [
+      "按大纲生成一套完整的演示文稿",
+      "读取旧 PPT 的文字、备注和结构",
+      "套用 .potx 模板、合并或拆分页面"
+    ],
+    "triggers": [
+      "帮我把这个主题做成一份 10 页的 PPT",
+      "读一下这份 .pptx 讲了什么，列个提纲"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "skill": "pptx",
+      "alt": [
+        {
+          "label": "Claude Code 官方插件市场（一次装整套文档技能）",
+          "command": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
+        }
+      ],
+      "note": "处理文档时会在本机运行仓库自带的 Python 脚本。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["办公", "PPT", "演示"],
+    "stars": 209113,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "xlsx",
+    "name": "Excel 表格",
+    "repo": "anthropics/skills",
+    "author": "Anthropic",
+    "official": true,
+    "starter": true,
+    "category": "docs",
+    "summary": "建表、改表、算公式、做图表、清洗脏数据，交付物是能直接打开的表格文件。",
+    "useCases": [
+      "从零建表并写公式、格式和图表",
+      "清洗格式混乱的 CSV / Excel 数据",
+      "读取现有表格做统计汇总与透视"
+    ],
+    "triggers": [
+      "把这份 CSV 清洗后做成 Excel，带汇总公式",
+      "帮我算一下这个表的同比并加个图表"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "skill": "xlsx",
+      "alt": [
+        {
+          "label": "Claude Code 官方插件市场（一次装整套文档技能）",
+          "command": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
+        }
+      ],
+      "note": "处理表格时会在本机运行仓库自带的 Python 脚本。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["办公", "Excel", "数据清洗"],
+    "stars": 209113,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "skill-creator",
+    "name": "造 Skill 工具",
+    "repo": "anthropics/skills",
+    "author": "Anthropic",
+    "official": true,
+    "starter": true,
+    "category": "meta",
+    "summary": "官方「造技能」的技能：从零写 SKILL.md、改进现有技能、跑评测并优化触发描述。",
+    "useCases": [
+      "把一套重复做事流程写成自己的 Skill",
+      "优化已有 Skill 的 description，提高被自动命中的概率",
+      "给技能建评测集，对比不同版本的表现"
+    ],
+    "triggers": [
+      "把我们的周报流程做成一个 Skill",
+      "我这个 skill 老是不触发，帮我改改 description"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "skill": "skill-creator",
+      "alt": [
+        {
+          "label": "Claude Code 官方插件市场",
+          "command": "/plugin marketplace add anthropics/skills\n/plugin install example-skills@anthropic-agent-skills"
+        }
+      ],
+      "note": "创建和评测技能时会用到仓库自带的脚本。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["造 Skill", "元技能"],
+    "stars": 209113,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "frontend-design",
+    "name": "前端设计感",
+    "repo": "anthropics/skills",
+    "author": "Anthropic",
+    "official": true,
+    "starter": true,
+    "category": "design",
+    "summary": "写 UI 时的审美指导：配色、字体、版式做有观点的选择，避免一眼 AI 模板味。",
+    "useCases": [
+      "新做页面或改版时先定视觉方向",
+      "给 AI 生成的前端加一条清晰的设计主线",
+      "做落地页、作品集、产品界面时避开套路模板"
+    ],
+    "triggers": [
+      "帮我设计一个 SaaS 定价页，别做得像 AI 生成的",
+      "这个页面太丑了，给我一套有辨识度的视觉方案"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "skill": "frontend-design",
+      "alt": [
+        {
+          "label": "Claude Code 官方插件市场",
+          "command": "/plugin marketplace add anthropics/skills\n/plugin install example-skills@anthropic-agent-skills"
+        }
+      ],
+      "note": "纯文本指导，不附带可执行脚本。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": [],
+    "tags": ["前端", "UI", "审美"],
+    "stars": 209113,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "webapp-testing",
+    "name": "网页实测",
+    "repo": "anthropics/skills",
+    "author": "Anthropic",
+    "official": true,
+    "starter": false,
+    "category": "coding",
+    "summary": "用 Playwright 操作和测试本地网页：点按钮、截图、看控制台日志、定位前端 bug。",
+    "useCases": [
+      "改完前端让 AI 自己打开本地页面点一遍验证",
+      "抓页面截图和浏览器日志排查白屏、报错",
+      "写可复用的 Playwright 冒烟测试脚本"
+    ],
+    "triggers": [
+      "打开 localhost:3000 帮我测一下登录流程",
+      "给页面截个图，看看为什么按钮点不动"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "skill": "webapp-testing",
+      "alt": [
+        {
+          "label": "Claude Code 官方插件市场",
+          "command": "/plugin marketplace add anthropics/skills\n/plugin install example-skills@anthropic-agent-skills"
+        }
+      ],
+      "note": "需要本机有 Python 和 Playwright；第一次运行会启动浏览器。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["测试", "Playwright", "前端"],
+    "stars": 209113,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mcp-builder",
+    "name": "MCP 服务开发",
+    "repo": "anthropics/skills",
+    "author": "Anthropic",
+    "official": true,
+    "starter": false,
+    "category": "meta",
+    "summary": "按最佳实践写 MCP Server 的官方指南：工具设计、错误处理、连接外部 API（FastMCP / Node SDK）。",
+    "useCases": [
+      "把内部 API 封装成一个 MCP 服务",
+      "对照清单检查自己 MCP 的工具描述与错误处理",
+      "从零搭一个 Python 或 TypeScript 的 MCP 项目"
+    ],
+    "triggers": [
+      "帮我把公司工单系统做成一个 MCP 服务",
+      "我这个 MCP 工具的描述怎么写更容易被模型用对"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "skill": "mcp-builder",
+      "alt": [
+        {
+          "label": "Claude Code 官方插件市场",
+          "command": "/plugin marketplace add anthropics/skills\n/plugin install example-skills@anthropic-agent-skills"
+        }
+      ],
+      "note": "以开发指南为主，仓库里附带用于校验的脚本。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["MCP", "开发", "规范"],
+    "stars": 209113,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "superpowers",
+    "name": "Superpowers",
+    "repo": "obra/superpowers",
+    "author": "obra",
+    "official": false,
+    "starter": true,
+    "category": "coding",
+    "summary": "一套完整的 AI 编程方法论：先问清需求 → 出设计 → 写计划 → TDD → 子代理执行 → 自查收尾。",
+    "useCases": [
+      "让 coding agent 从「直接写代码」变成先设计再实现",
+      "用 TDD 和代码审查流程完成中大型功能",
+      "新项目开工时先梳理需求、写实施计划和验收标准"
+    ],
+    "triggers": [
+      "帮我把这个需求做成一个可靠的新功能，先别急着写代码",
+      "用 TDD 的方式实现这个模块"
+    ],
+    "install": {
+      "via": "custom",
+      "command": "/plugin install superpowers@claude-plugins-official",
+      "alt": [
+        {
+          "label": "社区插件市场（Claude Code）",
+          "command": "/plugin marketplace add obra/superpowers-marketplace\n/plugin install superpowers@superpowers-marketplace"
+        },
+        {
+          "label": "Cursor（Agent 聊天框里输入）",
+          "command": "/add-plugin superpowers"
+        },
+        {
+          "label": "Codex CLI",
+          "command": "/plugins\n# 搜索 superpowers，选择 Install Plugin"
+        }
+      ],
+      "note": "安装方式按客户端不同，上面是 Claude Code 的官方插件市场命令；它会在会话开始时注入引导规则并附带若干钩子脚本。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["编程", "方法论", "TDD"],
+    "stars": 339851,
+    "repoPushedAt": "2026-12-18",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mattpocock-skills",
+    "name": "Matt Pocock Skills",
+    "repo": "mattpocock/skills",
+    "author": "Matt Pocock",
+    "official": false,
+    "starter": false,
+    "category": "coding",
+    "summary": "工程师的日常技能合集：需求拷问、领域建模、TDD、代码审查、排障、写规格和交接一条龙。",
+    "useCases": [
+      "动手前先被 grill 一轮，把需求里没想清楚的地方问出来",
+      "按「建模 → 拆票 → 实现 → 审查」的节奏推进重构",
+      "接手陌生代码库时做架构摸底和诊断"
+    ],
+    "triggers": [
+      "grill 一下我这个需求，把没想清楚的地方问出来",
+      "帮我把这个重构拆成几个可交付的小任务"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "source": "mattpocock/skills",
+      "alt": [
+        {
+          "label": "Claude Code 插件市场（自动更新）",
+          "command": "claude plugin install mattpocock-skills@claude-plugins-official"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add mattpocock/skills\ncodex plugin add mattpocock-skills@mattpocock"
+        }
+      ],
+      "note": "装完在项目里运行一次 /setup-matt-pocock-skills 做初始化。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["编程", "TDD", "需求分析"],
+    "stars": 350975,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "addyosmani-agent-skills",
+    "name": "Addy's Agent Skills",
+    "repo": "addyosmani/agent-skills",
+    "author": "Addy Osmani",
+    "official": false,
+    "starter": false,
+    "category": "coding",
+    "summary": "26 个按研发全流程组织的工程技能：需求、规划、实现、测试、评审、性能、可访问性、发布。",
+    "useCases": [
+      "用 /spec /plan /build /test /review /ship 串起一条交付流水线",
+      "上线前做 Web 性能和可访问性审计",
+      "团队统一代码审查、测试和约束标准"
+    ],
+    "triggers": [
+      "按 agent-skills 的流程帮我评审这个 PR",
+      "帮我做一次 Web 性能审计"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "note": "加 --list 可以先看全部 26 个技能；加 --skill <名字> 只装其中一个。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["编程", "代码审查", "性能"],
+    "stars": 125501,
+    "repoPushedAt": "2026-12-03",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "humanizer",
+    "name": "Humanizer",
+    "repo": "blader/humanizer",
+    "author": "blader",
+    "official": false,
+    "starter": true,
+    "category": "writing",
+    "summary": "给文字去 AI 味：去掉套话、机械排比、空泛总结和过度礼貌，让文章读起来像人写的。",
+    "useCases": [
+      "润色公众号、小红书、博客文章，去掉翻译腔和 AI 腔",
+      "改简历、邮件、报告，让表达更自然",
+      "发布前做一次「人味」检查"
+    ],
+    "triggers": [
+      "帮我把这段文字去一下 AI 味",
+      "这段话太像机器写的了，改自然一点"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "alt": [
+        {
+          "label": "Claude Code 插件市场",
+          "command": "/plugin marketplace add blader/humanizer\n/plugin install humanizer@humanizer"
+        }
+      ],
+      "note": "仓库附带文字检查脚本，核心是一套改写规则。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["写作", "去 AI 味", "润色"],
+    "stars": 81871,
+    "repoPushedAt": "2026-12-13",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "last30days",
+    "name": "/last30days",
+    "repo": "mvanhorn/last30days-skill",
+    "author": "mvanhorn",
+    "official": false,
+    "starter": true,
+    "category": "research",
+    "summary": "调研近 30 天的全球真实讨论：并行搜 Reddit、X、YouTube、TikTok、HN 等 15+ 源，按互动量打分汇总成简报。",
+    "useCases": [
+      "写热点选题前查最近 30 天的真实讨论",
+      "看一个产品、话题在海外社媒的热度和观点分布",
+      "做竞品或行业调研，按真实互动而不是编辑推荐排序"
+    ],
+    "triggers": [
+      "/last30days AI coding agents",
+      "帮我看看最近 30 天海外网友在聊什么 AI 视频工具"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "global": true,
+      "alt": [
+        {
+          "label": "Claude Code 插件市场",
+          "command": "/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days"
+        }
+      ],
+      "note": "Reddit、HN、Polymarket、GitHub 零配置可用；X、YouTube、TikTok、arXiv 等按首次运行向导启用。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts", "network"],
+    "tags": ["调研", "社媒", "热点"],
+    "stars": 85406,
+    "repoPushedAt": "2026-12-18",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "archify",
+    "name": "Archify",
+    "repo": "tt-a1i/archify",
+    "author": "tt-a1i",
+    "official": false,
+    "starter": false,
+    "category": "design",
+    "summary": "把想法、方案或代码库变成可交互的架构图、流程图或一页说明，输出独立 HTML，可导出图片和视频。",
+    "useCases": [
+      "给方案或需求画架构图、时序图、数据流图",
+      "让 AI 读完代码库输出带证据的架构诊断",
+      "把复杂流程做成一页可分享的解释页面"
+    ],
+    "triggers": [
+      "把我们的下单流程画成一张架构图",
+      "帮我分析这个仓库的架构并画出来"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "skill": "archify",
+      "alt": [
+        {
+          "label": "官网来源安装（可同时指定多个客户端）",
+          "command": "npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --agent codex --agent claude-code --global --copy --yes"
+        }
+      ],
+      "note": "默认会连带装 archify-pr（提 PR 时可选生成说明图）；不需要可以在技能里关掉。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["图表", "架构", "可视化"],
+    "stars": 111901,
+    "repoPushedAt": "2026-12-18",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "diagram-design",
+    "name": "Diagram Design",
+    "repo": "cathrynlavery/diagram-design",
+    "author": "Cathryn Lavery",
+    "official": false,
+    "starter": false,
+    "category": "design",
+    "summary": "编辑级的图表设计技能：54 种图表，输出自包含 HTML/SVG/PNG，可导入 draw.io、Mermaid、PlantUML。",
+    "useCases": [
+      "做汇报用的流程图、时序图、组织架构图、甘特图",
+      "把 Mermaid / draw.io 草图升级成可发布的图表",
+      "给文章配一张有统一品牌风格的示意图"
+    ],
+    "triggers": [
+      "用 diagram-design 画一张用户旅程图",
+      "把这段 mermaid 改成更好看的流程图"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "alt": [
+        {
+          "label": "Claude Code 插件市场",
+          "command": "/plugin marketplace add cathrynlavery/diagram-design\n/plugin install diagram-design@diagram-design"
+        }
+      ],
+      "note": "导出图片时会调用仓库附带的渲染脚本。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["图表", "设计", "汇报"],
+    "stars": 82713,
+    "repoPushedAt": "2026-12-16",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ui-ux-pro-max",
+    "name": "UI/UX Pro Max",
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "author": "nextlevelbuilder",
+    "official": false,
+    "starter": false,
+    "category": "design",
+    "summary": "给 AI 装一套可检索的 UI/UX 设计库：80 种风格、194 套配色、74 组字体、141 条 UX 规范。",
+    "useCases": [
+      "做页面或组件前先定风格、配色和字体搭配",
+      "按技术栈（React、Vue、小程序等 23 种）查 UI 实现建议",
+      "照着 UX 规范检查已有界面"
+    ],
+    "triggers": [
+      "帮我给这个 App 定一套配色和字体方案",
+      "按 ui-ux-pro-max 给这个落地页选个风格"
+    ],
+    "install": {
+      "via": "custom",
+      "command": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\n/plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
+      "alt": [
+        {
+          "label": "GitHub CLI 安装到 Claude Code",
+          "command": "gh skill install nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/ui-ux-pro-max"
+        },
+        {
+          "label": "npm 命令行工具",
+          "command": "npm install -g ui-ux-pro-max-cli"
+        }
+      ],
+      "note": "上面是 Claude Code 插件市场的装法；其他客户端可以用 GitHub CLI 或 npm CLI。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor"],
+    "risk": ["scripts"],
+    "tags": ["UI", "设计系统", "前端"],
+    "stars": 165019,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "taste-skill",
+    "name": "Taste Skill",
+    "repo": "Leonxlnx/taste-skill",
+    "author": "Leonxlnx",
+    "official": false,
+    "starter": false,
+    "category": "design",
+    "summary": "给 coding agent 补审美：先定美术方向、挑参考，再写页面并在浏览器里自检，告别千篇一律的 AI 风。",
+    "useCases": [
+      "新做网站、作品集、仪表盘时让 AI 先出美术方向再动手",
+      "改掉已有页面的模板感",
+      "给前端生成配上参考图和浏览器验收环节"
+    ],
+    "triggers": [
+      "给这个作品集项目定个美术方向再开始写",
+      "这个页面太像 AI 模板了，用 taste-skill 重做"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "skill": "design-taste-frontend",
+      "alt": [
+        {
+          "label": "Codex 插件市场",
+          "command": "codex plugin marketplace add Leonxlnx/taste-skill\ncodex plugin add taste-skill@taste-skill"
+        }
+      ],
+      "note": "浏览器自检环节会打开本地页面截图检查效果。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["前端", "审美", "网页"],
+    "stars": 130453,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "impeccable",
+    "name": "Impeccable",
+    "repo": "pbakaus/impeccable",
+    "author": "pbakaus",
+    "official": false,
+    "starter": false,
+    "category": "design",
+    "summary": "设计审查与打磨工具：/impeccable 调风格，critique 和 audit 检查可用性、无障碍和 AI 味，带 63 条确定性规则。",
+    "useCases": [
+      "已有页面上线前做一次设计和无障碍审查",
+      "把「再高级一点」翻译成具体可执行的改动",
+      "用规则扫描抓出渐变、卡片套卡片等 AI 套路"
+    ],
+    "triggers": [
+      "/impeccable critique the pricing cards",
+      "帮我审查这个页面的无障碍和视觉问题"
+    ],
+    "install": {
+      "via": "custom",
+      "command": "npx impeccable install",
+      "alt": [
+        {
+          "label": "Claude Code 插件市场",
+          "command": "/plugin marketplace add pbakaus/impeccable"
+        }
+      ],
+      "note": "装完在项目里运行一次 /impeccable init（Codex 里是 $impeccable init）；检测器用本机 Chrome/Edge，不需要 API Key。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["设计审查", "无障碍", "前端"],
+    "stars": 127810,
+    "repoPushedAt": "2026-12-18",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "graphify",
+    "name": "Graphify",
+    "repo": "Graphify-Labs/graphify",
+    "author": "Graphify Labs",
+    "official": false,
+    "starter": false,
+    "category": "coding",
+    "summary": "把代码库、文档和 SQL/PDF 变成可查询的知识图谱，让 AI 用图谱理解项目而不是满仓库 grep。",
+    "useCases": [
+      "接手陌生大仓库，先建一张依赖关系图",
+      "查某个模块改动会影响哪些文件",
+      "给 coding agent 提供跨会话复用的项目上下文"
+    ],
+    "triggers": [
+      "/graphify 帮我分析这个仓库的结构",
+      "改这个函数会影响哪些地方？"
+    ],
+    "install": {
+      "via": "custom",
+      "command": "uv tool install graphifyy\ngraphify install",
+      "alt": [
+        {
+          "label": "Cursor",
+          "command": "graphify cursor install"
+        },
+        {
+          "label": "Codex",
+          "command": "graphify install --platform codex"
+        },
+        {
+          "label": "通用 Agent Skills 目录",
+          "command": "graphify install --platform agents"
+        }
+      ],
+      "note": "需要本机有 uv 或 pipx；代码用本地 AST 解析，文档和 PDF 的语义补充可能会调用模型。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["代码理解", "知识图谱", "架构"],
+    "stars": 162178,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "marketingskills",
+    "name": "Marketing Skills",
+    "repo": "coreyhaines31/marketingskills",
+    "author": "Corey Haines",
+    "official": false,
+    "starter": false,
+    "category": "marketing",
+    "summary": "给技术型营销人和独立开发者的营销技能库：SEO、文案、转化率优化、投放、邮件、竞品分析。",
+    "useCases": [
+      "给产品写落地页文案并做 CRO 检查",
+      "做 SEO / AI 搜索优化和内容策略",
+      "冷启动邮件、竞品分析、广告素材批量构思"
+    ],
+    "triggers": [
+      "帮我优化这个落地页的转化文案",
+      "给这个新产品写一套 SEO 内容和发布计划"
+    ],
+    "install": {
+      "via": "skills-cli",
+      "extraArgs": "--all",
+      "alt": [
+        {
+          "label": "Codex 插件市场",
+          "command": "codex plugin marketplace add coreyhaines31/marketingskills"
+        }
+      ],
+      "note": "加 --all 一次装全套；去掉 --all 会在终端里让你勾选单个技能。"
+    },
+    "compatibility": ["Claude Code", "Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "OpenCode"],
+    "risk": ["scripts"],
+    "tags": ["营销", "SEO", "文案"],
+    "stars": 66927,
+    "repoPushedAt": "2026-12-17",
+    "starsAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-18"
+  }
+]

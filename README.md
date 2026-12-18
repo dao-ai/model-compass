@@ -32,6 +32,8 @@ app/
   mcp/page.tsx            MCP 服务：三步上手 + 新手首选 + 筛选列表（新手向「照着装就能用」）
   mcp/[slug]/page.tsx     MCP 服务详情：能干什么 + 安装配置 Tab（Claude Desktop / Cursor / Cline / VS Code，一键复制）
   mcp/guide/page.tsx      MCP 上手指南：是什么、怎么装、各客户端配置位置、安全与 FAQ
+  skills/page.tsx         热门 Skills：三步上手 + 新手首选 + 筛选列表
+  skills/[slug]/page.tsx  Skill 详情：能干什么 + 触发话术 + 安装命令 Tab（Claude Code / Codex / Cursor / Gemini CLI）+ 安全提示
   news/page.tsx           资讯时间线（按月分组，?cat= / ?src= / ?order= 筛选）
   compare/page.tsx        模型对比（最多 4 个并排，可导出 PNG）
   resources/page.tsx      学习资源
@@ -44,12 +46,15 @@ components/
   models-explorer.tsx / agents-explorer.tsx   列表页交互（筛选 / 排序 / URL 回写）
   mcp-card.tsx / mcp-explorer.tsx         MCP 服务卡片与列表筛选（用途 / 免 Key / 排序）
   mcp-install.tsx                         MCP 安装配置面板（客户端 Tab + 一键复制）
+  skill-card.tsx / skill-explorer.tsx     Skill 卡片与列表筛选（分类 / 纯文本 / 排序）
+  skill-install.tsx                       Skill 安装面板（客户端 Tab + 其他安装方式，一键复制）
   compare-board.tsx / model-matrix.tsx / peer-strip.tsx   对比面板与竞品条
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
   models.json        85 个模型（价格、上下文、标签；40 个带出处的跑分）
   agents.json        79 个 Agent 产品
   mcp-servers.json   25 个 MCP 服务（元数据取自官方 MCP Registry，2026-12 查询）
+  skills.json        20 个热门 Agent Skills（官方 + 社区高星，2026-12-18 核对）
   news.json          人工资讯条目
   news.auto.json     采集器产出（配置每天 08:10 / 20:10 跑批）
   news.zh.json       英文资讯的中文译稿字典
@@ -66,6 +71,7 @@ lib/
   news.ts        人工 + 自动资讯合并、均衡版与统计
   balance.ts     来源 / 分类均衡排序（news-view 与首页共用）
   mcp.ts         MCP 安装配置生成（远程优先，否则 npm→npx / pypi→uvx / oci→docker），四个客户端同一份数据推导
+  skills.ts      Skills 安装命令生成（npx skills add 按客户端拼参数；custom 技能直接用数据里的命令）
   site.ts        站点常量（SITE_ORIGIN 等，SEO 基建）
 ```
 
@@ -93,6 +99,16 @@ node scripts/mcp-verify.mjs --no-stdio       # 只测远程可达（快）
 - 本地跑 `mcp-refresh` 可先 `$env:GITHUB_TOKEN = gh auth token`（GitHub 匿名额度只有 60 次/小时，21 个仓库刚好够用但紧）。
 - `.github/workflows/mcp-refresh.yml` 每周一 09:20 自动跑 refresh + verify 并提交数据；`deploy-pages.yml` 的 `workflow_run` 已跟随它重新部署。
 - 字段映射：`stars` / `repoPushedAt` / `archived` 只由脚本写；`version` 由 Registry 自动刷新；`summary` / `useCases` / `tags` / `remote` 等是人工编目，脚本只报告不覆盖。
+
+## 热门 Skills（/skills）
+
+给 AI 装一套做事的流程和本领（`SKILL.md` + 可选脚本）。面向新手：「能干什么 / 怎么触发 / 怎么装」。
+
+- 数据真源 `data/skills.json`，字段见 `lib/types.ts` 的 `Skill`；字典与核对日期在 `data/skills.ts`。
+- 大多数技能用开源 skills CLI 安装：`lib/skills.ts` 的 `buildSkillCommand(skill, client)` 按客户端拼出 `npx skills add <repo> --skill <name> -g -a <agent>`。
+- 少数技能有作者自己的安装方式（插件市场 / 专用 CLI），数据里写 `install.via: "custom"` 并列出 `command` 与 `alt`。
+- `risk` 标 `scripts`（会运行仓库脚本或钩子）/ `network`（访问外部数据源），卡片与详情页会给醒目提示；空数组即纯文本。
+- 新增一个 Skill：往 `data/skills.json` 追加对象，`slug` 即详情页 URL；`stars` / `repoPushedAt` / `starsAsOf` 记录 GitHub 公开数据及日期，`summary` / `useCases` / `triggers` 为人工编目，不交给脚本覆盖。
 
 ## 资讯自动采集
 
@@ -179,6 +195,7 @@ npm run collect && npm run build                     # 正式采集并重建
 构建时把 JSON 直接烤进 HTML。改 JSON → 刷新 dev 就能看到 → 跑 `deploy.ps1` 上线，中间不需要任何「同步」步骤。
 
 - 模型：`data/models.json`（价格、上下文、标签、有出处的跑分 `benchmarks`）
+- Skills：`data/skills.json`（仓库、分类、触发话术、安装方式、风险标记、Stars）
 - Agent：`data/agents.json`
 - 人工资讯：`data/news.json`；采集产物 `data/news.auto.json`；英文源中译稿 `data/news.zh.json`
 - 资源：`data/resources.json`；采集源：`data/sources.json`
