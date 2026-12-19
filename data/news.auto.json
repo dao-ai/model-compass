@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-12-18T17:40:16.680Z",
+  "updatedAt": "2026-12-19T04:58:58.938Z",
   "items": [
+    {
+      "id": "d053a94b63fd",
+      "date": "2026-12-19",
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "编辑部 整理自MEET2027 从预测蛋白质结构，到从头设计蛋白质，再到赋予分子特定的功能，AI在生命科学领域正在迎来一次关键跃迁。 人类能否根据自己的需求，快速设计出具有相应功能的分子？ 在量子位MEET2027智能未来大会上， 分子之心高级副总裁张德强 发表演讲，分享了AI蛋白质设计在创新药研发、合成生物学等领域的最新进展。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517993.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "6266b9df85f2",
+      "date": "2026-12-19",
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "菲尔兹奖得主也开始用AI写论文了，一天发了189页数学论文。 然而里面的内容，可能还没有人类能完全理解…… 最新消息，2014年菲尔兹奖得主、普林斯顿大学数学教授Manjul Bhargava一天内接连上传了三篇由Claude Fable和ChatGPT辅助完成的数学论文。 研究的都是他当年摘得菲尔兹奖的数学领域。 但这次，这三篇论文的「人类理解程度」一栏，却全都标注上了「Some…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517995.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "1759a95e5e6b",
+      "date": "2026-12-19",
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "category": "release",
+      "source": "量子位",
+      "summary": "一觉睡醒，又有新的元素周期表要背了😭。 刚刚，谷歌发布 Gemini Helium （氦） ，又是个新Flash模型 。距离上一代Gemini 4 Hydrogen （氢） 发布，才过去一个多月…… 定位方面，Helium接棒Hydrogen，主打高并发、低延迟、高性价比。 在默认思考档位下，Helium的智能水平直接追平上一代满血版，同时 输出Token减少超过40%…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517989.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "2bfdd1940a00",
+      "date": "2026-12-19",
+      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "7937d54a3be5",
+      "date": "2026-12-18",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "82e2ef08ecd1",
+      "date": "2026-12-18",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "d0c14dbf5a76",
+      "date": "2026-12-18",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "d89c0cd582d7",
+      "date": "2026-12-18",
+      "title": "From better models to faster inference with Etched",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "auto": true,
+      "sourceId": "openai"
+    },
     {
       "id": "d7e1ba763c15",
       "date": "2026-12-18",
@@ -757,124 +873,6 @@
       "link": "https://www.qbitai.com/2026/12/517687.html",
       "auto": true,
       "sourceId": "qbitai"
-    },
-    {
-      "id": "eaa2f2c85500",
-      "date": "2026-12-17",
-      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
-      "category": "release",
-      "source": "量子位",
-      "summary": "12月17日，腾讯混元正式发布混元图像3.5（Hy Image3.5）。这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升。腾讯内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%，处于国内第一梯队。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517675.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "0405eebd6913",
-      "date": "2026-12-17",
-      "title": "浙大博士的JEPA还没发，开源复现版本都有2个了",
-      "category": "release",
-      "source": "量子位",
-      "summary": "好家伙，原版还没露面， 民间已经搞出俩版JEPA了？？ 前几天，浙大博士 孙俊涵 （Junhan Sun） 在X上的一句豪言，引爆了全球AI社区： 我已经彻底解决了JEPA。一个全新的时代——多模态时代即将到来。我会把它开源。 一鸣惊人，甚至连JEPA提出者Yann LeCun本尊都一线围观，留下一双耐人寻味的「👀」。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517659.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "a06ed531d36b",
-      "date": "2026-12-17",
-      "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "奶奶，您等的Physical Intelligence （以下简称PI） 终于发新模型了！ 今晨，硅谷具身智能明星公司PI发布了 新一代机器人基础模型π₁。 这一次，PI对沿用两年多的VLA训练范式动了刀。 在π₁这儿，机器人动作被直接纳入多模态预训练阶段 ，与文本、图像、视频一起参与模型的知识学习；而此前几代模型均以预训练好的视觉语言模型 （VLM）…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517636.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "3eac06535341",
-      "date": "2026-12-17",
-      "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "Google DeepMind 近日 推出了 Gemini Decisions API 及其底层模型 Gemini Decision 1（ gemini-decision-1 ）。该模型可以在一次请求中回答多达 1,000 个判断题、选择题和评分题，所有问题均基于同一份输入进行评估，输入内容可以包含文本、图像、音频、视频和 PDF。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "517c6091f9ff",
-      "date": "2026-12-17",
-      "title": "re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅两场比赛，让两位中国 Builder 来到 re:Invent 2026。一位带着网球机器人项目中的产品问题，走进大会寻找答案；一位带着五名 Agent，走上 AI League 全球总决赛的赛场。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "0e3678ee0a07",
-      "date": "2026-12-17",
-      "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
-      "category": "release",
-      "source": "InfoQ 中文站",
-      "summary": "CellGemma 是 Google DeepMind 开源的轻量级生物学基础模型，专用于预测多种干预下细胞基因表达变化，支持单卡 GPU 部署。其核心创新在于扩展分词器以完整编码近 2 万个基因符号，将细胞建模为“基因序列”并利用注意力机制处理。模型基于 Gemma 4 架构，训练数据覆盖超 5.64 亿细胞状态，统一支持小分子、CRISPR、细胞因子及临床治疗等多类扰动预测。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "bab42aca1526",
-      "date": "2026-12-16",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "4c652b419848",
-      "date": "2026-12-16",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "auto": true,
-      "sourceId": "openai"
     }
   ]
 }
