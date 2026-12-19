@@ -1,6 +1,81 @@
 {
-  "updatedAt": "2026-12-19T04:58:58.938Z",
+  "updatedAt": "2026-12-19T16:56:47.387Z",
   "items": [
+    {
+      "id": "97ebb147f2c4",
+      "date": "2026-12-19",
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "从人类智力的巅峰到人类创造力的疆域，AI正一路高歌猛进。 在探索宇宙底层规律的数学界，悬而未决百余年的猜想被Claude摘获；在构筑万物的代码世界里，程序员安身立命之物正被AI大规模接管；连集技术、审美与想象力于一身的第九艺术，也感受到了前所未有的冲击，强如冯骥亦难掩焦虑。 然而，一个「从清华数学系退学，转码后创业做游戏」的人却告诉我，他觉得这是个好事儿。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518011.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "b02263a62ba6",
+      "date": "2026-12-19",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "万万没想到， 程序员还没来得及转行学汽修，AI已经先学会了…… 爽玩GPT-6.3 Astra的过程中，有海外网友把一段汽车异响录音扔给了它。 仅凭汽车发出的异响，GPT-6.3 Astra就判断出故障源于外侧等速万向节磨损。 视频来源 完事儿GPT-6.3 Astra还手搓了一个交互式3D模型，把零件怎么坏的、为什么会发出这种声音，都给演示了一遍。 这位网友…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518009.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "bdd126b079ee",
+      "date": "2026-12-19",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "「我原本可以靠Mythos大赚特赚、碾压竞争对手，但Anthropic选择了不这么做。」 至少，Dario他自己是这么说的。 就在刚刚，Anthropic CEO Dario接受了著名科技博主Cleo Abram长达一小时的专访，谈及Anthropic的竞争策略、下一代模型研发进展，以及近期备受关注的AI破解密码学事件。 △ 《Big New Announcement with…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/517999.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "77b5c04d8400",
+      "date": "2026-12-19",
+      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "在医疗健康与生命科学领域评估 Agentic AI 供应商，需要在技术创新与监管要求之间取得平衡。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "f74b88956ee7",
+      "date": "2026-12-19",
+      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "月末结账已成为检验 AI 在财务领域实际应用成效的试金石。Snowflake Expedition 2026 第三天的议程专为 CFO 及其财务团队打造，多位财务领导者分享了如何将 AI 融入财务团队的核心工作，包括财务结账、差异分析、滚动预测、内部控制测试以及税务计提。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "d053a94b63fd",
       "date": "2026-12-19",
@@ -802,77 +877,6 @@
       "link": "https://arxiv.org/abs/2612.25152",
       "auto": true,
       "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "266c64539698",
-      "date": "2026-12-17",
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.25160",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "e617365201db",
-      "date": "2026-12-17",
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.25177",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "79a1e89b9da7",
-      "date": "2026-12-17",
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress.…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.25198",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "caa4b0f5df49",
-      "date": "2026-12-17",
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.25217",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "e785fa94e5a3",
-      "date": "2026-12-17",
-      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
-      "category": "release",
-      "source": "量子位",
-      "summary": "12 月 16 日，AI 搜索产品 AnySearch 宣布代码搜索能力全面升级，进一步扩展技术文档、工程问答及真实源码的搜索覆盖，优化搜索质量，并推出 Two-hop Reading（二跳读取）能力，为 AI 编程助手、企业 Agent 及研发工作流提供更全面、深入的技术信息支持。 AI…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517687.html",
-      "auto": true,
-      "sourceId": "qbitai"
     }
   ]
 }
