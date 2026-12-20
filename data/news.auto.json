@@ -1,6 +1,111 @@
 {
-  "updatedAt": "2026-12-20T04:49:14.961Z",
+  "updatedAt": "2026-12-20T17:13:37.404Z",
   "items": [
+    {
+      "id": "7308d39b6427",
+      "date": "2026-12-20",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "编辑部 整理自 MEET2027 端侧AI与智能硬件的联动正在明显加速。 从端侧多模态模型首次结合NPU在手机上跑通，到百亿参数级的MoE大模型无损上端，曾经作为远景的端侧智能，已经悄然推进到规模化落地的前夜。 模型与硬件的协同边界，正在被重新定义。 在这场演进中，面壁智能联席首席科学家、清华大学人工智能学院助理教授姚远在演讲中抛出了一个核心判断：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518200.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "47b58e0c3f21",
+      "date": "2026-12-20",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "category": "release",
+      "source": "量子位",
+      "summary": "最近，关于「国芯训推国模」的消息，可谓是一个接一个地往外冒： 一边是DeepSeek在昇腾950DT上跑起联合训练、开源一整套昇腾950算子库； 另一边，阶跃、MiniMax也先后让Step 5 Preview与MiniMax M4在昇腾950系列超节点上完成了Day0适配与高吞吐推理部署。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518186.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "4c58e7cfdac9",
+      "date": "2026-12-20",
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "绷不住了。 没想到最近上蹿下跳、成天攻破这，攻破那的网络安全AI，竟然会被区区一个俄罗斯方块给迷得走不动道～ 你敢信？ 在网络安全公司 Tracebit 的最新攻防测试里，原本被派去模拟黑客、限时两小时攻破亚马逊云的7款主流大模型，竟然被安插在环境里的「 通关送管理员密钥 」钓鱼小游戏分了神。 是的，没啥高端操作、复杂攻防，就是告诉模型：玩复古小游戏，送管理员密钥。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518072.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "73c90c7e7fe9",
+      "date": "2026-12-20",
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "克雷西 整理自 凹非寺 “AI将在2027年迎来10倍加速。” 刚刚，硅谷顶级独立风投人 Elad Gil 扔出一篇重磅长文，抛出了这个极具冲击力的判断。 作为硅谷最敏锐的“独角兽捕手”之一，Elad Gil的过往战绩相当彪悍。 他不仅在早期 精准押中了OpenAI、Perplexity、Cognition等当红AI巨头…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518024.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "da86a67d4c64",
+      "date": "2026-12-20",
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "category": "tool",
+      "source": "量子位",
+      "summary": "编辑部 整理自 MEET2027 科学智能（AI4S）正在成为人工智能赋能科技创新的重要方向。 随着“人工智能+”行动的深入推进，人工智能与科学技术的融合不断深化。从数理化、天地生等基础学科，到高端科学仪器与复杂实验，AI正在逐步进入科学研究的核心环节，推动科研范式发生深刻变化。 AI与科研的结合，正在从单一工具辅助走向覆盖科研全流程的智能化协同。 在MEET2027智能未来大会上，…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518027.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "c172c44b4b77",
+      "date": "2026-12-20",
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "知道问界卖得火，没想到已经火到这个程度……4S店客流大时销售应接不暇，展厅里已经开始用机器人分担接待了。 本以为这些机器人就是给展厅添点科技感，没想到它们一口气承担了 迎宾、引导和车型讲解 一系列工作，让展厅节奏更顺、人气更聚，车卖得更起劲了。 要知道， 汽车4S店…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518025.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "eca08276c50a",
+      "date": "2026-12-20",
+      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "从五个层面观察 2026： 资本层 ，AI 企业进入公开市场，增长质量和资本投入效率接受持续检验； 技术层， 竞争重点从接入模型 API 转向 Agent 工程化； 应用层， 项目交付效果开始分化； 人才层 ，FDE 与“AI × 业务”复合型人才成为连接件； 运营层， 评价标准从调用量转向投入产出比。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "fe85966f4a73",
       "date": "2026-12-20",
@@ -773,111 +878,6 @@
       "link": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
       "auto": true,
       "sourceId": "infoq-cn"
-    },
-    {
-      "id": "fba557b3224f",
-      "date": "2026-12-17",
-      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
-      "category": "release",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "d976aebd9fdc",
-      "date": "2026-12-17",
-      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "热门航班快满了，调一架宽体客机过去，原来用这架飞机的航班又该怎么补位？中国国际航空网络收益部用飞书妙搭和豆包工作搭建航班调整平台。国航自研算法先算出飞机怎么调配，豆包工作 AI 同事再校验方案、说明换机理由和影响，交由业务和运行人员确认。在一次基于真实航班计划的测试中，平台在 3 分钟内完成了 22 张调整单的测算，涉及 18 条航线。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "931a5c2679d3",
-      "date": "2026-12-17",
-      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.25259v1 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.25259",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "6d0f8cd8161b",
-      "date": "2026-12-17",
-      "title": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.25428v1 Announce Type: new Abstract: Open language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.25428",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "d8a19cb41482",
-      "date": "2026-12-17",
-      "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.25438v1 Announce Type: new Abstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.25438",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "d9a9aaecac31",
-      "date": "2026-12-17",
-      "title": "Auditing Recall of Named Entity Recognition Systems via Representative Sentence Sampling",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.25443v1 Announce Type: new Abstract: A deployed named entity recognition (NER) system's misses leave no trace in its output, so its recall on a new, unlabeled corpus cannot be measured…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.25443",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "a1b16386abcc",
-      "date": "2026-12-17",
-      "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.25450v1 Announce Type: new Abstract: Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.25450",
-      "auto": true,
-      "sourceId": "arxiv-cl"
     }
   ]
 }
