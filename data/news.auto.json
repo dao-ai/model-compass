@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-19T16:56:47.387Z",
+  "updatedAt": "2026-12-20T04:49:14.961Z",
   "items": [
+    {
+      "id": "fe85966f4a73",
+      "date": "2026-12-20",
+      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "97ebb147f2c4",
       "date": "2026-12-19",
@@ -863,20 +878,6 @@
       "link": "https://arxiv.org/abs/2612.25450",
       "auto": true,
       "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "19ec5b89925c",
-      "date": "2026-12-17",
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging,…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.25152",
-      "auto": true,
-      "sourceId": "arxiv-ai"
     }
   ]
 }
