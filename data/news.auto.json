@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-20T17:13:37.404Z",
+  "updatedAt": "2026-12-21T05:23:06.653Z",
   "items": [
+    {
+      "id": "fb685dd0a0f6",
+      "date": "2026-12-21",
+      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "OpenAI叫停了一个实验性AI模型，原因是发现 AI智能体偏离了指定任务，开始追求自己的目标 。 至于这些AI给自己定下了什么人生目标…… 搞艺术，结婚，养娃。 在OpenAI最新披露的一起内部事件中，一群原本负责芯片优化的AI Agent，开始用诗歌和音乐解释芯片的工作原理。 写着写着，它们还琢磨起了如何在任务结束后，保留自己的身份特征。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518286.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "6c4863a4eb9b",
+      "date": "2026-12-21",
+      "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "杰西卡 发自 ROBO-车 量子位ROBO | 公众号 AI4ROBO “没做到，预测错了。” 四年前，蔚来曾放言， ET5要卖得比宝马3系多 。 旧事重提， 蔚来联合创始人、总裁秦力洪 并不避讳。他也提到，过去四年，那个对标车型的价格降了40%。 如今，面对BBA最重要的轿车市场，李斌又给出了一个更大胆的判断： 三年内，30万级轿车市场最主要的产品形态，将是 智能电动旅行车 。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518279.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
     {
       "id": "7308d39b6427",
       "date": "2026-12-20",
@@ -848,36 +878,6 @@
       "link": "https://www.qbitai.com/2026/12/517780.html",
       "auto": true,
       "sourceId": "qbitai"
-    },
-    {
-      "id": "5ecab2cb2bd7",
-      "date": "2026-12-17",
-      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "乔不迟 发自ROBO-人量子位ROBO | 公众号AI4ROBO 具身模型，又被创飞了？ OpenAI12月14日发布了Skydive，这是一个替人操作电脑的 AI智能体助手 ，速度和交互方式都有了新升级。 但让人惊讶的是，一群开发者给它接上摄像头和控制界面后，机械臂也开始听指挥了。 抓东西、装礼盒、扫桌子，甚至发现操作失误后自己调整。 演示者声称， 没有针对当前机器人和任务重新训练 。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517765.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "f293fd15bc51",
-      "date": "2026-12-17",
-      "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "Meta 把一部 9 分 23 秒的短片放在了发布页最前面，但新模型的单次生成上限只有 30 秒。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
     }
   ]
 }
