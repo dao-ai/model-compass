@@ -1,187 +1,187 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-21",
   "results": {
     "github": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 401，服务在线，需要授权登录",
-      "ms": 223,
-      "date": "2026-12-18"
+      "ms": 226,
+      "date": "2026-12-21"
     },
     "context7": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 200，initialize 有响应",
-      "ms": 108,
-      "date": "2026-12-18"
+      "ms": 181,
+      "date": "2026-12-21"
     },
     "chrome-devtools": {
       "mode": "stdio",
       "result": "ok",
       "detail": "握手成功，工具 38 个",
       "tools": 38,
-      "ms": 912,
-      "date": "2026-12-18"
+      "ms": 1082,
+      "date": "2026-12-21"
     },
     "playwright": {
       "mode": "stdio",
       "result": "ok",
       "detail": "握手成功，工具 25 个",
       "tools": 25,
-      "ms": 1280,
-      "date": "2026-12-18"
+      "ms": 1487,
+      "date": "2026-12-21"
     },
     "filesystem": {
       "mode": "stdio",
       "result": "ok",
       "detail": "握手成功，工具 14 个",
       "tools": 14,
-      "ms": 2846,
-      "date": "2026-12-18"
+      "ms": 3266,
+      "date": "2026-12-21"
     },
     "fetch": {
       "mode": "stdio",
       "result": "ok",
       "detail": "握手成功，工具 1 个",
       "tools": 1,
-      "ms": 1536,
-      "date": "2026-12-18"
+      "ms": 2036,
+      "date": "2026-12-21"
     },
     "sequential-thinking": {
       "mode": "stdio",
       "result": "ok",
       "detail": "握手成功，工具 1 个",
       "tools": 1,
-      "ms": 1791,
-      "date": "2026-12-18"
+      "ms": 2144,
+      "date": "2026-12-21"
     },
     "memory": {
       "mode": "stdio",
       "result": "ok",
       "detail": "握手成功，工具 9 个",
       "tools": 9,
-      "ms": 1479,
-      "date": "2026-12-18"
+      "ms": 3891,
+      "date": "2026-12-21"
     },
     "time": {
       "mode": "stdio",
       "result": "ok",
       "detail": "握手成功，工具 3 个",
       "tools": 3,
-      "ms": 1058,
-      "date": "2026-12-18"
+      "ms": 1704,
+      "date": "2026-12-21"
     },
     "notion": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 401，服务在线，需要授权登录",
-      "ms": 52,
-      "date": "2026-12-18"
+      "ms": 49,
+      "date": "2026-12-21"
     },
     "supabase": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 401，服务在线，需要授权登录",
-      "ms": 53,
-      "date": "2026-12-18"
+      "ms": 66,
+      "date": "2026-12-21"
     },
     "stripe": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 401，服务在线，需要授权登录",
-      "ms": 171,
-      "date": "2026-12-18"
+      "ms": 196,
+      "date": "2026-12-21"
     },
     "linear": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 401，服务在线，需要授权登录",
-      "ms": 48,
-      "date": "2026-12-18"
+      "ms": 46,
+      "date": "2026-12-21"
     },
     "figma": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 401，服务在线，需要授权登录",
-      "ms": 102,
-      "date": "2026-12-18"
+      "ms": 146,
+      "date": "2026-12-21"
     },
     "exa": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 200，initialize 有响应",
-      "ms": 117,
-      "date": "2026-12-18"
+      "ms": 108,
+      "date": "2026-12-21"
     },
     "tavily": {
       "mode": "stdio",
       "result": "skipped",
       "detail": "需要 API Key，未实测",
       "ms": 0,
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     "firecrawl": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 200，initialize 有响应",
-      "ms": 76,
-      "date": "2026-12-18"
+      "ms": 102,
+      "date": "2026-12-21"
     },
     "brave-search": {
       "mode": "stdio",
       "result": "skipped",
       "detail": "需要 API Key，未实测",
       "ms": 0,
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     "cloudflare": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 200，initialize 有响应",
-      "ms": 62,
-      "date": "2026-12-18"
+      "ms": 43,
+      "date": "2026-12-21"
     },
     "vercel": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 401，服务在线，需要授权登录",
-      "ms": 201,
-      "date": "2026-12-18"
+      "ms": 245,
+      "date": "2026-12-21"
     },
     "elevenlabs": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 401，服务在线，需要授权登录",
-      "ms": 118,
-      "date": "2026-12-18"
+      "ms": 132,
+      "date": "2026-12-21"
     },
     "huggingface": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 200，initialize 有响应",
-      "ms": 182,
-      "date": "2026-12-18"
+      "ms": 98,
+      "date": "2026-12-21"
     },
     "paypal": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 401，服务在线，需要授权登录",
-      "ms": 255,
-      "date": "2026-12-18"
+      "ms": 68,
+      "date": "2026-12-21"
     },
     "atlassian": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 401，服务在线，需要授权登录",
-      "ms": 109,
-      "date": "2026-12-18"
+      "ms": 95,
+      "date": "2026-12-21"
     },
     "browser-use": {
       "mode": "remote",
       "result": "ok",
       "detail": "HTTP 200，initialize 有响应",
-      "ms": 126,
-      "date": "2026-12-18"
+      "ms": 241,
+      "date": "2026-12-21"
     }
   }
 }
