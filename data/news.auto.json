@@ -1,6 +1,385 @@
 {
-  "updatedAt": "2026-12-21T05:23:06.653Z",
+  "updatedAt": "2026-12-21T21:00:39.674Z",
   "items": [
+    {
+      "id": "fe64f4ab6a82",
+      "date": "2026-12-22",
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "编辑部 整理自 MEET2027 过去四年，企业界掀起了密集的 AI转型潮 —— 成立专项领导小组、推进局部场景试点、喊出All-in-AI与AI First的口号，几乎成了所有公司的标准动作。 技术投入与芯片采购在持续加码，但多数企业真正看重的财务指标，依然没有出现明显的增长曲线。 简单来说，把AI当成外挂工具，换不来组织层面的真实生产力。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518444.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "b6808cbbb626",
+      "date": "2026-12-22",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "category": "release",
+      "source": "量子位",
+      "summary": "讲真，这几天GPT-6.3 Astra对多模态的冲击也太强了。 一众新玩法随之走红，比如最近刷屏的 「笔杆轨迹还原」 。 哪怕笔尖和纸面完全处于视野盲区，仅凭笔杆末端的细微晃动，模型就能推断出人究竟写了什么。 不过，看到这儿，我们倒是冒出了一个更大胆的想法—— 刚才是人写，AI猜。 那要是把笔递给AI，让它亲自动手呢？ 巧了，最近国内一家大模型厂商，还真晒出了一段这样的真机演示。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518393.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "6c6bf9729b70",
+      "date": "2026-12-21",
+      "title": "Introducing OpenAI Voyager",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/voyager",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "161319e6b534",
+      "date": "2026-12-21",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "f63c4d8b71c5",
+      "date": "2026-12-21",
+      "title": "The next generation of game development",
+      "category": "tool",
+      "source": "OpenAI News",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/next-generation-game-development",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "996a2b0ffaad",
+      "date": "2026-12-21",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "6576477da317",
+      "date": "2026-12-21",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "Inference speed on laptops and phones We measure speed with our own inference engine, released for Apple silicon as lfm3-metal , at batch size 1 with 4-bit targets and the recommended LFM3 sampling…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "d7185ea5b9e1",
+      "date": "2026-12-21",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "category": "tool",
+      "source": "Hugging Face Blog",
+      "summary": "1. Set up Isaac Sim and Jetson Orin Nano Prepare a Linux GPU workstation to run NVIDIA Isaac Sim 6.2 and a Jetson Orin Nano to run the agent application and Pollen’s robot control software. Clone the…",
+      "tags": [
+        "开源"
+      ],
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "auto": true,
+      "sourceId": "huggingface"
+    },
+    {
+      "id": "1e03b985b911",
+      "date": "2026-12-21",
+      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.29567v1 Announce Type: new Abstract: Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughput. Diffusion language models predict…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.29567",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "d341003d96d4",
+      "date": "2026-12-21",
+      "title": "LLMs Judge You Harshly When You Speak Figuratively",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.29571v1 Announce Type: new Abstract: LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.29571",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "474d81a8d749",
+      "date": "2026-12-21",
+      "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.29610v1 Announce Type: new Abstract: Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.29610",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "df44aaeed623",
+      "date": "2026-12-21",
+      "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity…",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.29724v1 Announce Type: new Abstract: Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.29724",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "84da11aad7b7",
+      "date": "2026-12-21",
+      "title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.29853v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to build materials databases from the literature, often testing extracted records against physical…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.29853",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "893eb9a437b3",
+      "date": "2026-12-21",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.29581",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "b8cbc89d036b",
+      "date": "2026-12-21",
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.29645",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "91b99727ebc4",
+      "date": "2026-12-21",
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.29654",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "a9469c245d76",
+      "date": "2026-12-21",
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.29685",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "f789244ec6b3",
+      "date": "2026-12-21",
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search.…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.29693",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "6d2fc551ca5e",
+      "date": "2026-12-21",
+      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "我猜哈，估计连AI大神卡帕西都没想到—— 自己带火的Vibe XXXing，居然还能在多模态圈迎来第二春？？？ 前几天GPT-6.3 Astra一出，全网直接上演 万物皆可代码成片 大型现场～ 有人用代码复刻《清明上河图》，有人复活了消失60年的古建筑，还有人直接手搓起了电影级行星发动机…… 是的，继Vibe Coding之后，AI圈又集体上头了，这回流行的是 Coding…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518369.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "873bc648b0ec",
+      "date": "2026-12-21",
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "12月20日，上海静安区汇能大悦中心48楼，迎来了一场属于 开源开发者 的聚会。 由vLLM社区、昇腾社区、全球计算联盟（GCC）联合主办的 vLLM Meetup·上海站 在此举办，以“聚焦大模型高性能推理的技术与创新”为主题，一场现场实操与六场主题分享依次展开，回应着开发者对 推理性能、算力利用与场景适配 的共同关切。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518337.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "56789aa35770",
+      "date": "2026-12-21",
+      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+      "category": "release",
+      "source": "量子位",
+      "summary": "近日，清华大学团队联合正行创新（Striding AI）、Sharpa、腾讯 Robotics X 等 20 余家海内外产学研机构正式开源行业首个面向具身操作智能体（Robot-Use Agent, RUA）的全实时动态操作评测基准 RUABench 。 该基准重点检验时间约束对智能体操作能力的影响， 共构建 73 个动态任务配置，横跨三大场景及四类机器人本体，推动行业评测更加贴近真实作业需求。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518311.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "4ea0a63fbc76",
+      "date": "2026-12-21",
+      "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "同一个大模型，五款AI编程Agent，126道嵌入式开发题，最高通过率刚过50%。 让AI写一个网页、做一个可以交互的小应用，已经没什么稀奇的了。 现在，换个玩法。 给AI三颗LED灯、三个按键、一个七段数码管，让它做一个考验反应速度的迷你游戏机。红灯亮了，玩家按下对应的按键，答对加分，数码管实时显示成绩。 听起来也不难？那就再加几个条件。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518294.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "32bc263c008a",
+      "date": "2026-12-21",
+      "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "12 月 17 日，Anthropic 在 GitHub 上悄然开源了一门名为 Rattle 的编程语言（Apache 2.0 协议）。消息传出，社交媒体上迅速冒出“Rust 危矣”的惊呼，仿佛大模型巨头亲自下场重造底层语言，就要把过去十年的系统编程生态掀翻。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "9d8c4ad336dd",
+      "date": "2026-12-21",
+      "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "平时各自忙碌的技术大佬们，这次罕见地排出了“全明星反击阵容”：一向低调、极少在行业争议中公开表态的前 Google 首席科学家 Jeff Dean 亲自下场转发签字。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "b32058ff3422",
+      "date": "2026-12-21",
+      "title": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/fKBKi0kqctzMxCOmtSzy?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "a66a11e91686",
+      "date": "2026-12-21",
+      "title": "Codex开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底?",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/bPHltVoVezC99VZZu5gy?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "fb685dd0a0f6",
       "date": "2026-12-21",
@@ -500,384 +879,6 @@
       "link": "https://arxiv.org/abs/2612.27260",
       "auto": true,
       "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "d2de5fd19c4f",
-      "date": "2026-12-18",
-      "title": "Reliable Activation Steering under Sampling",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.27282",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "803b9f5d4a97",
-      "date": "2026-12-18",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.27320",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "5325968aaefd",
-      "date": "2026-12-18",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.27331",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "8526c3b6e8b4",
-      "date": "2026-12-18",
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.27408",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "d9ee6f1891c2",
-      "date": "2026-12-18",
-      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "日前，腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，创下6:50.964的圈速成绩，夺得量产电车纽北圈速第一，该成绩已获纽北官方认证，并正式列入官方榜单，腾势问鼎纽北，改写了纽北量产性能榜始终由海外百年品牌主导的局面，标志着腾势Z正式进入全球顶级超跑的第一梯队。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517984.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "cb926cb8e6fe",
-      "date": "2026-12-18",
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "category": "release",
-      "source": "量子位",
-      "summary": "家人们诚不欺我，LLM下半场果然是 大Bench时代 😭。 刚刚，MiniMax宣布拥护大Bench理论，亲自下场搞了个金融Bench—— Finance Last Exam （FLE） v1.0 ，号称金融界的《人类最后的考试》。 出题人阵容也是很特别，基本没有算法研究员，都是金融业内人士，约40位现任或曾任职于黑石、TPG、贝恩资本等顶尖机构的资深金融专家。 △ AI生成…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517972.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "db3aa1a0537c",
-      "date": "2026-12-18",
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "乔不迟 发自ROBO-人 量子位ROBO | 公众号AI4ROBO 这么火热的具身赛道，竟然还有人在隐身创业？ 那是对技术太有信心了。 这就是最新曝光的机器人明星创业公司——Persim Labs，刚刚宣布结束隐身，而且也是 全华人创业团队 。 这支团队一亮相，立刻备受关注… 团队放出的demo中，机器人经过人类视频学习，灵巧手可以 完全自主、一倍速弹奏《致爱丽丝》。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517873.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "568fe487d6c9",
-      "date": "2026-12-18",
-      "title": "对话陈安妮：搞破产了都要做仿生Agent",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "五个月后再见到快看漫画创始人陈安妮，她的脸「破」了。 她兴高采烈地说这将是她的新造型——2027年的每一天都要在脸上写一个「破」字。 和新造型相辅相成的，还有她给自己取的新名字，「宇宙公敌破坏王」。 按照她的解释，这个「破」有两层含义：破坏式创新，以及「搞破产了都要做仿生Agent」。 今年9月，做了12年漫画的快看开启了AI原生产品 「Livo」 的内测。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517876.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "4c9bc0c69cfd",
-      "date": "2026-12-18",
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "刚刚，《金融时报》揭开了谷歌首席科学家Jeff Dean离职的真正内幕。 把这位顶级技术大神挤走的幕后推手，正是谷歌联合创始人谢尔盖·布林 （Sergey Brin） 。 效力谷歌整整27年，从初代搜索引擎一路搞到分布式系统、TPU和大模型的传奇程序员，临走前，连自己手头项目的算力都没能保住。 △ 2024年，Jeff Dean在普渡大学谈机器学习…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517864.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "407d54c449ef",
-      "date": "2026-12-18",
-      "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "近日，openJiuwen DataSwarm 以 49.43 分登顶 BIRD-Interact 原始数据库综合榜，查询、管理分项也均位列第一。DataSwarm 为什么能够登顶？当生成 SQL 越来越容易，企业真正需要的又是怎样的数据智能体？",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "e86c773126ef",
-      "date": "2026-12-18",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Why does instruction language matter for Arabic ASR? Nemotron 3.5 Transcribe is an instruction-following speech model. As described in the technical report , the model combines a speech encoder that…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "c631d7ed2579",
-      "date": "2026-12-18",
-      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "杰西卡 发自 ROBO-车 量子位ROBO | 公众号 AI4ROBO 智己今年最看重的一款车—— 智己LS9 2.0 ，押上了自家最新一批成果，刚刚上市了。 为了把这台压轴旗舰推向更大的家庭市场，智己调动了上汽核心的底盘技术，外部供应链也选了一批当下高规格的方案： 全线控灵蜥底盘、双向24度后轮转向、英伟达Thor芯片、高通骁龙8797芯片 ，加上车顶520线激光雷达和两侧两颗固态激光雷达，…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517852.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "618f55fe0e12",
-      "date": "2026-12-18",
-      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "Cloudflare 推出了 Search for Agents 功能。该功能通过其 AI 搜索服务对网站进行索引，并在网站自有域名的 /.well-known/search 路径下提供一个搜索端点，从而使 AI 代理能够直接查询内容，而不需要逐页爬取。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "772407515268",
-      "date": "2026-12-18",
-      "title": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
-      "category": "release",
-      "source": "InfoQ 中文站",
-      "summary": "Hugging Face 推出了“容器仓库（Container Repos）”。这是 Hub 上的一种新型仓库类型，用于存储 Docker 及其他 OCI 镜像。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "826ff95d406e",
-      "date": "2026-12-17",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "Typical VLMs point by outputting image coordinates in literal text (e.g., generating “x=64.2, y=45.2”). In MolmoPoint we argued that this is an inherently clunky and inefficient approach, and found…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "e8252ddabdbf",
-      "date": "2026-12-17",
-      "title": "UK mountains in the Grand Canyon",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "7379159793ef",
-      "date": "2026-12-17",
-      "title": "Global post-election report",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/global-post-election-report",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "3bf7f4bcfffb",
-      "date": "2026-12-17",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "f4110be563fa",
-      "date": "2026-12-17",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "A Blog post by IBM Granite on Hugging Face",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "2521eacaea28",
-      "date": "2026-12-17",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "We introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger…",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "824bc9422260",
-      "date": "2026-12-17",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "category": "tool",
-      "source": "Hugging Face Blog",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-      "tags": [
-        "开源"
-      ],
-      "link": "https://huggingface.co/blog/smolswarm",
-      "auto": true,
-      "sourceId": "huggingface"
-    },
-    {
-      "id": "117e77df9afb",
-      "date": "2026-12-17",
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "软件世界的每一次跃迁，都受益于载体的统一。文本与代码抹平了硬件差异，一个基础模型的突破，几乎可以零边际成本地流向全球数亿台终端。 物理世界却很难做到这一点。机械臂的自由度、夹爪尺寸、相机机位和伺服频率各不相同。模型在A机器人上学会的动作，换到B机器人上，往往就得重新适配。一旦要重新采数、调试，机器人公司能同时交付多少个项目，就取决于能派出多少名工程师。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517829.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "757e7b3e0a7d",
-      "date": "2026-12-17",
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "你平时会用AI做什么？ 整理会议纪要、润色工作邮件、写写文案稿子，省出十几分钟时间，觉得自己似乎跟上了时代。 但有一群人，现在已经把AI变成了 24小时连轴转的科研机器 。 三个月时间，他们用它啃下了 2800多个 学术界悬而未决的开放问题，而且已经从 数学 一路做进了 量子物理领域 。 别人的AI，已经在改写顶刊结论…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517821.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "3d57441a6211",
-      "date": "2026-12-17",
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "category": "release",
-      "source": "量子位",
-      "summary": "进入12月，国产算力产业接连迎来几个值得关注的信号。 一边是海外算力供给的不确定性仍在加剧。另一边，国产模型与国产芯片的协同正在不断深入。 12月初，DeepSeek开源了其在华为昇腾平台上的生产级推理代码，并披露国产算力已在真实生产环境中承接大规模用户流量。随后，MiniMax、Kimi等多家国产大模型厂商与国产芯片的技术合作也传出新进展。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517805.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "8353171cdda1",
-      "date": "2026-12-17",
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "12月12日至13日，2026亚太科研与工程智能大会在上海科学会堂举行。大会以「智启科研全新范式·共筑亚太创新生态」为主题，聚焦 AI for Science、物理 AI与具身智能、AI 赋能医疗健康与科学研究等领域，汇聚亚太地区顶尖院士、学者与产业专家，共议科研范式变革。威云创达COO兼CMO高天昊受邀出席大会，并以《空间感知智能体：让AI看见、理解并连接物理世界》为主题发表演讲。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517786.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "866e9d20a061",
-      "date": "2026-12-17",
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "12月17日，在火山引擎FORCE原动力大会上，赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相。作为一款定位为“全能物理AI助手”的产品，Brio打破了传统四足机器人侧重运动性能的局限，以自主智能为支撑，主动参与生活。它不再只是等待指令执行的机器，而是能够在真实场景中理解人的意图、主动介入日常事务的伙伴。 跨越屏幕，开启主动陪伴新阶段…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517780.html",
-      "auto": true,
-      "sourceId": "qbitai"
     }
   ]
 }
