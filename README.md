@@ -24,7 +24,7 @@ NEXT_EXPORT=1 npx next build   # 生成 out/
 ```
 app/
   layout.tsx              全局布局：导航 + 页脚 + 深浅主题 + 元信息
-  page.tsx                首页：Hero / 搜索 / 模型速览 / Agent / 对比入口 / 动态 / 数据说明
+  page.tsx                首页：Hero / 搜索 / 新增模型时间曲线 / 模型速览 / Agent / 对比入口 / 动态 / 数据说明
   models/page.tsx         模型库（筛选 + 搜索 + 排序，客户端交互）
   models/[slug]/page.tsx  模型详情（SSG：价格卡 + 跑分 + 价格规格对比 + 竞品）
   agents/page.tsx         Agent 库（场景 + 付费模式筛选、排序）

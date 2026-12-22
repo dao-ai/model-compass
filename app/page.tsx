@@ -6,6 +6,7 @@ import { getAgents, getModels } from "@/lib/store";
 import type { Model } from "@/lib/types";
 import { ModelCard } from "@/components/model-card";
 import { AgentCard } from "@/components/agent-card";
+import { ModelTimelineChart } from "@/components/model-timeline-chart";
 
 const entries = [
   { href: "/models?type=llm", icon: Layers, title: "语言模型", desc: "对话、推理、代码" },
@@ -99,8 +100,21 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* 新增模型时间曲线 */}
+      <section className="page-shell mt-14">
+        <SectionHead
+          title="新增模型时间曲线"
+          desc="按发布月份统计收录模型数量，看行业发布节奏"
+          href="/models"
+          linkText="全部模型"
+        />
+        <div className="rounded-2xl border border-line bg-panel/60 p-4 md:p-6">
+          <ModelTimelineChart models={models} />
+        </div>
+      </section>
+
       {/* 模型 */}
-      <section className="page-shell">
+      <section className="page-shell mt-16">
         <SectionHead
           title="模型速览"
           desc="按能力类型各选一个最近更新的代表，完整列表可筛选对比"
