@@ -2213,5 +2213,87 @@
       "美国"
     ],
     "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+  },
+  {
+    "slug": "giga-envoy",
+    "name": "Envoy",
+    "vendor": "Giga",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "2026-12-09 开放早期体验的商家侧购物 Agent：零售商、品牌和卖场不改造自己的商城，只加一行代码，就得到一个能直接操作现有 App 与网站导购的助手——点按钮、调筛选、拖价格滑块，走的是商家已经做好的功能。覆盖原生 iOS / Android 应用、桌面与移动网页，还能以 iMessage 会话入口接客；按商家自有目录、客户历史与库存做个性化推荐。参考同级 Ask DoorDash 的数据，杂货客单价高约 50%、结账速度约 5 倍，属于拿 Agent 留存自家流量而不是被第三方入口截流的路线。",
+    "features": [
+      "一行代码接入现有 App 与网站",
+      "真机操作而非只给链接",
+      "App / 网页 / iMessage 多渠道",
+      "借用商家自有目录与客户历史",
+      "按商家已有交易功能下单"
+    ],
+    "platforms": [
+      "iOS",
+      "Android",
+      "Web",
+      "iMessage"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "零售电商",
+      "购物 Agent",
+      "企业 B 端",
+      "Giga"
+    ],
+    "url": "https://giga.ai/news/envoy"
+  },
+  {
+    "slug": "gaiia-agent",
+    "name": "gaiia agent",
+    "vendor": "gaiia",
+    "category": "office",
+    "pricing": "paid",
+    "summary": "2026-12-16 上线的运营商后台 Agent，直接长在 gaiia 的 OSS/BSS 平台里，随 100 多家网络运营商一起可用。因为工单、计费、库存、客服本来就在同一套数据模型上，它不用做集成项目就能跨模块干活，覆盖 900 多个动作：调度员一句「把请病假的技师今天的活儿清掉」，它自己把工单挪给有空且有资质的同事再等人签字；也能用一句话生成工作流、把仓库退货单和实时库存对账，都在一分钟内。管理员按角色分配「能用」和「能改」的权限，任何改动都要人工批准，2027 年计划再推按整岗负责的专职 Agent。",
+    "features": [
+      "无需集成即可跨模块操作",
+      "900+ 动作覆盖计费工单库存",
+      "按角色分权 + 逐条人工批准",
+      "一句话生成工作流",
+      "退货单与实时库存对账",
+      "一句话查客户账单与工单历史"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "企业 B 端",
+      "后台自动化",
+      "通信运营商",
+      "加拿大"
+    ],
+    "url": "https://www.einpresswire.com/article/962744253/gaiia-launches-ai-agent-to-automate-back-office-work-for-communication-service-providers-csps"
+  },
+  {
+    "slug": "kaltura-event-concierge",
+    "name": "Kaltura Event Concierge",
+    "vendor": "Kaltura",
+    "category": "office",
+    "pricing": "paid",
+    "summary": "2026-12-16 发布的活动场景多模态对话 Agent：把一场大会的主旨演讲、演示和分会场变成可以随时追问的知识库，参会者在会前、会中、会后都能跟同一场活动连续对话，线上、线下、点播通用。跑在 Kaltura 的企业视频与活动平台上，带 ISO/IEC 42001 的 AI 管理认证，已在某全球品牌的大型会议落地，并随一份七位数续约一起卖；对品牌方来说，参会者的提问会沉淀成营销与销售的可用情报。",
+    "features": [
+      "贯穿会前会中会后的连续对话",
+      "主旨演讲与分会场可追问",
+      "线下 / 线上 / 点播同一入口",
+      "参会提问转营销情报",
+      "ISO/IEC 42001 认证"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "企业 B 端",
+      "活动会议",
+      "多模态",
+      "Kaltura"
+    ],
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422527/0/en/kaltura-launches-ai-powered-event-concierge-and-announces-seven-figure-expansion-deal.html"
   }
 ]
