@@ -51,7 +51,7 @@ components/
   compare-board.tsx / model-matrix.tsx / peer-strip.tsx   对比面板与竞品条
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
-  models.json        99 个模型（价格、上下文、标签；53 个带出处的跑分）
+  models.json        102 个模型（价格、上下文、标签；带出处的跑分）
   agents.json        86 个 Agent 产品
   mcp-servers.json   25 个 MCP 服务（元数据取自官方 MCP Registry，2026-12 查询）
   skills.json        20 个热门 Agent Skills（官方 + 社区高星，2026-12-18 核对；Stars 每周一自动刷新）
@@ -179,11 +179,12 @@ npm run collect && npm run build                     # 正式采集并重建
 - 再补 12 个国产与 2026 新品：百度搭子 DuMate / 秒哒 / 百度一镜 / 腾讯 CodeBuddy / Qoder / 讯飞星辰 Cowork / 阶跃 Amoo / Gemini agent / Claude Duet / Perplexity Comet / ChatGPT Space / Microsoft Agent 365
 - 2026-12 中旬补录 4 个 Agent：NAVER Bird / Instinct / Claude Managed Agents / SuperNori，并更新 Muse（印度、阿联酋落地与定价）与 OpenAI dots（12-02 起 Plus 可用）
 - 再补 3 个企业侧 Agent：Giga Envoy（零售卖场购物 Agent）/ gaiia agent（运营商后台）/ Kaltura Event Concierge（活动会议）
+- 12 月下旬再补 3 个模型：GPT-Ada（OpenAI Voyager 计划首个模型）/ ZDTaichu5.1-4B（紫东太初开源具身基座）/ LFM3-1.7B（Liquid AI 端侧 Agent 模型，256K 上下文）
 
 ## 下一步（可选）
 
 - 接更多厂商 changelog 源，扩大自动资讯覆盖；4 个停用源里有 2 个因反爬需自建 RSSHub 路由
-- 模型数据刷新：**24/51** 个模型 `updated` 停在 2025 年，**21/51** 有带出处的跑分（image / video / audio / code / embedding 五类暂无统一基准）
+- 模型数据刷新：**20/102** 个模型 `updated` 停在 2025 年，**56/102** 有带出处的跑分（image / video / audio / code / embedding 五类暂无统一基准）
 - 2 个 Agent 的 `releaseDate` 只写了年份（`xiezuocat: 2020`、`ibiling: 2023`），格式待统一
 - 采集调度实测常有延迟 / 漏跑，可继续观察稳定性；翻译 API 未配置时新增英文条目会回落显示原文
 - 搜索换 Fuse.js 或 Meilisearch，支持模糊与拼音
