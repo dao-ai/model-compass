@@ -15,6 +15,7 @@ export const modelTypeLabels: Record<Model["type"], string> = {
   image: "图像生成",
   video: "视频生成",
   "3d": "3D 生成",
+  robotics: "机器人",
   audio: "语音",
   code: "代码专用",
   embedding: "向量模型",

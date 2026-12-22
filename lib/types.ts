@@ -4,6 +4,7 @@ export type ModelType =
   | "image"
   | "video"
   | "3d"
+  | "robotics"
   | "audio"
   | "code"
   | "embedding";

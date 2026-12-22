@@ -51,8 +51,8 @@ components/
   compare-board.tsx / model-matrix.tsx / peer-strip.tsx   对比面板与竞品条
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
-  models.json        85 个模型（价格、上下文、标签；40 个带出处的跑分）
-  agents.json        79 个 Agent 产品
+  models.json        99 个模型（价格、上下文、标签；53 个带出处的跑分）
+  agents.json        83 个 Agent 产品
   mcp-servers.json   25 个 MCP 服务（元数据取自官方 MCP Registry，2026-12 查询）
   skills.json        20 个热门 Agent Skills（官方 + 社区高星，2026-12-18 核对；Stars 每周一自动刷新）
   news.json          人工资讯条目
@@ -177,6 +177,7 @@ npm run collect && npm run build                     # 正式采集并重建
 - 筛选状态回写 URL、排序下拉、`?pricing=` 恢复、Agent 写作类目与 2026 新品
 - 补齐 16 个开源 Agent：OpenClaw / Hermes Agent / NanoClaw / AstrBot / OpenHands / OpenManus / OpenCode / AutoGPT / CrewAI / Browser Use / GPT Researcher / Open WebUI / LobeChat / Flowise / Open Interpreter / MetaGPT
 - 再补 12 个国产与 2026 新品：百度搭子 DuMate / 秒哒 / 百度一镜 / 腾讯 CodeBuddy / Qoder / 讯飞星辰 Cowork / 阶跃 Amoo / Gemini agent / Claude Duet / Perplexity Comet / ChatGPT Space / Microsoft Agent 365
+- 2026-12 中旬补录 4 个 Agent：NAVER Bird / Instinct / Claude Managed Agents / SuperNori，并更新 Muse（印度、阿联酋落地与定价）与 OpenAI dots（12-02 起 Plus 可用）
 
 ## 下一步（可选）
 

@@ -1,5 +1,445 @@
 [
   {
+    "slug": "claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "vendor": "Anthropic",
+    "type": "llm",
+    "openness": "closed",
+    "context": 1048576,
+    "priceIn": "$4 / 百万 tokens（缓存读 $0.20；Fast 模式 $8）",
+    "priceOut": "$20 / 百万 tokens（Fast 模式 $40）",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["旗舰", "编程", "空间理解", "视觉"],
+    "summary": "12 月 21 日发布，价格与 Opus 5.5 持平但能力跨代：Artificial Analysis 智能指数 v5.1 拿到 65 分排第一，比 Fable 5.2 高 3 分、比 Opus 5.5 高 10 分，而单任务成本约为 Fable 5.2 的十分之一。视觉与空间感提升明显，能直接出 3D 模型与示意图（Claude 3D Builds 由此而生）；代价是安全分类器更严，生物、密码学、LLM 预训练研究的请求会被转给旧模型，官方承认可能有误伤。",
+    "strengths": ["综合智能第一梯队", "前端与 3D/可视化", "用更少 token 完成任务", "Fast 模式提速 2.5 倍"],
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "benchmarks": [
+      {
+        "name": "AA Intelligence Index v5.1",
+        "score": 65,
+        "unit": "分",
+        "source": "Artificial Analysis 2026-12-21",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "FrontierCode 2.0",
+        "score": 57.6,
+        "unit": "%",
+        "source": "Anthropic 系统卡 2026-12",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "BenchCAD 2.1（带工具）",
+        "score": 91.4,
+        "unit": "%",
+        "source": "Anthropic 系统卡 2026-12（Fable 5.2 为 83.5）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "OSWorld 2.1（离线集）",
+        "score": 89.9,
+        "unit": "%",
+        "source": "Anthropic 系统卡 2026-12",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "claude-sonnet-5-6",
+    "name": "Claude Sonnet 5.6",
+    "vendor": "Anthropic",
+    "type": "llm",
+    "openness": "closed",
+    "context": 1048576,
+    "priceIn": "$2 / 百万 tokens（缓存读 $0.10）",
+    "priceOut": "$10 / 百万 tokens",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["中端主力", "免费版默认", "高吞吐"],
+    "summary": "与 Opus 5.6 同日发布，价格与 Sonnet 5.5 相同，成为 claude.ai 免费版默认模型，把接近前沿的能力下放到所有账号。Anthropic 内部编码评测里 Medium 档拿 47%（5.5 为 15%），但单任务成本从 0.37 涨到 0.59 美元，调到 Low 档是 42% / 0.48 美元；高并发、日常问答是它更合适的场景。它也是首个挂上生物安全分类器的 Sonnet。",
+    "strengths": ["免费版即可用", "高并发稳定", "回答更易读", "1M 上下文"],
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "benchmarks": [
+      {
+        "name": "内部编码评测（Medium 档）",
+        "score": 47,
+        "unit": "%",
+        "source": "Anthropic 发布页 2026-12（Sonnet 5.5 为 15%）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "gemini-helium",
+    "name": "Gemini Helium",
+    "vendor": "Google DeepMind",
+    "type": "llm",
+    "openness": "closed",
+    "context": 1048576,
+    "priceIn": "$1.50 / 百万 tokens（缓存 $0.075）",
+    "priceOut": "$7.50 / 百万 tokens（含思考 token）",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["轻量主力", "子智能体", "高并发", "编程"],
+    "summary": "12 月 18 日上线，接替 Gemini 4 Hydrogen 而价格不变：默认思考档就能追平 Hydrogen 的最高智能分，输出 token 少 40% 以上。AA 智能指数 v5.1 拿 55 分（Hydrogen 50），Zapier 的 AutomationBench v1.5 拿 52.0%，在同价位里领先；官方定位是「干活的」，让它做并行子智能体、跑工具调用和定向改代码，复杂规划交给 Neon / Carbon。已成为 Gemini agent 的默认模型。",
+    "strengths": ["同价位智能最高档", "单任务成本低", "适合并行子智能体", "百万上下文长文能力"],
+    "url": "https://blog.google/intl/en-in/products/introducing-gemini-helium/",
+    "benchmarks": [
+      {
+        "name": "AA Intelligence Index v5.1",
+        "score": 55,
+        "unit": "分",
+        "source": "Artificial Analysis 2026-12（Hydrogen 50、GPT-6.1 Terra 47）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "AutomationBench v1.5（Pass^5）",
+        "score": 52.0,
+        "unit": "%",
+        "source": "Zapier 榜单，Google 引用 2026-12",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "GraphWalks（256K–1M）",
+        "score": 86.8,
+        "unit": "%",
+        "source": "Google 发布页 2026-12（Hydrogen 58.5）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "gpt-live-1-2",
+    "name": "GPT-Live-1.2",
+    "vendor": "OpenAI",
+    "type": "audio",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "会话 $0.05 / 分钟（音频），开摄像头 $0.07，待机 $0.02",
+    "priceOut": "按秒计费；后端模型与工具另算",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["全双工", "实时视频", "语音助手", "Codex 语音"],
+    "summary": "12 月 18 日发布，是 GPT-Live 系列第一个原生支持全双工视频的模型：一边说话一边看摄像头或共享屏幕，画面变了它自己改口。ChatGPT 里成为 Plus / Pro / Business / Enterprise 的默认语音模型，免费与 Go 用户用纯音频的 Quip 版；Codex 语音通话也换成它。复杂推理统一甩给 GPT-6.3 后端，说话更自然、抢话更少。代价是它被评估为生物与化学能力「高」，这是 GPT-Live 首次触到该阈值。",
+    "strengths": ["边看边说", "屏幕共享讲解", "41 种音色 11 种语言", "可调抢话速度"],
+    "url": "https://openai.com/index/gpt-live-1-2/",
+    "benchmarks": [
+      {
+        "name": "侧边对话干扰下正确静默",
+        "score": 94.0,
+        "unit": "%",
+        "source": "OpenAI 自测 2026-12（1.1 为 60.0）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "muse-glimmer-1-5",
+    "name": "Muse Glimmer 1.5",
+    "vendor": "Meta",
+    "type": "multimodal",
+    "openness": "open",
+    "context": 1048576,
+    "priceIn": "开源免费（Apache 2.0，官方不提供 API）",
+    "priceOut": "自托管：4bit 权重约 22GB，24GB 显卡可跑",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["开源权重", "30B 稠密", "本地部署", "编程 Agent"],
+    "summary": "12 月 18 日放出，30B 稠密多模态、Apache 2.0，专为「一张消费级显卡跑编程 Agent」设计。智能体编码从 1.0 的 4.4 直接跳到 DeepSWE v1.1 的 74.1%，AA 智能指数 31 分是 400 亿参数以下开源模型最高；RTX 5090 上 NVFP4 约 258 token/s，32GB 内存可撑 100 万 token 上下文。短板是知识召回——它会拒答一半的知识题，幻觉率降到 34% 但准确率也从 28% 掉到 21%。",
+    "strengths": ["单卡本地跑 Agent", "编码能力跨代提升", "百万上下文", "INT4 / NVFP4 双量化"],
+    "url": "https://research.meta.ai/blog/muse-glimmer",
+    "benchmarks": [
+      {
+        "name": "AA Intelligence Index v5.1",
+        "score": 31,
+        "unit": "分",
+        "source": "Artificial Analysis 2026-12（40B 以下开源最高）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "DeepSWE v1.1",
+        "score": 74.1,
+        "unit": "%",
+        "source": "Meta 自测 2026-12（1.0 为 4.4）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "Terminal-Bench 4.1（AA）",
+        "score": 34.9,
+        "unit": "%",
+        "source": "Meta 自测 2026-12（1.0 为 0.5）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "mistral-5-flash",
+    "name": "Mistral 5 Flash",
+    "vendor": "Mistral AI",
+    "type": "llm",
+    "openness": "open",
+    "context": 1048576,
+    "priceIn": "$0.21 / 百万 tokens（缓存 $0.025）",
+    "priceOut": "$0.60 / 百万 tokens",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["开源权重", "MoE", "422B", "预览版"],
+    "summary": "12 月 17 日与 Nano 一同放出的预览版，422.1B 总参 / 24.1B 激活的稀疏 MoE，纯文本+图像输入、100 万上下文、256K 输出，按 low/high/max 三档调推理强度。AA 智能指数 40.4，比美国产开源模型都高，只比 DeepSeek V4.1 Flash 1214 低 0.2 分；价格是 Mistral Large 4 的三分之一以下。与 NVIDIA Nemotron 团队在 DSX 平台上联合预训练，许可为改写版 MIT（做模型托管或年营收超 10 亿美元需另签）。",
+    "strengths": ["开源里智能靠前", "百万上下文", "单 token 极便宜", "支持图像输入"],
+    "url": "https://mistral.ai/news/mistral-5",
+    "benchmarks": [
+      {
+        "name": "AA Intelligence Index v5.0.2",
+        "score": 40.4,
+        "unit": "分",
+        "source": "Artificial Analysis 2026-12-17（DeepSeek V4.1 Flash 40.6）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "内部编码评测",
+        "score": 77,
+        "unit": "%",
+        "source": "Mistral 自测 2026-12（Large 4 为 60）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "mistral-5-nano",
+    "name": "Mistral 5 Nano",
+    "vendor": "Mistral AI",
+    "type": "llm",
+    "openness": "open",
+    "context": 1048576,
+    "priceIn": "$0.105 / 百万 tokens（缓存 $0.0125）",
+    "priceOut": "$0.30 / 百万 tokens",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["开源权重", "MoE", "95B", "单卡可跑"],
+    "summary": "同批预览版的轻量款，95.2B 总参 / 6.7B 激活，FP8 下单张 H100 或 H200 即可自托管，价格正好是 Flash 的一半。AA 智能指数约 36，接近 Claude Haiku 5.5 而单任务成本只有其四分之一（$0.48 vs $1.87）；网络安全方向更突出，AA Cyber Index 64.4，反超更大的 GLM-5.3-Flash（49.9）。适合当路由器、分类器、抽取器这类高频小任务。",
+    "strengths": ["单卡自托管", "每 token 成本极低", "安全拒答率高", "百万上下文"],
+    "url": "https://mistral.ai/news/mistral-5",
+    "benchmarks": [
+      {
+        "name": "AA Intelligence Index v5.0.2",
+        "score": 36,
+        "unit": "分",
+        "source": "Artificial Analysis 2026-12-17",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "AA Cyber Index",
+        "score": 64.4,
+        "unit": "分",
+        "source": "Artificial Analysis 2026-12（GLM-5.3-Flash 49.9）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "muse-video-2",
+    "name": "Muse Video 2",
+    "vendor": "Meta",
+    "type": "video",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "$0.08 / 秒视频（输入与输出同价，音轨免费）",
+    "priceOut": "30 秒片段约 $2.40；改 10 秒片约 $1.60",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["视频生成", "音画同步", "多镜头", "广告"],
+    "summary": "12 月 16 日发布，单次最长 30 秒、自带同步音效与人声，可自动拼接多个镜头做更长的叙事片；能接在已有片段后面续写，保持人物、光线、声音一致，也能锁定某一帧只改光线或机位而不用整段重生成。上线次日就登上 Artificial Analysis 文生视频（含声）榜第一，Elo 1260，每分钟成本 $4.80，是对手 PixVerse V7 的一半左右。限制是只有 720p，超 30 秒得自己拼；且不在零数据留存范围内。",
+    "strengths": ["30 秒一次成型", "音画同步", "关键帧局部修改", "单位时长最便宜"],
+    "url": "https://ai.meta.com/research/muse-video-2/",
+    "benchmarks": [
+      {
+        "name": "AA 文生视频榜（含音频）",
+        "score": 1260,
+        "unit": "Elo",
+        "source": "Artificial Analysis 2026-12-17（PixVerse V7 1209、HappyWan 1197）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "muse-image-2",
+    "name": "Muse Image 2",
+    "vendor": "Meta",
+    "type": "image",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "$0.01 / 张",
+    "priceOut": "$0.01 / 张（编辑同价）",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["图像生成", "图像编辑", "广告素材"],
+    "summary": "与 Muse Video 2 同日发布，价格维持在 Muse Image 1 的每张一美分，重点提升真实感与编辑能力，覆盖人像、商品、海报、插画，并能与视频模型接力——先用它定风格图，再交给 Muse Video 2 生成动态镜头。除 Muse 与 Meta AI，还进了 Instagram 的 Restyle、Edits 剪辑应用和 WhatsApp 等聊天界面；生成的图带 Content Seal 隐形水印。",
+    "strengths": ["一美分一张", "局部编辑", "与视频模型串联", "覆盖 Meta 全系应用"],
+    "url": "https://ai.meta.com/research/muse-image-2/",
+    "benchmarks": []
+  },
+  {
+    "slug": "muse-realtime-voice",
+    "name": "Muse Realtime Voice",
+    "vendor": "Meta",
+    "type": "audio",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "$0.02 / 分钟连接时长（含静音，按秒计）",
+    "priceOut": "委派推理另计（Muse Ember 1.1 为 $0.07 / $0.35 每百万 token）",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["语音对话", "低成本", "200+ 音色", "WebSocket"],
+    "summary": "12 月 17 日通过 Meta Model API 向开发者开放，就是 Muse 助手背后的语音模型：说听一体、11 种语言、200 多个预设音色，遇到查库或工具调用就甩给后端模型，自己继续说话不卡顿。卖点是价格——每分钟 2 美分、含静音，一小时 1.20 美元，AA 语音对语音指数 87 分而每小时输入音频实测成本 $1.41，是同分竞品的三分之一到六分之一。单会话上限 60 分钟，密钥必须放在自己的中继服务上。",
+    "strengths": ["每分钟 2 美分", "200+ 音色", "边聊边委派工具", "LiveKit / Pipecat 已适配"],
+    "url": "https://ai.meta.com/blog/muse-realtime-voice/",
+    "benchmarks": [
+      {
+        "name": "AA Speech-to-Speech Index",
+        "score": 87,
+        "unit": "分",
+        "source": "Meta 委托 Artificial Analysis 私有评测 2026-12",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "gemini-live-duplex-1",
+    "name": "Gemini Live Duplex 1",
+    "vendor": "Google DeepMind",
+    "type": "audio",
+    "openness": "closed",
+    "context": 64000,
+    "priceIn": "会话 $0.09 / 分钟（音频，含静音）；带 1FPS 视频 $0.105",
+    "priceOut": "思考 token $1.50 输入 / $7.50 输出每百万",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["全双工", "音视频同看", "语音 Agent", "实时"],
+    "summary": "12 月 16 日发布，谷歌第一个能「同时听、说、看」的全双工模型：说话时持续吃摄像头或屏幕画面，也能听到自己刚说的话，所以能一边「嗯嗯」一边被纠正，还听得懂中途插话。AA 语音对语音指数 90.9 排第一，Full-Duplex-Bench v1.5 拿 88.4%；自建 LiveAV-Bench 上 72.8 分、首帧音频延迟 0.6 秒，远高于 Qwen3.8-Omni（47.6）与 GPT-Realtime-2.1（47.1）。按连接时长计费，静音也算钱，主要优化英语。",
+    "strengths": ["真正的边看边说", "打断与附和自然", "首帧延迟 0.6 秒", "适合实时客服与导览"],
+    "url": "https://blog.google/technology/google-deepmind/gemini-live-1-duplex-1/",
+    "benchmarks": [
+      {
+        "name": "AA Speech-to-Speech Index",
+        "score": 90.9,
+        "unit": "分",
+        "source": "Artificial Analysis 2026-12-16（第 1）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "Full-Duplex-Bench v1.5",
+        "score": 88.4,
+        "unit": "%",
+        "source": "Google 发布页 2026-12",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "LiveAV-Bench",
+        "score": 72.8,
+        "unit": "分",
+        "source": "Google DeepMind 2026-12（自建基准）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "gemini-live-1",
+    "name": "Gemini Live 1",
+    "vendor": "Google DeepMind",
+    "type": "audio",
+    "openness": "closed",
+    "context": 128000,
+    "priceIn": "音频 $3 / 百万 tokens（≈$0.005 / 分钟）；文本 $0.75；图像视频 $1",
+    "priceOut": "音频 $12 / 百万 tokens（≈$0.018 / 分钟）；文本 $4.50",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["语音 Agent", "70+ 语种", "生产可用", "GA"],
+    "summary": "与 Duplex 1 同日发布、已正式 GA 的那一个：保留轮次对话与打断，重点补多语言和稳定音色，支持 70 多种语言、2000 多个音色；在多步工具调用中会开口播报进度，不再干等。Sierra 的 Tau-Bench 3.0 Voice 多语言任务完成率 88.0%（上代 79.2%），AA 语音指数 89.6 排第三。已在 Gemini App 移动端铺开；视频输入按 1FPS 计约 $0.015 / 分钟，比 Gemini 4 Live 贵 7.5 倍，迁移前要重算这笔。",
+    "strengths": ["多语言任务完成率高", "工具调用有口头进度", "音色一致", "WebSocket 老接口兼容"],
+    "url": "https://blog.google/technology/google-deepmind/gemini-live-1-duplex-1/",
+    "benchmarks": [
+      {
+        "name": "Tau-Bench 3.0 Voice（多语言）",
+        "score": 88.0,
+        "unit": "%",
+        "source": "Sierra 基准，Google 引用 2026-12（上代 79.2）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "AA Speech-to-Speech Index",
+        "score": 89.6,
+        "unit": "分",
+        "source": "Artificial Analysis 2026-12-16（第 3）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "gemini-titanium",
+    "name": "Gemini Titanium",
+    "vendor": "Google DeepMind",
+    "type": "llm",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "$6 / 百万 tokens（仅 Fairwind Beacon 审核伙伴）",
+    "priceOut": "$30 / 百万 tokens",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["网络安全", "受限开放", "漏洞挖掘", "红队"],
+    "summary": "12 月 16 日发布的前沿网络安全模型，能找漏洞、验证可利用性、写补丁，也是首个被训练来拆解恶意软件、做安全运营、攻击其他 AI 做测试的 Gemini。它不对外卖：只走 Fairwind 计划新设的 Beacon 层级，面向关键基础设施运营商、盟国政府和授权红队。测试期五名外部研究员 48 小时报了 100 多个 0day，Chrome 团队用它找出 140 个 Chromium 未知缺陷。SEC-bench Pro 92.2%（Neon 90.5%）。",
+    "strengths": ["漏洞发现与补丁生成", "恶意软件逆向", "红队与渗透测试", "提示注入防御强"],
+    "url": "https://deepmind.google/discover/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "benchmarks": [
+      {
+        "name": "SEC-bench Pro",
+        "score": 92.2,
+        "unit": "%",
+        "source": "Google 自测 2026-12（Gemini 4 Neon 90.5）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "ExploitBench PLUS",
+        "score": 63.5,
+        "unit": "%",
+        "source": "Google 自测 2026-12（Mythos 5.2 为 36.5）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "pi-1",
+    "name": "π1",
+    "vendor": "Physical Intelligence",
+    "type": "robotics",
+    "openness": "closed",
+    "context": null,
+    "priceIn": "官方未公布（仅合作方 API beta）",
+    "priceOut": "不开源权重",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["机器人基础模型", "动作原生", "VLA", "长程任务"],
+    "summary": "12 月 16 日发布的机器人基础模型，把「动作」当成与图像、视频、文字并列的一等模态直接塞进预训练，而不是先拿 VLM 再外挂控制层；语言底座换成阿里 Qwen3-8B 纯语言版，视觉与动作全由自己联合训练习得。能力上以「物理任务时长」衡量：能自主连续干 6 分 53 秒，上一代 π0.7 只有 39 秒，8 个月拉长 10 倍；对没见过的 Dexmate Vega-1P 与 FANUC CRX-30iA 也能零训练跑到 90% 以上任务进度。",
+    "strengths": ["长程任务 6 分 53 秒", "跨机器人零样本迁移", "自主纠错", "动作与视频联合生成"],
+    "url": "https://www.pi.website/blog/pi1",
+    "benchmarks": [
+      {
+        "name": "物理任务时长（自主）",
+        "score": 413,
+        "unit": "秒",
+        "source": "Physical Intelligence 2026-12（π0.7 为 39 秒；GPT-6.2 Astra 32 秒）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "做一道菜任务进度",
+        "score": 77,
+        "unit": "%",
+        "source": "PI 技术论文 2026-12（π0.7 为 21%）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
     "slug": "mochi-2",
     "name": "Mochi 2",
     "vendor": "Genmo",
