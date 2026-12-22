@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:36:46.065Z",
+  "updatedAt": "2026-12-22T19:13:50.045Z",
   "sources": [
     {
       "id": "openai",
@@ -7,9 +7,9 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "fetched": 8,
-      "kept": 1,
+      "kept": 2,
       "filtered": 0,
-      "ms": 162
+      "ms": 246
     },
     {
       "id": "deepmind",
@@ -19,7 +19,7 @@
       "fetched": 6,
       "kept": 6,
       "filtered": 0,
-      "ms": 58
+      "ms": 287
     },
     {
       "id": "huggingface",
@@ -27,9 +27,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
       "fetched": 6,
-      "kept": 3,
+      "kept": 4,
       "filtered": 0,
-      "ms": 33
+      "ms": 110
     },
     {
       "id": "simonwillison",
@@ -37,29 +37,29 @@
       "url": "https://simonwillison.net/atom/everything/",
       "status": "ok",
       "fetched": 4,
-      "kept": 1,
+      "kept": 0,
       "filtered": 3,
-      "ms": 67
+      "ms": 156
     },
     {
       "id": "arxiv-cl",
       "name": "arXiv cs.CL",
       "url": "https://rss.arxiv.org/rss/cs.CL",
-      "status": "empty",
-      "fetched": 0,
-      "kept": 0,
+      "status": "ok",
+      "fetched": 5,
+      "kept": 5,
       "filtered": 0,
-      "ms": 50
+      "ms": 131
     },
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
       "url": "https://rss.arxiv.org/rss/cs.AI",
-      "status": "empty",
-      "fetched": 0,
-      "kept": 0,
+      "status": "ok",
+      "fetched": 5,
+      "kept": 5,
       "filtered": 0,
-      "ms": 9
+      "ms": 119
     },
     {
       "id": "qbitai",
@@ -67,9 +67,9 @@
       "url": "https://www.qbitai.com/wp-json/wp/v2/posts?per_page=8&_fields=id,link,title,excerpt,content,date",
       "status": "ok",
       "fetched": 6,
-      "kept": 6,
+      "kept": 4,
       "filtered": 0,
-      "ms": 2479
+      "ms": 1686
     },
     {
       "id": "infoq-cn",
@@ -77,9 +77,9 @@
       "url": "https://www.infoq.cn/feed",
       "status": "ok",
       "fetched": 4,
-      "kept": 1,
-      "filtered": 3,
-      "ms": 1130
+      "kept": 3,
+      "filtered": 1,
+      "ms": 1169
     }
   ]
 }

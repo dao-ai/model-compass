@@ -1,6 +1,298 @@
 {
-  "updatedAt": "2026-12-22T06:36:46.065Z",
+  "updatedAt": "2026-12-22T19:13:50.045Z",
   "items": [
+    {
+      "id": "aeb6ccc70b9b",
+      "date": "2026-12-22",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "28d968d7b7b0",
+      "date": "2026-12-22",
+      "title": "Opening an OpenAI Office in Canada",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "05b4320b4b5f",
+      "date": "2026-12-22",
+      "title": "Bringing real-time security oversight to AI agents",
+      "category": "release",
+      "source": "Google DeepMind Blog",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "tags": [
+        "Google"
+      ],
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "auto": true,
+      "sourceId": "deepmind"
+    },
+    {
+      "id": "95ae701c0417",
+      "date": "2026-12-22",
+      "title": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.31549v1 Announce Type: new Abstract: Large language models (LLMs) present an approach to automate systematic reviews of literature by taking away the burden of manually screening papers…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.31549",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "9ff91d6f90b8",
+      "date": "2026-12-22",
+      "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.31572v1 Announce Type: new Abstract: AutoResearch agents increasingly run the experimental loop of recommender-systems research: they implement a method, tune it on validation data and…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.31572",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "5c2936103dda",
+      "date": "2026-12-22",
+      "title": "Models Quote, Code Verifies, Humans Judge: Lessons for AI-Assisted Peer Review",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.31590v1 Announce Type: new Abstract: AI engineering and formal verification share a doctrine: trust a model only where a machine can check it. We test it in AI-assisted peer review, a…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.31590",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "112525612ad3",
+      "date": "2026-12-22",
+      "title": "A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.31614v1 Announce Type: new Abstract: Reasoning models now solve olympiad mathematics, yet their answers can change when a problem is reworded or padded with irrelevant text. The AIMO…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.31614",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "62a3d624d2dd",
+      "date": "2026-12-22",
+      "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.31619v1 Announce Type: new Abstract: Increasing the number of agents in a multi-agent team is a promising new axis for scaling, but most prior attempts have scaled only proprietary models,…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.31619",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "ab94c1a216f0",
+      "date": "2026-12-22",
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.31364",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "42c4d6c67bb7",
+      "date": "2026-12-22",
+      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.31382",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "93c4d2c5cd69",
+      "date": "2026-12-22",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.31455",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "37fd21d374dd",
+      "date": "2026-12-22",
+      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.31466",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "14324a0fa93c",
+      "date": "2026-12-22",
+      "title": "Directed open-endedness: a framework for inhabitable stories",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.31511",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "32f097ffb203",
+      "date": "2026-12-22",
+      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "AI时代的博士生能有多惨？伯克利数学系最近上演了血淋淋的真实案例。 伯克利一数学博士生自个儿花1年多时间证明的数学问题， 被伯克利同系教授带着博士后用ChatGPT Astra一个周末抢先完成，最后还早于博士生10几小时公开发在arXiv。 允悲！ 前情提要，这位教授此前就知道她在研究这个课题，但还是发来邮件，通知她自己打算两周内发论文。 据这名博士生透露，ChatGPT…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518871.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "85451de35d0b",
+      "date": "2026-12-22",
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "category": "release",
+      "source": "量子位",
+      "summary": "12月22日，Physical AI 基础设施平台公司厘清智能发布 Litchi World 白皮书，介绍其面向机器人训练与评估的多尺度物理仿真平台。Litchi World 由编程智能体（Coding Agent）参与构建训练环境、扩展物理机制，以人的观察与反馈确定建模方向，通过真实测量校准模型，并以独立的真机试验检验训练结果。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518852.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "7f4587aef4ed",
+      "date": "2026-12-22",
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "果然啊，只要大脑好，形态和场景都不是问题…… 什么双足结构和五指灵巧手压根用不上。 靠一颗足够泛化的通用模型大脑，加上一副轻巧灵活的身体—— 如今的小机器人就能把酒店、康养、文旅这些难搞的 生活服务场景 统统梭哈！！！ 一套自研夹爪、可选配的三指灵巧手，再加上底部轮式底盘，就能实现灵活移动与双臂协同操作，干活一点不含糊：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518834.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "73f982d56e57",
+      "date": "2026-12-22",
+      "title": "腾势Z9S预售，迪迪虾也要上车了",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "30多万元的纯电轿车，续航已经开始奔着1100km去了—— 腾势Z9S正式开启预售，共推出三款车型，分别为闪充尊荣型、闪充旗舰型和易三方闪充性能型，预售价31.98万—38.98万元。 作为腾势9系的新成员，Z9S延续了腾势Z的高性能技术路线，同时把产品重点放在了豪华舒适、长续航和智能化体验上。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518830.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "f4f037e9eab2",
+      "date": "2026-12-22",
+      "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "12 月 17 日下午，2026 火山引擎 FORCE 原动力大会的多模态 AI 应用论坛，将讨论重心聚焦于智能内容生产、生成式直播、实时多模态传输与交互等核心应用场景。字节跳动视频架构负责人王悦在论坛上发表了题为《模型之上：视频 AI 的技术演进》的演讲，为行业下一阶段的技术演进划出了一条清晰的分界线： 模型决定智能的上限，多模态能力决定 AI 落地的边界…",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "91d558a089a8",
+      "date": "2026-12-22",
+      "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，分别强化复杂编程/视觉理解与日常开发能力，API 定价不变，Sonnet 5.6 成免费版默认模型；但同步强化的安全机制导致部分合理研究场景被误拦截。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/v697jzVFC2VAusJpOJRf?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "272597df1d7f",
+      "date": "2026-12-22",
+      "title": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "海光信息技术股份有限公司（以下简称“海光”）持续推进 CPU+DCU 双轮布局，并与龙蜥社区围绕处理器适配、内核优化和 AI 推理开展合作。海光生态发展部总经理、龙蜥社区副理事长郑臣明在接受 InfoQ 采访时表示，双方的合作已从早期的架构适配和基础功能验证，逐步深入到真实 AI 负载下的系统级优化。与此同时，Agent…",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "d79d153617dc",
       "date": "2026-12-22",
@@ -587,300 +879,6 @@
       "link": "https://www.qbitai.com/2026/12/518072.html",
       "auto": true,
       "sourceId": "qbitai"
-    },
-    {
-      "id": "73c90c7e7fe9",
-      "date": "2026-12-20",
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "克雷西 整理自 凹非寺 “AI将在2027年迎来10倍加速。” 刚刚，硅谷顶级独立风投人 Elad Gil 扔出一篇重磅长文，抛出了这个极具冲击力的判断。 作为硅谷最敏锐的“独角兽捕手”之一，Elad Gil的过往战绩相当彪悍。 他不仅在早期 精准押中了OpenAI、Perplexity、Cognition等当红AI巨头…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518024.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "da86a67d4c64",
-      "date": "2026-12-20",
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-      "category": "tool",
-      "source": "量子位",
-      "summary": "编辑部 整理自 MEET2027 科学智能（AI4S）正在成为人工智能赋能科技创新的重要方向。 随着“人工智能+”行动的深入推进，人工智能与科学技术的融合不断深化。从数理化、天地生等基础学科，到高端科学仪器与复杂实验，AI正在逐步进入科学研究的核心环节，推动科研范式发生深刻变化。 AI与科研的结合，正在从单一工具辅助走向覆盖科研全流程的智能化协同。 在MEET2027智能未来大会上，…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518027.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "c172c44b4b77",
-      "date": "2026-12-20",
-      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "知道问界卖得火，没想到已经火到这个程度……4S店客流大时销售应接不暇，展厅里已经开始用机器人分担接待了。 本以为这些机器人就是给展厅添点科技感，没想到它们一口气承担了 迎宾、引导和车型讲解 一系列工作，让展厅节奏更顺、人气更聚，车卖得更起劲了。 要知道， 汽车4S店…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518025.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "eca08276c50a",
-      "date": "2026-12-20",
-      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "从五个层面观察 2026： 资本层 ，AI 企业进入公开市场，增长质量和资本投入效率接受持续检验； 技术层， 竞争重点从接入模型 API 转向 Agent 工程化； 应用层， 项目交付效果开始分化； 人才层 ，FDE 与“AI × 业务”复合型人才成为连接件； 运营层， 评价标准从调用量转向投入产出比。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "fe85966f4a73",
-      "date": "2026-12-20",
-      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "97ebb147f2c4",
-      "date": "2026-12-19",
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "从人类智力的巅峰到人类创造力的疆域，AI正一路高歌猛进。 在探索宇宙底层规律的数学界，悬而未决百余年的猜想被Claude摘获；在构筑万物的代码世界里，程序员安身立命之物正被AI大规模接管；连集技术、审美与想象力于一身的第九艺术，也感受到了前所未有的冲击，强如冯骥亦难掩焦虑。 然而，一个「从清华数学系退学，转码后创业做游戏」的人却告诉我，他觉得这是个好事儿。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518011.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "b02263a62ba6",
-      "date": "2026-12-19",
-      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "万万没想到， 程序员还没来得及转行学汽修，AI已经先学会了…… 爽玩GPT-6.3 Astra的过程中，有海外网友把一段汽车异响录音扔给了它。 仅凭汽车发出的异响，GPT-6.3 Astra就判断出故障源于外侧等速万向节磨损。 视频来源 完事儿GPT-6.3 Astra还手搓了一个交互式3D模型，把零件怎么坏的、为什么会发出这种声音，都给演示了一遍。 这位网友…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518009.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "bdd126b079ee",
-      "date": "2026-12-19",
-      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "「我原本可以靠Mythos大赚特赚、碾压竞争对手，但Anthropic选择了不这么做。」 至少，Dario他自己是这么说的。 就在刚刚，Anthropic CEO Dario接受了著名科技博主Cleo Abram长达一小时的专访，谈及Anthropic的竞争策略、下一代模型研发进展，以及近期备受关注的AI破解密码学事件。 △ 《Big New Announcement with…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517999.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "77b5c04d8400",
-      "date": "2026-12-19",
-      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "在医疗健康与生命科学领域评估 Agentic AI 供应商，需要在技术创新与监管要求之间取得平衡。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "f74b88956ee7",
-      "date": "2026-12-19",
-      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "月末结账已成为检验 AI 在财务领域实际应用成效的试金石。Snowflake Expedition 2026 第三天的议程专为 CFO 及其财务团队打造，多位财务领导者分享了如何将 AI 融入财务团队的核心工作，包括财务结账、差异分析、滚动预测、内部控制测试以及税务计提。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "d053a94b63fd",
-      "date": "2026-12-19",
-      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "编辑部 整理自MEET2027 从预测蛋白质结构，到从头设计蛋白质，再到赋予分子特定的功能，AI在生命科学领域正在迎来一次关键跃迁。 人类能否根据自己的需求，快速设计出具有相应功能的分子？ 在量子位MEET2027智能未来大会上， 分子之心高级副总裁张德强 发表演讲，分享了AI蛋白质设计在创新药研发、合成生物学等领域的最新进展。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517993.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "6266b9df85f2",
-      "date": "2026-12-19",
-      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "菲尔兹奖得主也开始用AI写论文了，一天发了189页数学论文。 然而里面的内容，可能还没有人类能完全理解…… 最新消息，2014年菲尔兹奖得主、普林斯顿大学数学教授Manjul Bhargava一天内接连上传了三篇由Claude Fable和ChatGPT辅助完成的数学论文。 研究的都是他当年摘得菲尔兹奖的数学领域。 但这次，这三篇论文的「人类理解程度」一栏，却全都标注上了「Some…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517995.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "1759a95e5e6b",
-      "date": "2026-12-19",
-      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-      "category": "release",
-      "source": "量子位",
-      "summary": "一觉睡醒，又有新的元素周期表要背了😭。 刚刚，谷歌发布 Gemini Helium （氦） ，又是个新Flash模型 。距离上一代Gemini 4 Hydrogen （氢） 发布，才过去一个多月…… 定位方面，Helium接棒Hydrogen，主打高并发、低延迟、高性价比。 在默认思考档位下，Helium的智能水平直接追平上一代满血版，同时 输出Token减少超过40%…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/517989.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "2bfdd1940a00",
-      "date": "2026-12-19",
-      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "7937d54a3be5",
-      "date": "2026-12-18",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "82e2ef08ecd1",
-      "date": "2026-12-18",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "d0c14dbf5a76",
-      "date": "2026-12-18",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/qodo",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "d89c0cd582d7",
-      "date": "2026-12-18",
-      "title": "From better models to faster inference with Etched",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "d7e1ba763c15",
-      "date": "2026-12-18",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "3aeade938fba",
-      "date": "2026-12-18",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "auto": true,
-      "sourceId": "openai"
     }
   ]
 }
