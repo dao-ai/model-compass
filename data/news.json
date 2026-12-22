@@ -1,5 +1,34 @@
 [
   {
+    "id": "n-2026-12-16-agent-race",
+    "date": "2026-12-16",
+    "title": "个人 Agent 一周三连发：谷歌 Gemini Agent 免费开四国、Muse 落地印度、NAVER Bird 上线韩国",
+    "category": "release",
+    "source": "Google 博客 / Meta Newsroom / NAVER",
+    "summary": "谷歌 12-15 在美加澳韩免费推送带「Agent」标签页的 Gemini 个人智能体，能代打电话询价、按 Gmail 与日历主动提醒、用 Google Pay 结账；Meta Muse 12-16 进印度，只开 iOS 与 WhatsApp，另配 1,099–10,900 卢比/月四档付费；NAVER Bird 同日上线韩国，靠自有 API 把购物、预订、地图、日历串成一条对话。三家路线不同，抢的都是「替用户把事办完」的入口。",
+    "tags": [
+      "个人 Agent",
+      "Gemini",
+      "Muse",
+      "NAVER"
+    ],
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
+  {
+    "id": "n-2026-12-14-whatsapp-agent",
+    "date": "2026-12-14",
+    "title": "Meta 以政策封禁第三方助手接入 WhatsApp 商业平台，欧盟与巴西启动反垄断审查",
+    "category": "industry",
+    "source": "路透社",
+    "summary": "新规禁止其他公司的通用 AI 助手通过 WhatsApp 商业平台收发消息，Instinct 等个人 Agent 在印度与多数市场失去入口，只在欧洲、巴西、土耳其保留；WhatsApp 在印度有超 5 亿用户，该政策已被欧盟与巴西监管机构盯上，时机正好卡在 Muse 印度上线前。",
+    "tags": [
+      "平台政策",
+      "反垄断",
+      "WhatsApp",
+      "Agent 分发"
+    ]
+  },
+  {
     "id": "n-2026-11-25-gemini",
     "date": "2026-11-25",
     "title": "Gemini 3 系列继续扩散到企业版与 API，长上下文与视频理解成为主打",
