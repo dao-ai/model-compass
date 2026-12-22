@@ -1073,7 +1073,7 @@
     "vendor": "Meta",
     "category": "automation",
     "pricing": "freemium",
-    "summary": "面向消费者的个人 AI 代理，给出目标后自主拆解任务、操作浏览器与表单、代订旅行与购物，付款或发信等敏感动作前会回来征求确认。每个账号配一台隔离的云端虚拟机，关掉 App 后任务仍在后台继续跑。底层由 Muse Wonder 系列模型驱动（更强的 Wonder Full 仅 Muse Code 订阅可用），基础功能免费，另有 Power / Maximum 两档订阅。2026-12 起加速出海：12-10 落地阿联酋（支持阿拉伯语等 40 多种语言，接入 Careem、家乐福、Noon 等本地品牌），12-15 上线印度，并提供 iOS 与 WhatsApp 双入口，Android 稍后。",
+    "summary": "面向消费者的个人 AI 代理，给出目标后自主拆解任务、操作浏览器与表单、代订旅行与购物，付款或发信等敏感动作前会回来征求确认。每个账号配一台隔离的云端虚拟机，关掉 App 后任务仍在后台继续跑。底层由 Muse Wonder 系列模型驱动（更强的 Wonder Full 仅 Muse Code 订阅可用），基础功能免费，另有 Power / Maximum 两档订阅。2026-12 起加速出海：12-10 落地阿联酋（接入 Careem、家乐福、Noon 等本地品牌，支持阿拉伯语等 40 多种语言），12-16 上线印度——首发只有 iOS 与 WhatsApp 两个入口，接入 Zomato、Blinkit、Swiggy、BookMyShow、MakeMyTrip 等本地服务，免费档之外按 token 分四档收费（1,099 至 10,900 卢比/月），Android 稍后；此前已进入欧盟、巴西与海湾多国。12-14 起 Meta 以政策封禁其他通用助手接入 WhatsApp 商业平台，已在欧盟、巴西面临反垄断审查。",
     "features": [
       "云端虚拟机常驻执行",
       "浏览器与表单操作",
@@ -1102,7 +1102,7 @@
     "vendor": "OpenAI",
     "category": "automation",
     "pricing": "paid",
-    "summary": "DevDay 2026 发布的常驻型智能体，由 GPT-6 Astra 驱动。每个 dot 拥有独立云电脑与浏览器，通过插件连接 4000 多款应用，可 24/7 在后台推进调研、任务跟进与日程协调，上下文在 ChatGPT、Slack、Teams 之间同步。目前随 Pro、Business Premium、Enterprise 套餐提供，暂无免费版。",
+    "summary": "DevDay 2026 发布的常驻型智能体，由 GPT-6 Astra 驱动。每个 dot 拥有独立云电脑与浏览器，通过插件连接 4000 多款应用，可 24/7 在后台推进调研、任务跟进与日程协调，上下文在 ChatGPT、Slack、Teams 之间同步。2026-12-02 起向全球 ChatGPT Plus 订阅者开放（此前仅 Pro、Business Premium、Enterprise），并可经用户确认用 ChatGPT Wallet 直接下单付款。",
     "features": [
       "独立云电脑与浏览器",
       "4000+ 应用插件生态",
@@ -2094,5 +2094,124 @@
       "安全合规"
     ],
     "url": "https://www.microsoft.com/en-us/microsoft-365/agent-365"
+  },
+  {
+    "slug": "naver-bird",
+    "name": "NAVER Bird",
+    "vendor": "NAVER",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "2026-12-16 在韩国上线的个人智能体独立 App，用一条对话把 NAVER 生态里的购物、预订、地图、日历、邮件串起来：比价时自动叠加最大可用优惠券、查酒店房态与房价，官方称同类任务速度可达其他 Agent 的约 8 倍；还能从孩子的学校通知里提取要点并把要买的用品加进购物车、盯机票价格变化、把电子客票和收据归档。需 19 岁以上实名与手机号认证，付款、预订确认、登录外部网站前必须逐项批准；首发为邀请制，后续逐步接入第三方服务。",
+    "features": [
+      "NAVER 自有服务直连 API",
+      "比价自动叠加优惠券",
+      "预约后写入日历并规划路线",
+      "学校通知转购物清单",
+      "两个账号的 Agent 互相协调日程",
+      "敏感操作逐项批准"
+    ],
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "个人助理",
+      "日常办事",
+      "韩国",
+      "NAVER"
+    ],
+    "url": "https://www.navercorp.com/en/media/pressReleasesDetail?seq=10035011"
+  },
+  {
+    "slug": "instinct",
+    "name": "Instinct",
+    "vendor": "Spear Street Technology",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "没有独立界面的个人 Agent：它有自己的电话号码、邮箱和云端电脑，用户直接发短信、打电话、发邮件或在 WhatsApp / iMessage 里派活，它再去读邮箱、日历、屏幕和位置，代订机票酒店、退订服务、协调会议、打电话订位。2026-08 邀请制上线，9 月完成 10 亿美元 C 轮、估值 100 亿美元，平台年化 GMV 已超 10 亿美元；基础使用免费，收入靠交易分成而非广告。12-14 起 Meta 限制第三方助手接入 WhatsApp 商业平台，Instinct 只在欧洲、巴西、土耳其保留 WhatsApp 入口。",
+    "features": [
+      "专属电话 / 邮箱 / 云电脑",
+      "短信电话邮件都能派活",
+      "代打电话与候补登记",
+      "Concierge 管家式服务",
+      "跨 Agent 协调事务",
+      "交易分成替代订阅"
+    ],
+    "platforms": [
+      "iMessage",
+      "SMS",
+      "WhatsApp",
+      "Email",
+      "Web"
+    ],
+    "releaseDate": "2026-08",
+    "tags": [
+      "个人助理",
+      "无界面",
+      "常驻 Agent",
+      "美国"
+    ],
+    "url": "https://instinct.com"
+  },
+  {
+    "slug": "claude-managed-agents",
+    "name": "Claude Managed Agents",
+    "vendor": "Anthropic",
+    "category": "automation",
+    "pricing": "api",
+    "summary": "把「跑 Agent 的那套活儿」做成托管服务：Anthropic 管 Agent 循环、沙箱、会话状态与记忆，工具和代码仍跑在客户自己的 AWS 账号里。2026-12-01 起在 Amazon Bedrock 公测，覆盖北美、南美、欧洲、亚太 14 个区域，用 IAM 控权、CloudTrail 审计，数据不交给 Anthropic；同一套 API 还在 Claude Platform on AWS 测试、在 Google Cloud 提供，另有私有测试的自托管版。除模型用量外，按会话加收每小时 $0.08。适合跑几小时的遗留系统迁移、安全事件处置、审计取证等长任务。",
+    "features": [
+      "托管 Agent 循环与会话状态",
+      "工具在自有 AWS 账号内执行",
+      "IAM 权限与 CloudTrail 审计",
+      "多 Agent 编排 + 自动评分返工",
+      "Vault 隔离密钥",
+      "按会话小时计费"
+    ],
+    "platforms": [
+      "API",
+      "Amazon Bedrock",
+      "AWS",
+      "Google Cloud"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "企业",
+      "Agent 基础设施",
+      "长任务",
+      "Anthropic"
+    ],
+    "url": "https://claude.com/platform/claude-managed-agents"
+  },
+  {
+    "slug": "supernori",
+    "name": "SuperNori",
+    "vendor": "Nori",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "面向家庭而非个人的 Agent：2026-12-08 随 Nori Family Hub 上线，用一份共享上下文管全家的事——按人数、口味和过敏史排一周晚餐，把采购清单直接发到 Instacart；自带云浏览器和邮箱，可代打电话订位、经批准后下单，并把学校表单、病历、账单、行程收进家庭资料库，照片和文档能一键变日程与待办。日历、任务、备餐等基础功能免费，SuperNori 订阅 $59.99/年，浏览器、通话、邮件代写等进阶包另售或 $6.79/月；不用买智能屏，手机 App 与网页端下月起开放。",
+    "features": [
+      "全家共享上下文",
+      "按口味与过敏排一周备餐",
+      "自带云浏览器与邮箱",
+      "代打电话订位",
+      "家庭资料库归档",
+      "照片文档转日程任务"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "智能屏"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "家庭",
+      "个人助理",
+      "订阅制",
+      "美国"
+    ],
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
   }
 ]
