@@ -1,5 +1,205 @@
 [
   {
+    "slug": "qwen3-5-4b",
+    "name": "Qwen3.5-4B",
+    "vendor": "阿里云",
+    "type": "multimodal",
+    "openness": "open",
+    "context": 262144,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-03",
+    "updated": "2026-12",
+    "tags": [
+      "开源",
+      "Apache 2.0",
+      "小模型",
+      "端侧",
+      "具身评测"
+    ],
+    "summary": "Qwen3.5 系列 2026 年 3 月开源的小尺寸原生多模态稠密模型，4B 参数、262K 原生上下文（YaRN 可扩展至约 1M）、Apache 2.0 许可，同时提供 Base 检查点。采用 Gated DeltaNet 与门控注意力 3:1 混合架构（8×(3×DeltaNet→FFN→1×Attention→FFN)），支持文本/图像/视频输入、201 种语言与多词元预测训练，定位轻量级 Agent 与端侧多模态基座。在紫东太初 ZDTaichu5.1-4B 的 PyRUA With-VLA 具身评测中作为 4B 开源同尺寸对照，三项仿真成功率均明显落后于同尺寸的 ZDTaichu5.1-4B。",
+    "strengths": [
+      "4B 原生多模态",
+      "262K 上下文",
+      "Apache 2.0 可商用",
+      "端侧轻量 Agent 基座"
+    ],
+    "url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+    "benchmarks": [
+      {
+        "name": "LIBERO-PRO 单臂操作",
+        "score": 13.5,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（同尺寸 4B 对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "RoboTwin 2.0 双臂协作",
+        "score": 14,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（同尺寸 4B 对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "RoboCasa365 家居任务",
+        "score": 26.8,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（同尺寸 4B 对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "qwen3-5-27b",
+    "name": "Qwen3.5-27B",
+    "vendor": "阿里云",
+    "type": "multimodal",
+    "openness": "open",
+    "context": 262144,
+    "priceIn": "$0.086 / 百万 tokens（百炼，输入 ≤128K）",
+    "priceOut": "$0.688 / 百万 tokens（百炼，输入 ≤128K）",
+    "releaseDate": "2026-02",
+    "updated": "2026-12",
+    "tags": [
+      "开源",
+      "Apache 2.0",
+      "多模态",
+      "长上下文",
+      "具身评测"
+    ],
+    "summary": "Qwen3.5 系列 2026 年 2 月 24 日发布的 27B 原生视觉语言 Dense 模型，融合 Gated DeltaNet 线性注意力与门控注意力，262K 原生上下文（YaRN 可扩展至 1M），Apache 2.0 许可，支持文本/图像/视频输入与 Function Calling。官方称综合能力接近 Qwen3.5-122B-A10B，是同期中等尺寸里的高精度开源选择。在紫东太初 ZDTaichu5.1-4B 的 PyRUA With-VLA 具身评测中作为 27B 开源对照，三项仿真成功率均低于 4B 的 ZDTaichu5.1-4B。",
+    "strengths": [
+      "27B Dense 原生多模态",
+      "262K 上下文",
+      "Apache 2.0",
+      "OCR 与空间感知"
+    ],
+    "url": "https://www.alibabacloud.com/help/zh/model-studio/qwen3-5-27b",
+    "benchmarks": [
+      {
+        "name": "LIBERO-PRO 单臂操作",
+        "score": 38.1,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（27B 开源对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "RoboTwin 2.0 双臂协作",
+        "score": 20.8,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（27B 开源对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "RoboCasa365 家居任务",
+        "score": 32,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（27B 开源对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "qwen3-8-flash-next",
+    "name": "Qwen3.8-Flash-Next",
+    "vendor": "阿里云",
+    "type": "multimodal",
+    "openness": "open",
+    "context": 262144,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-08",
+    "updated": "2026-12",
+    "tags": [
+      "开源",
+      "MoE",
+      "性价比",
+      "长上下文",
+      "具身评测"
+    ],
+    "summary": "阿里千问 2026 年 8 月 26 日发布并开源权重的实验性多模态 MoE 模型，作为 Qwen4 架构的先导预览：主模型 125B + 51B N-gram Embedding，每 token 激活 6B，采用 GDN + Qwen Sparse Attention（QSA）混合注意力、门控残差与 Muon 优化器，原生 262K 上下文、YaRN 可扩展至 1M。训练开销约为 Qwen3.7-Plus 的 1/9，编码与办公任务更强；默认 1M 上下文并内置官方工具的生产版本以 Qwen3.8-Flash 名称在千问AI平台提供服务（¥0.8 / 百万输入 tokens、¥2.7 / 百万输出 tokens，与库中既有 qwen3-8-flash 条目对应）。在 ZDTaichu5.1-4B 的 PyRUA With-VLA 具身评测中三项成绩仅次于 GPT-6 Astra 与 ZDTaichu5.1-4B 的 LIBERO-PRO。",
+    "strengths": [
+      "GDN+QSA 新架构",
+      "6B 激活的 125B MoE",
+      "训练成本降约 9 成",
+      "1M 上下文扩展"
+    ],
+    "url": "https://qwen.ai/blog?id=qwen3.8-flash-next",
+    "benchmarks": [
+      {
+        "name": "LIBERO-PRO 单臂操作",
+        "score": 75,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（With VLA 开源对照；生产版为 Qwen3.8-Flash）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "RoboTwin 2.0 双臂协作",
+        "score": 62,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（With VLA 开源对照；生产版为 Qwen3.8-Flash）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "RoboCasa365 家居任务",
+        "score": 37.2,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（With VLA 开源对照；生产版为 Qwen3.8-Flash）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
+    "slug": "deepseek-v4-1-flash-1017",
+    "name": "DeepSeek-V4.1-Flash-1017",
+    "vendor": "深度求索",
+    "type": "multimodal",
+    "openness": "open",
+    "context": 1048576,
+    "priceIn": null,
+    "priceOut": null,
+    "releaseDate": "2026-10",
+    "updated": "2026-12",
+    "tags": [
+      "开源",
+      "MIT",
+      "1M 上下文",
+      "多模态",
+      "具身评测"
+    ],
+    "summary": "DeepSeek 2026 年 10 月 17 日发布的 V4.1-Flash 迭代版（技术报告称「小幅更新」），原生多模态、MIT 许可、1M 上下文；网页端/APP/API 同步切换，仍沿用 deepseek-flash 接口且价格不变。通过自反馈强化学习提升推理、编程、Agent 与视觉基准，同时缩短任务运行时间与输出长度，并开放自研 Search / Fetch API。官方公布 Terminal-Bench 4.0 42.3、DeepSWE v1.1 77.0、HLE (w/o tools) 42.6、Apex Bench v1.1 72.1。在 ZDTaichu5.1-4B 的 PyRUA With-VLA 具身评测中拿到 RoboCasa365 47.10%，是开源对照里该项最高。",
+    "strengths": [
+      "MIT 开放权重",
+      "1M 上下文",
+      "性能-费用帕累托改进",
+      "自反馈 RL 项目构建"
+    ],
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "benchmarks": [
+      {
+        "name": "LIBERO-PRO 单臂操作",
+        "score": 70.5,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（MIT 开源对照；RoboCasa365 47.10% 为开源对照最高）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "RoboTwin 2.0 双臂协作",
+        "score": 57.6,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（MIT 开源对照；RoboCasa365 47.10% 为开源对照最高）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "RoboCasa365 家居任务",
+        "score": 47.1,
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（MIT 开源对照；RoboCasa365 47.10% 为开源对照最高）",
+        "asOf": "2026-12"
+      }
+    ]
+  },
+  {
     "slug": "gpt-ada",
     "name": "GPT-Ada",
     "vendor": "OpenAI",

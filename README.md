@@ -51,7 +51,7 @@ components/
   compare-board.tsx / model-matrix.tsx / peer-strip.tsx   对比面板与竞品条
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
-  models.json        102 个模型（价格、上下文、标签；带出处的跑分）
+  models.json        106 个模型（价格、上下文、标签；带出处的跑分）
   agents.json        158 个 Agent / AI 工具产品（含四级形态标签）
   mcp-servers.json   25 个 MCP 服务（元数据取自官方 MCP Registry，2026-12 查询）
   skills.json        20 个热门 Agent Skills（官方 + 社区高星，2026-12-18 核对；Stars 每周一自动刷新）
@@ -203,7 +203,7 @@ npm run collect && npm run build                     # 正式采集并重建
 ## 下一步（可选）
 
 - 接更多厂商 changelog 源，扩大自动资讯覆盖；4 个停用源里有 2 个因反爬需自建 RSSHub 路由
-- 模型数据刷新：**20/102** 个模型 `updated` 停在 2025 年，**56/102** 有带出处的跑分（image / video / audio / code / embedding 五类暂无统一基准）
+- 模型数据刷新：**20/106** 个模型 `updated` 停在 2025 年，**60/106** 有带出处的跑分（image / video / audio / code / embedding 五类暂无统一基准）
 - 2 个 Agent 的 `releaseDate` 只写了年份（`xiezuocat: 2020`、`ibiling: 2023`），格式待统一
 - 采集调度实测常有延迟 / 漏跑，可继续观察稳定性；翻译 API 未配置时新增英文条目会回落显示原文
 - 搜索换 Fuse.js 或 Meilisearch，支持模糊与拼音
