@@ -52,7 +52,7 @@ components/
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
   models.json        102 个模型（价格、上下文、标签；带出处的跑分）
-  agents.json        103 个 Agent 产品
+  agents.json        121 个 Agent 产品
   mcp-servers.json   25 个 MCP 服务（元数据取自官方 MCP Registry，2026-12 查询）
   skills.json        20 个热门 Agent Skills（官方 + 社区高星，2026-12-18 核对；Stars 每周一自动刷新）
   news.json          人工资讯条目
@@ -182,6 +182,7 @@ npm run collect && npm run build                     # 正式采集并重建
 - 12 月下旬再补 3 个模型：GPT-Ada（OpenAI Voyager 计划首个模型）/ ZDTaichu5.1-4B（紫东太初开源具身基座）/ LFM3-1.7B（Liquid AI 端侧 Agent 模型，256K 上下文）
 - 再补 6 个新发布 Agent：Cora（Canva 设计 Agent）/ InfiniteWatch（保险 Agent 间协作）/ Pi Roam（开源自托管智能体 OS）/ Shell（Shopify 商家建站）/ Infinite Agents（金融合规）/ Catch-Up（短视频工作室）
 - 补漏 11 个历史标杆 Agent：Codex / Agentforce / Antigravity / Replit Agent / Bolt.new / v0 / AutoGLM / Jules（12-31 停用）/ ServiceNow AI Agents / Copilot Studio / ChatGPT for Financial Services
+- 再扩 18 个小众与垂直 Agent：Kiro / Amazon Q Developer / 通义灵码 / Sierra / Decagon / Fin / Harvey / Legora / Hebbia / Glean Agents / Atlassian Rovo / Zapier Agents / HubSpot Breeze Agents / Vapi / Synthesia Video Agents / Lindy / RAGFlow / OpenAI AgentKit（Agent Builder 已关停）
 
 ## 下一步（可选）
 
