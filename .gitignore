@@ -16,3 +16,4 @@ preview/
 .workbuddy/
 output/
 工作日志-*.docx
+export_to_knowledge.py
