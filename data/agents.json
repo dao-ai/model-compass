@@ -2459,5 +2459,314 @@
       "自动化"
     ],
     "url": "https://www.catch-up.com/"
+  },
+  {
+    "slug": "codex",
+    "name": "Codex",
+    "vendor": "OpenAI",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "OpenAI 的云端 + 本地编码 Agent：2025-04 先发开源 CLI，5 月推出云端网页版，9 月统一为跨终端、IDE、Web、GitHub 与 ChatGPT iOS 的单一体验并正式 GA，包含在 ChatGPT Plus / Pro / Business / Edu / Enterprise 套餐中。每个云端任务跑在预载仓库的隔离沙箱里，可读写文件、跑测试与 lint、提交更改并开 PR，附终端日志与测试输出作可验证证据；仓库根目录的 AGENTS.md 用来约定导航与测试命令。GPT-5-Codex 专为长时 Agent 编码优化，官方称单个复杂任务可独立跑 7 小时以上；后续补齐 Slack 派活、Codex SDK、GitHub Action 与管理员分析面板。",
+    "features": [
+      "云端隔离沙箱并行处理多任务",
+      "CLI / IDE 扩展 / Web / GitHub / iOS 多端续跑",
+      "AGENTS.md 项目约定",
+      "代码审查与测试迭代",
+      "Slack 委派 + Codex SDK",
+      "工作区管理员监控与策略"
+    ],
+    "platforms": [
+      "Web",
+      "macOS",
+      "Windows",
+      "Linux",
+      "iOS",
+      "API"
+    ],
+    "releaseDate": "2025-04",
+    "tags": [
+      "编码 Agent",
+      "云端沙箱",
+      "OpenAI"
+    ],
+    "url": "https://openai.com/codex/"
+  },
+  {
+    "slug": "agentforce",
+    "name": "Agentforce",
+    "vendor": "Salesforce",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "Salesforce 的企业级自主 Agent 平台：2024-09 发布、10-29 正式 GA，2025-10 升级为 Agentforce 360。核心是 Atlas Reasoning Engine，结合 Data Cloud / Data 360 的统一数据，自主拆解意图、检索数据、制定计划并调用 Flow、Apex、MuleSoft 与 API 执行动作，覆盖客服、销售、营销与商务；首个开箱即用产品是 Agentforce Service Agent，可跨语音、WhatsApp、Messenger 与网页 24/7 处理工单、预约和订单并无缝转人工。管理员用低代码 Agent Builder 以自然语言定义指令与护栏，Einstein Trust Layer 提供零数据留存、审计轨迹与动态接地。360 版新增对话式 Builder、混合推理与 Agent Script、原生 Voice、可观测面板及 Slack 协同。",
+    "features": [
+      "Atlas Reasoning Engine 自主规划执行",
+      "复用 Flow / Apex / MuleSoft 现成动作",
+      "低代码 Agent Builder 与预置 Service Agent",
+      "Einstein Trust Layer 审计与护栏",
+      "混合推理 + Agent Script + Voice",
+      "Slack 人机协同与可观测面板"
+    ],
+    "platforms": [
+      "Web",
+      "Slack",
+      "API"
+    ],
+    "releaseDate": "2024-09",
+    "tags": [
+      "企业 B 端",
+      "CRM",
+      "Agent 平台",
+      "Salesforce"
+    ],
+    "url": "https://www.salesforce.com/news/press-releases/2024/10/29/agentforce-general-availability-announcement/"
+  },
+  {
+    "slug": "antigravity",
+    "name": "Google Antigravity",
+    "vendor": "Google",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "Google 随 Gemini 3 在 2025-11 推出的「Agent 优先」开发平台，个人免费公开预览，支持 macOS / Linux / Windows。除保留 AI IDE 的编辑器视图外，另有专属 Agent Manager：Agent 可同时访问编辑器、终端与浏览器，自主规划并执行端到端软件任务，靠任务列表、实现计划审查与 Artifacts 演练报告建立信任，并用 Gemini 2.5 Computer Use 实际操控浏览器验证结果；模型可切 Gemini 3、Claude Sonnet 4.5 与 GPT-OSS。2026-05 的 Antigravity 2.0 转为独立桌面应用，升级为编排多个自主 Agent 集群的枢纽；10-29 上线插件市场（Skills / MCP / 规则 / Hooks / 子智能体），12 月起在 Auto 模式灰度内置实时安全监督 Agent。Jules 下线后能力并入该平台。",
+    "features": [
+      "Agent 跨编辑器 / 终端 / 浏览器执行",
+      "任务列表、计划审查与演练报告",
+      "多模型可选（Gemini / Claude / GPT-OSS）",
+      "Antigravity 2.0 多智能体集群编排",
+      "插件市场打包 Skills / MCP / Hooks",
+      "Auto 模式灰度实时安全监督"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "releaseDate": "2025-11",
+    "tags": [
+      "编码 Agent",
+      "Agent 优先 IDE",
+      "Google"
+    ],
+    "url": "https://antigravity.google/blog/introducing-google-antigravity"
+  },
+  {
+    "slug": "replit-agent",
+    "name": "Replit Agent",
+    "vendor": "Replit",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "Replit 的 Agent 优先全栈应用构建器，2024-09 首发，此后平台整体围绕 Agent 重构。用户用自然语言描述需求，Agent 直接生成、部署并托管含数据库、认证与集成的完整应用；2025 年的 Agent 3 可在真实浏览器里自行测试并修复问题、连续 autonomous 运行最长约 200 分钟，还能生成其他 Agent 与自动化，并新增 Design Mode 与 Fast Build。2025 年底已接入 30+ 数据/服务连接器与自定义 MCP 服务器，也支持在 ChatGPT 里 @replit 直接建应用。2026 年发布的 Agent 4 引入并行 Agent 与无限画布，团队可同时提交多项需求由 Agent 智能排序执行。Starter 免费档可体验，Core $20/月、Pro $100/月另含额度。",
+    "features": [
+      "一句话生成并部署全栈应用",
+      "浏览器内自测与自动修复",
+      "最长约 200 分钟自主运行",
+      "30+ 连接器与自定义 MCP",
+      "Agent 4 并行 Agent + 无限画布",
+      "iOS / Android 移动端直接建应用"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "releaseDate": "2024-09",
+    "tags": [
+      "编码 Agent",
+      "全栈生成",
+      "Replit"
+    ],
+    "url": "https://replit.com/"
+  },
+  {
+    "slug": "bolt-new",
+    "name": "Bolt.new",
+    "vendor": "StackBlitz",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "StackBlitz 于 2024-10 推出的浏览器内 AI 全栈开发 Agent，底层是自研 WebContainers——在浏览器沙箱里跑真实 Node.js，因此 Agent 不止写代码，还能安装 npm 依赖、启动开发服务器、读终端报错并自行修复，最后从聊天一键部署；上线五个月 ARR 约 4000 万美元。2025-10 的 Bolt v2 改为多代理架构，内置数据库、托管、认证与支付等后端能力，官方称自动调试让错误循环减少 98%、可处理项目规模提升约千倍；2026 年与 Microsoft 合作登陆 Marketplace 并支持部署到 Azure，9 月推出基于开源模型的 Bolt Forge 代理。早期代码以 MIT 开源但仓库 2024-12 后停更，社区维护的 Bolt.diy 可自带任意模型本地部署。",
+    "features": [
+      "WebContainers 浏览器内真实 Node.js",
+      "Agent 控制文件系统 / 终端 / npm",
+      "v2 多代理 + 内置数据库与托管",
+      "自动调试与一键部署",
+      "可从 Figma / GitHub 起步",
+      "社区分支 Bolt.diy 可自托管"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseDate": "2024-10",
+    "tags": [
+      "编码 Agent",
+      "浏览器 IDE",
+      "全栈生成"
+    ],
+    "url": "https://bolt.new/"
+  },
+  {
+    "slug": "v0",
+    "name": "v0",
+    "vendor": "Vercel",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "Vercel 的 AI 应用构建 Agent，2023-10 以 v0.dev 测试版起步（主打自然语言生成 React / Tailwind 前端界面），2025-08 升级为面向所有人的 v0.app：从「提示并修补」转向「描述并交付」，由一队分工 Agent 协作完成网页搜索、读文件、设计灵感、待办与技术拆解、工作检查和集成，负责前端 UI 加后端数据库与逻辑，再直接部署到 Vercel。官方在 2025-08 称已有 300 万用户、每秒生成约 6.5 个应用，日均数十万个 Web 应用由 v0 构建。可免费试用，团队与企业档提供额度与协作控制。",
+    "features": [
+      "多 Agent 分工完成调研 / 规划 / 构建 / 检查",
+      "前端 UI + 后端数据库与逻辑",
+      "网页搜索、截图检查与引用",
+      "Figma / 截图 / 项目导入",
+      "集成 Vercel 托管与第三方 API"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseDate": "2023-10",
+    "tags": [
+      "编码 Agent",
+      "UI 生成",
+      "Vercel"
+    ],
+    "url": "https://v0.app/"
+  },
+  {
+    "slug": "autoglm",
+    "name": "AutoGLM",
+    "vendor": "智谱",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "智谱的手机 / 电脑操作 Agent，2024-10-25 发布时被业内视为全球首个具备 Phone Use 能力的 AI Agent：把自然语言拆成可回放的屏幕操作步骤，处理弹窗、广告与网络波动，11 月发出首个由 AI 纯靠看屏点击完成的手机红包，并在 OpenDay 演示跨 App 超过 50 步长任务与网页「无人驾驶」。2025 年推出 AutoGLM 2.0，改用与真实手机隔离的云端虚拟手机，提出 MobileRL / ComputerRL / AgentRL 算法在上千虚拟设备上强化学习；同期还发布桌面操作产品 GLM-PC。随后以 MIT 开源核心模型、Apache-2.0 开源代码与工具链（Open-AutoGLM），附覆盖 50+ 高频中文 App 的 Demo 与 Android 适配层。",
+    "features": [
+      "看屏理解并跨 App 执行长步骤操作",
+      "云端隔离虚拟手机",
+      "MobileRL / ComputerRL / AgentRL 训练",
+      "50+ 高频中文 App Demo",
+      "核心模型 MIT、代码 Apache-2.0 开源",
+      "同期推出桌面端 GLM-PC"
+    ],
+    "platforms": [
+      "Android",
+      "Web",
+      "API"
+    ],
+    "releaseDate": "2024-10",
+    "tags": [
+      "Phone Use",
+      "桌面操作",
+      "开源",
+      "国产"
+    ],
+    "url": "https://www.zhipuai.cn/zh/research/145"
+  },
+  {
+    "slug": "jules",
+    "name": "Jules",
+    "vendor": "Google",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "Google Labs 的异步云端编程 Agent，2024-12 推出：从 GitHub Issue 接单，先给出分步计划供审阅，再在隔离的 Google Cloud 虚拟机里改代码、跑测试、迭代修错并开 PR，CI 失败还会读取日志继续修；支持并行多任务、定时任务、仓库记忆，以及 REST API、Jules Tools CLI 与 Slack / Linear / Jira 接入。计费走 Google One AI 订阅（个人 Pro 档含在 Google AI Pro 中）。已宣布停用：2026-10-29 官方通知为统一 agentic coding 产品线，11-11 起停止新会话转为只读，2026-12-31 完全下线，经验并入 Google Antigravity；可用 Jules Tools CLI 导出设置、定时任务、记忆与全部会话记录。",
+    "features": [
+      "接 GitHub Issue 异步云端执行",
+      "先出计划供审阅再动代码",
+      "隔离虚拟机内跑测试与自修",
+      "定时任务、仓库记忆与 REST API",
+      "2026-11-11 起只读、12-31 停用",
+      "CLI 可导出完整会话与配置"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "releaseDate": "2024-12",
+    "tags": [
+      "编码 Agent",
+      "异步云端",
+      "即将停用",
+      "Google"
+    ],
+    "url": "https://jules.google/docs/changelog/2026-10-29"
+  },
+  {
+    "slug": "servicenow-ai-agents",
+    "name": "ServiceNow AI Agents",
+    "vendor": "ServiceNow",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "ServiceNow 基于 Now Platform 的企业工作流 Agent 体系，从 2023-09 的 Now Assist 生成式能力演进而来：2025 年初推出无代码 AI Agent Studio，用自然语言定义 Agent 的角色、工具与适用场景；AI Agent Orchestrator 负责调度跨系统、跨任务的 Agent 团队，Workflow Data Fabric 连接企业数据源。2025-03 与 NVIDIA 合作发布首批电信行业 Agent，覆盖网络修复、故障处理与账单异常解释，随 Yokohama 版本向电信客户开放；5 月再补 Control Tower（统一监控治理）与 AI Agent Fabric（兼容 MCP / A2A 的跨 Agent 通信）。定价偏价值驱动，据其 CFO 公开表述，客户拿约 90% 增量价值、ServiceNow 留约 10%，同时 Now Assist 以 Pro Plus 套餐形式提价销售。",
+    "features": [
+      "无代码 AI Agent Studio 定义角色与工具",
+      "AI Agent Orchestrator 跨系统编排",
+      "ITSM / CSM / 电信等行业预置 Agent",
+      "Control Tower 统一监控与治理",
+      "AI Agent Fabric 兼容 MCP / A2A",
+      "按价值增量分成 + Pro Plus 订阅"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "releaseDate": "2025",
+    "tags": [
+      "企业 B 端",
+      "工作流自动化",
+      "ITSM",
+      "ServiceNow"
+    ],
+    "url": "https://www.servicenow.com/products/ai-agents.html"
+  },
+  {
+    "slug": "copilot-studio",
+    "name": "Microsoft Copilot Studio",
+    "vendor": "Microsoft",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "微软的企业 Agent 构建与治理平台（前称 Power Virtual Agents），2023 Ignite 首次亮相，2024-11 推出 Autonomous agents 与 agent library 预览，让 Agent 不再只靠对话触发，而能由数据变化、邮件到达等事件在后台自主运行并动态规划流程。2025 Build 补上多智能体协同编排，可把 M365 Agent Builder、Azure AI Foundry Agents Service 与 Microsoft Fabric 建的 Agent 组成团队处理跨系统任务；同期开放 Computer use 桌面与网页操作（Frontier 计划），以及预置员工自助、IT 服务台、财务、HR 等 Agent 库，发布到 M365 Copilot、Teams、Web 与移动应用。Entra Agent ID 与 Purview 提供身份与数据保护。",
+    "features": [
+      "低代码构建 + 预置业务 Agent 库",
+      "事件 / 数据变化触发后台自主运行",
+      "多智能体编排（跨 M365 / Azure / Fabric）",
+      "Computer use 操作桌面与网页",
+      "发布到 Teams / M365 Copilot / Web",
+      "Entra Agent ID 与 Purview 治理"
+    ],
+    "platforms": [
+      "Web",
+      "Microsoft Teams",
+      "API"
+    ],
+    "releaseDate": "2023",
+    "tags": [
+      "企业 B 端",
+      "Agent 平台",
+      "Microsoft"
+    ],
+    "url": "https://copilotstudio.microsoft.com/"
+  },
+  {
+    "slug": "chatgpt-financial-services",
+    "name": "ChatGPT for Financial Services",
+    "vendor": "OpenAI",
+    "category": "research",
+    "pricing": "paid",
+    "summary": "OpenAI 2026-09 推出的金融机构专属 ChatGPT，12-22 换装 GPT-6.3 Astra 并大改：56 项内部投行任务平均得分 50.9%（Claude Fable 5.2 为 46.8%），单任务成本约低 70%。金融搜索索引复用 ChatGPT 网页搜索底座，在用户检索前预解析长文档与脚注；新增 Company Screeners（自然语言筛公司并附财务披露引用）、邮件端条款清单对比、财报电话会音文跳转，Excel / Word / PowerPoint 插件打通会话历史与记忆。数据集在 Daloopa、PitchBook、LSEG News、Quartr 等之外新增 LSEG I/B/E/S 一致预期与 Grata 非上市公司档案，Datasite 经 MCP 接入尽调室。面向银行、资管与投资机构，经 ChatGPT Enterprise 申请开通，支持区域数据存储与隔离工作空间。",
+    "features": [
+      "GPT-6.3 Astra 金融推理与预解析搜索索引",
+      "Company Screeners 条件选股带引用",
+      "条款清单邮件对比与电话会音文同步",
+      "Office 插件共享会话与记忆",
+      "LSEG 一致预期 / Grata 非上市数据",
+      "企业级权限、审计与数据驻留"
+    ],
+    "platforms": [
+      "Web",
+      "macOS",
+      "Windows"
+    ],
+    "releaseDate": "2026-09",
+    "tags": [
+      "金融投研",
+      "企业 B 端",
+      "垂直 Agent",
+      "OpenAI"
+    ],
+    "url": "https://openai.com/index/chatgpt-financial-services-updates/"
   }
 ]
