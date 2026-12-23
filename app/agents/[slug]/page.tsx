@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ExternalLink } from "lucide-react";
-import { agentsVerifiedAt, categoryLabels, pricingLabels } from "@/data/agents";
+import { agentsVerifiedAt, categoryLabels, kindLabels, kindNotes, pricingLabels } from "@/data/agents";
 import { getAgent, getAgents } from "@/lib/store";
 import { AgentCard } from "@/components/agent-card";
 import { Tag } from "@/components/model-card";
@@ -20,7 +20,7 @@ export async function generateMetadata({
   if (!agent) return { title: "产品不存在" };
   return {
     title: `${agent.name}（${agent.vendor}）`,
-    description: `${categoryLabels[agent.category]} · ${pricingLabels[agent.pricing]}：${agent.summary}`,
+    description: `${categoryLabels[agent.category]} · ${kindLabels[agent.kind]} · ${pricingLabels[agent.pricing]}：${agent.summary}`,
   };
 }
 
@@ -55,7 +55,7 @@ export default async function AgentDetailPage({
           </h1>
           <p className="mt-1.5 text-note text-muted">
             {agent.vendor} · {categoryLabels[agent.category]} ·{" "}
-            {pricingLabels[agent.pricing]}
+            {kindLabels[agent.kind]} · {pricingLabels[agent.pricing]}
           </p>
 
           <p className="mt-6 max-w-2xl text-body leading-[1.8] text-fg/85">
@@ -94,6 +94,7 @@ export default async function AgentDetailPage({
               {[
                 { label: "厂商", value: agent.vendor },
                 { label: "场景", value: categoryLabels[agent.category] },
+                { label: "形态", value: kindLabels[agent.kind] },
                 { label: "付费", value: pricingLabels[agent.pricing] },
                 { label: "平台", value: agent.platforms.join(" / ") },
                 { label: "上线", value: agent.releaseDate },
@@ -116,6 +117,9 @@ export default async function AgentDetailPage({
             访问官网 <ExternalLink className="h-3.5 w-3.5" />
           </a>
 
+          <p className="px-1 text-label leading-relaxed text-dim">
+            {kindLabels[agent.kind]}：{kindNotes[agent.kind]}
+          </p>
           <p className="px-1 text-label leading-relaxed text-dim">
             产品形态与功能持续迭代，本页信息按公开资料整理，请以官网为准。
           </p>

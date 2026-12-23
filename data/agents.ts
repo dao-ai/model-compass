@@ -35,3 +35,23 @@ export const pricingLabels: Record<AgentProduct["pricing"], string> = {
 export const agentCategoryOptions = Object.entries(categoryLabels).map(
   ([value, label]) => ({ value: value as AgentProduct["category"], label }),
 );
+
+/** 产品形态四级口径：场景回答「干什么」，形态回答「谁在主导流程」 */
+export const kindLabels: Record<AgentProduct["kind"], string> = {
+  agent: "自主 Agent",
+  platform: "Agent 平台 / 编排",
+  framework: "开发框架 / SDK",
+  tool: "AI 工具 / 助手",
+};
+
+/** 形态判定说明，详情页直接展示，方便区分工具与 Agent */
+export const kindNotes: Record<AgentProduct["kind"], string> = {
+  agent: "给目标即可自主规划、多步执行、调用工具并交付结果，人在关键节点验收。",
+  platform: "用于搭建、编排、部署或治理 Agent 与工作流；本身不直接替你完成某一类具体业务。",
+  framework: "供开发者写代码构建 Agent 的开源库、运行时或协议栈，需要二次开发。",
+  tool: "单步或短链生成、编辑、问答与补全，每一步由人发起和把控，不构成自主闭环。",
+};
+
+export const kindOptions = Object.entries(kindLabels).map(
+  ([value, label]) => ({ value: value as AgentProduct["kind"], label }),
+);

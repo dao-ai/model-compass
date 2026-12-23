@@ -4,7 +4,7 @@ import { AgentsExplorer } from "@/components/agents-explorer";
 
 export const metadata = {
   title: "Agent 库",
-  description: "按场景查找可直接使用的 AI Agent 与工具：对话助手、编程开发、研究检索、图像、视频、语音、办公协同、自动化工作流。",
+  description: "按场景与产品形态查找可直接使用的 AI Agent 与工具：自主 Agent、Agent 平台 / 编排、开发框架 / SDK、AI 工具 / 助手。",
 };
 
 export default async function AgentsPage() {
@@ -16,8 +16,10 @@ export default async function AgentsPage() {
           Agent 与工具
         </h1>
         <p className="mt-3 text-note leading-relaxed text-muted">
-          这里收的是「能直接用的产品」，不是基座模型。按场景筛选，看清它的定位、
-          付费方式和常见用法，再决定要不要接进你的流程。
+          这里收的是「能直接用的产品」，不是基座模型。除了按场景筛选，还按产品形态区分
+          <span className="text-fg">自主 Agent</span>、<span className="text-fg">Agent 平台 / 编排</span>、
+          <span className="text-fg">开发框架 / SDK</span> 与 <span className="text-fg">AI 工具 / 助手</span>——
+          看清谁在主导流程，再决定要不要接进你的工作流。
         </p>
       </div>
 

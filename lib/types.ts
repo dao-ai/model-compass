@@ -54,6 +54,9 @@ export type AgentCategory =
   | "research"
   | "office";
 
+/** 产品形态：区分自主 Agent 与其邻近的编排平台、开发框架、AI 工具 */
+export type AgentKind = "agent" | "platform" | "framework" | "tool";
+
 export type Pricing = "free" | "freemium" | "paid" | "api";
 
 export interface AgentProduct {
@@ -61,6 +64,7 @@ export interface AgentProduct {
   name: string;
   vendor: string;
   category: AgentCategory;
+  kind: AgentKind;
   pricing: Pricing;
   summary: string;
   features: string[];

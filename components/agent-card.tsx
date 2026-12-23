@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { AgentProduct } from "@/lib/types";
-import { categoryLabels, pricingLabels } from "@/data/agents";
+import { categoryLabels, kindLabels, pricingLabels } from "@/data/agents";
 import { Tag } from "@/components/model-card";
 
 export function AgentCard({ agent }: { agent: AgentProduct }) {
@@ -16,7 +16,7 @@ export function AgentCard({ agent }: { agent: AgentProduct }) {
             {agent.name}
           </div>
           <div className="mt-0.5 text-label text-muted">
-            {agent.vendor} · {categoryLabels[agent.category]}
+            {agent.vendor} · {categoryLabels[agent.category]} · {kindLabels[agent.kind]}
           </div>
         </div>
         <span className="shrink-0 rounded-full border border-brand/25 bg-brand/10 px-2 py-0.5 text-caption text-brand">

@@ -27,7 +27,7 @@ app/
   page.tsx                首页：Hero / 搜索 / 新增模型时间曲线 / 模型速览 / Agent / 对比入口 / 动态 / 数据说明
   models/page.tsx         模型库（筛选 + 搜索 + 排序，客户端交互）
   models/[slug]/page.tsx  模型详情（SSG：价格卡 + 跑分 + 价格规格对比 + 竞品）
-  agents/page.tsx         Agent 库（场景 + 付费模式筛选、排序）
+  agents/page.tsx         Agent 库（场景 + 形态 + 付费模式筛选、排序）
   agents/[slug]/page.tsx  Agent 详情
   mcp/page.tsx            MCP 服务：三步上手 + 新手首选 + 筛选列表（新手向「照着装就能用」）
   mcp/[slug]/page.tsx     MCP 服务详情：能干什么 + 安装配置 Tab（Claude Desktop / Cursor / Cline / VS Code，一键复制）
@@ -52,7 +52,7 @@ components/
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
   models.json        102 个模型（价格、上下文、标签；带出处的跑分）
-  agents.json        151 个 Agent 产品
+  agents.json        151 个 Agent / AI 工具产品（含四级形态标签）
   mcp-servers.json   25 个 MCP 服务（元数据取自官方 MCP Registry，2026-12 查询）
   skills.json        20 个热门 Agent Skills（官方 + 社区高星，2026-12-18 核对；Stars 每周一自动刷新）
   news.json          人工资讯条目
@@ -158,8 +158,8 @@ npm run collect && npm run build                     # 正式采集并重建
    `slug` 用英文短横线命名，它同时是详情页 URL。
 2. 存盘后 dev 刷新就能看到，`npm run build` 会自动为新条目生成详情页，不用改页面代码。
 3. 发布：`.\deploy.ps1 -Message "add: xxx" -Include "data/models.json"`。
-4. 新增类型 / 场景时同步更新字典：模型类型 `modelTypeLabels` 在 `data/models.ts`，场景 `categoryLabels` 在 `data/agents.ts`；
-   筛选器会自动多出一个按钮。
+4. 新增类型 / 场景时同步更新字典：模型类型 `modelTypeLabels` 在 `data/models.ts`，场景 `categoryLabels` 与形态 `kindLabels` 在 `data/agents.ts`；
+   筛选器会自动多出一个按钮。新增 Agent 产品必须填 `kind` 字段。
 
 ## 设计约定
 
@@ -169,6 +169,19 @@ npm run collect && npm run build                     # 正式采集并重建
 - 可访问性：全局 `:focus-visible` 焦点环、表格 `scope` 与 `sr-only` caption、`prefers-reduced-motion`；卡片 hover 只在 `@media (hover: hover)` 生效，避免触屏点击后粘住。
 - 每个卡片只放能帮助决策的信息：定位、关键规格、标签，不放营销语；模型卡与 Agent 卡结构同构。
 - 价格一律标注「整理参考值」，按「原始写法 + 每百万 tokens 折算」双轨呈现，并提示以厂商官网为准，避免被当成实时报价。
+
+## Agent 与工具的边界口径
+
+`/agents` 收的是「能直接用的产品」，不是基座模型；覆盖从自主 Agent 到单步生成工具的完整光谱，用 `kind` 字段分四级，**场景（`category`）回答「干什么」，形态（`kind`）回答「谁在主导流程」**：
+
+| 形态 | 判定标准 | 典型例子 | 数量 |
+|---|---|---|---|
+| `agent` 自主 Agent | 给目标即可自主规划、多步执行、调用工具并交付结果，人在关键节点验收 | Codex、Manus、Claude Duet、Fin | 79 |
+| `platform` Agent 平台 / 编排 | 用于搭建、编排、部署或治理 Agent 与工作流；本身不直接替你完成某一类具体业务 | Dify、Copilot Studio、Agentforce、Vapi | 35 |
+| `framework` 开发框架 / SDK | 供开发者写代码构建 Agent 的开源库、运行时或协议栈，需要二次开发 | LangGraph、Google ADK、OpenAI Agents SDK、LiveKit Agents | 11 |
+| `tool` AI 工具 / 助手 | 单步或短链生成、编辑、问答与补全，每一步由人发起和把控，不构成自主闭环 | ChatGPT、Claude、Midjourney、剪映、Notion AI | 26 |
+
+判定优先级：先看是否有「目标 → 自主拆解 → 调用工具/环境反馈 → 交付」闭环；只有闭环才算 `agent`。有闭环但主要价值是给他人搭 Agent / 跑 Agent 的算 `platform`；需要写代码才能跑起来的是 `framework`；其余归 `tool`。同一厂商的产品线按实际入口拆开，例如 ChatGPT（`tool`）与 ChatGPT agent（`agent`）、Copilot Studio（`platform`）与 Microsoft 365 Copilot（`tool`）、Canva 魔力工作室（`tool`）与 Cora（`agent`）。数量统计截至 2026-12-23。
 
 ## 近期已完成
 
@@ -184,6 +197,7 @@ npm run collect && npm run build                     # 正式采集并重建
 - 补漏 11 个历史标杆 Agent：Codex / Agentforce / Antigravity / Replit Agent / Bolt.new / v0 / AutoGLM / Jules（12-31 停用）/ ServiceNow AI Agents / Copilot Studio / ChatGPT for Financial Services
 - 再扩 18 个小众与垂直 Agent：Kiro / Amazon Q Developer / 通义灵码 / Sierra / Decagon / Fin / Harvey / Legora / Hebbia / Glean Agents / Atlassian Rovo / Zapier Agents / HubSpot Breeze Agents / Vapi / Synthesia Video Agents / Lindy / RAGFlow / OpenAI AgentKit（Agent Builder 已关停）
 - 按方向系统补漏 30 个：ChatGPT agent / Augment Code / Goose / Junie / CodeRabbit / Figma Make / Google ADK / LangGraph / AutoGen / smolagents / OpenAI Agents SDK / Mastra / Microsoft 365 Copilot / WPS 灵犀 / Dia / Genspark / UiPath Agents / Microsoft Security Copilot / Cortex Analyst / Databricks Genie / Zendesk AI Agents / Freddy AI Agent / 11x Alice / CoCounsel / OpenEvidence DeepConsult / Paradox Olivia / Retell AI / LiveKit Agents / HeyGen Video Agent / Firefly AI Assistant
+- 工具 vs Agent 边界整理：151 条全部标注 `kind`（自主 Agent 79 / 平台 35 / 框架 11 / 工具 26），列表新增形态筛选与 `?kind=` 回写，卡片、详情页与 README 同步口径
 
 ## 下一步（可选）
 

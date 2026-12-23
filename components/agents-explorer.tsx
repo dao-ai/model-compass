@@ -7,6 +7,8 @@ import {
   agentCategoryOptions,
   agentsVerifiedAt,
   categoryLabels,
+  kindLabels,
+  kindOptions,
   pricingLabels,
 } from "@/data/agents";
 import { AgentCard } from "@/components/agent-card";
@@ -26,6 +28,7 @@ const sortLabels: Record<AgentSortKey, string> = {
 function syncUrl(next: {
   q?: string;
   category?: string;
+  kind?: string;
   pricing?: string;
   sort?: string;
 }) {
@@ -38,6 +41,7 @@ function syncUrl(next: {
   // 默认值按各自的键判断：搜索词恰好叫 "new" 时不能被当成默认排序删掉
   if ("q" in next) apply("q", next.q, [""]);
   if ("category" in next) apply("category", next.category, ["all"]);
+  if ("kind" in next) apply("kind", next.kind, ["all"]);
   if ("pricing" in next) apply("pricing", next.pricing, ["all"]);
   if ("sort" in next) apply("sort", next.sort, ["new"]);
   const qs = url.searchParams.toString();
@@ -51,6 +55,7 @@ function syncUrl(next: {
 export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
   const [q, setQ] = useState("");
   const [category, setCategory] = useState("all");
+  const [kind, setKind] = useState("all");
   const [pricing, setPricing] = useState("all");
   const [sort, setSort] = useState<AgentSortKey>("new");
 
@@ -59,10 +64,12 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
     const sp = new URLSearchParams(window.location.search);
     const urlQ = sp.get("q");
     const urlCat = sp.get("category");
+    const urlKind = sp.get("kind");
     const urlPricing = sp.get("pricing");
     const urlSort = sp.get("sort");
     if (urlQ) setQ(urlQ);
     if (urlCat && agentCategoryOptions.some((o) => o.value === urlCat)) setCategory(urlCat);
+    if (urlKind && kindOptions.some((o) => o.value === urlKind)) setKind(urlKind);
     if (urlPricing && Object.keys(pricingLabels).includes(urlPricing)) setPricing(urlPricing);
     if (urlSort && ["new", "old", "name"].includes(urlSort)) {
       setSort(urlSort as AgentSortKey);
@@ -78,10 +85,22 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
     [agents],
   );
 
+  const kindCounts = useMemo(
+    () =>
+      Object.fromEntries(
+        kindOptions.map((o) => [
+          o.value,
+          agents.filter((a) => a.kind === o.value).length,
+        ]),
+      ) as Record<string, number>,
+    [agents],
+  );
+
   const list = useMemo(() => {
     const kw = q.trim().toLowerCase();
     const out = agents.filter((a) => {
       if (category !== "all" && a.category !== category) return false;
+      if (kind !== "all" && a.kind !== kind) return false;
       if (pricing !== "all" && a.pricing !== pricing) return false;
       if (!kw) return true;
       return [
@@ -90,6 +109,7 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
         a.summary,
         a.tags.join(" "),
         categoryLabels[a.category],
+        kindLabels[a.kind],
       ]
         .join(" ")
         .toLowerCase()
@@ -104,19 +124,21 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
       out.sort((a, b) => String(b.releaseDate).localeCompare(String(a.releaseDate)));
     }
     return out;
-  }, [agents, q, category, pricing, sort]);
+  }, [agents, q, category, kind, pricing, sort]);
 
   const active =
     (q.trim() ? 1 : 0) +
     (category !== "all" ? 1 : 0) +
+    (kind !== "all" ? 1 : 0) +
     (pricing !== "all" ? 1 : 0);
 
   const resetAll = () => {
     setQ("");
     setCategory("all");
+    setKind("all");
     setPricing("all");
     setSort("new");
-    syncUrl({ q: "", category: "all", pricing: "all", sort: "new" });
+    syncUrl({ q: "", category: "all", kind: "all", pricing: "all", sort: "new" });
   };
 
   return (
@@ -184,6 +206,34 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
             }}
           >
             {o.label}
+          </Chip>
+        ))}
+      </div>
+
+      <div className="mt-2.5 flex flex-wrap items-center gap-2">
+        <span className="mr-1 text-label text-dim">产品形态</span>
+        <Chip
+          active={kind === "all"}
+          onClick={() => {
+            setKind("all");
+            syncUrl({ kind: "all" });
+          }}
+          subtle
+        >
+          不限
+        </Chip>
+        {kindOptions.map((o) => (
+          <Chip
+            key={o.value}
+            active={kind === o.value}
+            onClick={() => {
+              setKind(o.value);
+              syncUrl({ kind: o.value });
+            }}
+            subtle
+          >
+            {o.label}
+            <span className="ml-1 font-mono text-dim">{kindCounts[o.value] ?? 0}</span>
           </Chip>
         ))}
       </div>

@@ -4,6 +4,7 @@
     "name": "Skydive",
     "vendor": "OpenAI",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "2026-12-14 发布的桌面操作界面，藏在 ChatGPT macOS 客户端里：说话或打字，它就实时读屏、点击、输入、跨应用操作。和以前「截图—思考—点击」的回合制不同，它把屏幕视频流和麦克风音频流直接喂给模型（GPT-6.1 Terra），你话还没说完它已经开始第一步，官方称比既有计算机使用能力快 10 倍以上，最快档 26 倍；OSWorld 2.1 上准确率持平，平均任务耗时从约 11 分钟压到约 2 分钟。仅 Pro（Pro 100/200/500，欧洲经济区、英国、瑞士除外）与全球 Business Premium 可用，操作和静默聆听都吃周额度。",
     "features": [
@@ -30,6 +31,7 @@
     "name": "Freefall",
     "vendor": "walidboulanouar",
     "category": "automation",
+    "kind": "agent",
     "pricing": "free",
     "summary": "开源（MIT）的语音 + 屏幕 Agent，替代 Skydive 的 macOS 方案：流式画面只传变化帧、语音边说边解析，你话说到一半它已经开始执行。模型随便挑——OpenAI、Anthropic、Gemini、OpenRouter，或本机 Ollama / LM Studio / vLLM；还支持本机 Whisper 做离线语音、Codex CLI 复用已有 ChatGPT 订阅、另有大模型规划 + 小模型快速判定的双模型分工。2026-12-15 建仓，一周内 2.1 万星，中文语音指令也认。",
     "features": [
@@ -57,6 +59,7 @@
     "name": "OpenSky",
     "vendor": "saadkamal",
     "category": "automation",
+    "kind": "agent",
     "pricing": "free",
     "summary": "跨平台的 Skydive 开源替代：macOS、Windows、Linux 都能用，语音或文字下指令去点、打字、切应用。可以接 ChatGPT 或 Gemini Live 走云端，也可以用 Ollama + Whisper 全离线跑，是这批桌面 Agent 里唯一三端齐备的方案。2026-12-14 建仓，三天 3700+ 星。",
     "features": [
@@ -85,6 +88,7 @@
     "name": "Linger",
     "vendor": "SimplexAI Labs",
     "category": "automation",
+    "kind": "agent",
     "pricing": "free",
     "summary": "完全跑在自己电脑上的开源个人 Agent：靠自研的 PolyStrata 推理引擎把 125B 的 MoE 模型塞进 12GB 显存（专家分层放 GPU、内存、SSD），推理不花 token 费。会记住邮件、聊天、会议里的关键信息，主动推进事项，能临时组一支 Agent 团队分工，操作浏览器前先征求授权。2026-11-10 建仓，近 7000 星，仍在高速迭代。",
     "features": [
@@ -112,6 +116,7 @@
     "name": "Omega",
     "vendor": "Future AGI",
     "category": "automation",
+    "kind": "framework",
     "pricing": "free",
     "summary": "Apache-2.0 的开源 TypeScript 框架，专做「长跑型」Agent 团队：给一个目标、预算和护栏，它自己拆成并行任务、派给不同角色，按 webhook、Slack/WhatsApp 事件或定时唤醒，崩溃后靠持久化工作流续上，还能按验证过的结果自我改进。自带记忆层（30 种存储、1000 万 token 视界、不依赖向量库）、400 个连接器与 MCP 路由、Docker 隔离执行和 33 家模型供应商。2026-12-10 建仓，1600 星。",
     "features": [
@@ -141,6 +146,7 @@
     "name": "Gemini agent（个人版）",
     "vendor": "Google",
     "category": "automation",
+    "kind": "agent",
     "pricing": "free",
     "summary": "2026-12-14 在美、加、澳、韩四国免费开放的个人智能体，把提问、做计划和交办任务收进同一条不断线的对话；每天早上按邮箱和日历生成简报，白天只在账单逾期、日程撞车、紧急邮件这类节点主动提醒，还能在后台代打电话询价、比价，并用 Google Pay 结账（限美国）。全程免费，是谷歌拿来对标 Claude Duet 和 dots 的入口级产品。",
     "features": [
@@ -172,6 +178,7 @@
     "name": "Gemini minis",
     "vendor": "Google",
     "category": "office",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "2026-12-09 随企业版 Gemini agent 全球开放一起推出的子智能体：用大白话设定职责，就能派给它长期任务（客户简报、费用跟踪、周报）。团队版 mini 会分到独立的 Workspace 账号、邮箱和日历，可以像同事一样在 Gmail、Chat、Docs 里 @ 它，启动时对你的数据零访问权，权限由你逐项授予。",
     "features": [
@@ -199,6 +206,7 @@
     "name": "TRAE Agent Team",
     "vendor": "字节跳动",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "2026-12-14 全量开放的「多角色开发团队」：只需描述项目目标和验收标准，团队助理（Super Agent）就给出分工方案，调度产品、设计、开发、测试等角色智能体接力推进，上一步的产出自动传给下一步。Agent Flow 可把角色串成固定工作流，支持定时或事件触发，无需人工确认的步骤在你离线时继续在云端跑。",
     "features": [
@@ -227,6 +235,7 @@
     "name": "ChatGPT",
     "vendor": "OpenAI",
     "category": "chat",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "最通用的对话式助手，覆盖写作、编程、图像、文件分析与联网搜索，插件与连接器生态最丰富。",
     "features": [
@@ -254,6 +263,7 @@
     "name": "Claude Code",
     "vendor": "Anthropic",
     "category": "coding",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "在终端里工作的编码 Agent，能读仓库、改多文件、跑测试并提交，适合真实项目的端到端开发。",
     "features": [
@@ -280,6 +290,7 @@
     "name": "Cursor",
     "vendor": "Anysphere",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "基于编辑器的 AI 编程 IDE，代码补全、对话式重构与多文件 Agent 三种模式一体。",
     "features": [
@@ -306,6 +317,7 @@
     "name": "GitHub Copilot",
     "vendor": "GitHub",
     "category": "coding",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "最普及的 IDE 补全工具，近年增加了 Agent 模式与代码审查能力，与 GitHub 工作流结合紧密。",
     "features": [
@@ -333,6 +345,7 @@
     "name": "豆包",
     "vendor": "字节跳动",
     "category": "chat",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "国内普及度最高的中文助手，覆盖写作、办公、学习与图像生成，中文语境与本地服务接入好。",
     "features": [
@@ -360,6 +373,7 @@
     "name": "Kimi",
     "vendor": "月之暗面",
     "category": "chat",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "长文本与深度检索见长的中文助手，适合读长篇报告、做资料综述与联网问答。",
     "features": [
@@ -387,6 +401,7 @@
     "name": "Perplexity",
     "vendor": "Perplexity AI",
     "category": "research",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "搜索型问答引擎，每条结论附来源链接，适合快速做事实核查与行业调研。",
     "features": [
@@ -413,6 +428,7 @@
     "name": "NotebookLM",
     "vendor": "Google",
     "category": "research",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "基于自有资料的问答与笔记工具，只在你上传的材料里找答案，还能把文档生成播客音频。",
     "features": [
@@ -439,6 +455,7 @@
     "name": "扣子 Coze",
     "vendor": "字节跳动",
     "category": "automation",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "低代码 Agent/Bot 搭建平台，拖拽编排工作流、插件与知识库，可一键发布到多个平台。",
     "features": [
@@ -463,6 +480,7 @@
     "name": "Dify",
     "vendor": "LangGenius",
     "category": "automation",
+    "kind": "platform",
     "pricing": "api",
     "summary": "开源的 LLM 应用开发平台，Agent 编排、RAG 知识库、可观测性齐全，支持私有化部署。",
     "features": [
@@ -488,6 +506,7 @@
     "name": "n8n",
     "vendor": "n8n GmbH",
     "category": "automation",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "通用自动化平台 + AI 节点，能把模型调用串进 Webhook、邮件、数据库等真实系统里。",
     "features": [
@@ -513,6 +532,7 @@
     "name": "即梦 AI",
     "vendor": "字节跳动",
     "category": "image",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "国内主流 AI 创作平台，图像、视频、数字人一体，中文提示词友好，适合短视频素材生产。",
     "features": [
@@ -539,6 +559,7 @@
     "name": "可灵 AI",
     "vendor": "快手",
     "category": "video",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "主打图生视频与运镜控制的视频生成平台，物理运动自然，适合广告与短剧片段生产。",
     "features": [
@@ -564,6 +585,7 @@
     "name": "剪映",
     "vendor": "字节跳动",
     "category": "video",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "集成 AI 能力的视频剪辑工具，自动字幕、文本成片、AI 包装与素材生成一体，落地效率高。",
     "features": [
@@ -591,6 +613,7 @@
     "name": "Midjourney",
     "vendor": "Midjourney",
     "category": "image",
+    "kind": "tool",
     "pricing": "paid",
     "summary": "美学导向的图像生成服务，风格与质感突出，适合概念视觉、插画与品牌氛围图。",
     "features": [
@@ -616,6 +639,7 @@
     "name": "Notion AI",
     "vendor": "Notion",
     "category": "office",
+    "kind": "tool",
     "pricing": "paid",
     "summary": "嵌在文档与数据库里的助手，能做会议纪要、内容改写、数据库自动填充与跨页检索。",
     "features": [
@@ -642,6 +666,7 @@
     "name": "飞书智能伙伴",
     "vendor": "飞书",
     "category": "office",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "接入企业知识库的办公 Agent，可在群聊、文档、会议中调用，做纪要、问答与任务跟进。",
     "features": [
@@ -668,6 +693,7 @@
     "name": "ElevenLabs Studio",
     "vendor": "ElevenLabs",
     "category": "audio",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "配音与有声内容工作室，支持多角色情感配音、声音克隆与多语种翻译配音。",
     "features": [
@@ -693,6 +719,7 @@
     "name": "Claude",
     "vendor": "Anthropic",
     "category": "chat",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "Anthropic 的对话式助手，主打长文档理解、谨慎可靠与编程协作；2026 年主力档为 Opus 5.5 与 Sonnet 5.5。",
     "features": [
@@ -720,6 +747,7 @@
     "name": "Gemini",
     "vendor": "Google",
     "category": "chat",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "Google 的对话助手，深度绑定 Gmail、Docs、搜索与 Android；多模态输入（图片、语音、视频）是默认能力。",
     "features": [
@@ -746,6 +774,7 @@
     "name": "Grok",
     "vendor": "xAI",
     "category": "chat",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "xAI 的助手，实时接入 X 平台内容，2026 年旗舰为 Grok 4.6，长流程代理任务与热点追踪是差异点。",
     "features": [
@@ -772,6 +801,7 @@
     "name": "Manus",
     "vendor": "Manus",
     "category": "automation",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "通用任务代理，给一句话目标就自己去浏览网页、操作软件、产出文件；适合调研、整理与多步骤交付。",
     "features": [
@@ -796,6 +826,7 @@
     "name": "Devin",
     "vendor": "Cognition",
     "category": "coding",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "面向工程的自主编码代理，接仓库、跑测试、提 PR；适合把「小需求整包丢过去」的团队工作流。",
     "features": [
@@ -821,6 +852,7 @@
     "name": "Windsurf",
     "vendor": "Cognition",
     "category": "coding",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "原 Windsurf IDE，2026 年 6 月更名为 Devin Desktop，从 AI 编辑器转为统一管理本地与云端编码 Agent 的桌面工作台。",
     "features": [
@@ -846,6 +878,7 @@
     "name": "Cline",
     "vendor": "Cline",
     "category": "coding",
+    "kind": "agent",
     "pricing": "free",
     "summary": "开源的 VS Code 编码代理插件，自带模型无关的对话与编辑能力，适合想自己接 API、自己控成本的开发者。",
     "features": [
@@ -870,6 +903,7 @@
     "name": "TRAE",
     "vendor": "字节跳动",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "字节的 AI 原生 IDE，中文语境下开箱可用，内置 Agent 自动改代码、跑命令，国内网络访问友好。",
     "features": [
@@ -895,6 +929,7 @@
     "name": "Lovable",
     "vendor": "Lovable",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "对话式建站/建应用工具，描述需求就生成可运行的前端项目，还能一键接数据库与部署。",
     "features": [
@@ -919,6 +954,7 @@
     "name": "Suno",
     "vendor": "Suno",
     "category": "audio",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "AI 音乐生成，写一句描述就能出带人声的完整歌曲，支持风格、歌词、续写与分轨。",
     "features": [
@@ -945,6 +981,7 @@
     "name": "Gamma",
     "vendor": "Gamma",
     "category": "office",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "用一段话生成演示文稿、网页与文档，排版自动完成，适合把提纲快速变成能发的材料。",
     "features": [
@@ -969,6 +1006,7 @@
     "name": "Canva 魔力工作室",
     "vendor": "Canva",
     "category": "image",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "设计平台的 AI 套件，文生图、抠图、改尺寸、批量生成都在同一个画布里完成，非设计师上手最快。",
     "features": [
@@ -996,6 +1034,7 @@
     "name": "秘塔写作猫",
     "vendor": "秘塔科技",
     "category": "writing",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "中文写作辅助平台，以错别字、标点、语法与搭配的分色校对见长，兼具改写润色、续写、中英翻译与自动配图。",
     "features": [
@@ -1023,6 +1062,7 @@
     "name": "笔灵 AI 写作",
     "vendor": "笔灵",
     "category": "writing",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "把中文写作拆成 200 多个可单独调用的场景模板，公文、工作总结、论文大纲与汇报 PPT 都能按模板快速起稿。",
     "features": [
@@ -1047,6 +1087,7 @@
     "name": "Jasper",
     "vendor": "Jasper",
     "category": "writing",
+    "kind": "tool",
     "pricing": "paid",
     "summary": "面向企业营销团队的 AI 内容平台，用品牌语调与知识资产约束批量产出的广告、邮件、社媒与长文文案，并提供营销 Agent 与工作流。",
     "features": [
@@ -1072,6 +1113,7 @@
     "name": "Meta Muse",
     "vendor": "Meta",
     "category": "automation",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "面向消费者的个人 AI 代理，给出目标后自主拆解任务、操作浏览器与表单、代订旅行与购物，付款或发信等敏感动作前会回来征求确认。每个账号配一台隔离的云端虚拟机，关掉 App 后任务仍在后台继续跑。底层由 Muse Wonder 系列模型驱动（更强的 Wonder Full 仅 Muse Code 订阅可用），基础功能免费，另有 Power / Maximum 两档订阅。2026-12 起加速出海：12-10 落地阿联酋（接入 Careem、家乐福、Noon 等本地品牌，支持阿拉伯语等 40 多种语言），12-16 上线印度——首发只有 iOS 与 WhatsApp 两个入口，接入 Zomato、Blinkit、Swiggy、BookMyShow、MakeMyTrip 等本地服务，免费档之外按 token 分四档收费（1,099 至 10,900 卢比/月），Android 稍后；此前已进入欧盟、巴西与海湾多国。12-14 起 Meta 以政策封禁其他通用助手接入 WhatsApp 商业平台，已在欧盟、巴西面临反垄断审查。",
     "features": [
@@ -1101,6 +1143,7 @@
     "name": "OpenAI dots",
     "vendor": "OpenAI",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "DevDay 2026 发布的常驻型智能体，由 GPT-6 Astra 驱动。每个 dot 拥有独立云电脑与浏览器，通过插件连接 4000 多款应用，可 24/7 在后台推进调研、任务跟进与日程协调，上下文在 ChatGPT、Slack、Teams 之间同步。2026-12-02 起向全球 ChatGPT Plus 订阅者开放（此前仅 Pro、Business Premium、Enterprise），并可经用户确认用 ChatGPT Wallet 直接下单付款。",
     "features": [
@@ -1128,6 +1171,7 @@
     "name": "Grok Bot",
     "vendor": "xAI",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "xAI 推出的「AI 同事」团队，每个 Bot 有自己的持久云电脑，可直接登录用户既有的工具与网站（不依赖 API/MCP），多个 Bot 能并行分工、互相交接，只在需要决策时回来找人。2026-08 以早期 Beta 开放，需 SuperGrok Heavy 或 Cursor Ultra / Premium Teams 订阅。",
     "features": [
@@ -1155,6 +1199,7 @@
     "name": "Cue",
     "vendor": "Manus",
     "category": "automation",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "与 Manus 2.0 同期发布的个人 Agent 应用，给每个 Agent 配独立邮箱、电话号码、钱包和云电脑，可代接电话、收发邮件、在设定预算内付款，并在用户离线后继续把任务做完。支持把多个 Agent 拉进同一群聊分工协作。目前为邀请制早期体验，正式定价尚未公布。",
     "features": [
@@ -1181,6 +1226,7 @@
     "name": "千问办公 QwenWork",
     "vendor": "阿里巴巴",
     "category": "office",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "阿里整合 QoderWork、MuleRun、悟空推出的一站式办公智能体平台，同时覆盖桌面端、云端与企业协同三类 Agent，已初步打通钉钉。支持把专业流程沉淀为可复用的「组织级 Skill」，并可生成网页应用与多模态内容。采用订阅 + 积分机制，公测期赠送积分。",
     "features": [
@@ -1206,6 +1252,7 @@
     "name": "豆包工作",
     "vendor": "字节跳动",
     "category": "office",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "字节面向生产力场景推出的独立 Agent 品牌，给目标就自主拆解、调用工具并交付文档、表格、PPT 等成品；可框选局部「指哪改哪」，授权后能操作浏览器与本机，长任务交给云电脑后台继续跑。与飞书深度打通，继承权限范围内的企业上下文。",
     "features": [
@@ -1232,6 +1279,7 @@
     "name": "WorkBuddy",
     "vendor": "腾讯",
     "category": "office",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "腾讯云推出的全场景 AI 智能体桌面工作台，兼容 OpenClaw 技能体系，免部署安装即用。能理解自然语言、拆解多步任务、读写本地文件并交付可验收成果；支持通过微信、企业微信、QQ、飞书、钉钉远程下发指令，以及定时任务自动化。提供免费体验版与订阅版。",
     "features": [
@@ -1258,6 +1306,7 @@
     "name": "Kimi Hosted Agents",
     "vendor": "月之暗面",
     "category": "automation",
+    "kind": "platform",
     "pricing": "api",
     "summary": "月之暗面 2026-11-05 正式发布的智能体托管服务（Harness as a Service），把 Agent 运行所需的沙箱、会话、工具调用与失败恢复做成云端服务，提供 7×24 托管环境，支持长程任务与多智能体协作。面向企业与开发者，按云沙箱时长 + 模型推理 + 插件调用计费；2026-09 曾面向企业认证用户开放 Beta。",
     "features": [
@@ -1284,6 +1333,7 @@
     "name": "Microsoft Copilot Today",
     "vendor": "Microsoft",
     "category": "office",
+    "kind": "tool",
     "pricing": "paid",
     "summary": "微软在 Ignite 2026（11-17）推出的工作中枢，整合在 Copilot 应用与 Outlook 中，把邮件、日历、Teams 聊天、会议和任务汇总成统一的「今日待办」，并预先备好邮件草稿、日程调整建议与被遗漏的跟进。由 Today Brief 晨间简报与 Today Feed 实时信息流组成；目前仅为 Frontier 私有预览，价值包含在 Copilot 订阅许可中。",
     "features": [
@@ -1310,6 +1360,7 @@
     "name": "Stitch Loop",
     "vendor": "Google Labs",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "Google Labs 于 2026-11-18 发布的长程运行产品 Agent，连接 GitHub 代码库与线上实时指标，24/7 持续优化已上线的软件：发现问题、在隔离云沙箱里写代码、开出 PR 供人工审核后才合并。内置安全、延迟、可访问性三类 Loop，支持 180+ 集成与 MCP / CLI。目前为实验项目、全球候补名单制（Google AI Ultra 优先），尚未公布正式定价与 GA 时间。",
     "features": [
@@ -1336,6 +1387,7 @@
     "name": "OpenClaw",
     "vendor": "OpenClaw",
     "category": "automation",
+    "kind": "agent",
     "pricing": "free",
     "summary": "开源自托管的个人 AI 助理与消息网关（前身 Clawdbot），把 WhatsApp、Telegram、Slack、Discord、飞书等聊天渠道接到本地 Agent；一个 Gateway 统管会话、工具与事件，ClawHub 技能市场收录上万社区技能。MIT 许可。",
     "features": [
@@ -1364,6 +1416,7 @@
     "name": "Hermes Agent",
     "vendor": "Nous Research",
     "category": "automation",
+    "kind": "agent",
     "pricing": "free",
     "summary": "Nous Research 开源的自托管个人 Agent，主打持久记忆与自我进化：跨会话记住用户、把解题过程沉淀成可复用技能；内置 40+ 工具，可接 19+ 消息平台与多种隔离执行后端。MIT 许可。",
     "features": [
@@ -1391,6 +1444,7 @@
     "name": "NanoClaw",
     "vendor": "nanocoai",
     "category": "automation",
+    "kind": "agent",
     "pricing": "free",
     "summary": "OpenClaw 的轻量容器化替代品，在容器里运行 Agent 以隔离风险，接入 WhatsApp、Telegram、Slack、Discord、Gmail 等渠道，内置记忆与定时任务，基于 Anthropic Agents SDK。",
     "features": [
@@ -1417,6 +1471,7 @@
     "name": "AstrBot",
     "vendor": "AstrBotDevs",
     "category": "automation",
+    "kind": "platform",
     "pricing": "free",
     "summary": "国产开源的一站式 IM Agent 编排平台，把 QQ、企业微信、飞书、钉钉、微信公众号、Telegram、Slack 等统一成事件层；内置 Agent、知识库、MCP 与 1000+ 插件，提供 WebUI 与沙箱执行。AGPL-3.0。",
     "features": [
@@ -1445,6 +1500,7 @@
     "name": "OpenHands",
     "vendor": "All Hands AI",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "开源自主编程平台（原 OpenDevin），把软件开发做成事件流 + Docker 沙箱：Agent 能改代码、跑命令、开浏览器、提 PR，全程可回放；SWE-bench 第一梯队，常被称作「开源 Devin」。",
     "features": [
@@ -1472,6 +1528,7 @@
     "name": "OpenManus",
     "vendor": "MetaGPT 团队",
     "category": "automation",
+    "kind": "agent",
     "pricing": "free",
     "summary": "MetaGPT 团队开源的通用 Agent，对标 Manus：自主拆解任务、调用工具、执行代码与浏览器操作，无需邀请码即可本地部署，是通用任务代理最活跃的开源复刻之一。",
     "features": [
@@ -1499,6 +1556,7 @@
     "name": "OpenCode",
     "vendor": "anomalyco",
     "category": "coding",
+    "kind": "agent",
     "pricing": "free",
     "summary": "终端里的开源 AI 编码 Agent（原 sst/opencode），提供 TUI 界面、会话管理与多模型接入，可在本地或云端运行，主打模型无关与可替换。",
     "features": [
@@ -1527,6 +1585,7 @@
     "name": "AutoGPT",
     "vendor": "Significant Gravitas",
     "category": "automation",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "最早引爆「自主 Agent」概念的开源项目，把目标拆解成 think → plan → act 循环并自动执行；现已演进成带可视化积木编排、定时触发与多步路由的 Platform。",
     "features": [
@@ -1554,6 +1613,7 @@
     "name": "CrewAI",
     "vendor": "crewAI Inc",
     "category": "automation",
+    "kind": "framework",
     "pricing": "freemium",
     "summary": "开源多智能体协作框架，把业务流程建模成一支 AI 团队：每个 Agent 有角色、目标与工具，按 Crew 顺序或层级分工；已摆脱 LangChain 依赖，另有 AMP 托管平台。",
     "features": [
@@ -1582,6 +1642,7 @@
     "name": "Browser Use",
     "vendor": "Browser Use",
     "category": "automation",
+    "kind": "framework",
     "pricing": "freemium",
     "summary": "让 Agent 真正操控浏览器的开源框架，把网页元素识别、点击与表单填写做成可调用能力；常与其他 Agent 组合完成订票、比价、填表等真实网页任务，另有云服务。",
     "features": [
@@ -1610,6 +1671,7 @@
     "name": "GPT Researcher",
     "vendor": "assafelovic",
     "category": "research",
+    "kind": "agent",
     "pricing": "free",
     "summary": "开源深度研究 Agent，自主规划检索策略、并行抓取多来源并生成带引用的研究报告，适合做行业综述与事实核查，可配合本地模型与自定义检索源。",
     "features": [
@@ -1637,6 +1699,7 @@
     "name": "Open WebUI",
     "vendor": "Open WebUI",
     "category": "chat",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "最流行的自托管 AI 聊天界面，可接 Ollama、vLLM 与任意 OpenAI 兼容模型；内置 RAG 知识库、多用户管理和可委派后台任务的子代理，自定义许可允许免费自托管。",
     "features": [
@@ -1665,6 +1728,7 @@
     "name": "LobeChat",
     "vendor": "lobehub",
     "category": "chat",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "开源聊天机器人框架与平台，支持多模型接入、插件与知识库，内置 Agent 市场与助手生态；可自托管，也有官方云服务与桌面端。",
     "features": [
@@ -1693,6 +1757,7 @@
     "name": "Flowise",
     "vendor": "FlowiseAI",
     "category": "automation",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "低代码 AI 工作流与 Agent 构建平台，用拖拽节点串起 LLM、向量库、工具与记忆，快速搭出 RAG 问答和 Agent 流水线；Apache-2.0 开源，另有云服务。",
     "features": [
@@ -1720,6 +1785,7 @@
     "name": "Open Interpreter",
     "vendor": "Open Interpreter",
     "category": "automation",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "开源本地解释器，用自然语言在本机写代码、跑命令、操作文件与浏览器，把模型能力落到真实执行环境；默认展示代码待确认，强调本地优先。",
     "features": [
@@ -1748,6 +1814,7 @@
     "name": "MetaGPT",
     "vendor": "geekan",
     "category": "coding",
+    "kind": "framework",
     "pricing": "free",
     "summary": "开源多智能体软件公司框架，把产品、架构、工程、测试等角色分工写进 SOP：一句需求就能驱动多个 Agent 产出 PRD、设计、代码与测试；也是 OpenManus 的底层团队框架。",
     "features": [
@@ -1776,6 +1843,7 @@
     "name": "百度搭子 DuMate",
     "vendor": "百度",
     "category": "automation",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "百度推出的通用智能体统一入口，把搜索 API、秒哒、伐谋等能力集成在一个系统里，协同完成搜索、编码、深度研究、数据分析与应用创建；自研 Harness 执行引擎保障长程任务不跑偏，2026-05 Create 大会亮相并同步上线移动端。",
     "features": [
@@ -1804,6 +1872,7 @@
     "name": "秒哒 Miaoda",
     "vendor": "百度",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "百度 AI 原生无代码应用生成平台，用自然语言直接生成可上线的应用；2026-05 发布 App 与企业版，新增 iOS 打包与投流优化，官方称其 90% 代码由自身自动生成，国内同类平台份额领先。",
     "features": [
@@ -1831,6 +1900,7 @@
     "name": "百度一镜",
     "vendor": "百度",
     "category": "video",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "百度数字人智能体平台（原慧播星），从直播带货升级为覆盖直播、视频与实时互动的全场景数字人平台，支持双人对谈播客与 1 秒级微表情调控；海外版同步推出，主攻财经与泛知识赛道。",
     "features": [
@@ -1856,6 +1926,7 @@
     "name": "腾讯 CodeBuddy",
     "vendor": "腾讯",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "腾讯云代码助手，覆盖 IDE 插件、CLI 与 Agent SDK；2026 年上线 Agent Home，支持智能体自主组队、频道任务板与常驻运行，还能通过企业收发消息，把编码 Agent 扩展成多智能体协作工作台。",
     "features": [
@@ -1884,6 +1955,7 @@
     "name": "Qoder",
     "vendor": "阿里巴巴",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "阿里推出的 Coding Agent，面向真实仓库做代码理解、跨文件改动与任务执行；2026 WAIC 作为阿里「Agentic 时代全栈 AI」的编程代表展出，与钉钉 AI、秒悟共同构成办公与开发产品线。",
     "features": [
@@ -1910,6 +1982,7 @@
     "name": "讯飞星辰 Cowork",
     "vendor": "科大讯飞",
     "category": "office",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "科大讯飞面向企业的协作智能体，2026 WAIC 与星火 AIPC、阡陌智能客服一同作为企业级产品线展出；承接星火大模型的语音与知识能力，落到办公协同与业务流程。",
     "features": [
@@ -1936,6 +2009,7 @@
     "name": "阶跃 Amoo",
     "vendor": "阶跃星辰",
     "category": "automation",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "阶跃星辰的个人智能体，随大模型原生智能体手机 STEPX Neo 于 2026-07 亮相；能识屏理解意图，联动携程规划机酒行程、调用支付宝完成操作，主打本地生活与出行场景的端侧智能体交互。",
     "features": [
@@ -1963,6 +2037,7 @@
     "name": "Gemini agent",
     "vendor": "Google",
     "category": "office",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "Google Cloud 在 Gemini at Work 2026 推出的企业级通用工作智能体，首次提出「Coworker Agent」概念：可拥有独立企业身份、专属邮箱与日历，充当项目经理或财务分析师，并自动按任务匹配最优模型、控制成本。2026-12-09 起全球开放，直接嵌进 Gmail、Docs、Sheets、Slides、Chat，打通 Jira、Microsoft 365、Salesforce、ServiceNow、Slack；管理员可同时挂 Anthropic Claude Opus/Sonnet 5.5 与 OpenAI 模型，做多模型编排。",
     "features": [
@@ -1990,6 +2065,7 @@
     "name": "Claude Duet",
     "vendor": "Anthropic",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "Anthropic 2026-10 发布、12-10 结束研究预览并取消等候名单的主动式智能体，基于 Opus 5.5 运行在自有云端电脑上；会每隔几小时巡检连接的邮箱、日历和 Slack，主动认领任务，早晨推一份带优先事项和夜间进展的简报。正式版把审批打扰减少约三分之一，号称能自主完成更多环节再交人复核，付款、发信、删除仍走独立安全分类器与人工确认。现随 Pro、Max、Ultra、Team 套餐提供，覆盖 153 个国家，欧洲经济区、英国、瑞士尚未开放。",
     "features": [
@@ -2020,6 +2096,7 @@
     "name": "Perplexity Comet",
     "vendor": "Perplexity",
     "category": "research",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "Perplexity 推出的 AI 原生浏览器，2026-03 全球免费开放；把带引用的问答与多智能体研究能力直接嵌进浏览过程，边看网页边做调研、总结与比价。",
     "features": [
@@ -2048,6 +2125,7 @@
     "name": "ChatGPT Space",
     "vendor": "OpenAI",
     "category": "office",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "OpenAI 在 DevDay 2026 推出的生产力平台，面向办公场景，与全天候个人助手 dots 结合后可把 Agent 嵌进日常工作流的文档、邮件与日程中。",
     "features": [
@@ -2074,6 +2152,7 @@
     "name": "Microsoft Agent 365",
     "vendor": "Microsoft",
     "category": "office",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "微软 2026 年推出的智能体治理层，面向 Microsoft 365 体系集中管理、监控与保护组织内的 Agent；按用户席位计费，把分散的助手纳入统一身份、权限与审计框架。",
     "features": [
@@ -2100,6 +2179,7 @@
     "name": "NAVER Bird",
     "vendor": "NAVER",
     "category": "automation",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "2026-12-16 在韩国上线的个人智能体独立 App，用一条对话把 NAVER 生态里的购物、预订、地图、日历、邮件串起来：比价时自动叠加最大可用优惠券、查酒店房态与房价，官方称同类任务速度可达其他 Agent 的约 8 倍；还能从孩子的学校通知里提取要点并把要买的用品加进购物车、盯机票价格变化、把电子客票和收据归档。需 19 岁以上实名与手机号认证，付款、预订确认、登录外部网站前必须逐项批准；首发为邀请制，后续逐步接入第三方服务。",
     "features": [
@@ -2128,6 +2208,7 @@
     "name": "Instinct",
     "vendor": "Spear Street Technology",
     "category": "automation",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "没有独立界面的个人 Agent：它有自己的电话号码、邮箱和云端电脑，用户直接发短信、打电话、发邮件或在 WhatsApp / iMessage 里派活，它再去读邮箱、日历、屏幕和位置，代订机票酒店、退订服务、协调会议、打电话订位。2026-08 邀请制上线，9 月完成 10 亿美元 C 轮、估值 100 亿美元，平台年化 GMV 已超 10 亿美元；基础使用免费，收入靠交易分成而非广告。12-14 起 Meta 限制第三方助手接入 WhatsApp 商业平台，Instinct 只在欧洲、巴西、土耳其保留 WhatsApp 入口。",
     "features": [
@@ -2159,6 +2240,7 @@
     "name": "Claude Managed Agents",
     "vendor": "Anthropic",
     "category": "automation",
+    "kind": "platform",
     "pricing": "api",
     "summary": "把「跑 Agent 的那套活儿」做成托管服务：Anthropic 管 Agent 循环、沙箱、会话状态与记忆，工具和代码仍跑在客户自己的 AWS 账号里。2026-12-01 起在 Amazon Bedrock 公测，覆盖北美、南美、欧洲、亚太 14 个区域，用 IAM 控权、CloudTrail 审计，数据不交给 Anthropic；同一套 API 还在 Claude Platform on AWS 测试、在 Google Cloud 提供，另有私有测试的自托管版。除模型用量外，按会话加收每小时 $0.08。适合跑几小时的遗留系统迁移、安全事件处置、审计取证等长任务。",
     "features": [
@@ -2189,6 +2271,7 @@
     "name": "SuperNori",
     "vendor": "Nori",
     "category": "automation",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "面向家庭而非个人的 Agent：2026-12-08 随 Nori Family Hub 上线，用一份共享上下文管全家的事——按人数、口味和过敏史排一周晚餐，把采购清单直接发到 Instacart；自带云浏览器和邮箱，可代打电话订位、经批准后下单，并把学校表单、病历、账单、行程收进家庭资料库，照片和文档能一键变日程与待办。日历、任务、备餐等基础功能免费，SuperNori 订阅 $59.99/年，浏览器、通话、邮件代写等进阶包另售或 $6.79/月；不用买智能屏，手机 App 与网页端下月起开放。",
     "features": [
@@ -2219,6 +2302,7 @@
     "name": "Envoy",
     "vendor": "Giga",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "2026-12-09 开放早期体验的商家侧购物 Agent：零售商、品牌和卖场不改造自己的商城，只加一行代码，就得到一个能直接操作现有 App 与网站导购的助手——点按钮、调筛选、拖价格滑块，走的是商家已经做好的功能。覆盖原生 iOS / Android 应用、桌面与移动网页，还能以 iMessage 会话入口接客；按商家自有目录、客户历史与库存做个性化推荐。参考同级 Ask DoorDash 的数据，杂货客单价高约 50%、结账速度约 5 倍，属于拿 Agent 留存自家流量而不是被第三方入口截流的路线。",
     "features": [
@@ -2248,6 +2332,7 @@
     "name": "gaiia agent",
     "vendor": "gaiia",
     "category": "office",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "2026-12-16 上线的运营商后台 Agent，直接长在 gaiia 的 OSS/BSS 平台里，随 100 多家网络运营商一起可用。因为工单、计费、库存、客服本来就在同一套数据模型上，它不用做集成项目就能跨模块干活，覆盖 900 多个动作：调度员一句「把请病假的技师今天的活儿清掉」，它自己把工单挪给有空且有资质的同事再等人签字；也能用一句话生成工作流、把仓库退货单和实时库存对账，都在一分钟内。管理员按角色分配「能用」和「能改」的权限，任何改动都要人工批准，2027 年计划再推按整岗负责的专职 Agent。",
     "features": [
@@ -2275,6 +2360,7 @@
     "name": "Kaltura Event Concierge",
     "vendor": "Kaltura",
     "category": "office",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "2026-12-16 发布的活动场景多模态对话 Agent：把一场大会的主旨演讲、演示和分会场变成可以随时追问的知识库，参会者在会前、会中、会后都能跟同一场活动连续对话，线上、线下、点播通用。跑在 Kaltura 的企业视频与活动平台上，带 ISO/IEC 42001 的 AI 管理认证，已在某全球品牌的大型会议落地，并随一份七位数续约一起卖；对品牌方来说，参会者的提问会沉淀成营销与销售的可用情报。",
     "features": [
@@ -2301,6 +2387,7 @@
     "name": "Cora",
     "vendor": "Canva",
     "category": "image",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "2026-12-08 发布、随后向全球铺开的新一代 Canva AI 创意 Agent，取代原来十几个分工协作的专用 Agent，改由单个 Agent 从头到尾承接整个项目。它原生理解 Canva Design Format，直接产出可逐元素编辑的原生设计，横跨演示文稿、文档、表格、白板、网站、社媒帖与视频，还能在后台持续跑任务；底层结合前沿推理模型与 Canva 自研 Craft / Brush 模型，可在同一份设计里混排多种格式并自动套用品牌样式。提供 Standard / Premium / Ultra 三档智能强度，Free / Pro / Business 均可用（Ultra 仅付费档），官方称单任务交付成本比上一代 Canva AI 2.0 降低逾 90%。",
     "features": [
@@ -2329,6 +2416,7 @@
     "name": "InfiniteWatch",
     "vendor": "InfiniteWatch",
     "category": "automation",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "2026-12-17 在西班牙首发的保险侧 Agent 平台，主打让企业的 AI Agent 直接跟消费者的个人 Agent 谈业务，而不是把人导回网页填表。首发案例是 ARAG Spain 的租房保证金保险 ARAG Alquiler：房东让 Muse、Instinct 等个人 Agent 按月租、邮编和保障档位询价，保险侧 Agent 在同一轮对话里就垫付月数（6 / 9 / 12 / 18）与预算来回协商并给出方案；最终投保仍须到 ARAG 官网完成标准数字购买流程。团队来自被 Aon 收购的 CoverWallet，保险公司可自行掌控回答口径与 Agent 的动作边界，并分析每一次交互。",
     "features": [
@@ -2355,6 +2443,7 @@
     "name": "Pi Roam",
     "vendor": "Earendil",
     "category": "coding",
+    "kind": "platform",
     "pricing": "free",
     "summary": "2026-12-21 以 public alpha 发布的开源「智能体操作系统」，由 Pi 编码 Agent 背后的 Earendil 推出，同期完成 2500 万美元种子轮。它跑在用户自有的机器上，把编码会话、插件和应用变成可分享的链接：一切皆插件（连编码 Agent 本体也是），Agent 可现场写插件生成看板、日历、追踪器等小应用；天生支持多人协作，按 Places / Things / Roles 分配 Viewer 到 Admin 五档细粒度权限，Agent 本身也受同一张权限表约束。基于 Pi Durable（崩溃可恢复）与 Chord 构建，可选配 Radius Roaming 做远程访问（alpha 期免费）；当前尚未提供沙箱，Windows 构建为实验性，Linux 暂无桌面端。",
     "features": [
@@ -2385,6 +2474,7 @@
     "name": "Shell",
     "vendor": "Shopify",
     "category": "automation",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "2026-12-21 由 Shopify Labs 推出的实验性商家应用，由一支 AI Agent 团队围绕商家真实店铺数据搭建定制软件：按一句话生成店铺页面、后台应用、商品 / 订单 / 客户页改造与定时自动化，服务范围也从实物扩展到服务、会员、数字产品和课程。Shell 以 Shopify 的结账、支付与托管为底座，所有改动默认先落草稿供审核再上线，并沿用员工各自的 Shopify 权限，支付验证与银行操作仅限店主。随所有 Shopify 套餐附赠，Mac 与 Web 可用（移动端计划 2027 年 1 月上线）；官方标注为早期实验品，暂无 Labs 支持覆盖，也未公布用量上限。",
     "features": [
@@ -2413,6 +2503,7 @@
     "name": "Infinite Agents",
     "vendor": "Infinite",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "2026-12-22 对外开放的金融合规 Agent 团队，此前已在 Y Combinator 支持的 Infinite 自家全球支付业务中运行：目前处理约 83% 的合规告警，把商户入驻审核从约 8 天压到约 1 天。四个专职 Agent 分工明确——全球入驻 Agent 查制裁名单、政要与负面舆情；交易监控 Agent 处理法币与稳定币告警并定期复筛；RFI Agent 起草并发送问询、把回复写回案件；可疑活动 Agent 汇总证据、起草调查备忘录供分析师复核。它们都跑在 Compliance OS 治理层里，策略、工具与人工复核闸门放在模型之外；金融机构可自建部署或选 Infinite 托管。",
     "features": [
@@ -2440,6 +2531,7 @@
     "name": "Catch-Up",
     "vendor": "Change Agents Corporation",
     "category": "video",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "2026-12-22 正式商业上线的 agentic AI 短视频工作室，由纳斯达克上市公司 Change Agents Corporation 通过子公司 Avalon Quantum AI 推出，可自主创作并向多个社交平台分发个性化短视频；订阅 $9.99 / 月起（含 15 分钟视频制作），$29.99 / 月含 50 分钟，新用户前 5 条免费。公司同期获得 AWS 第二批赠款，款项由 AWS 直接支付给 AWS Premier 合作伙伴 Caylent，用于平台开发服务。这是该公司继 AI 搜索优化平台 Beacon 之后第二个商业化 Agent 产品。",
     "features": [
@@ -2465,6 +2557,7 @@
     "name": "Codex",
     "vendor": "OpenAI",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "OpenAI 的云端 + 本地编码 Agent：2025-04 先发开源 CLI，5 月推出云端网页版，9 月统一为跨终端、IDE、Web、GitHub 与 ChatGPT iOS 的单一体验并正式 GA，包含在 ChatGPT Plus / Pro / Business / Edu / Enterprise 套餐中。每个云端任务跑在预载仓库的隔离沙箱里，可读写文件、跑测试与 lint、提交更改并开 PR，附终端日志与测试输出作可验证证据；仓库根目录的 AGENTS.md 用来约定导航与测试命令。GPT-5-Codex 专为长时 Agent 编码优化，官方称单个复杂任务可独立跑 7 小时以上；后续补齐 Slack 派活、Codex SDK、GitHub Action 与管理员分析面板。",
     "features": [
@@ -2496,6 +2589,7 @@
     "name": "Agentforce",
     "vendor": "Salesforce",
     "category": "automation",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "Salesforce 的企业级自主 Agent 平台：2024-09 发布、10-29 正式 GA，2025-10 升级为 Agentforce 360。核心是 Atlas Reasoning Engine，结合 Data Cloud / Data 360 的统一数据，自主拆解意图、检索数据、制定计划并调用 Flow、Apex、MuleSoft 与 API 执行动作，覆盖客服、销售、营销与商务；首个开箱即用产品是 Agentforce Service Agent，可跨语音、WhatsApp、Messenger 与网页 24/7 处理工单、预约和订单并无缝转人工。管理员用低代码 Agent Builder 以自然语言定义指令与护栏，Einstein Trust Layer 提供零数据留存、审计轨迹与动态接地。360 版新增对话式 Builder、混合推理与 Agent Script、原生 Voice、可观测面板及 Slack 协同。",
     "features": [
@@ -2525,6 +2619,7 @@
     "name": "Google Antigravity",
     "vendor": "Google",
     "category": "coding",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "Google 随 Gemini 3 在 2025-11 推出的「Agent 优先」开发平台，个人免费公开预览，支持 macOS / Linux / Windows。除保留 AI IDE 的编辑器视图外，另有专属 Agent Manager：Agent 可同时访问编辑器、终端与浏览器，自主规划并执行端到端软件任务，靠任务列表、实现计划审查与 Artifacts 演练报告建立信任，并用 Gemini 2.5 Computer Use 实际操控浏览器验证结果；模型可切 Gemini 3、Claude Sonnet 4.5 与 GPT-OSS。2026-05 的 Antigravity 2.0 转为独立桌面应用，升级为编排多个自主 Agent 集群的枢纽；10-29 上线插件市场（Skills / MCP / 规则 / Hooks / 子智能体），12 月起在 Auto 模式灰度内置实时安全监督 Agent。Jules 下线后能力并入该平台。",
     "features": [
@@ -2553,6 +2648,7 @@
     "name": "Replit Agent",
     "vendor": "Replit",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "Replit 的 Agent 优先全栈应用构建器，2024-09 首发，此后平台整体围绕 Agent 重构。用户用自然语言描述需求，Agent 直接生成、部署并托管含数据库、认证与集成的完整应用；2025 年的 Agent 3 可在真实浏览器里自行测试并修复问题、连续 autonomous 运行最长约 200 分钟，还能生成其他 Agent 与自动化，并新增 Design Mode 与 Fast Build。2025 年底已接入 30+ 数据/服务连接器与自定义 MCP 服务器，也支持在 ChatGPT 里 @replit 直接建应用。2026 年发布的 Agent 4 引入并行 Agent 与无限画布，团队可同时提交多项需求由 Agent 智能排序执行。Starter 免费档可体验，Core $20/月、Pro $100/月另含额度。",
     "features": [
@@ -2581,6 +2677,7 @@
     "name": "Bolt.new",
     "vendor": "StackBlitz",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "StackBlitz 于 2024-10 推出的浏览器内 AI 全栈开发 Agent，底层是自研 WebContainers——在浏览器沙箱里跑真实 Node.js，因此 Agent 不止写代码，还能安装 npm 依赖、启动开发服务器、读终端报错并自行修复，最后从聊天一键部署；上线五个月 ARR 约 4000 万美元。2025-10 的 Bolt v2 改为多代理架构，内置数据库、托管、认证与支付等后端能力，官方称自动调试让错误循环减少 98%、可处理项目规模提升约千倍；2026 年与 Microsoft 合作登陆 Marketplace 并支持部署到 Azure，9 月推出基于开源模型的 Bolt Forge 代理。早期代码以 MIT 开源但仓库 2024-12 后停更，社区维护的 Bolt.diy 可自带任意模型本地部署。",
     "features": [
@@ -2607,6 +2704,7 @@
     "name": "v0",
     "vendor": "Vercel",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "Vercel 的 AI 应用构建 Agent，2023-10 以 v0.dev 测试版起步（主打自然语言生成 React / Tailwind 前端界面），2025-08 升级为面向所有人的 v0.app：从「提示并修补」转向「描述并交付」，由一队分工 Agent 协作完成网页搜索、读文件、设计灵感、待办与技术拆解、工作检查和集成，负责前端 UI 加后端数据库与逻辑，再直接部署到 Vercel。官方在 2025-08 称已有 300 万用户、每秒生成约 6.5 个应用，日均数十万个 Web 应用由 v0 构建。可免费试用，团队与企业档提供额度与协作控制。",
     "features": [
@@ -2632,6 +2730,7 @@
     "name": "AutoGLM",
     "vendor": "智谱",
     "category": "automation",
+    "kind": "agent",
     "pricing": "free",
     "summary": "智谱的手机 / 电脑操作 Agent，2024-10-25 发布时被业内视为全球首个具备 Phone Use 能力的 AI Agent：把自然语言拆成可回放的屏幕操作步骤，处理弹窗、广告与网络波动，11 月发出首个由 AI 纯靠看屏点击完成的手机红包，并在 OpenDay 演示跨 App 超过 50 步长任务与网页「无人驾驶」。2025 年推出 AutoGLM 2.0，改用与真实手机隔离的云端虚拟手机，提出 MobileRL / ComputerRL / AgentRL 算法在上千虚拟设备上强化学习；同期还发布桌面操作产品 GLM-PC。随后以 MIT 开源核心模型、Apache-2.0 开源代码与工具链（Open-AutoGLM），附覆盖 50+ 高频中文 App 的 Demo 与 Android 适配层。",
     "features": [
@@ -2661,6 +2760,7 @@
     "name": "Jules",
     "vendor": "Google",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "Google Labs 的异步云端编程 Agent，2024-12 推出：从 GitHub Issue 接单，先给出分步计划供审阅，再在隔离的 Google Cloud 虚拟机里改代码、跑测试、迭代修错并开 PR，CI 失败还会读取日志继续修；支持并行多任务、定时任务、仓库记忆，以及 REST API、Jules Tools CLI 与 Slack / Linear / Jira 接入。计费走 Google One AI 订阅（个人 Pro 档含在 Google AI Pro 中）。已宣布停用：2026-10-29 官方通知为统一 agentic coding 产品线，11-11 起停止新会话转为只读，2026-12-31 完全下线，经验并入 Google Antigravity；可用 Jules Tools CLI 导出设置、定时任务、记忆与全部会话记录。",
     "features": [
@@ -2689,6 +2789,7 @@
     "name": "ServiceNow AI Agents",
     "vendor": "ServiceNow",
     "category": "automation",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "ServiceNow 基于 Now Platform 的企业工作流 Agent 体系，从 2023-09 的 Now Assist 生成式能力演进而来：2025 年初推出无代码 AI Agent Studio，用自然语言定义 Agent 的角色、工具与适用场景；AI Agent Orchestrator 负责调度跨系统、跨任务的 Agent 团队，Workflow Data Fabric 连接企业数据源。2025-03 与 NVIDIA 合作发布首批电信行业 Agent，覆盖网络修复、故障处理与账单异常解释，随 Yokohama 版本向电信客户开放；5 月再补 Control Tower（统一监控治理）与 AI Agent Fabric（兼容 MCP / A2A 的跨 Agent 通信）。定价偏价值驱动，据其 CFO 公开表述，客户拿约 90% 增量价值、ServiceNow 留约 10%，同时 Now Assist 以 Pro Plus 套餐形式提价销售。",
     "features": [
@@ -2717,6 +2818,7 @@
     "name": "Microsoft Copilot Studio",
     "vendor": "Microsoft",
     "category": "automation",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "微软的企业 Agent 构建与治理平台（前称 Power Virtual Agents），2023 Ignite 首次亮相，2024-11 推出 Autonomous agents 与 agent library 预览，让 Agent 不再只靠对话触发，而能由数据变化、邮件到达等事件在后台自主运行并动态规划流程。2025 Build 补上多智能体协同编排，可把 M365 Agent Builder、Azure AI Foundry Agents Service 与 Microsoft Fabric 建的 Agent 组成团队处理跨系统任务；同期开放 Computer use 桌面与网页操作（Frontier 计划），以及预置员工自助、IT 服务台、财务、HR 等 Agent 库，发布到 M365 Copilot、Teams、Web 与移动应用。Entra Agent ID 与 Purview 提供身份与数据保护。",
     "features": [
@@ -2745,6 +2847,7 @@
     "name": "ChatGPT for Financial Services",
     "vendor": "OpenAI",
     "category": "research",
+    "kind": "tool",
     "pricing": "paid",
     "summary": "OpenAI 2026-09 推出的金融机构专属 ChatGPT，12-22 换装 GPT-6.3 Astra 并大改：56 项内部投行任务平均得分 50.9%（Claude Fable 5.2 为 46.8%），单任务成本约低 70%。金融搜索索引复用 ChatGPT 网页搜索底座，在用户检索前预解析长文档与脚注；新增 Company Screeners（自然语言筛公司并附财务披露引用）、邮件端条款清单对比、财报电话会音文跳转，Excel / Word / PowerPoint 插件打通会话历史与记忆。数据集在 Daloopa、PitchBook、LSEG News、Quartr 等之外新增 LSEG I/B/E/S 一致预期与 Grata 非上市公司档案，Datasite 经 MCP 接入尽调室。面向银行、资管与投资机构，经 ChatGPT Enterprise 申请开通，支持区域数据存储与隔离工作空间。",
     "features": [
@@ -2774,6 +2877,7 @@
     "name": "Kiro",
     "vendor": "Amazon Web Services",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "AWS 2025-07-14 预览发布、11 月正式 GA 的规范驱动（spec-driven）Agentic IDE，基于 Code OSS 构建，强调把原型推进到生产而非只做氛围编程。核心是 Specs：把一句需求拆成带 EARS 语法验收标准与边界条件的用户故事、系统设计文档和任务清单，存放在 .kiro/specs 随代码提交；Hooks 则是事件驱动的后台自动化，保存组件、改 API 或提交前自动改测试、刷 README、跑安全扫描。另支持 Steering Rules、Agentic Chat、MCP 与 Open VSX 插件生态；GA 新增 property-based testing、进度检查点、Kiro CLI 与企业团队管理，预览期已有超 25 万开发者使用。",
     "features": [
@@ -2803,6 +2907,7 @@
     "name": "Amazon Q Developer",
     "vendor": "Amazon Web Services",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "AWS 面向软件开发与云运维全生命周期的 Agent 化助手，2024-04-30 由 Amazon CodeWhisperer 升级而来并正式 GA。在 VS Code / JetBrains 聊天窗输入 /dev 启动软件开发代理，可先给出实施计划再迭代确认并跨文件写入代码；/test 自动生成单元测试、/doc 生成并更新 README，GitLab 中可用 /q test。2025-04 更新的代理在 SWE-bench Verified 达 66%、SWT-bench Verified 49%，能在专用 IDE 环境中生成多个候选方案并择优返回；另有 Java 8/11 升级至 Java 17 的代码转换代理，以及结合 CloudWatch / CloudTrail / X-Ray 的告警根因调查与经确认后执行 runbook。提供 Free 与 Pro（$19/用户/月）两档。",
     "features": [
@@ -2833,6 +2938,7 @@
     "name": "通义灵码 Lingma",
     "vendor": "阿里巴巴",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "阿里云基于千问大模型的智能编码助手，2023-10 以云效与通义实验室联合出品的插件起步，2025-04-30（插件 2.5.0+）正式上线编程智能体。具备工程级变更、工程自动感知、工具使用与终端命令执行四大能力，可自主拆解任务、修改多个文件、快照回滚，并支持长期记忆；同一会话可在智能问答、文件编辑、智能体三种模式间切换，命令与 MCP 调用默认需确认或配置白名单。深度集成魔搭 MCP 广场 2400+ 服务，全面支持 Qwen3 混合推理模型，覆盖 VS Code、JetBrains 与 Visual Studio；个人版免费、企业版付费，官方后续推荐迁移至 Lingma IDE。与库中的 Qoder（独立智能体编程平台）分属不同产品线。",
     "features": [
@@ -2864,6 +2970,7 @@
     "name": "Sierra",
     "vendor": "Sierra",
     "category": "automation",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "由前 Salesforce 联席 CEO Bret Taylor 与前 Google 高管 Clay Bavor 创办的企业级客户体验 Agent 平台，2024-02 正式发布。自研模型抽象层统一接入 OpenAI、Anthropic、Cohere 等模型，以 Agent OS（PII 检测/屏蔽/加密治理）和 Agent SDK（声明式定义目标与边界）为底座；2024-06 发布 ADLC 开发生命周期框架，含不可变行为快照、回归测试、对话采样审计与监督 Agent 自我审查。Agent 可直连 CRM、订单与账单后台，执行改单、退款、理赔、贷款申请等动作，覆盖聊天及 2024-10 新增的语音渠道。以「按结果付费」闻名——只有 AI 真正解决问题才计费，转人工不收费；客户含 WeightWatchers、Sonos、Casper、Brex、ADT 等。",
     "features": [
@@ -2891,6 +2998,7 @@
     "name": "Decagon",
     "vendor": "Decagon",
     "category": "automation",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "2024-06-18 结束隐身并获 3500 万美元种子及 A 轮的企业客服 Agent 平台，客户包括 Eventbrite、Bilt、Webflow、Substack、Rippling、Oura、ClassPass 等。核心是自然语言编写的 Agent Operating Procedures（AOP），类似人工团队的 SOP，让 CX 团队无需工程排期即可定义流程、调用外部工具并叠加护栏，配合可观测、实验与对话分析面板；底层混合第三方与微调模型按任务择优。2025 年与 ElevenLabs 合作推出语音 Agent 并升级 Voice 2.0，实现聊天、邮件、电话全渠道共享记忆与低延迟对话，另提供 AOP Copilot 与 Simulations 虚拟人格压测；官网称聊天与语音平均解决率达 70%。",
     "features": [
@@ -2918,6 +3026,7 @@
     "name": "Fin",
     "vendor": "Intercom",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "Intercom 2023-03 推出的 AI 客服 Agent，基于企业帮助中心、知识库与历史对话给出带引用的答案，并可执行取消付款、发放退款等后台动作，无法解决或用户要求时转人工。它把「按结果付费」带入客服 Agent：每成功解决一个问题收 $0.99，仅在客户确认解决或收到回复后不再求助时计费，转人工不收费；Stripe 官方案例称 Fin 上线不到一年即创造数千万美元收入，每周解决超一百万次对话。平台按席位订阅之上叠加解决量计费，支持年度配额与预算从人工坐席迁移到问题解决服务，依赖高质量知识库才能发挥效果。",
     "features": [
@@ -2945,6 +3054,7 @@
     "name": "Harvey",
     "vendor": "Harvey",
     "category": "research",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "面向律所与企业法务的垂直法律 AI 平台，2022 年成立，2025-03-11 正式发布 Harvey Agents 与 Assistant Workflows：把 Agent 定义为「能规划、适应并与人协作的模型系统」，首批工作流覆盖交易、诉讼、金融服务等高价值场景，提供 thinking states 推理进度展示、按专业领域推荐工作流、定制引用规范及与律师盲测对比的自定义评估。2025-04 与 A&O Shearman 联合推出反垄断申报分析、网络安全、基金设立与贷款审查等多步推理 Agent，面向大企业、律所与金融机构按订阅或用量收费；平台已转向多模型（OpenAI / Claude / Gemini）并配套 Vault 知识库。",
     "features": [
@@ -2972,6 +3082,7 @@
     "name": "Legora",
     "vendor": "Legora",
     "category": "research",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "总部位于斯德哥尔摩的法律 AI 平台（原名 Leya），2024-10 上线、2025-03 进入美国市场并与 Goodwin 达成合作；自称「律师的协作式 Agent 操作系统」，围绕文档审查、法律研究与合同起草做规划与子任务委派，所有结论在交付律师前必须溯源到原始材料。2025-03 与 FromCounsel 集成英国公司法与劳动法权威内容；独立研究（31 家律所）称律师平均每周夺回 4.3 小时非计费时间，某并购项目半天完成 900 份文档、四个法域的首轮审查。截至 2026 年服务 2400+ 律所及企业法务团队、14 万+ 法律专业人士，并推出面向 agentic 法律工作流的 aOS。",
     "features": [
@@ -2999,6 +3110,7 @@
     "name": "Hebbia",
     "vendor": "Hebbia",
     "category": "research",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "面向投行、私募股权、资管与律所的文档智能体平台，核心产品 Matrix 于 2024-03 发布：以类 Excel 表格处理海量 PDF、演示文稿、邮件与电话记录，每列是一个问题、每行是一份文档，答案可逐格点开溯源到原文位置与推理步骤；据 2024 年数据，全球前 50 大资管机构中 30% 为其客户。2025-08 起推出 Purpose-Built Agents、Document to Agent（上传参考文档即拆解为可复用 Agent 模式）与 Follow-Up Columns 多步链式分析，2025-09 再补财务建模 Agent 及 Excel / PowerPoint / Word 生成，并接入 S&P Capital IQ、Third Bridge 等数据源；按席位年费订阅，媒体报道约 $1.5 万/席/年。",
     "features": [
@@ -3026,6 +3138,7 @@
     "name": "Glean Agents",
     "vendor": "Glean",
     "category": "automation",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "Glean 2025-02-12 发布、05-20 正式 GA 的企业级横向 Agent 平台：员工用自然语言描述目标即可创建个人与部门 Agent，借助 100+ 数据连接器与 Glean Search 索引获得企业内外部知识，严格继承源系统权限并保留引用。采用模型无关的推理引擎，支持按步骤选模型与温度，模型中心接入 Amazon Bedrock、Vertex AI、Azure OpenAI 等 15 个主流 LLM；提供托管 MCP Server、Agents API、30+ 预置 Quickstart Agent（销售/工程/IT/HR）、可观测与评估，以及 Glean Protect 防提示注入与敏感内容治理。2025-09 再推出 Enterprise Graph 与 Agentic Engine 2，支持子 Agent 并行和 100+ 原生动作。",
     "features": [
@@ -3055,6 +3168,7 @@
     "name": "Atlassian Rovo",
     "vendor": "Atlassian",
     "category": "automation",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "Atlassian 基于 Teamwork Graph 的企业 AI Agent 体系，2024-10 在 Team '24 Europe 发布，2025-04 起向 Cloud Premium / Enterprise 计划自动激活。包含 Rovo Search（跨 Confluence、Jira、Slack 及企业应用统一检索）、Rovo Chat、Rovo Agents（可在 Jira 中像团队成员一样直接分配工作，内置 PRD、客户反馈、翻译等 Agent）与 Studio 零代码/低代码构建台；2025 年与 Atlassian Automation 打通，可在自动化规则中调用 Agent，并支持委派给 GitHub Copilot、Canva 等第三方 Agent。Rovo Dev 可将 Jira 工作项转成代码；完整 AI 功能需 Premium / Enterprise 订阅，Standard 计划随后开放。",
     "features": [
@@ -3083,6 +3197,7 @@
     "name": "Zapier Agents",
     "vendor": "Zapier",
     "category": "automation",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "Zapier 2025-02 推出的无代码 AI Agent 平台（由早期 Zapier Central 演进而来），用自然语言描述目标即可创建能跨 10,000+ 应用读写数据、自主执行多步任务的「AI 队友」。支持挂载公司知识库、按指令或定时触发、活动监控与对话式纠偏，并提供 Chrome 扩展在网页中干活；Zapier Copilot 辅助生成与调优 Agent，模板覆盖会议准备、企业线索筛选、Zendesk 工单自动回复、候选简历排序与 SEO 内容创作。免费账户可体验基础任务，规模化使用按任务量订阅，执行路径为概率性，敏感操作可设人工确认节点。",
     "features": [
@@ -3111,6 +3226,7 @@
     "name": "HubSpot Breeze Agents（Agent Hub）",
     "vendor": "HubSpot",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "HubSpot 基于 Smart CRM 数据的营销、销售与客服 Agent 团队，2024-09 随 Breeze AI 发布首批四类 Agent，2025-04 扩充知识库 Agent，后统一整合为 Agent Hub。现涵盖 Customer Agent（7×24 依据联系与合同历史解答并执行操作）、Prospecting Agent（监测购买信号自动个性化触达）、Content / Campaign / Nurture Agents（品牌语气内容、单目标生成多渠道活动与个性化培育邮件）、Data Agent（从 CRM、通话与文档回答客户/公司问题）及 Agent Builder；官方称 Customer Agent 让月结工单多 77%、解决快 39%。随 Starter / Professional / Enterprise 版提供，部分能力按 HubSpot Credits 计费。",
     "features": [
@@ -3138,6 +3254,7 @@
     "name": "Vapi",
     "vendor": "Vapi",
     "category": "audio",
+    "kind": "platform",
     "pricing": "api",
     "summary": "面向开发者的低延迟语音 Agent 基础设施与平台，2024 年公开发布，通过 API 配置声音、对话流、电话线路与外部工具，数分钟即可从提示词上线电话 Agent，并支持 Blocks 多步对话、Squads 多 Agent 协作与实时通话监控分析。平均延迟低于 500ms，官网称累计支撑 10 亿次通话、250 万+ Agent 与 100 万+ 开发者；企业客户包括 Amazon Ring（全部入站客服电话）、Kavak、Instawork、New York Life 与 Intuit。提供 SSO / OAuth2 / RBAC、对话护栏及 SOC 2、HIPAA、PCI 合规，按通话用量计费。",
     "features": [
@@ -3165,6 +3282,7 @@
     "name": "Synthesia Video Agents",
     "vendor": "Synthesia",
     "category": "video",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "Synthesia 2025-10-01 随 Synthesia 3.0 发布的交互式视频 Agent：可插入视频任意节点，与观众实时双向对话，能听、能说并基于企业知识采取行动，用于员工培训、候选人初筛与客户引导。配套 Express-2 头像模型（自然表情、唇同步与手势）、提示词定制服装与场景、按提示生成 B-roll 动作片段、Express-Voice 秒级声音克隆及 30+ 语言帧级对齐配音，另提供按钮、分支、测验等互动元素。平台含 240+ 头像与 140+ 语言，面向企业培训与营销团队订阅制收费，另有 2026 年规划中的视频 Copilot 与 Courses。",
     "features": [
@@ -3192,6 +3310,7 @@
     "name": "Lindy",
     "vendor": "Lindy",
     "category": "automation",
+    "kind": "platform",
     "pricing": "freemium",
     "summary": "主打「AI 员工」的无代码 Agent 平台，2024-02-16 首次发布，2025-07-30 推出 Lindy 3.0：Agent Builder 支持用一句提示词「vibe code」出自定义 Agent，可连 3000+ 集成；Autopilot 给 Agent 配云端电脑，能像人一样操作任意界面与内部系统，摆脱 API 集成限制，Team Accounts 则便于团队共享与集中管理。2025 年陆续上线 Lindy Phone Calls、Lindy Build 与由研究/创意/分析 Agent 协作的 AI CMO 营销团队；2026-02 再推主动打理邮件、会议与日程的 Lindy Assistant，可通过 iMessage 派活。提供免费额度与付费套餐。",
     "features": [
@@ -3220,6 +3339,7 @@
     "name": "RAGFlow",
     "vendor": "infiniflow",
     "category": "automation",
+    "kind": "platform",
     "pricing": "free",
     "summary": "开源 RAG 与 Agent 编排引擎，2024-04 首次发布，以深度文档理解（DeepDoc）和模板化切片为基础，支持 PDF、Word、PPT、Excel、扫描件与图片等复杂格式的可溯源问答。2024-08 起陆续引入 Text-to-SQL、Agent API 与工具；2025-08 v0.20.0 将 Agent 与工作流统一编排，支持多 Agent 配置、规划与反思、完整 MCP（Agent 既可作 MCP 客户端，RAGFlow 自身也可作为 MCP Server）及运行时日志；同年 5 月增加 Python/JS 代码执行器，后续版本把解析、分块与索引也纳入 Agent 画布。Docker 自托管，提供 slim 与完整镜像及华为云/阿里云镜像源。",
     "features": [
@@ -3248,6 +3368,7 @@
     "name": "OpenAI AgentKit",
     "vendor": "OpenAI",
     "category": "automation",
+    "kind": "platform",
     "pricing": "api",
     "summary": "OpenAI 2025-10-06 DevDay 发布的一整套 Agent 构建与优化工具：Agent Builder 提供可视化拖拽画布编排多 Agent 工作流、版本管理与开源 Guardrails 安全层（PII 遮蔽、越狱检测），Connector Registry 集中管理 ChatGPT 与 API 的数据/工具连接及第三方 MCP，ChatKit 用于在产品中嵌入对话式 Agent UI，配套 Evals 数据集、追踪评分与自动提示优化，包含在标准 API 模型定价内；Ramp 曾数小时搭出采购 Agent。**已调整**：2026-06-03 官方宣布关停 Agent Builder 与 Evals，2026-11-30 起停止服务，建议代码工作流迁至 Agents SDK、自然语言场景改用 ChatGPT Workspace Agents；ChatKit、Responses API 与 Agents SDK 继续保留。",
     "features": [
@@ -3275,6 +3396,7 @@
     "name": "ChatGPT agent",
     "vendor": "OpenAI",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "OpenAI 2025-07-17 发布的统一自主 Agent 模式，把 Operator 的网页操作、Deep Research 的信息综合与 ChatGPT 对话能力合并在自有虚拟计算机中：可在可视化浏览器、文本浏览器、终端和直接 API 之间切换，通过连接器读取 Gmail/GitHub 等数据，支持接管浏览器登录、重大操作前征询确认与随时中断。Pro 档每月 400 条消息、其他付费档 40 条，可加购积分；EEA 与瑞士稍晚开放。官方已在该发布页标注内容过时，团队多 Agent 工作流转向 Workspace agents，原 Operator 预览站与独立 Deep Research 已并入此体系。",
     "features": [
@@ -3303,6 +3425,7 @@
     "name": "Augment Code（Remote Agents）",
     "vendor": "Augment Code",
     "category": "coding",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "面向大型生产代码库的 AI 编码 Agent，2024-10 走出隐身、2025-04 发布 Augment Agent（SWE-bench Verified 开源榜首 65.4%），2025-05 首推 Remote Agents、11 月向 VS Code 全员开放。核心是语义索引驱动的上下文引擎，支持 200K 上下文与跨仓库检索，云端容器化 Agent 最多 10 个并行、离线继续编码并交付可合并 PR；接入 VS Code、JetBrains、终端、Slack 及 GitHub/Jira/Linear/Notion。2025-10 改为按 AI 用量积分计费，提供 7 天试用，SOC 2 Type II 与禁止训练保证。",
     "features": [
@@ -3332,6 +3455,7 @@
     "name": "Goose",
     "vendor": "Block / Agentic AI Foundation",
     "category": "coding",
+    "kind": "agent",
     "pricing": "free",
     "summary": "Block 于 2025-01 开源的本地优先通用 AI Agent，Apache-2.0 许可，2025-12 由 Block 捐赠给 Linux 基金会新成立的 Agentic AI Foundation（与 MCP、AGENTS.md 并列为三大基础项目）。以桌面应用、CLI 和可嵌入 API 运行，能安装软件、编辑文件、执行命令并完成编程、数据分析、文档与办公自动化；支持 15+ 模型商（含 Ollama 本地模型）和 70+ MCP 扩展，自身也作为 MCP Server。Block 曾在 8 周内推广给 1.2 万名员工。",
     "features": [
@@ -3360,6 +3484,7 @@
     "name": "JetBrains Junie",
     "vendor": "JetBrains",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "JetBrains 2025-01 发布、2025-04-16 面向全部 IDE 用户正式开放的编码 Agent，定位 IDE 内的虚拟协作搭档，可独立处理多步任务、编写测试、修 Bug、引导与原型设计、项目内搜索，并提供细粒度人机协同（HITL）控制。统一纳入 JetBrains AI 订阅：2025.1 起所有 IDE 许可证含免费额度（无限补全 + 本地模型，Junie 按积分），AI Pro/AI Ultimate 提供更高额度；2025-03 起支持 BYOK 自带密钥，IDE 内可切换 Junie 与 Claude Agent 多智能体体验。",
     "features": [
@@ -3386,6 +3511,7 @@
     "name": "CodeRabbit",
     "vendor": "CodeRabbit",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "AI 代码审查 Agent，2023-07 上线、2024-04 推出 PR 审查与一键修复、2025-05 发布 VS Code 扩展、2025-09 发布 CLI。对 PR 逐行给出上下文感知意见、PR 摘要与对话式追问，支持一键把审查意见连同仓库上下文发给 Claude Code / Cursor / Copilot 等编码 Agent 修复；集成 GitHub、GitLab、Bitbucket、Azure DevOps 及 Jira/Linear/Slack。开源项目免费，付费档约 $12–30/开发者/月；截至 2025-09 累计审查 1300 万 PR、覆盖 200 万仓库。",
     "features": [
@@ -3413,6 +3539,7 @@
     "name": "Figma Make",
     "vendor": "Figma",
     "category": "coding",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "Figma 在 Config 2025（2025-05）推出的 prompt-to-app 创意编码 Agent，可用自然语言、草图或现有 Figma 设计稿直接生成可交互高保真原型、Web 应用与前端代码，并可编辑生成代码、连接 Supabase 等后端、附加图片/PDF 与导入设计系统规范。支持 MCP 连接器读写 Figma 文件及引入外部上下文，2026-10 与 Payload CMS 集成以生成动态网站；与 Figma agent 共享 AI 积分体系，完整功能面向付费计划 Full 席位开放。",
     "features": [
@@ -3439,6 +3566,7 @@
     "name": "Google Agent Development Kit（ADK）",
     "vendor": "Google",
     "category": "automation",
+    "kind": "framework",
     "pricing": "free",
     "summary": "Google 在 Cloud Next 25（2025-04-09）开源的代码优先多 Agent 开发框架，支持 Python、TypeScript、Go、Java、Kotlin，官方称不到 100 行代码即可搭建 Agent。以事件驱动 Runner 为核心，提供层次化多 Agent 编排、工作流 Agent 与动态路由、双向音视频流、长短期记忆、内置 Web 调试 UI 与评估工具，兼容 MCP 及 Google 同期开源的 A2A（Agent2Agent）协议；可对接 Gemini 与 200+ 第三方模型，容器化部署到 Cloud Run / GKE。ADK 2.0 新增基于图的工作流。",
     "features": [
@@ -3469,6 +3597,7 @@
     "name": "LangGraph",
     "vendor": "LangChain",
     "category": "automation",
+    "kind": "framework",
     "pricing": "free",
     "summary": "LangChain 2024-02 开源的有状态 Agent 编排库，用图结构精确控制多步执行流程，补齐早期 LangChain 缺乏底层编排层的问题：支持流式输出、持久执行、Checkpointer 状态持久化、短期记忆、人在回路（HITL）与子图多 Agent。2024-10 起成为 LangChain 构建多步 AI 应用的首选方式，多数旧链与 Agent 被标记弃用；2026-03 在其之上发布 Deep Agents 开源套件，为研究、编码等长时任务内置规划工具、可插拔虚拟文件系统与子智能体上下文隔离。",
     "features": [
@@ -3497,6 +3626,7 @@
     "name": "Microsoft AutoGen",
     "vendor": "Microsoft",
     "category": "automation",
+    "kind": "framework",
     "pricing": "free",
     "summary": "微软 2023-03 从 FLAML 中孵化并开源的多 Agent 协作编程框架，以可定制对话 Agent、工具与人类参与工作流著称。2024-10 公布 0.4 重构，转向分布式、事件驱动的计算参与者模型，拆为 autogen-core / autogen-agentchat / autogen-ext 三个包，支持跨语言与跨框架 Agent 组合，配套 AutoGen Studio 低代码界面与 Magentic-One 通用多 Agent 系统；核心 Apache-2.0、扩展 MIT。官方明确与社区同名 pyautogen 分支无关。",
     "features": [
@@ -3523,6 +3653,7 @@
     "name": "smolagents",
     "vendor": "Hugging Face",
     "category": "automation",
+    "kind": "framework",
     "pricing": "free",
     "summary": "Hugging Face 2025-01 开源的极简 Agent 库，核心逻辑约 1000 行，主打 CodeAgent——让 LLM 直接编写并执行 Python 代码作为动作，而非输出 JSON/文本块，从而减少约 30% 的 LLM 调用与步骤开销。支持通过 Hub（transformers / Inference API）以及 LiteLLM 接入 OpenAI、Anthropic 等任意模型，提供工具共享、E2B 等安全沙箱与内置常用工具，MIT 许可，定位替代早期的 transformers.agents。",
     "features": [
@@ -3549,6 +3680,7 @@
     "name": "OpenAI Agents SDK",
     "vendor": "OpenAI",
     "category": "automation",
+    "kind": "framework",
     "pricing": "free",
     "summary": "OpenAI 2025-03-11 开源的生产级轻量 Agent 编排 SDK，为实验性 Swarm 的正式后继，提供 Python 与 TypeScript 版本。核心原语包括 Agent、Handoffs（Agent 间移交控制权）、Guardrails（输入/输出安全检查）、Sessions 与内置 Tracing 可观测性，配合 Responses API 的 Web 搜索、文件搜索与计算机使用等托管工具；MIT 许可、原生偏向 OpenAI 模型，也兼容 Chat Completions 格式的其他模型。2026 AgentKit 关停 Agent Builder 与 Evals 后，官方建议代码工作流迁移到此 SDK。",
     "features": [
@@ -3577,6 +3709,7 @@
     "name": "Mastra",
     "vendor": "Mastra",
     "category": "coding",
+    "kind": "framework",
     "pricing": "free",
     "summary": "由 Gatsby 团队打造、2024 年稳定发布的 TypeScript 原生开源 Agent 框架，填补 JS/TS 全栈生态的 Agent 编排空白。把 Agent（LLM + Tools + Memory）、确定性 Workflow（分支/循环/暂停恢复）、RAG 管道、Syncs、Evals 与可观测性打包在一起，支持 MCP 工具服务器，可一键部署到 Vercel、Cloudflare Workers 与 Node.js；核心 MIT 许可，另有托管服务。",
     "features": [
@@ -3604,6 +3737,7 @@
     "name": "Microsoft 365 Copilot",
     "vendor": "Microsoft",
     "category": "office",
+    "kind": "tool",
     "pricing": "paid",
     "summary": "微软 2023-03-17 公布、2023-11-01 面向企业正式商用的办公 AI 助手，内嵌于 Word、Excel、PowerPoint、Outlook、Teams 等 Microsoft 365 应用，并与 Microsoft Graph 中的邮件、日历、会议、聊天与文档深度结合。核心体验 Microsoft 365 Chat（原 Business Chat）可跨工作数据完成撰写策略文档、生成进度更新、预订差旅、跟进邮件等多步任务；遵循企业租户数据隔离与不用于训练承诺，与 Copilot Studio（构建）、Agent 365（治理）构成完整企业 Agent 体系。",
     "features": [
@@ -3633,6 +3767,7 @@
     "name": "WPS 灵犀（WPS AI 3.0）",
     "vendor": "金山办公",
     "category": "office",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "金山办公 2025-07-27 在 WAIC 发布的原生 Office 智能体（WPS AI 3.0），获大会「镇馆之宝」，标志 WPS AI 从 1.0 工具赋能、2.0 企业知识走向 Agentic Software。采用左侧 Office 套件、右侧灵犀的同屏双视图，用户用自然语言多轮对话即可起草和修改合同、生成 PPT、转换为表格并提示条款风险；依托格式智能集成保留 287 种 Office 格式元素，避免二次排版。配套灵犀语音助手与 WPS 知识库，全链路国产化，WPS 365 支持私有化部署，覆盖全球 6.47 亿月活设备。",
     "features": [
@@ -3662,6 +3797,7 @@
     "name": "Dia",
     "vendor": "The Browser Company / Atlassian",
     "category": "automation",
+    "kind": "tool",
     "pricing": "freemium",
     "summary": "Arc 团队 The Browser Company 打造的 AI 原生 Chromium 浏览器，2024-12 首度公开、2025-06 邀请制上线、2025-10 向全部 Mac 用户开放并随公司并入 Atlassian。地址栏即 AI 提问入口，可 @ 引用任意已打开标签页作为上下文，跨标签总结、起草邮件与报告、生成简报；提供 Skills 斜杠指令（/fact-check、/job-fit、/cite 等）、Split View 并排三页、Memory 与 Profiles 上下文隔离。浏览器免费但不含 AI，Better Answers $20/月、Better Days $100/月，支持 macOS（Apple Silicon）与 Windows。",
     "features": [
@@ -3688,6 +3824,7 @@
     "name": "Genspark Super Agent",
     "vendor": "Genspark",
     "category": "automation",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "前百度高管景鲲团队推出的混合代理（Mixture-of-Agents）通用 Agent，2025-04 上线 Super Agent，官方称 45 天 ARR 达 3600 万美元；2025-07 发布 AI Browser 与 iOS 超级应用，把 AI 搜索、内置广告拦截的极速浏览器与自主 Agent 合一，支持自动驾驶模式、MCP Store 与一键生成报告/幻灯片/播客。随后推出 Custom Super Agent，一句话即可生成专属 Agent 并发布到 Agent Store；订阅约 $25/月，另有免费额度。",
     "features": [
@@ -3716,6 +3853,7 @@
     "name": "UiPath Agents",
     "vendor": "UiPath",
     "category": "automation",
+    "kind": "platform",
     "pricing": "paid",
     "summary": "RPA 龙头 UiPath 的代理型自动化平台，2025-03-07 限量首发、2025-05-14 正式 GA。无代码构建 Agent，配套 Studio Web 设计画布、Maestro 编排、Orchestrator 实例监控与评估；支持将其他 Agent 作为工具调用、工具护栏、上下文锚定索引与编码 Agent（IDE 定义逻辑后部署至 Orchestrator）。2025-11 正式发布对话 Agent、MCP Server 与 API 工作流，并内置 PII 检测与提示注入防护。",
     "features": [
@@ -3743,6 +3881,7 @@
     "name": "Microsoft Security Copilot",
     "vendor": "Microsoft",
     "category": "automation",
+    "kind": "tool",
     "pricing": "paid",
     "summary": "微软 2023-03 公布、2024-04-01 全球正式商用的首个独立生成式 AI 安全解决方案，日处理超 78 万亿安全信号，结合 LLM 与安全专用模型及微软威胁情报。嵌入 Defender XDR、Microsoft Sentinel、Entra、Intune、Purview 等六大产品族 50+ 类别，支持自然语言转 KQL、事件调查与分步遏制修复、脚本/文件分析、自定义 promptbook 与第三方连接器；采用 Azure 即用即付计量。官方随机对照试验显示资深安全分析师效率提升 22%、准确率提升 7%。",
     "features": [
@@ -3769,6 +3908,7 @@
     "name": "Snowflake Cortex Analyst",
     "vendor": "Snowflake",
     "category": "research",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "Snowflake 2024-06 数据云峰会宣布、2024-08 公开预览的 agentic 数据分析服务，用多个协同 LLM Agent 把业务人员的自然语言问题转换为可执行的 SQL，自动查询、校验并给出带依据的答案，官方声称分析准确率约 90%（对比直接用 GPT-4o 约 51%、其他 Text-to-SQL 方案约 79%）。以 REST API 和 Streamlit in Snowflake 两种方式接入，支持语义模型约束与多轮对话，按 Cortex 用量计费；拜耳等 40–50 家企业参与私测。",
     "features": [
@@ -3796,6 +3936,7 @@
     "name": "Databricks Genie Agents",
     "vendor": "Databricks",
     "category": "research",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "Databricks 2024-06 推出预览（原 Genie Space）、2024-12 正式 GA 并更名 Genie Agents 的企业数据对话 Agent，让业务团队用自然语言向已授权数据提问，自动生成 SQL、图表与可解释答案，并支持基准问题评测与仪表板联动；权限完全继承 Unity Catalog。后续演进为统一入口 Genie One 与 Genie Ontology 数据上下文层，同时提供 Genie App Builder 与 Genie Code，面向数据平台订阅用户。",
     "features": [
@@ -3823,6 +3964,7 @@
     "name": "Zendesk AI Agents",
     "vendor": "Zendesk",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "Zendesk 自主客服 Agent 体系，能理解多意图请求、结合知识库/政策/客户背景推理，通过 API、MCP 与授权集成在 Zendesk、CRM、OMS 等系统中检索信息、更新记录与触发端到端解决；覆盖消息、邮件、语音与社交渠道，并可从历史工单自动识别自动化机会、生成知识与流程，部署前提供真实场景测试与 A/B 对照。具备行业专用 Agent 模板，独立 Agent 形态目前通过 Forethought by Zendesk 提供，官方称部分客户自动化率达 66%。",
     "features": [
@@ -3849,6 +3991,7 @@
     "name": "Freshworks Freddy AI Agent",
     "vendor": "Freshworks",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "Freshworks 2024-05 推出的客户服务与 IT 服务自主 Agent，2025-06 升级为 Freddy Agentic AI Platform（新增 Agent Studio、Agent for Email、Agent for Unified Search），可跨企业应用执行保险理赔、更新薪资记录、预订发货等动作，而非仅回答 FAQ。几分钟即可部署，嵌入 Microsoft Teams、Slack 与服务门户，支持 Google Drive 检索、工单截图理解与 40+ 语言；官方称平均解决 45% 客服请求和 40% IT 服务请求，配套 Freddy AI Copilot 与 Insights。",
     "features": [
@@ -3877,6 +4020,7 @@
     "name": "11x Alice & Jordan",
     "vendor": "11x",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "11x 推出的「数字员工」销售 Agent 组合：Alice 为 AI 销售开发代表（SDR），负责营销活动管理、潜客挖掘与个性化触达，官方称响应率较传统 SDR 提升 3 倍；Jordan 为全天候多语种电话代表，支持 30+ 语言，潜客响应最高提速 10 倍。2024-11 随 5000 万美元 B 轮发布完全自主的 Alice 2.0，基于第一方数据从每次互动中持续学习优化，面向企业营收团队订阅制销售。",
     "features": [
@@ -3904,6 +4048,7 @@
     "name": "CoCounsel",
     "vendor": "Thomson Reuters",
     "category": "research",
+    "kind": "tool",
     "pricing": "paid",
     "summary": "原由 Casetext 开发、2023-03 发布的生成式 AI 法律助理，2023-08 汤森路透以 6.5 亿美元收购 Casetext 后与 Westlaw、Practical Law、HighQ 深度融合。提供八项核心法律技能：法律研究、文档审查、合同分析、证词准备、起草与文件对比等，采用 RAG 基于权威判例与法规作答并附来源链接，集成 Microsoft 365。2025-06 推出面向税务/审计/会计的 CoCounsel AI Agent，2026-02 全球专业用户突破 100 万；订阅制，无个人版。",
     "features": [
@@ -3930,6 +4075,7 @@
     "name": "OpenEvidence DeepConsult",
     "vendor": "OpenEvidence",
     "category": "research",
+    "kind": "agent",
     "pricing": "free",
     "summary": "OpenEvidence 2025-07-15 随 2.1 亿美元 B 轮正式发布的首个面向医生的 AI Agent。DeepConsult 为每位认证医师配备私有博士级医学研究 Agent 团队，可并行分析并交叉引用数百篇同行评议文献，在医生看诊期间自主产出跨学科综合研究报告；单次算力成本超普通检索 100 倍，但对全美认证临床医生完全免费。核心检索 5–10 秒返回带引用的循证答案，覆盖 AMA/JAMA/NEJM 等合作内容，月处理 850 万次临床咨询、40%+ 美国医生每日使用。",
     "features": [
@@ -3957,6 +4103,7 @@
     "name": "Paradox Olivia",
     "vendor": "Paradox",
     "category": "automation",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "Paradox 的对话式招聘 Agent Olivia，公司成立于 2016 年，面向大批量招聘场景通过 SMS、网页聊天等移动优先渠道自动完成候选人筛选、面试排期、FAQ 解答、提醒与入职跟进，无需候选人下载 App。支持 28 种语言，深度对接 Workday、SAP SuccessFactors、Taleo 等 ATS，2024 年增加 AI 视频面试分析；服务麦当劳、沃尔玛、联合利华、CVS Health、通用汽车等 700+ 企业客户，企业定制定价、无自助档。",
     "features": [
@@ -3984,6 +4131,7 @@
     "name": "Retell AI",
     "vendor": "Retell AI",
     "category": "audio",
+    "kind": "platform",
     "pricing": "api",
     "summary": "Y Combinator 孵化、2024-02 上线的会话语音 Agent 平台，专门解决传统 ASR+LLM+TTS 拼接带来的 4–5 秒延迟与抢话问题，以自研轮次预测与语义流模型实现约 800ms 平均响应、中断率约 1.8%。支持接入自有 LLM、自定义声音、实时转录、电话/PSTN 与 WebSocket 接入，提供无代码沙盒；应用于 AI 呼叫中心、前台接待、商机管理、调研与催收。2025-12 推出 Retell Assure 自动语音质检，按通话用量计费。",
     "features": [
@@ -4011,6 +4159,7 @@
     "name": "LiveKit Agents",
     "vendor": "LiveKit",
     "category": "audio",
+    "kind": "framework",
     "pricing": "free",
     "summary": "LiveKit 2023-09 与 OpenAI ChatGPT 语音模式同期开源的实时语音/视频 Agent 框架，Apache-2.0 许可，支撑了 GPT-4o 发布演示。提供开源 SIP 电话栈（高清音频、DTMF、冷热转移、降噪）、多语言语义轮次检测模型、同步字幕、客户端-Agent RPC 与开放式/闭环工作流编排；配合低延迟边缘网络 LiveKit Cloud 与 Cloud Agents 托管部署。2025-12 与 xAI 合作推出 Grok Voice Agent API，Cloud 年处理超 30 亿次通话。",
     "features": [
@@ -4039,6 +4188,7 @@
     "name": "HeyGen Video Agent",
     "vendor": "HeyGen",
     "category": "video",
+    "kind": "agent",
     "pricing": "freemium",
     "summary": "HeyGen 2025-06 发布、2025-09 正式公开的「视频创作操作系统」Agent，一条提示词即可包办脚本撰写、素材挑选、画面制作、配音、数字人唇同步、剪辑与交付，产出可直接使用的成片，并支持 175+ 语言与方言本地化及 LMS 一键分发。2026-01 增加生成前确认视频结构、在聊天中直接微调姿势/光线/字幕与背景的对话式编辑；免费档可限量生成，付费订阅解锁无限模式、更长视频与自定义头像。",
     "features": [
@@ -4065,6 +4215,7 @@
     "name": "Adobe Firefly AI Assistant",
     "vendor": "Adobe",
     "category": "image",
+    "kind": "agent",
     "pricing": "paid",
     "summary": "Adobe 2025-10 MAX 以 Project Moonlight 代号预览、2026-04 正式推出并于 04-28 启动公测的对话式创意 Agent。用户只需描述目标，Agent 即拆解步骤并跨 Photoshop、Lightroom、Illustrator、Premiere、Express、Firefly 调用 60+ 专业工具执行多步工作流，覆盖批量修图、去/换物体、品牌套件、产品样机、短视频与故事板，保持跨会话上下文记忆并集成 Claude。2026-11 新增偏好与记忆、计划模式（执行前审阅修改方案）、元素/品牌引用与 Firefly Graph 节点化工作流；面向 Creative Cloud Pro 与 Firefly 付费用户。",
     "features": [
