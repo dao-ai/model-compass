@@ -4,6 +4,7 @@ import { useMemo, useState, useEffect } from "react";
 import { Search, X, SlidersHorizontal, Building2 } from "lucide-react";
 import type { Model } from "@/lib/types";
 import { modelTypeOptions, modelTypeLabels } from "@/data/models";
+import { createSearcher } from "@/lib/search";
 import { ModelCard } from "@/components/model-card";
 
 type SortKey = "default" | "new" | "context";
@@ -80,18 +81,26 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
     return top;
   }, [vendorStats, vendor]);
 
+  const search = useMemo(
+    () =>
+      createSearcher(models, (m) => ({
+        name: m.name,
+        vendor: m.vendor,
+        summary: m.summary,
+        tags: m.tags.join(" "),
+        extra: [modelTypeLabels[m.type], m.openness === "open" ? "开源" : "闭源"].join(" "),
+      })),
+    [models],
+  );
+
   const list = useMemo(() => {
-    const kw = q.trim().toLowerCase();
-    let out = models.filter((m) => {
+    const filtered = models.filter((m) => {
       if (type !== "all" && m.type !== type) return false;
       if (openness !== "all" && m.openness !== openness) return false;
       if (vendor !== "all" && m.vendor !== vendor) return false;
-      if (!kw) return true;
-      return [m.name, m.vendor, m.summary, m.tags.join(" "), modelTypeLabels[m.type]]
-        .join(" ")
-        .toLowerCase()
-        .includes(kw);
+      return true;
     });
+    let out = search(q, filtered);
 
     // 默认：新一代在前。已停用的永远沉底，避免旧型号抢占首屏
     if (sort === "default") {
@@ -106,7 +115,7 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
       out = [...out].sort((a, b) => (b.context ?? 0) - (a.context ?? 0));
     }
     return out;
-  }, [models, q, type, openness, vendor, sort]);
+  }, [models, search, q, type, openness, vendor, sort]);
 
   const active =
     (q.trim() ? 1 : 0) +
@@ -137,7 +146,7 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
               setQ(e.target.value);
               syncUrl({ q: e.target.value });
             }}
-            placeholder="按名称、厂商、标签搜索…"
+            placeholder="按名称、厂商、标签搜索，支持拼音与模糊…"
             className="h-11 w-full rounded-xl border border-line bg-panel pl-10 pr-9 text-note outline-none transition placeholder:text-dim focus:border-brand/50 focus:bg-panel-2"
           />
           {q && (

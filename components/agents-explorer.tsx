@@ -11,6 +11,7 @@ import {
   kindOptions,
   pricingLabels,
 } from "@/data/agents";
+import { createSearcher } from "@/lib/search";
 import { AgentCard } from "@/components/agent-card";
 
 type AgentSortKey = "new" | "old" | "name";
@@ -96,25 +97,30 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
     [agents],
   );
 
+  const search = useMemo(
+    () =>
+      createSearcher(agents, (a) => ({
+        name: a.name,
+        vendor: a.vendor,
+        summary: a.summary,
+        tags: a.tags.join(" "),
+        extra: [
+          categoryLabels[a.category],
+          kindLabels[a.kind],
+          pricingLabels[a.pricing],
+        ].join(" "),
+      })),
+    [agents],
+  );
+
   const list = useMemo(() => {
-    const kw = q.trim().toLowerCase();
-    const out = agents.filter((a) => {
+    const filtered = agents.filter((a) => {
       if (category !== "all" && a.category !== category) return false;
       if (kind !== "all" && a.kind !== kind) return false;
       if (pricing !== "all" && a.pricing !== pricing) return false;
-      if (!kw) return true;
-      return [
-        a.name,
-        a.vendor,
-        a.summary,
-        a.tags.join(" "),
-        categoryLabels[a.category],
-        kindLabels[a.kind],
-      ]
-        .join(" ")
-        .toLowerCase()
-        .includes(kw);
+      return true;
     });
+    const out = search(q, filtered);
     // releaseDate 形如 "2026-09" 或 "2023"，字符串比较即等价于时间比较
     if (sort === "old") {
       out.sort((a, b) => String(a.releaseDate).localeCompare(String(b.releaseDate)));
@@ -124,7 +130,7 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
       out.sort((a, b) => String(b.releaseDate).localeCompare(String(a.releaseDate)));
     }
     return out;
-  }, [agents, q, category, kind, pricing, sort]);
+  }, [agents, search, q, category, kind, pricing, sort]);
 
   const active =
     (q.trim() ? 1 : 0) +
@@ -155,7 +161,7 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
               setQ(e.target.value);
               syncUrl({ q: e.target.value });
             }}
-            placeholder="搜产品名或场景，例如 剪辑 / 编程 / 工作流…"
+            placeholder="搜产品名或场景，支持拼音与模糊，例如 剪辑 / 编程 / tyqw…"
             className="h-11 w-full rounded-xl border border-line bg-panel pl-10 pr-9 text-note outline-none transition placeholder:text-dim focus:border-brand/50 focus:bg-panel-2"
           />
           {q && (

@@ -199,15 +199,19 @@ npm run collect && npm run build                     # 正式采集并重建
 - 按方向系统补漏 30 个：ChatGPT agent / Augment Code / Goose / Junie / CodeRabbit / Figma Make / Google ADK / LangGraph / AutoGen / smolagents / OpenAI Agents SDK / Mastra / Microsoft 365 Copilot / WPS 灵犀 / Dia / Genspark / UiPath Agents / Microsoft Security Copilot / Cortex Analyst / Databricks Genie / Zendesk AI Agents / Freddy AI Agent / 11x Alice / CoCounsel / OpenEvidence DeepConsult / Paradox Olivia / Retell AI / LiveKit Agents / HeyGen Video Agent / Firefly AI Assistant
 - 工具 vs Agent 边界整理：151 条全部标注 `kind`（自主 Agent 79 / 平台 35 / 框架 11 / 工具 26），列表新增形态筛选与 `?kind=` 回写，卡片、详情页与 README 同步口径
 - 按四级口径补录此前没收的 7 项并重新判定形态：Slack AI（`tool`）/ Make（`platform`）/ Pydantic AI（`framework`）/ Aider、Runway Agent、OpusClip（Agent Opus）、NVIDIA NOCA（`agent`）（151→158）
+- 搜索升级：`lib/search.ts` 统一模型库与 Agent 库检索，支持拼音全拼/首字母与拼写模糊容错，精确命中优先、保持默认排序
+- 知识库同步：`docs/30_Resources/AI-Agent` 从 71 条补齐到 158 条并加入四级形态分布，导出脚本改为动态统计与当日日期
 
 ## 下一步（可选）
 
 - 接更多厂商 changelog 源，扩大自动资讯覆盖；4 个停用源里有 2 个因反爬需自建 RSSHub 路由
 - 模型数据刷新：**20/106** 个模型 `updated` 停在 2025 年，**60/106** 有带出处的跑分（image / video / audio / code / embedding 五类暂无统一基准）
-- 2 个 Agent 的 `releaseDate` 只写了年份（`xiezuocat: 2020`、`ibiling: 2023`），格式待统一
-- 采集调度实测常有延迟 / 漏跑，可继续观察稳定性；翻译 API 未配置时新增英文条目会回落显示原文
-- 搜索换 Fuse.js 或 Meilisearch，支持模糊与拼音
+- 采集调度实测常有延迟 / 漏跑，可继续观察稳定性；翻译 API 未配置时新增英文条目会回落显示原文；Hugging Face Blog 源在部分网络环境下偶发 `fetch failed`
 - 绑自有域名 + CDN（现已部署在 GitHub Pages：`dao-ai.github.io/model-compass`）
+
+### 数据精度口径
+
+- `releaseDate` 按可得的一手资料保留 `YYYY-MM` 或 `YYYY` 两种精度：仅到年份的条目（如 `xiezuocat: 2020`、`ibiling: 2023`）表示未考据到确切月份，不做臆测补全；筛选与排序按字符串时间序处理，两种精度可混排。
 
 ### 资讯排序：来源 + 分类均衡
 
