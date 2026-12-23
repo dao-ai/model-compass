@@ -1,6 +1,6 @@
 # 模型罗盘 · Model Compass
 
-汇总大模型、AI Agent 产品与行业动态的中文资料站。Next.js 15（App Router）+ TypeScript + Tailwind CSS 4。
+汇总大模型、AI Agent 产品与行业动态的中文资料站。Next.js 16（App Router，Turbopack）+ React 19 + TypeScript + Tailwind CSS 4。
 
 ## 快速开始
 
