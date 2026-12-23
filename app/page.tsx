@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { ArrowRight, Search, Layers, Bot, Plug, Puzzle, Newspaper, LineChart } from "lucide-react";
-import { agentsVerifiedAt } from "@/data/agents";
+import { agentsVerifiedAt, kindLabels, kindOptions } from "@/data/agents";
 import { getBalancedNews, getNewsStats, newsCategoryLabels } from "@/lib/news";
 import { getAgents, getModels } from "@/lib/store";
-import type { Model } from "@/lib/types";
+import type { AgentProduct, Model } from "@/lib/types";
 import { ModelCard } from "@/components/model-card";
 import { AgentCard } from "@/components/agent-card";
 import { ModelTimelineChart } from "@/components/model-timeline-chart";
@@ -13,30 +13,52 @@ const entries = [
   { href: "/models?type=multimodal", icon: Layers, title: "多模态", desc: "图文音视频统一" },
   { href: "/models?type=image", icon: Layers, title: "图像生成", desc: "文生图 / 编辑" },
   { href: "/models?type=video", icon: Layers, title: "视频生成", desc: "短片与多镜头" },
-  { href: "/agents", icon: Bot, title: "Agent 产品", desc: "编程 / 办公 / 工作流" },
+  { href: "/agents", icon: Bot, title: "Agent 产品", desc: "四级形态 / 场景筛选" },
   { href: "/mcp", icon: Plug, title: "MCP 服务", desc: "照着装就能用" },
   { href: "/skills", icon: Puzzle, title: "热门 Skills", desc: "给 AI 装做事流程" },
   { href: "/news", icon: Newspaper, title: "资讯动态", desc: "发布与行业变化" },
 ];
 
-// Agent 侧按场景各取一个代表；模型侧没有使用量 / 热度数据，
-// 旧的 slice(0, 6) 会固定取到数组最老的 6 条，与「热门」文案和 Agent 侧时间口径倒挂。
-// 改为按能力类型各取一个「最近更新」的代表，口径可解释、可验证。
-const FEATURED_AGENT_SCENES = ["chat", "automation", "image"] as const;
-const FEATURED_MODEL_TYPES = ["llm", "multimodal", "image", "video", "audio", "code"] as const;
-const byUpdatedDesc = (a: Model, b: Model) =>
-  String(b.updated).localeCompare(String(a.updated));
+// 模型侧没有使用量 / 热度数据，按全部能力类型各取一个「最近更新」的代表
+// （含新增的 robotics 具身方向）；最新鲜的条目优先，同月按发布日期排。
+// Agent 侧按四级形态（agent / platform / framework / tool）各取一个近期代表，
+// 尽量错开场景，让「工具 vs Agent」的边界在首页就能看出来。
+const FEATURED_MODEL_TYPES = [
+  "llm",
+  "multimodal",
+  "code",
+  "image",
+  "video",
+  "3d",
+  "audio",
+  "robotics",
+  "embedding",
+] as const;
+const FEATURED_AGENT_KINDS = ["agent", "platform", "framework", "tool"] as const;
+const byModelFreshness = (a: Model, b: Model) =>
+  String(b.updated).localeCompare(String(a.updated)) ||
+  String(b.releaseDate).localeCompare(String(a.releaseDate));
+const byAgentFreshness = (a: AgentProduct, b: AgentProduct) =>
+  String(b.releaseDate).localeCompare(String(a.releaseDate));
 
 export default async function HomePage() {
   const models = await getModels();
   const agents = await getAgents();
   const newsStats = await getNewsStats();
   const featured = FEATURED_MODEL_TYPES.flatMap((type) => {
-    const hit = models.filter((m) => m.type === type).sort(byUpdatedDesc)[0];
+    const hit = models.filter((m) => m.type === type).sort(byModelFreshness)[0];
     return hit ? [hit] : [];
   });
-  const featuredAgents = FEATURED_AGENT_SCENES.flatMap((scene) => {
-    const hit = agents.find((a) => a.category === scene);
+  const usedCategories = new Set<AgentProduct["category"]>();
+  const featuredAgents = FEATURED_AGENT_KINDS.flatMap((kind) => {
+    const candidates = agents.filter((a) => a.kind === kind).sort(byAgentFreshness);
+    // 只在同档发布日期内错开场景，避免为去重挑到几年前的旧条目
+    const newest = candidates[0]?.releaseDate;
+    const hit =
+      candidates.find(
+        (a) => a.releaseDate === newest && !usedCategories.has(a.category),
+      ) ?? candidates[0];
+    if (hit) usedCategories.add(hit.category);
     return hit ? [hit] : [];
   });
   const latestNews = (await getBalancedNews()).slice(0, 4);
@@ -45,8 +67,10 @@ export default async function HomePage() {
   models.forEach((m) => vendorCounts.set(m.vendor, (vendorCounts.get(m.vendor) ?? 0) + 1));
   const topVendors = [...vendorCounts.entries()]
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-CN"))
-    .slice(0, 6)
-    .map(([v]) => v);
+    .slice(0, 6);
+  const kindCounts = new Map(
+    kindOptions.map((o) => [o.value, agents.filter((a) => a.kind === o.value).length]),
+  );
 
   return (
     <main>
@@ -56,7 +80,7 @@ export default async function HomePage() {
         <div className="relative page-shell pb-14 pt-16 md:pt-24">
           <div className="fade-up inline-flex items-center gap-2 rounded-full border border-line bg-panel/60 px-3 py-1 text-label text-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-brand" />
-            已收录 {models.length} 个模型 · {agents.length} 个 Agent 产品
+            已收录 {models.length} 个模型 · {agents.length} 个 Agent 产品 · {vendorCounts.size} 个厂商
           </div>
 
           <h1 className="fade-up mt-6 max-w-4xl text-balance text-display font-semibold leading-[1.15] tracking-tight md:text-hero">
@@ -68,7 +92,7 @@ export default async function HomePage() {
           </h1>
 
           <p className="fade-up mt-5 max-w-2xl text-body leading-relaxed text-muted">
-            按能力、厂商、开源状态查模型，按场景找 Agent 工具，按时间线跟行业变化。
+            按能力、厂商、开源状态查模型，按场景与形态找 Agent 工具，按时间线跟行业变化。
             不做资讯搬运，只做能查、能比、能用的结构化资料。
           </p>
 
@@ -93,13 +117,28 @@ export default async function HomePage() {
           {/* 按厂商快捷浏览，直达 /models?vendor=… */}
           <div className="fade-up mt-3 flex flex-wrap items-center gap-2 text-label text-dim">
             <span>按厂商：</span>
-            {topVendors.map((v) => (
+            {topVendors.map(([v, n]) => (
               <Link
                 key={v}
                 href={`/models?vendor=${encodeURIComponent(v)}`}
                 className="rounded-full border border-line bg-panel/60 px-2.5 py-1 text-muted transition hover:border-brand/35 hover:text-fg"
               >
-                {v}
+                {v} <span className="font-mono text-dim">({n})</span>
+              </Link>
+            ))}
+          </div>
+
+          {/* 按四级形态快捷浏览，直达 /agents?kind=… */}
+          <div className="fade-up mt-2 flex flex-wrap items-center gap-2 text-label text-dim">
+            <span>按形态：</span>
+            {kindOptions.map((o) => (
+              <Link
+                key={o.value}
+                href={`/agents?kind=${o.value}`}
+                className="rounded-full border border-line bg-panel/60 px-2.5 py-1 text-muted transition hover:border-brand/35 hover:text-fg"
+              >
+                {kindLabels[o.value]}{" "}
+                <span className="font-mono text-dim">({kindCounts.get(o.value) ?? 0})</span>
               </Link>
             ))}
           </div>
@@ -138,7 +177,7 @@ export default async function HomePage() {
       <section className="page-shell mt-16">
         <SectionHead
           title="模型速览"
-          desc="按能力类型各选一个最近更新的代表，完整列表可筛选对比"
+          desc="按全部能力类型各选一个最近更新的代表（含具身方向），完整列表可筛选对比"
           href="/models"
           linkText="全部模型"
         />
@@ -153,11 +192,11 @@ export default async function HomePage() {
       <section className="page-shell mt-16">
         <SectionHead
           title="Agent 与工具"
-          desc="从会聊天到能干活，按场景挑"
+          desc="按自主 Agent / 平台 / 框架 / 工具四级形态各取一个近期代表"
           href="/agents"
           linkText="全部 Agent"
         />
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {featuredAgents.map((a) => (
             <AgentCard key={a.slug} agent={a} />
           ))}
