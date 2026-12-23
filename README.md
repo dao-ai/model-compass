@@ -52,7 +52,7 @@ components/
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
   models.json        102 个模型（价格、上下文、标签；带出处的跑分）
-  agents.json        86 个 Agent 产品
+  agents.json        92 个 Agent 产品
   mcp-servers.json   25 个 MCP 服务（元数据取自官方 MCP Registry，2026-12 查询）
   skills.json        20 个热门 Agent Skills（官方 + 社区高星，2026-12-18 核对；Stars 每周一自动刷新）
   news.json          人工资讯条目
@@ -180,6 +180,7 @@ npm run collect && npm run build                     # 正式采集并重建
 - 2026-12 中旬补录 4 个 Agent：NAVER Bird / Instinct / Claude Managed Agents / SuperNori，并更新 Muse（印度、阿联酋落地与定价）与 OpenAI dots（12-02 起 Plus 可用）
 - 再补 3 个企业侧 Agent：Giga Envoy（零售卖场购物 Agent）/ gaiia agent（运营商后台）/ Kaltura Event Concierge（活动会议）
 - 12 月下旬再补 3 个模型：GPT-Ada（OpenAI Voyager 计划首个模型）/ ZDTaichu5.1-4B（紫东太初开源具身基座）/ LFM3-1.7B（Liquid AI 端侧 Agent 模型，256K 上下文）
+- 再补 6 个新发布 Agent：Cora（Canva 设计 Agent）/ InfiniteWatch（保险 Agent 间协作）/ Pi Roam（开源自托管智能体 OS）/ Shell（Shopify 商家建站）/ Infinite Agents（金融合规）/ Catch-Up（短视频工作室）
 
 ## 下一步（可选）
 

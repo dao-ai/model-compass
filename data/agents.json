@@ -2295,5 +2295,169 @@
       "Kaltura"
     ],
     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422527/0/en/kaltura-launches-ai-powered-event-concierge-and-announces-seven-figure-expansion-deal.html"
+  },
+  {
+    "slug": "canva-cora",
+    "name": "Cora",
+    "vendor": "Canva",
+    "category": "image",
+    "pricing": "freemium",
+    "summary": "2026-12-08 发布、随后向全球铺开的新一代 Canva AI 创意 Agent，取代原来十几个分工协作的专用 Agent，改由单个 Agent 从头到尾承接整个项目。它原生理解 Canva Design Format，直接产出可逐元素编辑的原生设计，横跨演示文稿、文档、表格、白板、网站、社媒帖与视频，还能在后台持续跑任务；底层结合前沿推理模型与 Canva 自研 Craft / Brush 模型，可在同一份设计里混排多种格式并自动套用品牌样式。提供 Standard / Premium / Ultra 三档智能强度，Free / Pro / Business 均可用（Ultra 仅付费档），官方称单任务交付成本比上一代 Canva AI 2.0 降低逾 90%。",
+    "features": [
+      "单一 Agent 承接完整创意项目",
+      "原生理解 Canva Design Format",
+      "产出逐元素可编辑的原生设计",
+      "跨格式混排与品牌自动套用",
+      "后台持续运行",
+      "Standard / Premium / Ultra 三档"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "设计 Agent",
+      "创意协作",
+      "Canva"
+    ],
+    "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+  },
+  {
+    "slug": "infinitewatch",
+    "name": "InfiniteWatch",
+    "vendor": "InfiniteWatch",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "2026-12-17 在西班牙首发的保险侧 Agent 平台，主打让企业的 AI Agent 直接跟消费者的个人 Agent 谈业务，而不是把人导回网页填表。首发案例是 ARAG Spain 的租房保证金保险 ARAG Alquiler：房东让 Muse、Instinct 等个人 Agent 按月租、邮编和保障档位询价，保险侧 Agent 在同一轮对话里就垫付月数（6 / 9 / 12 / 18）与预算来回协商并给出方案；最终投保仍须到 ARAG 官网完成标准数字购买流程。团队来自被 Aon 收购的 CoverWallet，保险公司可自行掌控回答口径与 Agent 的动作边界，并分析每一次交互。",
+    "features": [
+      "Agent 对 Agent 直连协商",
+      "按租金 / 邮编 / 档位实时报价",
+      "保险公司自定口径与动作权限",
+      "交互记录可分析",
+      "面向保险与旅游等行业"
+    ],
+    "platforms": [
+      "API"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "Agent 间协作",
+      "保险",
+      "企业 B 端",
+      "西班牙"
+    ],
+    "url": "https://www.prnewswire.com/news-releases/infinitewatch-launches-an-insurance-ai-agent-that-serves-customers-personal-ai-agents-302971197.html"
+  },
+  {
+    "slug": "pi-roam",
+    "name": "Pi Roam",
+    "vendor": "Earendil",
+    "category": "coding",
+    "pricing": "free",
+    "summary": "2026-12-21 以 public alpha 发布的开源「智能体操作系统」，由 Pi 编码 Agent 背后的 Earendil 推出，同期完成 2500 万美元种子轮。它跑在用户自有的机器上，把编码会话、插件和应用变成可分享的链接：一切皆插件（连编码 Agent 本体也是），Agent 可现场写插件生成看板、日历、追踪器等小应用；天生支持多人协作，按 Places / Things / Roles 分配 Viewer 到 Admin 五档细粒度权限，Agent 本身也受同一张权限表约束。基于 Pi Durable（崩溃可恢复）与 Chord 构建，可选配 Radius Roaming 做远程访问（alpha 期免费）；当前尚未提供沙箱，Windows 构建为实验性，Linux 暂无桌面端。",
+    "features": [
+      "自托管，数据与凭据留在自己机器",
+      "一切皆插件，Agent 可现写插件",
+      "多人实时协作与链接分享",
+      "Places / Things / Roles 细粒度权限",
+      "Pi Durable 崩溃续跑",
+      "可选 Radius 远程漫游"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Web"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "开源",
+      "编码 Agent",
+      "多人协作",
+      "自托管"
+    ],
+    "url": "https://earendil.com/posts/pi-roam/"
+  },
+  {
+    "slug": "shopify-shell",
+    "name": "Shell",
+    "vendor": "Shopify",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "2026-12-21 由 Shopify Labs 推出的实验性商家应用，由一支 AI Agent 团队围绕商家真实店铺数据搭建定制软件：按一句话生成店铺页面、后台应用、商品 / 订单 / 客户页改造与定时自动化，服务范围也从实物扩展到服务、会员、数字产品和课程。Shell 以 Shopify 的结账、支付与托管为底座，所有改动默认先落草稿供审核再上线，并沿用员工各自的 Shopify 权限，支付验证与银行操作仅限店主。随所有 Shopify 套餐附赠，Mac 与 Web 可用（移动端计划 2027 年 1 月上线）；官方标注为早期实验品，暂无 Labs 支持覆盖，也未公布用量上限。",
+    "features": [
+      "Agent 团队按需求搭建定制软件",
+      "基于店铺实时数据建应用与自动化",
+      "默认草稿审核后上线",
+      "沿用 Shopify 账号权限",
+      "复用结账 / 支付 / 托管底座",
+      "覆盖服务 / 会员 / 数字商品"
+    ],
+    "platforms": [
+      "macOS",
+      "Web"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "电商",
+      "建站",
+      "商家工具",
+      "Shopify"
+    ],
+    "url": "https://www.shopify.com/news/introducing-shell"
+  },
+  {
+    "slug": "infinite-agents",
+    "name": "Infinite Agents",
+    "vendor": "Infinite",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "2026-12-22 对外开放的金融合规 Agent 团队，此前已在 Y Combinator 支持的 Infinite 自家全球支付业务中运行：目前处理约 83% 的合规告警，把商户入驻审核从约 8 天压到约 1 天。四个专职 Agent 分工明确——全球入驻 Agent 查制裁名单、政要与负面舆情；交易监控 Agent 处理法币与稳定币告警并定期复筛；RFI Agent 起草并发送问询、把回复写回案件；可疑活动 Agent 汇总证据、起草调查备忘录供分析师复核。它们都跑在 Compliance OS 治理层里，策略、工具与人工复核闸门放在模型之外；金融机构可自建部署或选 Infinite 托管。",
+    "features": [
+      "四个专职合规 Agent 分工",
+      "制裁 / PEP / 负面舆情筛查",
+      "法币与稳定币交易监控",
+      "RFI 自动起草与回填",
+      "可疑活动调查备忘录",
+      "策略与复核闸门在模型之外"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "金融合规",
+      "企业 B 端",
+      "多智能体",
+      "支付"
+    ],
+    "url": "https://www.prnewswire.com/news-releases/infinite-launches-infinite-agents-the-ai-workforce-for-fintechs-and-financial-institutions-302973557.html"
+  },
+  {
+    "slug": "catch-up",
+    "name": "Catch-Up",
+    "vendor": "Change Agents Corporation",
+    "category": "video",
+    "pricing": "paid",
+    "summary": "2026-12-22 正式商业上线的 agentic AI 短视频工作室，由纳斯达克上市公司 Change Agents Corporation 通过子公司 Avalon Quantum AI 推出，可自主创作并向多个社交平台分发个性化短视频；订阅 $9.99 / 月起（含 15 分钟视频制作），$29.99 / 月含 50 分钟，新用户前 5 条免费。公司同期获得 AWS 第二批赠款，款项由 AWS 直接支付给 AWS Premier 合作伙伴 Caylent，用于平台开发服务。这是该公司继 AI 搜索优化平台 Beacon 之后第二个商业化 Agent 产品。",
+    "features": [
+      "自主创作个性化短视频",
+      "多社交平台自动分发",
+      "按制作时长订阅计费",
+      "新用户前 5 条免费"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseDate": "2026-12",
+    "tags": [
+      "短视频",
+      "内容营销",
+      "Agentic 工作室",
+      "自动化"
+    ],
+    "url": "https://www.catch-up.com/"
   }
 ]
