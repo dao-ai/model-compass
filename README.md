@@ -52,7 +52,7 @@ components/
   news-view.tsx / collect-freshness.tsx  资讯时间线、采集超时提示
 data/
   models.json        102 个模型（价格、上下文、标签；带出处的跑分）
-  agents.json        151 个 Agent / AI 工具产品（含四级形态标签）
+  agents.json        158 个 Agent / AI 工具产品（含四级形态标签）
   mcp-servers.json   25 个 MCP 服务（元数据取自官方 MCP Registry，2026-12 查询）
   skills.json        20 个热门 Agent Skills（官方 + 社区高星，2026-12-18 核对；Stars 每周一自动刷新）
   news.json          人工资讯条目
@@ -176,10 +176,10 @@ npm run collect && npm run build                     # 正式采集并重建
 
 | 形态 | 判定标准 | 典型例子 | 数量 |
 |---|---|---|---|
-| `agent` 自主 Agent | 给目标即可自主规划、多步执行、调用工具并交付结果，人在关键节点验收 | Codex、Manus、Claude Duet、Fin | 79 |
-| `platform` Agent 平台 / 编排 | 用于搭建、编排、部署或治理 Agent 与工作流；本身不直接替你完成某一类具体业务 | Dify、Copilot Studio、Agentforce、Vapi | 35 |
-| `framework` 开发框架 / SDK | 供开发者写代码构建 Agent 的开源库、运行时或协议栈，需要二次开发 | LangGraph、Google ADK、OpenAI Agents SDK、LiveKit Agents | 11 |
-| `tool` AI 工具 / 助手 | 单步或短链生成、编辑、问答与补全，每一步由人发起和把控，不构成自主闭环 | ChatGPT、Claude、Midjourney、剪映、Notion AI | 26 |
+| `agent` 自主 Agent | 给目标即可自主规划、多步执行、调用工具并交付结果，人在关键节点验收 | Codex、Manus、Claude Duet、Fin、Aider | 83 |
+| `platform` Agent 平台 / 编排 | 用于搭建、编排、部署或治理 Agent 与工作流；本身不直接替你完成某一类具体业务 | Dify、Copilot Studio、Make、Agentforce、Vapi | 36 |
+| `framework` 开发框架 / SDK | 供开发者写代码构建 Agent 的开源库、运行时或协议栈，需要二次开发 | LangGraph、Google ADK、Pydantic AI、OpenAI Agents SDK、LiveKit Agents | 12 |
+| `tool` AI 工具 / 助手 | 单步或短链生成、编辑、问答与补全，每一步由人发起和把控，不构成自主闭环 | ChatGPT、Claude、Slack AI、Midjourney、剪映、Notion AI | 27 |
 
 判定优先级：先看是否有「目标 → 自主拆解 → 调用工具/环境反馈 → 交付」闭环；只有闭环才算 `agent`。有闭环但主要价值是给他人搭 Agent / 跑 Agent 的算 `platform`；需要写代码才能跑起来的是 `framework`；其余归 `tool`。同一厂商的产品线按实际入口拆开，例如 ChatGPT（`tool`）与 ChatGPT agent（`agent`）、Copilot Studio（`platform`）与 Microsoft 365 Copilot（`tool`）、Canva 魔力工作室（`tool`）与 Cora（`agent`）。数量统计截至 2026-12-23。
 
@@ -198,6 +198,7 @@ npm run collect && npm run build                     # 正式采集并重建
 - 再扩 18 个小众与垂直 Agent：Kiro / Amazon Q Developer / 通义灵码 / Sierra / Decagon / Fin / Harvey / Legora / Hebbia / Glean Agents / Atlassian Rovo / Zapier Agents / HubSpot Breeze Agents / Vapi / Synthesia Video Agents / Lindy / RAGFlow / OpenAI AgentKit（Agent Builder 已关停）
 - 按方向系统补漏 30 个：ChatGPT agent / Augment Code / Goose / Junie / CodeRabbit / Figma Make / Google ADK / LangGraph / AutoGen / smolagents / OpenAI Agents SDK / Mastra / Microsoft 365 Copilot / WPS 灵犀 / Dia / Genspark / UiPath Agents / Microsoft Security Copilot / Cortex Analyst / Databricks Genie / Zendesk AI Agents / Freddy AI Agent / 11x Alice / CoCounsel / OpenEvidence DeepConsult / Paradox Olivia / Retell AI / LiveKit Agents / HeyGen Video Agent / Firefly AI Assistant
 - 工具 vs Agent 边界整理：151 条全部标注 `kind`（自主 Agent 79 / 平台 35 / 框架 11 / 工具 26），列表新增形态筛选与 `?kind=` 回写，卡片、详情页与 README 同步口径
+- 按四级口径补录此前没收的 7 项并重新判定形态：Slack AI（`tool`）/ Make（`platform`）/ Pydantic AI（`framework`）/ Aider、Runway Agent、OpusClip（Agent Opus）、NVIDIA NOCA（`agent`）（151→158）
 
 ## 下一步（可选）
 
