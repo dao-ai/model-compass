@@ -16,3 +16,5 @@ preview/
 .workbuddy/
 output/
 工作日志-*.docx
+# next-agents-md
+.next-docs/
