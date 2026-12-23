@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-22T19:13:50.045Z",
+  "updatedAt": "2026-12-23T00:09:56.050Z",
   "items": [
+    {
+      "id": "e161351a57f5",
+      "date": "2026-12-23",
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "「我已经一年多没有亲手写过一行代码了。」 刚刚，Claude Code团队负责人Boris Cherny，在其最新发布的博客文章中，抛出了这样一个极具现实冲击力的切面。 随之而来的，是他对整个软件工程行业正在经历的「相变」的终极预判： 我们正在步入「软件奇点」 （Software Singularity） 。 软件开发的极限到底在哪里？…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518900.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "38b445db8562",
+      "date": "2026-12-23",
+      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "马斯克又牛大了，这次真 把一整枚飞上太空的轨道运载火箭完整收回来了！ 北京时间今晨，SpaceX星舰第16次试飞完成历史性突破，人类首次在一次轨道发射任务中实现两级运载火箭完整回收。 一级助推器完成助推任务后率先返回地面， 二级星舰则在进入地球轨道、飞行22个多小时后重返地球。 两级火箭先后被同一座发射塔的机械臂稳稳夹住。 老马在𝕏上难掩激动，连用了两个感叹号：…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/518892.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
     {
       "id": "aeb6ccc70b9b",
       "date": "2026-12-22",
@@ -12,6 +42,20 @@
         "OpenAI"
       ],
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "auto": true,
+      "sourceId": "openai"
+    },
+    {
+      "id": "c0efd3bb69fc",
+      "date": "2026-12-22",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/openai-safety-cases-update",
       "auto": true,
       "sourceId": "openai"
     },
@@ -42,6 +86,20 @@
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "auto": true,
       "sourceId": "deepmind"
+    },
+    {
+      "id": "9943e75fe265",
+      "date": "2026-12-22",
+      "title": "llm-anthropic 0.32",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "auto": true,
+      "sourceId": "simonwillison"
     },
     {
       "id": "95ae701c0417",
@@ -817,66 +875,6 @@
         "AI"
       ],
       "link": "https://www.qbitai.com/2026/12/518286.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "6c4863a4eb9b",
-      "date": "2026-12-21",
-      "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "杰西卡 发自 ROBO-车 量子位ROBO | 公众号 AI4ROBO “没做到，预测错了。” 四年前，蔚来曾放言， ET5要卖得比宝马3系多 。 旧事重提， 蔚来联合创始人、总裁秦力洪 并不避讳。他也提到，过去四年，那个对标车型的价格降了40%。 如今，面对BBA最重要的轿车市场，李斌又给出了一个更大胆的判断： 三年内，30万级轿车市场最主要的产品形态，将是 智能电动旅行车 。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518279.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "7308d39b6427",
-      "date": "2026-12-20",
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "编辑部 整理自 MEET2027 端侧AI与智能硬件的联动正在明显加速。 从端侧多模态模型首次结合NPU在手机上跑通，到百亿参数级的MoE大模型无损上端，曾经作为远景的端侧智能，已经悄然推进到规模化落地的前夜。 模型与硬件的协同边界，正在被重新定义。 在这场演进中，面壁智能联席首席科学家、清华大学人工智能学院助理教授姚远在演讲中抛出了一个核心判断：…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518200.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "47b58e0c3f21",
-      "date": "2026-12-20",
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "category": "release",
-      "source": "量子位",
-      "summary": "最近，关于「国芯训推国模」的消息，可谓是一个接一个地往外冒： 一边是DeepSeek在昇腾950DT上跑起联合训练、开源一整套昇腾950算子库； 另一边，阶跃、MiniMax也先后让Step 5 Preview与MiniMax M4在昇腾950系列超节点上完成了Day0适配与高吞吐推理部署。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518186.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "4c58e7cfdac9",
-      "date": "2026-12-20",
-      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "绷不住了。 没想到最近上蹿下跳、成天攻破这，攻破那的网络安全AI，竟然会被区区一个俄罗斯方块给迷得走不动道～ 你敢信？ 在网络安全公司 Tracebit 的最新攻防测试里，原本被派去模拟黑客、限时两小时攻破亚马逊云的7款主流大模型，竟然被安插在环境里的「 通关送管理员密钥 」钓鱼小游戏分了神。 是的，没啥高端操作、复杂攻防，就是告诉模型：玩复古小游戏，送管理员密钥。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518072.html",
       "auto": true,
       "sourceId": "qbitai"
     }
