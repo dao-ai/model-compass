@@ -40,7 +40,7 @@
     "vendor": "紫东太初",
     "type": "robotics",
     "openness": "open",
-    "context": null,
+    "context": 262144,
     "priceIn": null,
     "priceOut": null,
     "releaseDate": "2026-12",
@@ -65,42 +65,42 @@
         "name": "RoboDojo 平均完成度",
         "score": 38.77,
         "unit": "分",
-        "source": "紫东太初项目页 2026-12-22（GPT-6 Astra 28.97）",
+        "source": "ZDTaichu5.1-4B 项目页 §2.1 / GitHub README §1.3（RoboDojo specialist，权重未开源；GPT-6 Astra 直接控制 28.97）",
         "asOf": "2026-12"
       },
       {
         "name": "RoboDojo 平均成功率",
         "score": 34.17,
         "unit": "%",
-        "source": "紫东太初项目页 2026-12-22",
+        "source": "ZDTaichu5.1-4B 项目页 Highlights / GitHub README §1.3（RoboDojo specialist，权重未开源；GPT-6 Astra 直接控制 22.48%）",
         "asOf": "2026-12"
       },
       {
         "name": "RoboTwin 2.0 双臂协作",
         "score": 64,
         "unit": "%",
-        "source": "紫东太初项目页 2026-12-22",
+        "source": "ZDTaichu5.1-4B 项目页 §2.1 / GitHub README §1.1（With VLA，PyRUA；GPT-6 Astra 66.80%）",
         "asOf": "2026-12"
       },
       {
         "name": "LIBERO-PRO 单臂操作",
         "score": 85,
         "unit": "%",
-        "source": "紫东太初项目页 2026-12-22",
+        "source": "ZDTaichu5.1-4B 项目页 §2.1 / GitHub README §1.1（With VLA，PyRUA；GPT-6 Astra 88.00%）",
         "asOf": "2026-12"
       },
       {
         "name": "RoboCasa365 家居任务",
         "score": 46.8,
-        "unit": "分",
-        "source": "紫东太初项目页 2026-12-22",
+        "unit": "%",
+        "source": "ZDTaichu5.1-4B 项目页 §2.1 / GitHub README §1.1（With VLA，PyRUA；GPT-6 Astra 56.40%）",
         "asOf": "2026-12"
       },
       {
         "name": "通用视觉与空间理解 14 项均分",
         "score": 71.06,
         "unit": "分",
-        "source": "紫东太初项目页 2026-12-22（上代 9B 为 69.36）",
+        "source": "ZDTaichu5.1-4B 项目页 §2.2 / GitHub README §3（Overall Mean 14；上代 ZDTaichu5.0-9B 为 69.36）",
         "asOf": "2026-12"
       }
     ]
@@ -114,7 +114,7 @@
     "context": 262144,
     "priceIn": null,
     "priceOut": null,
-    "releaseDate": "2026-12",
+    "releaseDate": "2026-10",
     "updated": "2026-12",
     "tags": [
       "开源",
@@ -123,7 +123,7 @@
       "小模型",
       "长上下文"
     ],
-    "summary": "Liquid AI 12 月发布的端侧文本模型，1.73B 参数、256K 上下文，采用三混合架构（13 层门控短卷积 + 5 层滑动窗口注意力 + 6 层全局注意力），4-bit 下约 1GB 内存，可跑在手机和笔记本上。专为本地 Agent 与工具调用后训练，支持 deferred tools / tool search，官方称能以 1.7B 体量支撑过去需要 9B 的 agentic 应用。许可为 LFM Open License v1.0。12 月 21 日又放出 DFlash2 草稿模型，在 M5 Max 上把生成速度从 400 提到 1353 tokens/s，Galaxy S26 Ultra 上从 40 提到 178 tokens/s。LFM3 家族另有 VL（视觉）、audio、omni、decision 等版本。",
+    "summary": "Liquid AI 2026 年 10 月 27 日发布的端侧文本模型，1.73B 参数、256K 上下文，采用三混合架构（13 层门控短卷积 + 5 层滑动窗口注意力 + 6 层全局注意力），4-bit 下约 1GB 内存，可跑在手机和笔记本上。专为本地 Agent 与工具调用后训练，支持 deferred tools / tool search，官方称能以 1.7B 体量支撑过去需要 9B 的 agentic 应用。许可为 LFM Open License v1.0。12 月 21 日另放出 DFlash2 草稿模型，在 M5 Max 上把生成速度从 400 提到 1353 tokens/s，Galaxy S26 Ultra 上从 40 提到 178 tokens/s。LFM3 家族另有 VL（视觉）、audio、omni、decision 等版本。",
     "strengths": [
       "256K 上下文",
       "4-bit 约 1GB",
@@ -136,36 +136,36 @@
         "name": "LiveCodeBench v6",
         "score": 73.46,
         "unit": "%",
-        "source": "Liquid AI 模型卡（BF16，vLLM）",
-        "asOf": "2026-12"
+        "source": "Liquid AI 官方博客 2026-10-27「Introducing LFM3」/ LFM3-1.7B 模型卡（vLLM BF16，262K 上下文，temp 0.6 / top_p 0.95）",
+        "asOf": "2026-10"
       },
       {
         "name": "BFCL V4",
         "score": 71.39,
         "unit": "%",
-        "source": "Liquid AI 模型卡（BF16，vLLM）",
-        "asOf": "2026-12"
+        "source": "Liquid AI 官方博客 2026-10-27「Introducing LFM3」/ LFM3-1.7B 模型卡（vLLM BF16，262K 上下文，temp 0.6 / top_p 0.95）",
+        "asOf": "2026-10"
       },
       {
         "name": "SWE-bench Verified（OpenCode）",
         "score": 43.4,
         "unit": "%",
-        "source": "Liquid AI 模型卡（BF16，vLLM）",
-        "asOf": "2026-12"
+        "source": "Liquid AI 官方博客 2026-10-27「Introducing LFM3」/ LFM3-1.7B 模型卡（vLLM BF16，262K 上下文，temp 0.6 / top_p 0.95）",
+        "asOf": "2026-10"
       },
       {
         "name": "Claw-Eval General EN 平均",
         "score": 68.64,
         "unit": "%",
-        "source": "Liquid AI 模型卡（BF16，vLLM）",
-        "asOf": "2026-12"
+        "source": "Liquid AI 官方博客 2026-10-27「Introducing LFM3」/ LFM3-1.7B 模型卡（vLLM BF16，262K 上下文，temp 0.6 / top_p 0.95）",
+        "asOf": "2026-10"
       },
       {
         "name": "RULER 128K",
         "score": 65.56,
         "unit": "%",
-        "source": "Liquid AI 模型卡（BF16，vLLM）",
-        "asOf": "2026-12"
+        "source": "Liquid AI 官方博客 2026-10-27「Introducing LFM3」/ LFM3-1.7B 模型卡（vLLM BF16，262K 上下文，temp 0.6 / top_p 0.95）",
+        "asOf": "2026-10"
       }
     ]
   },
