@@ -735,7 +735,7 @@
         "name": "物理任务时长（自主）",
         "score": 413,
         "unit": "秒",
-        "source": "Physical Intelligence 2026-12（π0.7 为 39 秒；GPT-6.2 Astra 32 秒）",
+        "source": "Physical Intelligence π1 发布页 2026-12-16（Physical task horizon，50% 任务进度；相同任务与条件下评测）（π0.7 39 秒、GPT-6.2 Astra 32 秒、Fable 5.2 20 秒）",
         "asOf": "2026-12"
       },
       {
@@ -743,6 +743,20 @@
         "score": 77,
         "unit": "%",
         "source": "PI 技术论文 2026-12（π0.7 为 21%）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "跨本体仿真平均任务进度（未见本体）",
+        "score": 60,
+        "unit": "%",
+        "source": "Physical Intelligence π1 发布页 2026-12-16（8 种未见仿真本体 Sim Average；π0.7 为 5%，π1 + reasoning 为 70%）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "跨本体真机平均任务进度（未见本体）",
+        "score": 95,
+        "unit": "%",
+        "source": "Physical Intelligence π1 发布页 2026-12-16（Dexmate Vega-1P 94%、FANUC CRX-30iA 96%；π0.7 为 31%）",
         "asOf": "2026-12"
       }
     ]
@@ -2622,6 +2636,13 @@
         "asOf": "2026-09",
         "unit": "%",
         "name": "Terminal-Bench Science 0.1"
+      },
+      {
+        "name": "物理任务时长（自主）",
+        "score": 32,
+        "unit": "秒",
+        "source": "Physical Intelligence π1 发布页 2026-12-16（Physical task horizon，50% 任务进度；相同任务与条件下评测）（π1 413 秒、Fable 5.2 20 秒、π0.7 39 秒）",
+        "asOf": "2026-12"
       }
     ]
   },
@@ -2756,6 +2777,20 @@
         "asOf": "2026-11",
         "unit": "%",
         "name": "Humanity's Last Exam"
+      },
+      {
+        "name": "物理任务时长（自主）",
+        "score": 20,
+        "unit": "秒",
+        "source": "Physical Intelligence π1 发布页 2026-12-16（Physical task horizon，50% 任务进度；相同任务与条件下评测）（π1 413 秒、GPT-6.2 Astra 32 秒、π0.7 39 秒）",
+        "asOf": "2026-12"
+      },
+      {
+        "name": "RoboDojo 平均完成度",
+        "score": 64.9,
+        "unit": "分",
+        "source": "ZDTaichu5.1-4B GitHub README §1.3 RoboDojo Specialist 表（Completion Score，项目页§2.1 同源）（表中记作 Fable 5.2 API；ZDTaichu5.1-4B specialist 38.77、Opus 5.5 API 39.40）",
+        "asOf": "2026-12"
       }
     ]
   },
@@ -2804,6 +2839,13 @@
         "asOf": "2026-11",
         "score": 66.8,
         "unit": "%"
+      },
+      {
+        "name": "RoboDojo 平均完成度",
+        "score": 39.4,
+        "unit": "分",
+        "source": "ZDTaichu5.1-4B GitHub README §1.3 RoboDojo Specialist 表（Completion Score，项目页§2.1 同源）（表中记作 Opus 5.5 API；Fable 5.2 API 64.90、ZDTaichu5.1-4B specialist 38.77）",
+        "asOf": "2026-12"
       }
     ]
   },
