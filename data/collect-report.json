@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:09:56.050Z",
+  "updatedAt": "2026-12-23T05:51:46.026Z",
   "sources": [
     {
       "id": "openai",
@@ -7,9 +7,9 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "fetched": 8,
-      "kept": 3,
+      "kept": 0,
       "filtered": 0,
-      "ms": 1241
+      "ms": 274
     },
     {
       "id": "deepmind",
@@ -17,20 +17,19 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "fetched": 6,
-      "kept": 6,
+      "kept": 5,
       "filtered": 0,
-      "ms": 890
+      "ms": 162
     },
     {
       "id": "huggingface",
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
-      "status": "error",
-      "fetched": 0,
-      "kept": 0,
+      "status": "ok",
+      "fetched": 6,
+      "kept": 4,
       "filtered": 0,
-      "ms": 33862,
-      "error": "fetch failed"
+      "ms": 153
     },
     {
       "id": "simonwillison",
@@ -38,39 +37,40 @@
       "url": "https://simonwillison.net/atom/everything/",
       "status": "ok",
       "fetched": 4,
-      "kept": 1,
+      "kept": 0,
       "filtered": 3,
-      "ms": 752
+      "ms": 186
     },
     {
       "id": "arxiv-cl",
       "name": "arXiv cs.CL",
       "url": "https://rss.arxiv.org/rss/cs.CL",
-      "status": "ok",
-      "fetched": 5,
-      "kept": 5,
+      "status": "empty",
+      "fetched": 0,
+      "kept": 0,
       "filtered": 0,
-      "ms": 1770
+      "ms": 143
     },
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
       "url": "https://rss.arxiv.org/rss/cs.AI",
-      "status": "ok",
-      "fetched": 5,
-      "kept": 5,
+      "status": "empty",
+      "fetched": 0,
+      "kept": 0,
       "filtered": 0,
-      "ms": 2045
+      "ms": 55
     },
     {
       "id": "qbitai",
       "name": "量子位",
       "url": "https://www.qbitai.com/wp-json/wp/v2/posts?per_page=8&_fields=id,link,title,excerpt,content,date",
-      "status": "ok",
-      "fetched": 6,
-      "kept": 6,
+      "status": "error",
+      "fetched": 0,
+      "kept": 0,
       "filtered": 0,
-      "ms": 181
+      "ms": 33183,
+      "error": "fetch failed"
     },
     {
       "id": "infoq-cn",
@@ -80,7 +80,7 @@
       "fetched": 4,
       "kept": 3,
       "filtered": 1,
-      "ms": 139
+      "ms": 1371
     }
   ]
 }

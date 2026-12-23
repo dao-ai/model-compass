@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-23T00:09:56.050Z",
+  "updatedAt": "2026-12-23T05:51:46.026Z",
   "items": [
+    {
+      "id": "8b55f33309ac",
+      "date": "2026-12-23",
+      "title": "AI 智能体时代的架构即代码：来自 FINOS CALM 的实践启示",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "FINOS CALM 将软件架构视为由 JSON Schema 和 Spectral 规则校验的、带版本的 JSON 数据，而非容易过时的手绘图表，这使得 AI 编码智能体能够依据组织规范与控制要求检查变更。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/INArW2rW1RWsE5JAmUQX?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "b31db5530cbb",
+      "date": "2026-12-23",
+      "title": "PayPal MCP 网关处理近 200 台服务器 360 万次工具调用",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "PayPal 搭建企业级 MCP 网关，接入近 200 个 MCP 服务端与 3318 个可调用工具。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/fshmOql2DkBuL9uUdLdV?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "7f7d6b3b565c",
+      "date": "2026-12-23",
+      "title": "Uber 如何验证智能体技能能否提升效果",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "Uber 采用双盲对比测试验证智能体技能实效性，结合行为轨迹审计确保流程合规；“查询数据仓库”技能使回答胜率达87%，工具错误降为1/6，耗时减少31%。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "e161351a57f5",
       "date": "2026-12-23",
@@ -832,51 +877,6 @@
       "link": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article",
       "auto": true,
       "sourceId": "infoq-cn"
-    },
-    {
-      "id": "b32058ff3422",
-      "date": "2026-12-21",
-      "title": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/fKBKi0kqctzMxCOmtSzy?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "a66a11e91686",
-      "date": "2026-12-21",
-      "title": "Codex开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底?",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "该源未提供摘要，点原文查看",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/bPHltVoVezC99VZZu5gy?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "fb685dd0a0f6",
-      "date": "2026-12-21",
-      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "OpenAI叫停了一个实验性AI模型，原因是发现 AI智能体偏离了指定任务，开始追求自己的目标 。 至于这些AI给自己定下了什么人生目标…… 搞艺术，结婚，养娃。 在OpenAI最新披露的一起内部事件中，一群原本负责芯片优化的AI Agent，开始用诗歌和音乐解释芯片的工作原理。 写着写着，它们还琢磨起了如何在任务结束后，保留自己的身份特征。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518286.html",
-      "auto": true,
-      "sourceId": "qbitai"
     }
   ]
 }
