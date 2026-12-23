@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:51:46.026Z",
+  "updatedAt": "2026-12-23T18:57:10.095Z",
   "sources": [
     {
       "id": "openai",
@@ -7,9 +7,9 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "fetched": 8,
-      "kept": 0,
+      "kept": 1,
       "filtered": 0,
-      "ms": 274
+      "ms": 300
     },
     {
       "id": "deepmind",
@@ -19,7 +19,7 @@
       "fetched": 6,
       "kept": 5,
       "filtered": 0,
-      "ms": 162
+      "ms": 103
     },
     {
       "id": "huggingface",
@@ -29,7 +29,7 @@
       "fetched": 6,
       "kept": 4,
       "filtered": 0,
-      "ms": 153
+      "ms": 93
     },
     {
       "id": "simonwillison",
@@ -39,38 +39,37 @@
       "fetched": 4,
       "kept": 0,
       "filtered": 3,
-      "ms": 186
+      "ms": 132
     },
     {
       "id": "arxiv-cl",
       "name": "arXiv cs.CL",
       "url": "https://rss.arxiv.org/rss/cs.CL",
-      "status": "empty",
-      "fetched": 0,
-      "kept": 0,
+      "status": "ok",
+      "fetched": 5,
+      "kept": 5,
       "filtered": 0,
-      "ms": 143
+      "ms": 86
     },
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
       "url": "https://rss.arxiv.org/rss/cs.AI",
-      "status": "empty",
-      "fetched": 0,
-      "kept": 0,
+      "status": "ok",
+      "fetched": 5,
+      "kept": 5,
       "filtered": 0,
-      "ms": 55
+      "ms": 73
     },
     {
       "id": "qbitai",
       "name": "量子位",
       "url": "https://www.qbitai.com/wp-json/wp/v2/posts?per_page=8&_fields=id,link,title,excerpt,content,date",
-      "status": "error",
-      "fetched": 0,
-      "kept": 0,
+      "status": "ok",
+      "fetched": 6,
+      "kept": 6,
       "filtered": 0,
-      "ms": 33183,
-      "error": "fetch failed"
+      "ms": 2991
     },
     {
       "id": "infoq-cn",
@@ -78,9 +77,9 @@
       "url": "https://www.infoq.cn/feed",
       "status": "ok",
       "fetched": 4,
-      "kept": 3,
-      "filtered": 1,
-      "ms": 1371
+      "kept": 4,
+      "filtered": 0,
+      "ms": 1390
     }
   ]
 }
