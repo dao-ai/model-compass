@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState, useEffect } from "react";
-import { Search, X, SlidersHorizontal } from "lucide-react";
+import { Search, X, SlidersHorizontal, Building2 } from "lucide-react";
 import type { Model } from "@/lib/types";
 import { modelTypeOptions, modelTypeLabels } from "@/data/models";
 import { ModelCard } from "@/components/model-card";
@@ -64,10 +64,21 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
     }
   }, [models]);
 
-  const vendors = useMemo(
-    () => ["all", ...Array.from(new Set(models.map((m) => m.vendor)))],
-    [models],
-  );
+  // 按模型数降序排列，方便一眼找到主要厂商；同名厂商已在上游归一化
+  const vendorStats = useMemo(() => {
+    const counts = new Map<string, number>();
+    models.forEach((m) => counts.set(m.vendor, (counts.get(m.vendor) ?? 0) + 1));
+    return Array.from(counts.entries()).sort(
+      (a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-CN"),
+    );
+  }, [models]);
+
+  // 高频厂商做成快捷 chips，选中的冷门厂商也补进来，避免高亮消失
+  const quickVendors = useMemo(() => {
+    const top = vendorStats.slice(0, 8).map(([v]) => v);
+    if (vendor !== "all" && !top.includes(vendor)) top.push(vendor);
+    return top;
+  }, [vendorStats, vendor]);
 
   const list = useMemo(() => {
     const kw = q.trim().toLowerCase();
@@ -153,9 +164,10 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
             }}
             className="h-11 rounded-xl border border-line bg-panel px-3 text-note text-muted outline-none focus:border-brand/50"
           >
-            {vendors.map((v) => (
+            <option value="all">全部厂商</option>
+            {vendorStats.map(([v, count]) => (
               <option key={v} value={v}>
-                {v === "all" ? "全部厂商" : v}
+                {v} ({count})
               </option>
             ))}
           </select>
@@ -218,6 +230,39 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
             }}
           >
             {o.label}
+          </Chip>
+        ))}
+      </div>
+
+      {/* 厂商快捷筛选（完整列表见上方下拉，两者状态同步） */}
+      <div className="mt-2 flex flex-wrap items-center gap-2">
+        <span className="mr-1 inline-flex items-center gap-1.5 text-label text-dim">
+          <Building2 className="h-3.5 w-3.5" />
+          厂商
+        </span>
+        <Chip
+          active={vendor === "all"}
+          onClick={() => {
+            setVendor("all");
+            syncUrl({ vendor: "all" });
+          }}
+        >
+          全部
+        </Chip>
+        {quickVendors.map((v) => (
+          <Chip
+            key={v}
+            active={vendor === v}
+            onClick={() => {
+              const next = vendor === v ? "all" : v;
+              setVendor(next);
+              syncUrl({ vendor: next });
+            }}
+          >
+            {v}
+            <span className="ml-1 font-mono opacity-60">
+              {vendorStats.find(([name]) => name === v)?.[1]}
+            </span>
           </Chip>
         ))}
       </div>

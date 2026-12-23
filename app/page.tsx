@@ -41,6 +41,13 @@ export default async function HomePage() {
   });
   const latestNews = (await getBalancedNews()).slice(0, 4);
 
+  const vendorCounts = new Map<string, number>();
+  models.forEach((m) => vendorCounts.set(m.vendor, (vendorCounts.get(m.vendor) ?? 0) + 1));
+  const topVendors = [...vendorCounts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-CN"))
+    .slice(0, 6)
+    .map(([v]) => v);
+
   return (
     <main>
       {/* Hero */}
@@ -82,6 +89,20 @@ export default async function HomePage() {
               搜索
             </button>
           </form>
+
+          {/* 按厂商快捷浏览，直达 /models?vendor=… */}
+          <div className="fade-up mt-3 flex flex-wrap items-center gap-2 text-label text-dim">
+            <span>按厂商：</span>
+            {topVendors.map((v) => (
+              <Link
+                key={v}
+                href={`/models?vendor=${encodeURIComponent(v)}`}
+                className="rounded-full border border-line bg-panel/60 px-2.5 py-1 text-muted transition hover:border-brand/35 hover:text-fg"
+              >
+                {v}
+              </Link>
+            ))}
+          </div>
 
           {/* 分类入口 */}
           <div className="fade-up mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4">
