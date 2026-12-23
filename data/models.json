@@ -30,21 +30,21 @@
         "name": "LIBERO-PRO 单臂操作",
         "score": 13.5,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（同尺寸 4B 对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（同尺寸 4B 开源对照）",
         "asOf": "2026-12"
       },
       {
         "name": "RoboTwin 2.0 双臂协作",
         "score": 14,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（同尺寸 4B 对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（同尺寸 4B 开源对照）",
         "asOf": "2026-12"
       },
       {
         "name": "RoboCasa365 家居任务",
         "score": 26.8,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（同尺寸 4B 对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（同尺寸 4B 开源对照）",
         "asOf": "2026-12"
       }
     ]
@@ -80,21 +80,21 @@
         "name": "LIBERO-PRO 单臂操作",
         "score": 38.1,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（27B 开源对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（27B 开源对照）",
         "asOf": "2026-12"
       },
       {
         "name": "RoboTwin 2.0 双臂协作",
         "score": 20.8,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（27B 开源对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（27B 开源对照）",
         "asOf": "2026-12"
       },
       {
         "name": "RoboCasa365 家居任务",
         "score": 32,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（27B 开源对照；ZDTaichu5.1-4B 对应 85.00 / 64.00 / 46.80）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（27B 开源对照）",
         "asOf": "2026-12"
       }
     ]
@@ -117,7 +117,7 @@
       "长上下文",
       "具身评测"
     ],
-    "summary": "阿里千问 2026 年 8 月 26 日发布并开源权重的实验性多模态 MoE 模型，作为 Qwen4 架构的先导预览：主模型 125B + 51B N-gram Embedding，每 token 激活 6B，采用 GDN + Qwen Sparse Attention（QSA）混合注意力、门控残差与 Muon 优化器，原生 262K 上下文、YaRN 可扩展至 1M。训练开销约为 Qwen3.7-Plus 的 1/9，编码与办公任务更强；默认 1M 上下文并内置官方工具的生产版本以 Qwen3.8-Flash 名称在千问AI平台提供服务（¥0.8 / 百万输入 tokens、¥2.7 / 百万输出 tokens，与库中既有 qwen3-8-flash 条目对应）。在 ZDTaichu5.1-4B 的 PyRUA With-VLA 具身评测中三项成绩仅次于 GPT-6 Astra 与 ZDTaichu5.1-4B 的 LIBERO-PRO。",
+    "summary": "阿里千问 2026 年 8 月 26 日发布并开源权重的实验性多模态 MoE 模型，作为 Qwen4 架构的先导预览：主模型 125B + 51B N-gram Embedding，每 token 激活 6B，采用 GDN + Qwen Sparse Attention（QSA）混合注意力、门控残差与 Muon 优化器，原生 262K 上下文、YaRN 可扩展至 1M。训练开销约为 Qwen3.7-Plus 的 1/9，编码与办公任务更强；默认 1M 上下文并内置官方工具的生产版本以 Qwen3.8-Flash 名称在千问AI平台提供服务（中文官博标千问AI平台 ¥0.8 / 百万输入、¥2.7 / 百万输出；英文官博标 QwenCloud $0.15 / 百万输入、$0.47 / 百万输出，与库中既有 qwen3-8-flash 条目对应）。在 ZDTaichu5.1-4B 的 PyRUA With-VLA 具身评测中，LIBERO-PRO 75.00%、RoboTwin 2.0 62.00% 在开源模型中仅次于 ZDTaichu5.1-4B，RoboCasa365 为 37.20%。",
     "strengths": [
       "GDN+QSA 新架构",
       "6B 激活的 125B MoE",
@@ -130,21 +130,21 @@
         "name": "LIBERO-PRO 单臂操作",
         "score": 75,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（With VLA 开源对照；生产版为 Qwen3.8-Flash）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80，开源权重预览版对照）",
         "asOf": "2026-12"
       },
       {
         "name": "RoboTwin 2.0 双臂协作",
         "score": 62,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（With VLA 开源对照；生产版为 Qwen3.8-Flash）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80，开源权重预览版对照）",
         "asOf": "2026-12"
       },
       {
         "name": "RoboCasa365 家居任务",
         "score": 37.2,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（With VLA 开源对照；生产版为 Qwen3.8-Flash）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80，开源权重预览版对照）",
         "asOf": "2026-12"
       }
     ]
@@ -180,21 +180,21 @@
         "name": "LIBERO-PRO 单臂操作",
         "score": 70.5,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（MIT 开源对照；RoboCasa365 47.10% 为开源对照最高）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（MIT 开源权重对照）",
         "asOf": "2026-12"
       },
       {
         "name": "RoboTwin 2.0 双臂协作",
         "score": 57.6,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（MIT 开源对照；RoboCasa365 47.10% 为开源对照最高）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（MIT 开源权重对照）",
         "asOf": "2026-12"
       },
       {
         "name": "RoboCasa365 家居任务",
         "score": 47.1,
         "unit": "%",
-        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（MIT 开源对照；RoboCasa365 47.10% 为开源对照最高）",
+        "source": "ZDTaichu5.1-4B GitHub README §1.1 / 项目页 §2.1（With VLA，PyRUA 框架，成功率 %；同表 ZDTaichu5.1-4B 85.00 / 64.00 / 46.80）（MIT 开源权重对照）",
         "asOf": "2026-12"
       }
     ]
@@ -922,7 +922,7 @@
       "VLA",
       "长程任务"
     ],
-    "summary": "12 月 16 日发布的机器人基础模型，把「动作」当成与图像、视频、文字并列的一等模态直接塞进预训练，而不是先拿 VLM 再外挂控制层；语言底座换成阿里 Qwen3-8B 纯语言版，视觉与动作全由自己联合训练习得。能力上以「物理任务时长」衡量：能自主连续干 6 分 53 秒，上一代 π0.7 只有 39 秒，8 个月拉长 10 倍；对没见过的 Dexmate Vega-1P 与 FANUC CRX-30iA 也能零训练跑到 90% 以上任务进度。",
+    "summary": "12 月 16 日发布的机器人基础模型，把「动作」当成与图像、视频、文字并列的一等模态直接塞进预训练，而不是先拿 VLM 再外挂控制层；语言底座换成阿里 Qwen3-8B 纯语言版，视觉与动作全由自己联合训练习得。能力上以「物理任务时长」衡量：6 分 53 秒（413 秒，指任务进度达 50% 对应的任务时长，并非完整成功率），上一代 π0.7 只有 39 秒，8 个月拉长 10 倍；对没见过的 Dexmate Vega-1P 与 FANUC CRX-30iA 也能零训练跑到 90% 以上任务进度。",
     "strengths": [
       "长程任务 6 分 53 秒",
       "跨机器人零样本迁移",
@@ -935,14 +935,14 @@
         "name": "物理任务时长（自主）",
         "score": 413,
         "unit": "秒",
-        "source": "Physical Intelligence π1 发布页 2026-12-16（Physical task horizon，50% 任务进度；相同任务与条件下评测）（π0.7 39 秒、GPT-6.2 Astra 32 秒、Fable 5.2 20 秒）",
+        "source": "Physical Intelligence π1 发布页 2026-12-16（Physical task horizon = 50% 任务进度对应时长；官方正文记「just under 7 minutes」，413 秒/6 分 53 秒为技术论文图表精确值；π0.7 39 秒、GPT-6.2 Astra 32 秒、Fable 5.2 20 秒；Astra 与 Fable 经 inspect-robots 夹具接入、未做机器人适配，回合约 π1 的 5 倍）",
         "asOf": "2026-12"
       },
       {
         "name": "做一道菜任务进度",
         "score": 77,
         "unit": "%",
-        "source": "PI 技术论文 2026-12（π0.7 为 21%）",
+        "source": "PI π1 技术论文 2026-12 六项长程任务（各 10 次测试的平均任务步骤完成进度，非完整成功率；π0.7 为 21%）",
         "asOf": "2026-12"
       },
       {
@@ -2841,7 +2841,7 @@
         "name": "物理任务时长（自主）",
         "score": 32,
         "unit": "秒",
-        "source": "Physical Intelligence π1 发布页 2026-12-16（Physical task horizon，50% 任务进度；相同任务与条件下评测）（π1 413 秒、Fable 5.2 20 秒、π0.7 39 秒）",
+        "source": "Physical Intelligence π1 发布页 2026-12-16（Physical task horizon = 50% 任务进度对应时长；π1 413 秒、Fable 5.2 20 秒、π0.7 39 秒；Astra 与 Fable 经 inspect-robots 夹具接入、未做机器人适配，回合约 π1 的 5 倍）",
         "asOf": "2026-12"
       }
     ]
@@ -2982,7 +2982,7 @@
         "name": "物理任务时长（自主）",
         "score": 20,
         "unit": "秒",
-        "source": "Physical Intelligence π1 发布页 2026-12-16（Physical task horizon，50% 任务进度；相同任务与条件下评测）（π1 413 秒、GPT-6.2 Astra 32 秒、π0.7 39 秒）",
+        "source": "Physical Intelligence π1 发布页 2026-12-16（Physical task horizon = 50% 任务进度对应时长；π1 413 秒、GPT-6.2 Astra 32 秒、π0.7 39 秒；Astra 与 Fable 经 inspect-robots 夹具接入、未做机器人适配，回合约 π1 的 5 倍）",
         "asOf": "2026-12"
       },
       {
