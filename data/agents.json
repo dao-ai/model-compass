@@ -3269,5 +3269,821 @@
       "部分已关停"
     ],
     "url": "https://openai.com/index/introducing-agentkit/"
+  },
+  {
+    "slug": "chatgpt-agent",
+    "name": "ChatGPT agent",
+    "vendor": "OpenAI",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "OpenAI 2025-07-17 发布的统一自主 Agent 模式，把 Operator 的网页操作、Deep Research 的信息综合与 ChatGPT 对话能力合并在自有虚拟计算机中：可在可视化浏览器、文本浏览器、终端和直接 API 之间切换，通过连接器读取 Gmail/GitHub 等数据，支持接管浏览器登录、重大操作前征询确认与随时中断。Pro 档每月 400 条消息、其他付费档 40 条，可加购积分；EEA 与瑞士稍晚开放。官方已在该发布页标注内容过时，团队多 Agent 工作流转向 Workspace agents，原 Operator 预览站与独立 Deep Research 已并入此体系。",
+    "features": [
+      "Operator + Deep Research 合并的统一 Agent 系统",
+      "可视化浏览器 / 文本浏览器 / 终端 / API 工具箱",
+      "连接器与外部登录接管，支持定时重复任务",
+      "操作前确认、监视模式与随时接管浏览器",
+      "生成可编辑幻灯片与电子表格",
+      "Pro 400 条/月、其他付费 40 条/月配额"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Desktop"
+    ],
+    "releaseDate": "2025-07",
+    "tags": [
+      "通用 Agent",
+      "Computer Use",
+      "OpenAI"
+    ],
+    "url": "https://openai.com/index/introducing-chatgpt-agent/"
+  },
+  {
+    "slug": "augment-code",
+    "name": "Augment Code（Remote Agents）",
+    "vendor": "Augment Code",
+    "category": "coding",
+    "pricing": "paid",
+    "summary": "面向大型生产代码库的 AI 编码 Agent，2024-10 走出隐身、2025-04 发布 Augment Agent（SWE-bench Verified 开源榜首 65.4%），2025-05 首推 Remote Agents、11 月向 VS Code 全员开放。核心是语义索引驱动的上下文引擎，支持 200K 上下文与跨仓库检索，云端容器化 Agent 最多 10 个并行、离线继续编码并交付可合并 PR；接入 VS Code、JetBrains、终端、Slack 及 GitHub/Jira/Linear/Notion。2025-10 改为按 AI 用量积分计费，提供 7 天试用，SOC 2 Type II 与禁止训练保证。",
+    "features": [
+      "全仓库语义索引与 200K 上下文引擎",
+      "最多 10 个并行云端 Remote Agents，可交付 PR",
+      "多文件编辑、终端执行、测试与文档生成",
+      "GitHub / Jira / Linear / Notion / Slack 工作流集成",
+      "持久记忆与团队级上下文共享",
+      "按用量积分计费，禁止用客户代码训练"
+    ],
+    "platforms": [
+      "VS Code",
+      "JetBrains",
+      "Web",
+      "CLI"
+    ],
+    "releaseDate": "2025-04",
+    "tags": [
+      "编码 Agent",
+      "大代码库",
+      "云端并行"
+    ],
+    "url": "https://www.augmentcode.com/"
+  },
+  {
+    "slug": "goose",
+    "name": "Goose",
+    "vendor": "Block / Agentic AI Foundation",
+    "category": "coding",
+    "pricing": "free",
+    "summary": "Block 于 2025-01 开源的本地优先通用 AI Agent，Apache-2.0 许可，2025-12 由 Block 捐赠给 Linux 基金会新成立的 Agentic AI Foundation（与 MCP、AGENTS.md 并列为三大基础项目）。以桌面应用、CLI 和可嵌入 API 运行，能安装软件、编辑文件、执行命令并完成编程、数据分析、文档与办公自动化；支持 15+ 模型商（含 Ollama 本地模型）和 70+ MCP 扩展，自身也作为 MCP Server。Block 曾在 8 周内推广给 1.2 万名员工。",
+    "features": [
+      "本地优先桌面应用、CLI 与可嵌入 API",
+      "模型无关：15+ 提供商与 Ollama 本地模型",
+      "70+ MCP 扩展，工具即 MCP Server",
+      "文件、Shell、浏览器与办公任务自动化",
+      "Apache-2.0 开源，可自托管与二次开发"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "CLI"
+    ],
+    "releaseDate": "2025-01",
+    "tags": [
+      "开源 Agent",
+      "本地优先",
+      "MCP"
+    ],
+    "url": "https://github.com/block/goose"
+  },
+  {
+    "slug": "jetbrains-junie",
+    "name": "JetBrains Junie",
+    "vendor": "JetBrains",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "JetBrains 2025-01 发布、2025-04-16 面向全部 IDE 用户正式开放的编码 Agent，定位 IDE 内的虚拟协作搭档，可独立处理多步任务、编写测试、修 Bug、引导与原型设计、项目内搜索，并提供细粒度人机协同（HITL）控制。统一纳入 JetBrains AI 订阅：2025.1 起所有 IDE 许可证含免费额度（无限补全 + 本地模型，Junie 按积分），AI Pro/AI Ultimate 提供更高额度；2025-03 起支持 BYOK 自带密钥，IDE 内可切换 Junie 与 Claude Agent 多智能体体验。",
+    "features": [
+      "IDE 内独立规划与执行多步编码任务",
+      "细粒度人机协同与任务检查点控制",
+      "覆盖 IntelliJ IDEA / PyCharm / WebStorm / GoLand / CLion 等",
+      "JetBrains AI 统一订阅与免费积分档",
+      "BYOK 自带模型密钥与 Claude Agent 多智能体切换"
+    ],
+    "platforms": [
+      "JetBrains IDEs",
+      "CLI"
+    ],
+    "releaseDate": "2025-01",
+    "tags": [
+      "编码 Agent",
+      "IDE 集成",
+      "JetBrains"
+    ],
+    "url": "https://blog.jetbrains.com/blog/2025/04/16/jetbrains-ides-go-ai/"
+  },
+  {
+    "slug": "coderabbit",
+    "name": "CodeRabbit",
+    "vendor": "CodeRabbit",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "AI 代码审查 Agent，2023-07 上线、2024-04 推出 PR 审查与一键修复、2025-05 发布 VS Code 扩展、2025-09 发布 CLI。对 PR 逐行给出上下文感知意见、PR 摘要与对话式追问，支持一键把审查意见连同仓库上下文发给 Claude Code / Cursor / Copilot 等编码 Agent 修复；集成 GitHub、GitLab、Bitbucket、Azure DevOps 及 Jira/Linear/Slack。开源项目免费，付费档约 $12–30/开发者/月；截至 2025-09 累计审查 1300 万 PR、覆盖 200 万仓库。",
+    "features": [
+      "PR 逐行上下文审查、摘要与对话回复",
+      "一键 AI 修复，联动主流编码 Agent",
+      "IDE 内实时审查（VS Code / Cursor / Windsurf）",
+      "CLI 本地审查与代码图分析",
+      "开源项目免费，SOC 2 Type II 与零数据保留"
+    ],
+    "platforms": [
+      "Web",
+      "VS Code",
+      "CLI"
+    ],
+    "releaseDate": "2023-07",
+    "tags": [
+      "代码审查",
+      "编码 Agent",
+      "DevOps"
+    ],
+    "url": "https://www.coderabbit.ai/"
+  },
+  {
+    "slug": "figma-make",
+    "name": "Figma Make",
+    "vendor": "Figma",
+    "category": "coding",
+    "pricing": "freemium",
+    "summary": "Figma 在 Config 2025（2025-05）推出的 prompt-to-app 创意编码 Agent，可用自然语言、草图或现有 Figma 设计稿直接生成可交互高保真原型、Web 应用与前端代码，并可编辑生成代码、连接 Supabase 等后端、附加图片/PDF 与导入设计系统规范。支持 MCP 连接器读写 Figma 文件及引入外部上下文，2026-10 与 Payload CMS 集成以生成动态网站；与 Figma agent 共享 AI 积分体系，完整功能面向付费计划 Full 席位开放。",
+    "features": [
+      "自然语言 / 设计稿 / 草图生成可交互原型与应用",
+      "直接调用团队设计系统、组件库与品牌规范",
+      "MCP 连接器与外部文档/任务上下文",
+      "可编辑生成代码、连接后端并发布为网站",
+      "与 Figma agent 共享 AI 积分计费"
+    ],
+    "platforms": [
+      "Web",
+      "Desktop"
+    ],
+    "releaseDate": "2025-05",
+    "tags": [
+      "设计转代码",
+      "prompt-to-app",
+      "Figma"
+    ],
+    "url": "https://www.figma.com/make/"
+  },
+  {
+    "slug": "google-adk",
+    "name": "Google Agent Development Kit（ADK）",
+    "vendor": "Google",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "Google 在 Cloud Next 25（2025-04-09）开源的代码优先多 Agent 开发框架，支持 Python、TypeScript、Go、Java、Kotlin，官方称不到 100 行代码即可搭建 Agent。以事件驱动 Runner 为核心，提供层次化多 Agent 编排、工作流 Agent 与动态路由、双向音视频流、长短期记忆、内置 Web 调试 UI 与评估工具，兼容 MCP 及 Google 同期开源的 A2A（Agent2Agent）协议；可对接 Gemini 与 200+ 第三方模型，容器化部署到 Cloud Run / GKE。ADK 2.0 新增基于图的工作流。",
+    "features": [
+      "代码优先，支持 Python / TS / Go / Java / Kotlin",
+      "事件驱动 Runner 与层次化多 Agent 委派",
+      "MCP 与 A2A 开放互通协议",
+      "双向音视频多模态流与长短期记忆",
+      "内置 CLI、Web 调试 UI、评估工具与 Agent Garden",
+      "无缝部署 Cloud Run / GKE 或任意容器环境"
+    ],
+    "platforms": [
+      "Python",
+      "TypeScript",
+      "Go",
+      "Java",
+      "Kotlin"
+    ],
+    "releaseDate": "2025-04",
+    "tags": [
+      "开源框架",
+      "多 Agent",
+      "Google"
+    ],
+    "url": "https://github.com/google/adk-python"
+  },
+  {
+    "slug": "langgraph",
+    "name": "LangGraph",
+    "vendor": "LangChain",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "LangChain 2024-02 开源的有状态 Agent 编排库，用图结构精确控制多步执行流程，补齐早期 LangChain 缺乏底层编排层的问题：支持流式输出、持久执行、Checkpointer 状态持久化、短期记忆、人在回路（HITL）与子图多 Agent。2024-10 起成为 LangChain 构建多步 AI 应用的首选方式，多数旧链与 Agent 被标记弃用；2026-03 在其之上发布 Deep Agents 开源套件，为研究、编码等长时任务内置规划工具、可插拔虚拟文件系统与子智能体上下文隔离。",
+    "features": [
+      "图结构状态机精确控制 Agent 执行流",
+      "持久执行、Checkpointer 与短期记忆",
+      "人在回路（interrupt / resume）与流式输出",
+      "子图与多 Agent 编排",
+      "LangGraph Studio 可视化调试",
+      "Deep Agents 长时任务套件（规划 / 虚拟文件系统）"
+    ],
+    "platforms": [
+      "Python",
+      "TypeScript",
+      "API"
+    ],
+    "releaseDate": "2024-02",
+    "tags": [
+      "开源框架",
+      "状态编排",
+      "LangChain"
+    ],
+    "url": "https://docs.langchain.com/oss/python/langgraph/overview"
+  },
+  {
+    "slug": "autogen",
+    "name": "Microsoft AutoGen",
+    "vendor": "Microsoft",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "微软 2023-03 从 FLAML 中孵化并开源的多 Agent 协作编程框架，以可定制对话 Agent、工具与人类参与工作流著称。2024-10 公布 0.4 重构，转向分布式、事件驱动的计算参与者模型，拆为 autogen-core / autogen-agentchat / autogen-ext 三个包，支持跨语言与跨框架 Agent 组合，配套 AutoGen Studio 低代码界面与 Magentic-One 通用多 Agent 系统；核心 Apache-2.0、扩展 MIT。官方明确与社区同名 pyautogen 分支无关。",
+    "features": [
+      "多 Agent 对话与群聊协作模式",
+      "0.4 事件驱动参与者模型，支持分布式扩展",
+      "autogen-core / agentchat / ext 模块化分包",
+      "代码执行、工具调用与人类反馈介入",
+      "AutoGen Studio 与 Magentic-One 配套"
+    ],
+    "platforms": [
+      "Python",
+      ".NET"
+    ],
+    "releaseDate": "2023-03",
+    "tags": [
+      "开源框架",
+      "多 Agent",
+      "Microsoft"
+    ],
+    "url": "https://microsoft.github.io/autogen/stable/"
+  },
+  {
+    "slug": "smolagents",
+    "name": "smolagents",
+    "vendor": "Hugging Face",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "Hugging Face 2025-01 开源的极简 Agent 库，核心逻辑约 1000 行，主打 CodeAgent——让 LLM 直接编写并执行 Python 代码作为动作，而非输出 JSON/文本块，从而减少约 30% 的 LLM 调用与步骤开销。支持通过 Hub（transformers / Inference API）以及 LiteLLM 接入 OpenAI、Anthropic 等任意模型，提供工具共享、E2B 等安全沙箱与内置常用工具，MIT 许可，定位替代早期的 transformers.agents。",
+    "features": [
+      "约千行核心代码，抽象最少",
+      "CodeAgent：以 Python 代码作为 Agent 动作",
+      "支持 Hub、LiteLLM 与任意 LLM",
+      "E2B 安全代码执行沙箱",
+      "Hugging Face Hub 工具与模型共享"
+    ],
+    "platforms": [
+      "Python",
+      "API"
+    ],
+    "releaseDate": "2025-01",
+    "tags": [
+      "开源框架",
+      "Code Agent",
+      "Hugging Face"
+    ],
+    "url": "https://github.com/huggingface/smolagents"
+  },
+  {
+    "slug": "openai-agents-sdk",
+    "name": "OpenAI Agents SDK",
+    "vendor": "OpenAI",
+    "category": "automation",
+    "pricing": "free",
+    "summary": "OpenAI 2025-03-11 开源的生产级轻量 Agent 编排 SDK，为实验性 Swarm 的正式后继，提供 Python 与 TypeScript 版本。核心原语包括 Agent、Handoffs（Agent 间移交控制权）、Guardrails（输入/输出安全检查）、Sessions 与内置 Tracing 可观测性，配合 Responses API 的 Web 搜索、文件搜索与计算机使用等托管工具；MIT 许可、原生偏向 OpenAI 模型，也兼容 Chat Completions 格式的其他模型。2026 AgentKit 关停 Agent Builder 与 Evals 后，官方建议代码工作流迁移到此 SDK。",
+    "features": [
+      "Agent / Runner 极简执行循环",
+      "Handoffs 多 Agent 移交与上下文传递",
+      "输入/输出 Guardrails 安全护栏",
+      "内置 Tracing 与 OpenAI 平台追踪看板",
+      "托管 Web/File/Computer Use 工具与 MCP 支持",
+      "MIT 开源，Python / TypeScript 双语言"
+    ],
+    "platforms": [
+      "Python",
+      "TypeScript",
+      "API"
+    ],
+    "releaseDate": "2025-03",
+    "tags": [
+      "开源 SDK",
+      "多 Agent",
+      "OpenAI"
+    ],
+    "url": "https://github.com/openai/openai-agents-python"
+  },
+  {
+    "slug": "mastra",
+    "name": "Mastra",
+    "vendor": "Mastra",
+    "category": "coding",
+    "pricing": "free",
+    "summary": "由 Gatsby 团队打造、2024 年稳定发布的 TypeScript 原生开源 Agent 框架，填补 JS/TS 全栈生态的 Agent 编排空白。把 Agent（LLM + Tools + Memory）、确定性 Workflow（分支/循环/暂停恢复）、RAG 管道、Syncs、Evals 与可观测性打包在一起，支持 MCP 工具服务器，可一键部署到 Vercel、Cloudflare Workers 与 Node.js；核心 MIT 许可，另有托管服务。",
+    "features": [
+      "TypeScript 原生端到端类型安全",
+      "确定性 Workflow 引擎与分支/循环",
+      "内置 RAG、Evals 与可观测性",
+      "MCP 工具服务器集成",
+      "一键部署 Vercel / Cloudflare Workers / Node.js"
+    ],
+    "platforms": [
+      "TypeScript",
+      "Node.js",
+      "API"
+    ],
+    "releaseDate": "2024",
+    "tags": [
+      "开源框架",
+      "TypeScript",
+      "全栈开发"
+    ],
+    "url": "https://mastra.ai/"
+  },
+  {
+    "slug": "microsoft-365-copilot",
+    "name": "Microsoft 365 Copilot",
+    "vendor": "Microsoft",
+    "category": "office",
+    "pricing": "paid",
+    "summary": "微软 2023-03-17 公布、2023-11-01 面向企业正式商用的办公 AI 助手，内嵌于 Word、Excel、PowerPoint、Outlook、Teams 等 Microsoft 365 应用，并与 Microsoft Graph 中的邮件、日历、会议、聊天与文档深度结合。核心体验 Microsoft 365 Chat（原 Business Chat）可跨工作数据完成撰写策略文档、生成进度更新、预订差旅、跟进邮件等多步任务；遵循企业租户数据隔离与不用于训练承诺，与 Copilot Studio（构建）、Agent 365（治理）构成完整企业 Agent 体系。",
+    "features": [
+      "内嵌 Word / Excel / PowerPoint / Outlook / Teams",
+      "Microsoft 365 Chat 跨 Graph 数据推理与执行",
+      "会议摘要、待办、邮件整合与文档生成",
+      "企业级安全、合规与租户数据隔离",
+      "可扩展代理与 Copilot Studio 联动"
+    ],
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "releaseDate": "2023-03",
+    "tags": [
+      "办公 Agent",
+      "企业 B 端",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/en-us/microsoft-365/copilot"
+  },
+  {
+    "slug": "wps-lingxi",
+    "name": "WPS 灵犀（WPS AI 3.0）",
+    "vendor": "金山办公",
+    "category": "office",
+    "pricing": "freemium",
+    "summary": "金山办公 2025-07-27 在 WAIC 发布的原生 Office 智能体（WPS AI 3.0），获大会「镇馆之宝」，标志 WPS AI 从 1.0 工具赋能、2.0 企业知识走向 Agentic Software。采用左侧 Office 套件、右侧灵犀的同屏双视图，用户用自然语言多轮对话即可起草和修改合同、生成 PPT、转换为表格并提示条款风险；依托格式智能集成保留 287 种 Office 格式元素，避免二次排版。配套灵犀语音助手与 WPS 知识库，全链路国产化，WPS 365 支持私有化部署，覆盖全球 6.47 亿月活设备。",
+    "features": [
+      "同屏双视图原生 Office 对话式编辑",
+      "多轮可控修改与 287 种格式元素保留",
+      "AI PPT、合同起草与风险条款提示",
+      "灵犀语音助手与 WPS 知识库",
+      "国产化全栈与 WPS 365 私有化部署"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "releaseDate": "2025-07",
+    "tags": [
+      "办公 Agent",
+      "国产",
+      "金山办公"
+    ],
+    "url": "https://www.wps.cn/"
+  },
+  {
+    "slug": "dia",
+    "name": "Dia",
+    "vendor": "The Browser Company / Atlassian",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "Arc 团队 The Browser Company 打造的 AI 原生 Chromium 浏览器，2024-12 首度公开、2025-06 邀请制上线、2025-10 向全部 Mac 用户开放并随公司并入 Atlassian。地址栏即 AI 提问入口，可 @ 引用任意已打开标签页作为上下文，跨标签总结、起草邮件与报告、生成简报；提供 Skills 斜杠指令（/fact-check、/job-fit、/cite 等）、Split View 并排三页、Memory 与 Profiles 上下文隔离。浏览器免费但不含 AI，Better Answers $20/月、Better Days $100/月，支持 macOS（Apple Silicon）与 Windows。",
+    "features": [
+      "地址栏即 AI 入口，@ 引用多标签页上下文",
+      "跨页写作、晨间简报、报告与简报生成",
+      "Skills 可复用斜杠指令与自定义技能",
+      "Split View、Memory 与 Profiles 上下文隔离",
+      "内置广告追踪拦截，Atlassian 账号体系"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "releaseDate": "2025-06",
+    "tags": [
+      "AI 浏览器",
+      "Computer Use",
+      "知识工作"
+    ],
+    "url": "https://www.diabrowser.com/"
+  },
+  {
+    "slug": "genspark",
+    "name": "Genspark Super Agent",
+    "vendor": "Genspark",
+    "category": "automation",
+    "pricing": "freemium",
+    "summary": "前百度高管景鲲团队推出的混合代理（Mixture-of-Agents）通用 Agent，2025-04 上线 Super Agent，官方称 45 天 ARR 达 3600 万美元；2025-07 发布 AI Browser 与 iOS 超级应用，把 AI 搜索、内置广告拦截的极速浏览器与自主 Agent 合一，支持自动驾驶模式、MCP Store 与一键生成报告/幻灯片/播客。随后推出 Custom Super Agent，一句话即可生成专属 Agent 并发布到 Agent Store；订阅约 $25/月，另有免费额度。",
+    "features": [
+      "混合代理系统自动拆解并执行复杂任务",
+      "AI Browser 自动驾驶模式与 MCP Store",
+      "搜索 + 浏览器 + Agent 超级应用（iOS / 桌面）",
+      "Custom Super Agent 一句话建代理与商店分享",
+      "一键生成报告、PPT、播客与多模态内容"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "macOS",
+      "Windows"
+    ],
+    "releaseDate": "2025-04",
+    "tags": [
+      "通用 Agent",
+      "AI 浏览器",
+      "多模态"
+    ],
+    "url": "https://www.genspark.ai/"
+  },
+  {
+    "slug": "uipath-agents",
+    "name": "UiPath Agents",
+    "vendor": "UiPath",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "RPA 龙头 UiPath 的代理型自动化平台，2025-03-07 限量首发、2025-05-14 正式 GA。无代码构建 Agent，配套 Studio Web 设计画布、Maestro 编排、Orchestrator 实例监控与评估；支持将其他 Agent 作为工具调用、工具护栏、上下文锚定索引与编码 Agent（IDE 定义逻辑后部署至 Orchestrator）。2025-11 正式发布对话 Agent、MCP Server 与 API 工作流，并内置 PII 检测与提示注入防护。",
+    "features": [
+      "Studio Web 无代码 Agent 设计与 Maestro 编排",
+      "Orchestrator 实时监控、实例管理与评估",
+      "Agent-as-Tool、工具护栏与上下文锚定索引",
+      "编码 Agent 与 IDE 到 Orchestrator 部署链路",
+      "对话 Agent、MCP Server 与内置 PII/注入防护"
+    ],
+    "platforms": [
+      "Web",
+      "API",
+      "Cloud"
+    ],
+    "releaseDate": "2025-03",
+    "tags": [
+      "RPA",
+      "企业 B 端",
+      "流程自动化"
+    ],
+    "url": "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/intro-to-uipath-agents"
+  },
+  {
+    "slug": "microsoft-security-copilot",
+    "name": "Microsoft Security Copilot",
+    "vendor": "Microsoft",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "微软 2023-03 公布、2024-04-01 全球正式商用的首个独立生成式 AI 安全解决方案，日处理超 78 万亿安全信号，结合 LLM 与安全专用模型及微软威胁情报。嵌入 Defender XDR、Microsoft Sentinel、Entra、Intune、Purview 等六大产品族 50+ 类别，支持自然语言转 KQL、事件调查与分步遏制修复、脚本/文件分析、自定义 promptbook 与第三方连接器；采用 Azure 即用即付计量。官方随机对照试验显示资深安全分析师效率提升 22%、准确率提升 7%。",
+    "features": [
+      "78 万亿日级安全信号与威胁情报融合",
+      "嵌入式 Defender / Sentinel 调查与分步响应",
+      "自然语言生成 KQL 与脚本/攻击行为分析",
+      "自定义 promptbook、知识库集成与用量报告",
+      "Azure 即用即付与 100+ 生态连接器"
+    ],
+    "platforms": [
+      "Web",
+      "Azure"
+    ],
+    "releaseDate": "2024-04",
+    "tags": [
+      "安全 Agent",
+      "SOC",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/en-us/security/business/ai-machine-learning/microsoft-security-copilot"
+  },
+  {
+    "slug": "snowflake-cortex-analyst",
+    "name": "Snowflake Cortex Analyst",
+    "vendor": "Snowflake",
+    "category": "research",
+    "pricing": "paid",
+    "summary": "Snowflake 2024-06 数据云峰会宣布、2024-08 公开预览的 agentic 数据分析服务，用多个协同 LLM Agent 把业务人员的自然语言问题转换为可执行的 SQL，自动查询、校验并给出带依据的答案，官方声称分析准确率约 90%（对比直接用 GPT-4o 约 51%、其他 Text-to-SQL 方案约 79%）。以 REST API 和 Streamlit in Snowflake 两种方式接入，支持语义模型约束与多轮对话，按 Cortex 用量计费；拜耳等 40–50 家企业参与私测。",
+    "features": [
+      "多 LLM Agent 协同 Text-to-SQL 与结果校验",
+      "语义模型约束，官方约 90% 准确率",
+      "REST API 与 Streamlit in Snowflake 接入",
+      "多轮交互式分析与语义视图",
+      "按 Cortex 计算用量计费"
+    ],
+    "platforms": [
+      "Web",
+      "API",
+      "Cloud"
+    ],
+    "releaseDate": "2024-08",
+    "tags": [
+      "数据分析 Agent",
+      "Text-to-SQL",
+      "企业 B 端"
+    ],
+    "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst"
+  },
+  {
+    "slug": "databricks-genie",
+    "name": "Databricks Genie Agents",
+    "vendor": "Databricks",
+    "category": "research",
+    "pricing": "paid",
+    "summary": "Databricks 2024-06 推出预览（原 Genie Space）、2024-12 正式 GA 并更名 Genie Agents 的企业数据对话 Agent，让业务团队用自然语言向已授权数据提问，自动生成 SQL、图表与可解释答案，并支持基准问题评测与仪表板联动；权限完全继承 Unity Catalog。后续演进为统一入口 Genie One 与 Genie Ontology 数据上下文层，同时提供 Genie App Builder 与 Genie Code，面向数据平台订阅用户。",
+    "features": [
+      "自然语言问数并生成 SQL、表格与可视化",
+      "Unity Catalog 权限隔离与语义上下文",
+      "基准问题评测与答案准确性监控",
+      "与 AI/BI 仪表板双向联动",
+      "演进至 Genie One 统一业务入口"
+    ],
+    "platforms": [
+      "Web",
+      "API",
+      "Cloud"
+    ],
+    "releaseDate": "2024-06",
+    "tags": [
+      "数据分析 Agent",
+      "BI",
+      "企业 B 端"
+    ],
+    "url": "https://docs.databricks.com/aws/en/genie/"
+  },
+  {
+    "slug": "zendesk-ai-agents",
+    "name": "Zendesk AI Agents",
+    "vendor": "Zendesk",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "Zendesk 自主客服 Agent 体系，能理解多意图请求、结合知识库/政策/客户背景推理，通过 API、MCP 与授权集成在 Zendesk、CRM、OMS 等系统中检索信息、更新记录与触发端到端解决；覆盖消息、邮件、语音与社交渠道，并可从历史工单自动识别自动化机会、生成知识与流程，部署前提供真实场景测试与 A/B 对照。具备行业专用 Agent 模板，独立 Agent 形态目前通过 Forethought by Zendesk 提供，官方称部分客户自动化率达 66%。",
+    "features": [
+      "跨消息/邮件/语音全渠道自主解决",
+      "API / MCP 联动 CRM、OMS 等外部系统执行动作",
+      "历史工单挖掘自动化机会并生成知识流程",
+      "部署前场景测试、A/B 对照与质量护栏",
+      "行业专用 Agent 与自我改进机制"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "releaseDate": "2025",
+    "tags": [
+      "客服 Agent",
+      "企业 B 端",
+      "MCP"
+    ],
+    "url": "https://www.zendesk.com/service/ai/ai-agents/"
+  },
+  {
+    "slug": "freddy-ai-agent",
+    "name": "Freshworks Freddy AI Agent",
+    "vendor": "Freshworks",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "Freshworks 2024-05 推出的客户服务与 IT 服务自主 Agent，2025-06 升级为 Freddy Agentic AI Platform（新增 Agent Studio、Agent for Email、Agent for Unified Search），可跨企业应用执行保险理赔、更新薪资记录、预订发货等动作，而非仅回答 FAQ。几分钟即可部署，嵌入 Microsoft Teams、Slack 与服务门户，支持 Google Drive 检索、工单截图理解与 40+ 语言；官方称平均解决 45% 客服请求和 40% IT 服务请求，配套 Freddy AI Copilot 与 Insights。",
+    "features": [
+      "客服与 IT 双场景自主解决与跨系统执行",
+      "Agent Studio 角色/知识/技能配置与多渠道发布",
+      "Teams / Slack / 邮件 / 服务门户嵌入",
+      "截图理解、Google Drive 检索与 40+ 语言",
+      "Freddy AI Insights 对话式根因分析"
+    ],
+    "platforms": [
+      "Web",
+      "Slack",
+      "Microsoft Teams",
+      "API"
+    ],
+    "releaseDate": "2024-05",
+    "tags": [
+      "客服 Agent",
+      "ITSM",
+      "企业 B 端"
+    ],
+    "url": "https://www.freshworks.com/freddy-ai/"
+  },
+  {
+    "slug": "11x-alice",
+    "name": "11x Alice & Jordan",
+    "vendor": "11x",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "11x 推出的「数字员工」销售 Agent 组合：Alice 为 AI 销售开发代表（SDR），负责营销活动管理、潜客挖掘与个性化触达，官方称响应率较传统 SDR 提升 3 倍；Jordan 为全天候多语种电话代表，支持 30+ 语言，潜客响应最高提速 10 倍。2024-11 随 5000 万美元 B 轮发布完全自主的 Alice 2.0，基于第一方数据从每次互动中持续学习优化，面向企业营收团队订阅制销售。",
+    "features": [
+      "Alice：自主 SDR，活动管理与潜客挖掘触达",
+      "Jordan：30+ 语言全天候电话外呼与接听",
+      "Alice 2.0 基于第一方数据的自主学习闭环",
+      "个性化多轮沟通策略",
+      "面向营收团队的企业订阅"
+    ],
+    "platforms": [
+      "Web",
+      "Phone",
+      "API"
+    ],
+    "releaseDate": "2024",
+    "tags": [
+      "销售 Agent",
+      "数字员工",
+      "企业 B 端"
+    ],
+    "url": "https://www.11x.ai/"
+  },
+  {
+    "slug": "cocounsel",
+    "name": "CoCounsel",
+    "vendor": "Thomson Reuters",
+    "category": "research",
+    "pricing": "paid",
+    "summary": "原由 Casetext 开发、2023-03 发布的生成式 AI 法律助理，2023-08 汤森路透以 6.5 亿美元收购 Casetext 后与 Westlaw、Practical Law、HighQ 深度融合。提供八项核心法律技能：法律研究、文档审查、合同分析、证词准备、起草与文件对比等，采用 RAG 基于权威判例与法规作答并附来源链接，集成 Microsoft 365。2025-06 推出面向税务/审计/会计的 CoCounsel AI Agent，2026-02 全球专业用户突破 100 万；订阅制，无个人版。",
+    "features": [
+      "Westlaw / Practical Law 权威数据 RAG 溯源研究",
+      "批量文档审查、摘要、对比与时间线提取",
+      "Word 内 Live Draft 实时起草与条款修改",
+      "Deep Research 复杂法律问题多步研究",
+      "Microsoft 365 集成与税务/审计 Agent 扩展"
+    ],
+    "platforms": [
+      "Web",
+      "Microsoft 365"
+    ],
+    "releaseDate": "2023-03",
+    "tags": [
+      "法律 Agent",
+      "专业服务",
+      "企业 B 端"
+    ],
+    "url": "https://legal.thomsonreuters.com/en/products/cocounsel"
+  },
+  {
+    "slug": "openevidence-deepconsult",
+    "name": "OpenEvidence DeepConsult",
+    "vendor": "OpenEvidence",
+    "category": "research",
+    "pricing": "free",
+    "summary": "OpenEvidence 2025-07-15 随 2.1 亿美元 B 轮正式发布的首个面向医生的 AI Agent。DeepConsult 为每位认证医师配备私有博士级医学研究 Agent 团队，可并行分析并交叉引用数百篇同行评议文献，在医生看诊期间自主产出跨学科综合研究报告；单次算力成本超普通检索 100 倍，但对全美认证临床医生完全免费。核心检索 5–10 秒返回带引用的循证答案，覆盖 AMA/JAMA/NEJM 等合作内容，月处理 850 万次临床咨询、40%+ 美国医生每日使用。",
+    "features": [
+      "并行分析数百篇同行评议医学文献",
+      "异步生成博士级跨学科综合研究报告",
+      "AMA / JAMA / NEJM 权威内容溯源与 HIPAA 合规",
+      "5–10 秒床旁循证检索与后续追问",
+      "对认证美国临床医生免费开放"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "releaseDate": "2025-07",
+    "tags": [
+      "医疗 Agent",
+      "深度研究",
+      "循证医学"
+    ],
+    "url": "https://www.prnewswire.com/news-releases/openevidence-the-fastest-growing-application-for-physicians-in-history-announces-210-million-round-at-3-5-billion-valuation-302505806.html"
+  },
+  {
+    "slug": "paradox-olivia",
+    "name": "Paradox Olivia",
+    "vendor": "Paradox",
+    "category": "automation",
+    "pricing": "paid",
+    "summary": "Paradox 的对话式招聘 Agent Olivia，公司成立于 2016 年，面向大批量招聘场景通过 SMS、网页聊天等移动优先渠道自动完成候选人筛选、面试排期、FAQ 解答、提醒与入职跟进，无需候选人下载 App。支持 28 种语言，深度对接 Workday、SAP SuccessFactors、Taleo 等 ATS，2024 年增加 AI 视频面试分析；服务麦当劳、沃尔玛、联合利华、CVS Health、通用汽车等 700+ 企业客户，企业定制定价、无自助档。",
+    "features": [
+      "SMS / Web Chat 对话式候选人筛选与答疑",
+      "跨面试官日历自动排期与自动提醒",
+      "28 语言多语种与个性化招聘站点体验",
+      "AI 视频面试分析与能力评分",
+      "Workday / SuccessFactors / Taleo 等 ATS 集成"
+    ],
+    "platforms": [
+      "Web",
+      "SMS",
+      "API"
+    ],
+    "releaseDate": "2016",
+    "tags": [
+      "招聘 Agent",
+      "HR",
+      "企业 B 端"
+    ],
+    "url": "https://www.paradox.ai/"
+  },
+  {
+    "slug": "retell-ai",
+    "name": "Retell AI",
+    "vendor": "Retell AI",
+    "category": "audio",
+    "pricing": "api",
+    "summary": "Y Combinator 孵化、2024-02 上线的会话语音 Agent 平台，专门解决传统 ASR+LLM+TTS 拼接带来的 4–5 秒延迟与抢话问题，以自研轮次预测与语义流模型实现约 800ms 平均响应、中断率约 1.8%。支持接入自有 LLM、自定义声音、实时转录、电话/PSTN 与 WebSocket 接入，提供无代码沙盒；应用于 AI 呼叫中心、前台接待、商机管理、调研与催收。2025-12 推出 Retell Assure 自动语音质检，按通话用量计费。",
+    "features": [
+      "约 800ms 低延迟会话语音与语义轮次检测",
+      "自带 LLM、自定义声音与实时 ASR 转录",
+      "无代码 Agent 沙盒与对话流设计",
+      "电话/PSTN、Web 与移动端 WebSocket 接入",
+      "Retell Assure 全量通话自动质检与改进建议"
+    ],
+    "platforms": [
+      "Web",
+      "API",
+      "Phone"
+    ],
+    "releaseDate": "2024-02",
+    "tags": [
+      "语音 Agent",
+      "呼叫中心",
+      "API"
+    ],
+    "url": "https://www.retellai.com/"
+  },
+  {
+    "slug": "livekit-agents",
+    "name": "LiveKit Agents",
+    "vendor": "LiveKit",
+    "category": "audio",
+    "pricing": "free",
+    "summary": "LiveKit 2023-09 与 OpenAI ChatGPT 语音模式同期开源的实时语音/视频 Agent 框架，Apache-2.0 许可，支撑了 GPT-4o 发布演示。提供开源 SIP 电话栈（高清音频、DTMF、冷热转移、降噪）、多语言语义轮次检测模型、同步字幕、客户端-Agent RPC 与开放式/闭环工作流编排；配合低延迟边缘网络 LiveKit Cloud 与 Cloud Agents 托管部署。2025-12 与 xAI 合作推出 Grok Voice Agent API，Cloud 年处理超 30 亿次通话。",
+    "features": [
+      "开源实时语音/视频 Agent 框架（Apache-2.0）",
+      "开源 SIP 电话栈与 Telephony 1.0",
+      "自研多语言语义轮次检测与同步字幕",
+      "开放式 / 闭环多 Agent 工作流编排",
+      "LiveKit Cloud Agents 全球托管与弹性伸缩"
+    ],
+    "platforms": [
+      "Python",
+      "Node.js",
+      "API",
+      "Cloud"
+    ],
+    "releaseDate": "2023-09",
+    "tags": [
+      "开源框架",
+      "语音 Agent",
+      "实时多模态"
+    ],
+    "url": "https://docs.livekit.io/agents/"
+  },
+  {
+    "slug": "heygen-video-agent",
+    "name": "HeyGen Video Agent",
+    "vendor": "HeyGen",
+    "category": "video",
+    "pricing": "freemium",
+    "summary": "HeyGen 2025-06 发布、2025-09 正式公开的「视频创作操作系统」Agent，一条提示词即可包办脚本撰写、素材挑选、画面制作、配音、数字人唇同步、剪辑与交付，产出可直接使用的成片，并支持 175+ 语言与方言本地化及 LMS 一键分发。2026-01 增加生成前确认视频结构、在聊天中直接微调姿势/光线/字幕与背景的对话式编辑；免费档可限量生成，付费订阅解锁无限模式、更长视频与自定义头像。",
+    "features": [
+      "单提示词端到端：脚本 / 画面 / 配音 / 剪辑 / 交付",
+      "数字人口型与配音精准同步",
+      "175+ 语言与方言本地化及 LMS 集成",
+      "生成前结构确认与对话式逐项微调",
+      "自定义素材、PDF 与原始视频融入"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "releaseDate": "2025-06",
+    "tags": [
+      "视频 Agent",
+      "数字人",
+      "内容创作"
+    ],
+    "url": "https://www.heygen.com/zh-hk/blog/heygen-september-2025-release"
+  },
+  {
+    "slug": "adobe-firefly-assistant",
+    "name": "Adobe Firefly AI Assistant",
+    "vendor": "Adobe",
+    "category": "image",
+    "pricing": "paid",
+    "summary": "Adobe 2025-10 MAX 以 Project Moonlight 代号预览、2026-04 正式推出并于 04-28 启动公测的对话式创意 Agent。用户只需描述目标，Agent 即拆解步骤并跨 Photoshop、Lightroom、Illustrator、Premiere、Express、Firefly 调用 60+ 专业工具执行多步工作流，覆盖批量修图、去/换物体、品牌套件、产品样机、短视频与故事板，保持跨会话上下文记忆并集成 Claude。2026-11 新增偏好与记忆、计划模式（执行前审阅修改方案）、元素/品牌引用与 Firefly Graph 节点化工作流；面向 Creative Cloud Pro 与 Firefly 付费用户。",
+    "features": [
+      "对话式目标拆解与跨应用多步创意工作流",
+      "调用 60+ 专业工具，覆盖图像/设计/视频",
+      "跨会话上下文记忆与品牌准则沿用",
+      "与 Claude 及 30+ 第三方模型协同",
+      "计划模式、偏好记忆与 Firefly Graph 可视化编排"
+    ],
+    "platforms": [
+      "Web",
+      "Creative Cloud"
+    ],
+    "releaseDate": "2026-04",
+    "tags": [
+      "创意 Agent",
+      "跨应用编排",
+      "Adobe"
+    ],
+    "url": "https://helpx.adobe.com/cn/firefly/using/whats-new.html"
   }
 ]
