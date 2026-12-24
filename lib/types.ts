@@ -295,6 +295,10 @@ export interface Hardware {
   url: string;
   /** 关键数据的出处，详情页逐条列出 */
   sources?: HardwareSource[];
+  /** 产品图，站内相对路径（public/hardware/<slug>.webp，3:2）；没有就退回纯文字卡片 */
+  image?: string;
+  /** 图片署名，详情页图下小字 */
+  imageCredit?: string;
 }
 
 export interface Resource {

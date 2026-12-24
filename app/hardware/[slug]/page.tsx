@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ExternalLink } from "lucide-react";
@@ -71,6 +72,26 @@ export default async function HardwareDetailPage({
           <p className="mt-1.5 text-note text-muted">
             {item.vendor} · {hardwareCategoryLabels[item.category]} · {item.form}
           </p>
+
+          {item.image ? (
+            <figure className="mt-6">
+              <div className="overflow-hidden rounded-xl border border-line bg-ink">
+                <Image
+                  src={item.image}
+                  alt={`${item.name} 产品图`}
+                  width={1000}
+                  height={667}
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 760px"
+                  className="h-auto w-full"
+                />
+              </div>
+              <figcaption className="mt-2 text-caption text-dim">
+                产品图：{item.imageCredit ?? item.vendor}
+                ，用于介绍与识别，版权归原厂或原权利人所有
+              </figcaption>
+            </figure>
+          ) : null}
 
           <p className="mt-6 max-w-2xl text-body leading-[1.8] text-fg/85">
             {item.summary}

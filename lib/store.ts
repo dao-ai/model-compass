@@ -77,10 +77,21 @@ export async function getSkill(slug: string): Promise<Skill | undefined> {
   return (skills as Skill[]).find((s) => s.slug === slug);
 }
 
+/**
+ * 产品图是 public/ 下的普通静态文件，next/image 在静态导出下不会自动加 basePath，
+ * 这里统一在服务端读数据时补上，客户端组件拿到的就是可直接用的地址。
+ */
+const ASSET_BASE = process.env.NEXT_BASE_PATH ?? "";
+
+function withAsset(h: Hardware): Hardware {
+  return h.image ? { ...h, image: `${ASSET_BASE}${h.image}` } : h;
+}
+
 export async function getHardware(): Promise<Hardware[]> {
-  return hardware as Hardware[];
+  return (hardware as Hardware[]).map(withAsset);
 }
 
 export async function getHardwareItem(slug: string): Promise<Hardware | undefined> {
-  return (hardware as Hardware[]).find((h) => h.slug === slug);
+  const found = (hardware as Hardware[]).find((h) => h.slug === slug);
+  return found ? withAsset(found) : undefined;
 }

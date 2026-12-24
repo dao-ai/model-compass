@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Hardware } from "@/lib/types";
 import {
@@ -41,6 +42,19 @@ export function HardwareCard({ item }: { item: Hardware }) {
         </div>
         <HardwareStatusBadge status={item.status} />
       </div>
+
+      {item.image ? (
+        <div className="mt-3 overflow-hidden rounded-lg border border-line/70 bg-ink">
+          <Image
+            src={item.image}
+            alt={`${item.name} 产品图`}
+            width={1000}
+            height={667}
+            sizes="(max-width: 640px) 90vw, (max-width: 1024px) 45vw, 340px"
+            className="h-auto w-full"
+          />
+        </div>
+      ) : null}
 
       <p className="mt-3 line-clamp-2 text-note leading-relaxed text-muted">
         {item.summary}

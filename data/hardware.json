@@ -1,6 +1,8 @@
 [
   {
     "slug": "tesla-optimus",
+    "image": "/hardware/tesla-optimus.webp",
+    "imageCredit": "Tesla",
     "name": "Optimus（第三代）",
     "vendor": "特斯拉",
     "category": "humanoid",
@@ -32,6 +34,8 @@
   },
   {
     "slug": "unitree-g1",
+    "image": "/hardware/unitree-g1.webp",
+    "imageCredit": "Unitree",
     "name": "G1",
     "vendor": "宇树科技",
     "category": "humanoid",
@@ -62,6 +66,8 @@
   },
   {
     "slug": "unitree-h2",
+    "image": "/hardware/unitree-h2.webp",
+    "imageCredit": "Unitree",
     "name": "H2",
     "vendor": "宇树科技",
     "category": "humanoid",
@@ -91,6 +97,8 @@
   },
   {
     "slug": "unitree-r1",
+    "image": "/hardware/unitree-r1.webp",
+    "imageCredit": "Unitree",
     "name": "R1",
     "vendor": "宇树科技",
     "category": "humanoid",
@@ -121,6 +129,8 @@
   },
   {
     "slug": "agibot-genie-g2",
+    "image": "/hardware/agibot-genie-g2.webp",
+    "imageCredit": "AgiBot",
     "name": "精灵 G2 / G2 Max",
     "vendor": "智元机器人",
     "category": "humanoid",
@@ -151,6 +161,8 @@
   },
   {
     "slug": "ubtech-walker-s3",
+    "image": "/hardware/ubtech-walker-s3.webp",
+    "imageCredit": "UBTECH",
     "name": "Walker S3",
     "vendor": "优必选",
     "category": "humanoid",
@@ -180,6 +192,8 @@
   },
   {
     "slug": "xpeng-iron",
+    "image": "/hardware/xpeng-iron.webp",
+    "imageCredit": "XPENG",
     "name": "IRON",
     "vendor": "小鹏汽车",
     "category": "humanoid",
@@ -209,6 +223,8 @@
   },
   {
     "slug": "figure-03",
+    "image": "/hardware/figure-03.webp",
+    "imageCredit": "Figure AI",
     "name": "Figure 03",
     "vendor": "Figure AI",
     "category": "humanoid",
@@ -238,6 +254,8 @@
   },
   {
     "slug": "unitree-go2",
+    "image": "/hardware/unitree-go2.webp",
+    "imageCredit": "Unitree",
     "name": "Go2",
     "vendor": "宇树科技",
     "category": "quadruped",
@@ -268,6 +286,8 @@
   },
   {
     "slug": "unitree-b2",
+    "image": "/hardware/unitree-b2.webp",
+    "imageCredit": "Unitree",
     "name": "B2",
     "vendor": "宇树科技",
     "category": "quadruped",
@@ -298,6 +318,8 @@
   },
   {
     "slug": "unitree-as2",
+    "image": "/hardware/unitree-as2.webp",
+    "imageCredit": "Unitree",
     "name": "As2",
     "vendor": "宇树科技",
     "category": "quadruped",
@@ -327,6 +349,8 @@
   },
   {
     "slug": "unitree-uni-doggie",
+    "image": "/hardware/unitree-uni-doggie.webp",
+    "imageCredit": "Unitree",
     "name": "UNI-DOGGIE",
     "vendor": "宇树科技",
     "category": "quadruped",
@@ -356,6 +380,8 @@
   },
   {
     "slug": "waymo-driver",
+    "image": "/hardware/waymo-driver.webp",
+    "imageCredit": "Waymo",
     "name": "Waymo Driver",
     "vendor": "Waymo（Alphabet）",
     "category": "robotaxi",
@@ -386,6 +412,8 @@
   },
   {
     "slug": "tesla-cybercab",
+    "image": "/hardware/tesla-cybercab.webp",
+    "imageCredit": "Tesla",
     "name": "Cybercab / Robotaxi",
     "vendor": "特斯拉",
     "category": "robotaxi",
@@ -416,6 +444,8 @@
   },
   {
     "slug": "apollo-go",
+    "image": "/hardware/apollo-go.webp",
+    "imageCredit": "Baidu",
     "name": "萝卜快跑（Apollo Go）",
     "vendor": "百度",
     "category": "robotaxi",
@@ -443,6 +473,8 @@
   },
   {
     "slug": "weride-gxr",
+    "image": "/hardware/weride-gxr.webp",
+    "imageCredit": "WeRide",
     "name": "GXR（右舵 Robotaxi）",
     "vendor": "文远知行",
     "category": "robotaxi",
@@ -471,6 +503,8 @@
   },
   {
     "slug": "neuralink-n1",
+    "image": "/hardware/neuralink-n1.webp",
+    "imageCredit": "Neuralink",
     "name": "N1 植入体（LINK 关键性试验）",
     "vendor": "Neuralink",
     "category": "bci",
@@ -501,6 +535,8 @@
   },
   {
     "slug": "neuracle-neo",
+    "image": "/hardware/neuracle-neo.webp",
+    "imageCredit": "Neuracle",
     "name": "NEO",
     "vendor": "博睿康（Neuracle）",
     "category": "bci",
@@ -531,6 +567,8 @@
   },
   {
     "slug": "zhiran-leap",
+    "image": "/hardware/zhiran-leap.webp",
+    "imageCredit": "智冉医疗",
     "name": "LEAP 系统",
     "vendor": "智冉医疗",
     "category": "bci",
@@ -559,6 +597,8 @@
   },
   {
     "slug": "beinao-1",
+    "image": "/hardware/beinao-1.webp",
+    "imageCredit": "芯智达",
     "name": "北脑一号",
     "vendor": "芯智达",
     "category": "bci",
@@ -586,6 +626,8 @@
   },
   {
     "slug": "meta-rayban-display",
+    "image": "/hardware/meta-rayban-display.webp",
+    "imageCredit": "Meta",
     "name": "Ray-Ban Display",
     "vendor": "Meta",
     "category": "glasses",
@@ -613,6 +655,8 @@
   },
   {
     "slug": "rokid-glasses-2",
+    "image": "/hardware/rokid-glasses-2.webp",
+    "imageCredit": "Rokid",
     "name": "Rokid Glasses 2",
     "vendor": "Rokid（乐奇）",
     "category": "glasses",
@@ -641,6 +685,8 @@
   },
   {
     "slug": "rayneo-io-plus",
+    "image": "/hardware/rayneo-io-plus.webp",
+    "imageCredit": "RayNeo",
     "name": "雷鸟 iO+ / GT Max",
     "vendor": "雷鸟创新（RayNeo）",
     "category": "glasses",
@@ -669,6 +715,8 @@
   },
   {
     "slug": "xreal-aura",
+    "image": "/hardware/xreal-aura.webp",
+    "imageCredit": "XREAL",
     "name": "XREAL AURA",
     "vendor": "XREAL",
     "category": "glasses",
@@ -697,6 +745,8 @@
   },
   {
     "slug": "quark-ai-glasses",
+    "image": "/hardware/quark-ai-glasses.webp",
+    "imageCredit": "阿里巴巴",
     "name": "千问 AI 眼镜 N1 / 夸克 S1",
     "vendor": "阿里巴巴",
     "category": "glasses",
@@ -724,6 +774,8 @@
   },
   {
     "slug": "dji-mini-5-pro",
+    "image": "/hardware/dji-mini-5-pro.webp",
+    "imageCredit": "DJI",
     "name": "DJI Mini 5 Pro",
     "vendor": "大疆",
     "category": "drone",
@@ -754,6 +806,8 @@
   },
   {
     "slug": "dji-mavic-4-pro",
+    "image": "/hardware/dji-mavic-4-pro.webp",
+    "imageCredit": "DJI",
     "name": "DJI Mavic 4 Pro",
     "vendor": "大疆",
     "category": "drone",
@@ -784,6 +838,8 @@
   },
   {
     "slug": "dji-neo-2",
+    "image": "/hardware/dji-neo-2.webp",
+    "imageCredit": "DJI",
     "name": "DJI Neo 2",
     "vendor": "大疆",
     "category": "drone",
@@ -813,6 +869,8 @@
   },
   {
     "slug": "vigx-pi6",
+    "image": "/hardware/vigx-pi6.webp",
+    "imageCredit": "VIGX",
     "name": "π6 系列",
     "vendor": "VIGX 肯綮",
     "category": "exoskeleton",
@@ -843,6 +901,8 @@
   },
   {
     "slug": "hypershell-halo",
+    "image": "/hardware/hypershell-halo.webp",
+    "imageCredit": "Hypershell",
     "name": "Hypershell X / Halo",
     "vendor": "极壳科技",
     "category": "exoskeleton",
@@ -872,6 +932,8 @@
   },
   {
     "slug": "chengtian-easygo",
+    "image": "/hardware/chengtian-easygo.webp",
+    "imageCredit": "程天科技",
     "name": "EasyGo / GoGo-H Pro",
     "vendor": "程天科技",
     "category": "exoskeleton",
