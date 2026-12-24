@@ -10,7 +10,7 @@
 
 - **Next.js 16.5.x（App Router）** + TypeScript 5 + Tailwind CSS 4 + **React 19.3**
 - 打包器：**Turbopack 默认**（`next dev` / `next build` 都不用再传 `--turbopack`）；没有 webpack 配置，别加，加了构建会直接失败
-- 交互组件用 `fuse.js` 搜索、`lucide-react` 图标、`html-to-image` 导出对比图、`pinyin-pro` 拼音排序
+- 交互组件用 `fuse.js` 搜索、`lucide-react` 图标、`html-to-image` 导出对比图、`pinyin-pro` 拼音排序、`recharts` 画图表（约定见下文「图表：Recharts」）
 - 框架 API 以 `node_modules/next/dist/docs/`（随包内置、版本匹配）为准；本机旧版 `.next-docs/` 已删，不要再引用
 - 16 的几处硬约束：请求 API（`params`/`searchParams`/`cookies`/`headers`）**只能 await**；`next lint` 已移除，本项目的 lint 脚本改成了 `npm run typecheck`；`revalidateTag` 需要第二个 `cacheLife` 参数；本项目**没开** `cacheComponents`、`reactCompiler`，不要顺手打开
 - UI 原子组件用 **shadcn/ui**（Radix + cva）：组件在 `components/ui/`，配置在 `components.json`，语义变量已映射到本项目 token（见下文「UI 组件：shadcn/ui」）
@@ -70,7 +70,7 @@ npm run export:site         # 导出站点
 
 ### 有意不换的
 
-首页 Hero、`model-timeline-chart.tsx`（自绘 SVG 曲线）、`compare-board` 的对比表、`theme-toggle` 的 `data-theme` 机制、卡片外层 `.card-hover`。表格里的来源 / 原始值提示也保留原生 `title`——气泡会遮挡相邻单元格。
+首页 Hero、`compare-board` 的对比表、`theme-toggle` 的 `data-theme` 机制、卡片外层 `.card-hover`。表格里的来源 / 原始值提示也保留原生 `title`——气泡会遮挡相邻单元格。
 
 ### 体积成本（实测，别为它回退）
 
@@ -79,6 +79,19 @@ npm run export:site         # 导出站点
 - 增量 117–159 KB，gzip 后约 +42–57 KB（实测压缩比约 36%）。
 - 分档能看出按页拆分是有效的：只用 Tooltip/Button 的静态页 +117，用 Select/ToggleGroup 的列表页 +158，用 Command 的对比页 +130。**不要为了省这点体积把组件换回手写。**
 - 想再压，动的是 `app/layout.tsx` 里那个全局 `TooltipProvider`（它把 radix 的浮层基础带进每个页面），不是各页组件。
+
+## 图表：Recharts
+
+图表统一用 `recharts`（3.11.x，React 19 可用）。全站目前只有首页「新增模型时间曲线」一张，加新图表照它的拆法来，**别回退到手绘 SVG**——自绘要自己算坐标、字号按 viewBox 缩放，窄屏还得再写一套几何。
+
+- **分三层**：`lib/timeline.ts` 出数据（厂商归属、按月补齐空月、纵轴取整都在这里）；`components/model-timeline-chart.tsx` 是**服务端**组件，只做聚合；`components/timeline-chart-view.tsx` 带 `"use client"`，只做渲染。
+- **别把整份数据丢进客户端**：`models.json` 有 130KB，客户端只该拿到聚合后的 30 来个 `MonthPoint`。图表组件的参数是 `MonthPoint[]`，不是 `Model[]`。
+- **颜色写 `var(--color-*)`**（`brand` / `brand-2` / `open` / `line` / `dim` / `panel`）：深浅色由 `data-theme` 换变量值，SVG 属性跟着变。不要抄死十六进制，也不要在 JS 里 `getComputedStyle` 取值，否则切主题时图不跟着变。
+- **`ResponsiveContainer` 的父级必须有确定高度**（现为 `h-[260px] md:h-[320px]`）。父级高度靠内容撑开时它量到 0，图直接不出现。
+- **静态导出只出空盒子**：图元在挂载后才画，`out/index.html` 里只有一个带 `initialDimension` 尺寸的 `.recharts-wrapper`。所以高度必须写死（避免塌陷），也别补 Skeleton——它挂载后立刻有内容，补了只会多闪一下。
+- **`isAnimationActive={false}`**：每次进首页重播入场动画没意义，静态站上也更稳。
+- **气泡和图例自己写**：`<Tooltip content={...}>` 用项目 token 拼 HTML（`bg-panel` + `border-line` + `text-label`）；虚线系列在 Recharts 自带图例里画不成虚线，所以 `SERIES` 带 `dashed` 标记，图例用 `repeating-linear-gradient` 拼出虚线色块。
+- **体积**：recharts 单独一个 chunk，未压缩 410KB / gzip 115KB，**只进首页**（`/models`、`/compare`、`/news`、`/agents` 都不加载它）；首页首屏 JS 因此是 1119KB 未压缩 / 343KB gzip。这个代价认了，但**别把图表组件引到列表页**。
 
 ## 本机构建的两个坑
 

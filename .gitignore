@@ -1,6 +1,8 @@
 node_modules
 .next
 out
+.next-bak-*
+out-bak-*
 .env*
 .DS_Store
 *.log
