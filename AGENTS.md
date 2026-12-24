@@ -69,6 +69,14 @@ npm run export:site         # 导出站点
 
 首页 Hero、`model-timeline-chart.tsx`（自绘 SVG 曲线）、`compare-board` 的对比表、`theme-toggle` 的 `data-theme` 机制、卡片外层 `.card-hover`。表格里的来源 / 原始值提示也保留原生 `title`——气泡会遮挡相邻单元格。
 
+### 体积成本（实测，别为它回退）
+
+`e9e3eed`（引入前）→ `c73b119`（引入后）逐页对比首屏 JS：`/models` 1000→1158、`/agents` 1140→1299、`/compare` 693→823、`/skills` 603→761、`/mcp` 599→757、`/news` 586→720、`/` 与 `/resources` 571→688（单位 KB，未压缩）；chunks 总量 1259→1482。
+
+- 增量 117–159 KB，gzip 后约 +42–57 KB（实测压缩比约 36%）。
+- 分档能看出按页拆分是有效的：只用 Tooltip/Button 的静态页 +117，用 Select/ToggleGroup 的列表页 +158，用 Command 的对比页 +130。**不要为了省这点体积把组件换回手写。**
+- 想再压，动的是 `app/layout.tsx` 里那个全局 `TooltipProvider`（它把 radix 的浮层基础带进每个页面），不是各页组件。
+
 ## 本机构建的两个坑
 
 - **构建前先归档旧产物**：把 `.next`、`out` **移动**到 `/tmp` 或改名备份，**不要删除**——Next 清理旧目录会触发本机的批量删除保护而构建失败。
