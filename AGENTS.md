@@ -1,6 +1,6 @@
 # 项目约定：模型罗盘 Model Compass
 
-> 本文件前半是**人写的项目约定**；文末的两个 `<!-- BEGIN:nextjs-agent-rules -->` / `<!-- BEGIN:nextjs-agent-upgrade -->` 块由 `next dev` 自动生成和维护，只会改写块内内容。框架文档随包内置在 `node_modules/next/dist/docs/`，升级 Next 后自动与版本对齐，不需要再跑 codemod 下载。
+> 本文件前半是**人写的项目约定**；文末两段托管块（nextjs-agent-rules / nextjs-agent-upgrade）由 `next dev` 生成并维护，只会改写块内内容。**别在本文件里手写那两个 HTML 注释标记的原样文本**：Next 按字符串查找块边界，会把示例当成真的块起点，把中间的正文当成块内容整段替换掉（本文件踩过这个坑，67 行被吃成 19 行）。框架文档随包内置在 `node_modules/next/dist/docs/`，升级 Next 后自动与版本对齐，不需要再跑 codemod 下载。
 
 ## 这是什么
 
