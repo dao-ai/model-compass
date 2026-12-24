@@ -164,7 +164,7 @@ export default async function HomePage() {
       <section className="page-shell mt-14">
         <SectionHead
           title="新增模型时间曲线"
-          desc="按发布月份统计收录模型数量，看行业发布节奏"
+          desc="按发布月份统计收录模型数量：中国、美国两条线，虚线为全部（含其他地区厂商）"
           href="/models"
           linkText="全部模型"
         />
