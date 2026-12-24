@@ -24,6 +24,10 @@
   /* 状态语义色：原先 Tag 用 Tailwind 默认 rose/amber 常量，浅色主题下不跟随变量 */
   --color-retired: #fca5a5;
   --color-legacy: #fcd34d;
+  /* 浮层遮罩：不能跟着 ink 走（浅色主题 ink 是近白色，遮罩会变成白雾），
+     也不能两种主题共用一个黑色值 —— ink 本身已是 #08080a 时再压黑几乎无变化。
+     故拆成独立 token：深色靠 blur 制造「退后」，浅色靠适度压暗。 */
+  --color-scrim: rgb(0 0 0 / 0.62);
 
   /* ── 字号体系：7 级基础 + 1 展示级 ─────────────────────────────
      收敛原先 20 种任意 px（223 处）。命名按用途而非尺寸，且避开 Tailwind
@@ -97,6 +101,8 @@
   --color-stripe: #f4f5f8;
   --color-retired: #b91c1c;
   --color-legacy: #92400e;
+  /* 浅色页底接近纯白，遮罩只需轻轻压一层，过重会把页面闷成灰色 */
+  --color-scrim: rgb(16 18 26 / 0.38);
 
   --noise-dot: rgba(16, 24, 40, 0.05);
   --selection-bg: rgba(12, 116, 137, 0.22);

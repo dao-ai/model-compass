@@ -10,8 +10,9 @@ import { cn } from "@/lib/utils";
  * 抽屉面板（基于 Radix Dialog）：自带焦点锁定、Esc 关闭、背景滚动锁定、
  * aria-modal 与 aria-describedby 处理，替代手写的移动端菜单。
  *
- * 遮罩用固定黑而不是 bg-ink/70：本项目 --color-ink 在浅色主题是近白色，
- * 拿它当遮罩会在浅色主题下把背景"提亮"而不是压暗。
+ * 遮罩用 bg-scrim（globals.css 里按主题给值的独立 token），不用 bg-ink：
+ * 本项目 --color-ink 在浅色主题是近白色，拿它当遮罩会把背景"提亮"而不是压暗。
+ * 深色主题下压黑本身几乎无效（ink 已是 #08080a），层次靠 backdrop-blur 让背景内容失焦。
  */
 function Sheet(props: React.ComponentProps<typeof SheetPrimitive.Root>) {
   return <SheetPrimitive.Root data-slot="sheet" {...props} />;
@@ -33,7 +34,7 @@ function SheetOverlay({
     <SheetPrimitive.Overlay
       data-slot="sheet-overlay"
       className={cn(
-        "fixed inset-0 z-50 bg-black/50",
+        "fixed inset-0 z-50 bg-scrim backdrop-blur-[2px]",
         "data-[state=open]:animate-in data-[state=open]:fade-in-0",
         "data-[state=closed]:animate-out data-[state=closed]:fade-out-0",
         className,
