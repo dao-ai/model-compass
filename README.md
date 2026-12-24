@@ -169,18 +169,8 @@ npm run collect && npm run build                     # 正式采集并重建
 - 可访问性：全局 `:focus-visible` 焦点环、表格 `scope` 与 `sr-only` caption、`prefers-reduced-motion`；卡片 hover 只在 `@media (hover: hover)` 生效，避免触屏点击后粘住。
 - 每个卡片只放能帮助决策的信息：定位、关键规格、标签，不放营销语；模型卡与 Agent 卡结构同构。
 - 价格一律标注「整理参考值」，按「原始写法 + 每百万 tokens 折算」双轨呈现，并提示以厂商官网为准，避免被当成实时报价。
-- UI 原子组件用 shadcn/ui（Radix + cva），放 `components/ui/`，类名合并走 `lib/utils.ts` 的 `cn()`。**语义变量不另起一套**：`app/globals.css` 的 `@theme` 里把 `--color-background/foreground/card/popover/accent/border/input/ring/destructive` 映射到本项目的 `ink/fg/panel/panel-2/line/brand/retired`，所以 shadcn 组件天然跟随 `data-theme` 深浅切换，`dark:` 变体绑定的是 `[data-theme="dark"]` 而非 `.dark` 类。
-  - 陷阱：本项目 `--color-muted` 是「文字灰」，与 shadcn 的「灰底」语义冲突，组件里的 `bg-muted` 一律换成 `bg-accent`（即 panel-2），文字仍用 `text-muted`。
-  - 新增组件：`npx shadcn@latest add <name>`（本机网络可达），落地后按项目 token 调一遍字号（`text-caption/label/note/body`）与圆角（`rounded-lg/xl`），不要引入 `md:text-sm` 这类会破坏字号体系的默认值；CLI 生成的 `import { cn } from "cn"` 是坏的，务必改回 `@/lib/utils`，并把装进来的 npm `cn` 包卸掉。
-  - 图标：调用方写 `data-icon="inline-start|inline-end"`，不要再给图标加 `size-4`、`mr-2`，尺寸与间距由 Button 基类（`[&_svg:not([class*='size-'])]:size-4` + `gap-2`）负责。
-  - 字号 token 与 `tailwind-merge`：`text-label` 这类自定义字号会被 twMerge 误判成文字色删掉，`lib/utils.ts` 已用 `extendTailwindMerge` 把 caption/label/note/body/section/title/display/hero 登记进 font-size 分组。**新增字号 token 时要同步登记**，否则组件字号会静默回退到 16px。
-  - 描边：`* { border-color }` 默认色必须写在 `@layer base` 里。写成 unlayered 会压掉所有 `@layer utilities` 的边框色，导致 `border-line/60`、`hover:border-brand/30`、`data-[state=on]:border-brand/40` 全部失效。
-  - 复制按钮统一用 `components/copy-button.tsx`（Button outline/sm + Tooltip），不要再在页面里手写 `navigator.clipboard` 与本地 `CopyButton`。
-  - 对比页的选择器用 `components/ui/command.tsx`（cmdk），`shouldFilter={false}` 让过滤仍走自己的 `pool`（要匹配厂商与标签、按新一代排序，cmdk 的模糊匹配不认这些）。cmdk 1.1.1 把 listbox 的 `aria-label` 写死成 `"Suggestions"`，传 `CommandList` 的 `aria-label` 也覆盖不掉；中文上下文靠输入框的 `aria-label` 与外层「已选 n/4」提供。
-  - `npx shadcn@latest add command` 会连带生成 `components/ui/dialog.tsx`（给 `CommandDialog` 用）。本项目只用内联形态，已删掉 dialog 与 `CommandDialog` 导出，别再把它们加回来。
-  - 加载态统一用 `components/content-skeleton.tsx` 的 `ExplorerSkeleton` / `NewsSkeleton`（结构与真实布局同构），替代以前那个 `h-40 animate-pulse` 大灰条。`Skeleton` 的底色是 `bg-fg/10` 而非 `bg-panel-2`——后者在深色主题下和卡片几乎同色，看不出在加载。
-  - `CollectFreshness` 这类「挂载后才算出来的相对时间」不要套 Skeleton：它首帧渲染的是 SSR 一致的绝对时间，加占位块只会多闪一下。
-  - Tooltip 的 `TooltipProvider` 只在 `app/layout.tsx` 挂一层（`delayDuration={300}`），页面里直接写 `<Tooltip>` 即可。长按/密集表格里的数值提示（`compare-board`、`model-matrix` 的来源与原始值）仍保留原生 `title`：气泡会遮挡相邻单元格，读数反而更慢。
+- UI 原子组件用 shadcn/ui（Radix + cva），放 `components/ui/`，类名合并走 `lib/utils.ts` 的 `cn()`。`app/globals.css` 的 `@theme` 已把 shadcn 的语义变量映射到本项目的 `ink/panel/panel-2/line/fg/muted/brand/retired`，组件天然跟随 `data-theme` 深浅切换。
+- 组件选型、`--color-muted` 与灰底撞名、字号 token 与 twMerge、描边必须留在 `@layer base`、图标 `data-icon` 约定、CLI 的两个坑，以及「哪些位置已收敛、不要退回手写」——统一见 **`AGENTS.md` 的「UI 组件：shadcn/ui」一节**，此处不再维护第二份。
 
 ## Agent 与工具的边界口径
 
