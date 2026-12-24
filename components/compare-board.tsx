@@ -4,6 +4,13 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { Check, Download, Plus, X } from "lucide-react";
 import { toPng } from "html-to-image";
+import {
+  Command,
+  CommandEmpty,
+  CommandInput,
+  CommandItem,
+  CommandList,
+} from "@/components/ui/command";
 import type { Model } from "@/lib/types";
 import { modelTypeLabels } from "@/data/models";
 import { formatContext } from "@/lib/format";
@@ -315,36 +322,37 @@ export function CompareBoard({ models }: { models: Model[] }) {
             )}
           </div>
 
-          <input
-            type="search"
-            aria-label="搜索可加入的模型"
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
-            placeholder="搜索可加入的模型…"
-            className="mt-3 h-9 w-full rounded-lg border border-line bg-ink px-3 text-note outline-none placeholder:text-dim focus:border-brand/50"
-          />
-
-          <div className="no-scrollbar mt-3 max-h-[420px] space-y-1 overflow-y-auto pr-1">
-            {pool.map((m) => (
-              <button
-                key={m.slug}
-                onClick={() => toggle(m.slug)}
-                disabled={selected.length >= MAX}
-                aria-label={`添加 ${m.name}`}
-                className="flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-left transition hover:bg-panel-2 disabled:cursor-not-allowed disabled:opacity-40"
-              >
-                <span className="min-w-0">
-                  <span className="block truncate text-note">{m.name}</span>
-                  <span className="block truncate text-caption text-dim">
-                    {m.vendor}
-                  </span>
-                </span>
-                <Plus className="h-3.5 w-3.5 shrink-0 text-dim" />
-              </button>
-            ))}
-            {pool.length === 0 && (
-              <p className="px-1 py-6 text-center text-label text-dim">没有更多可加入的模型</p>
-            )}
+          {/* Command 只负责键盘导航与选中态，模糊过滤由上面的 pool 自己做（要匹配厂商标签、按新一代排序） */}
+          <div className="mt-3 overflow-hidden rounded-xl border border-line bg-ink focus-within:border-brand/50">
+            <Command shouldFilter={false}>
+              <CommandInput
+                aria-label="搜索可加入的模型"
+                value={q}
+                onValueChange={setQ}
+                placeholder="搜索可加入的模型…"
+              />
+              {/* cmdk 把 listbox 的 aria-label 硬编码成 "Suggestions"（1.1.1 无法覆盖），
+                  中文语境靠外层「已选 n/4」与输入框 aria-label 提供上下文 */}
+              <CommandList className="max-h-[420px]">
+                <CommandEmpty>没有更多可加入的模型</CommandEmpty>
+                {pool.map((m) => (
+                  <CommandItem
+                    key={m.slug}
+                    value={m.slug}
+                    disabled={selected.length >= MAX}
+                    onSelect={() => toggle(m.slug)}
+                  >
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-note">{m.name}</span>
+                      <span className="block truncate text-caption text-dim">
+                        {m.vendor}
+                      </span>
+                    </span>
+                    <Plus className="size-3.5 shrink-0 text-dim" />
+                  </CommandItem>
+                ))}
+              </CommandList>
+            </Command>
           </div>
         </div>
       </aside>

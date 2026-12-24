@@ -3,6 +3,12 @@ import { Globe, Terminal } from "lucide-react";
 import type { McpServer } from "@/lib/types";
 import { mcpCategoryLabels } from "@/data/mcp";
 import { installMode } from "@/lib/mcp";
+import { Badge } from "@/components/ui/badge";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
 
 /** MCP 服务卡片：一眼看清「能干什么 / 怎么连 / 要不要 Key」 */
 export function McpCard({ server }: { server: McpServer }) {
@@ -21,11 +27,7 @@ export function McpCard({ server }: { server: McpServer }) {
             {server.publisher} · {mcpCategoryLabels[server.category]}
           </div>
         </div>
-        {server.official && (
-          <span className="shrink-0 rounded-full border border-open/30 bg-open/10 px-2 py-0.5 text-caption text-open">
-            官方
-          </span>
-        )}
+        {server.official && <Badge variant="open">官方</Badge>}
       </div>
 
       <p className="mt-3 line-clamp-2 text-note leading-relaxed text-muted">
@@ -63,20 +65,15 @@ export function McpCard({ server }: { server: McpServer }) {
 
       <div className="mt-3 flex flex-wrap gap-1.5">
         {server.access === "read-write" && (
-          <span
-            className="rounded-full border border-legacy/30 bg-legacy/10 px-2 py-0.5 text-caption text-legacy"
-            title="接入后 AI 可能改动你的数据"
-          >
-            可读写
-          </span>
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <Badge variant="legacy">可读写</Badge>
+            </TooltipTrigger>
+            <TooltipContent>接入后 AI 可能改动你的数据</TooltipContent>
+          </Tooltip>
         )}
         {server.tags.slice(0, 3).map((t) => (
-          <span
-            key={t}
-            className="rounded-full border border-line bg-panel-2 px-2 py-0.5 text-caption text-muted"
-          >
-            {t}
-          </span>
+          <Badge key={t}>{t}</Badge>
         ))}
       </div>
     </Link>

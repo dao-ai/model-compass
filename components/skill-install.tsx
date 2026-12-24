@@ -1,49 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { Check, Copy } from "lucide-react";
 import type { Skill } from "@/lib/types";
 import { buildSkillCommand, SKILL_CLIENTS, type SkillClientId } from "@/lib/skills";
-
-async function copyText(text: string) {
-  try {
-    await navigator.clipboard.writeText(text);
-  } catch {
-    // 老浏览器或不支持剪贴板时退回选中文本
-    const ta = document.createElement("textarea");
-    ta.value = text;
-    document.body.appendChild(ta);
-    ta.select();
-    document.execCommand("copy");
-    document.body.removeChild(ta);
-  }
-}
-
-function CopyButton({ text }: { text: string }) {
-  const [copied, setCopied] = useState(false);
-  const copy = async () => {
-    await copyText(text);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 1800);
-  };
-  return (
-    <button
-      type="button"
-      onClick={copy}
-      className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-line bg-panel px-2.5 py-1 text-label text-muted transition hover:border-brand/40 hover:text-fg"
-    >
-      {copied ? (
-        <>
-          <Check className="h-3.5 w-3.5 text-open" /> 已复制
-        </>
-      ) : (
-        <>
-          <Copy className="h-3.5 w-3.5" /> 复制
-        </>
-      )}
-    </button>
-  );
-}
+import { CopyButton } from "@/components/copy-button";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 function CommandBlock({ command }: { command: string }) {
   return (
@@ -75,7 +36,7 @@ export function SkillInstall({ skill }: { skill: Skill }) {
         {skill.install.alt && skill.install.alt.length > 0 && (
           <div className="border-t border-line px-4 py-4">
             <div className="text-label text-dim">其他安装方式</div>
-            <div className="mt-2 space-y-3">
+            <div className="mt-2 flex flex-col gap-3">
               {skill.install.alt.map((alt) => (
                 <div key={alt.label}>
                   <div className="flex items-center justify-between gap-2">
@@ -94,42 +55,39 @@ export function SkillInstall({ skill }: { skill: Skill }) {
     );
   }
 
-  const meta = SKILL_CLIENTS.find((c) => c.id === client)!;
-  const code = buildSkillCommand(skill, client);
-
   return (
     <div className="rounded-xl border border-line bg-panel">
-      <div className="flex flex-wrap gap-1 border-b border-line p-2">
+      <Tabs
+        value={client}
+        onValueChange={(value) => setClient(value as SkillClientId)}
+        className="gap-0"
+      >
+        <div className="border-b border-line p-2">
+          <TabsList aria-label="安装客户端">
+            {SKILL_CLIENTS.map((c) => (
+              <TabsTrigger key={c.id} value={c.id}>
+                {c.label}
+              </TabsTrigger>
+            ))}
+          </TabsList>
+        </div>
+
         {SKILL_CLIENTS.map((c) => (
-          <button
-            key={c.id}
-            type="button"
-            onClick={() => setClient(c.id)}
-            aria-pressed={client === c.id}
-            className={
-              client === c.id
-                ? "rounded-lg border border-brand/40 bg-brand/15 px-3 py-1.5 text-label text-brand"
-                : "rounded-lg border border-transparent px-3 py-1.5 text-label text-muted transition hover:bg-panel-2 hover:text-fg"
-            }
-          >
-            {c.label}
-          </button>
+          <TabsContent key={c.id} value={c.id} className="px-4 pb-1 pt-3">
+            <div className="text-label leading-relaxed text-muted">
+              技能目录：<span className="font-mono text-fg/85">{c.dir}</span>
+              <div className="mt-1 text-dim">{c.note}</div>
+            </div>
+            <CommandBlock command={buildSkillCommand(skill, c.id)} />
+            <div className="h-3" />
+          </TabsContent>
         ))}
-      </div>
-
-      <div className="px-4 pt-3 text-label leading-relaxed text-muted">
-        技能目录：<span className="font-mono text-fg/85">{meta.dir}</span>
-        <div className="mt-1 text-dim">{meta.note}</div>
-      </div>
-
-      <div className="mx-4 mb-1 mt-1">
-        <CommandBlock command={code} />
-      </div>
+      </Tabs>
 
       {skill.install.alt && skill.install.alt.length > 0 && (
         <div className="border-t border-line px-4 py-4">
           <div className="text-label text-dim">其他安装方式</div>
-          <div className="mt-2 space-y-3">
+          <div className="mt-2 flex flex-col gap-3">
             {skill.install.alt.map((alt) => (
               <div key={alt.label}>
                 <div className="flex items-center justify-between gap-2">

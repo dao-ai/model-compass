@@ -5,6 +5,18 @@ import { Search, X } from "lucide-react";
 import type { McpCategory, McpServer } from "@/lib/types";
 import { mcpCategoryLabels, mcpCategoryOptions } from "@/data/mcp";
 import { McpCard } from "@/components/mcp-card";
+import {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import {
+  ToggleGroup,
+  ToggleGroupItem,
+} from "@/components/ui/toggle-group";
 
 type SortKey = "recommended" | "name";
 
@@ -119,66 +131,62 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
             </button>
           )}
         </div>
-        <select
+        <Select
           value={sort}
-          aria-label="排序方式"
-          onChange={(e) => {
-            setSort(e.target.value as SortKey);
-            syncUrl({ sort: e.target.value });
+          onValueChange={(value) => {
+            setSort(value as SortKey);
+            syncUrl({ sort: value });
           }}
-          className="h-11 rounded-xl border border-line bg-panel px-3 text-note text-muted outline-none focus:border-brand/50"
         >
-          <option value="recommended">新手推荐优先</option>
-          <option value="name">名称 A–Z</option>
-        </select>
+          <SelectTrigger aria-label="排序方式" className="min-w-[9rem]">
+            <SelectValue placeholder="新手推荐优先">
+              {sort === "recommended" ? "新手推荐优先" : "名称 A–Z"}
+            </SelectValue>
+          </SelectTrigger>
+          <SelectContent>
+            <SelectGroup>
+              <SelectItem value="recommended">新手推荐优先</SelectItem>
+              <SelectItem value="name">名称 A–Z</SelectItem>
+            </SelectGroup>
+          </SelectContent>
+        </Select>
       </div>
 
-      <div className="mt-4 flex flex-wrap gap-2">
-        <Chip
-          active={category === "all"}
-          onClick={() => {
-            setCategory("all");
-            syncUrl({ category: "all" });
+      <div className="mt-4 flex flex-wrap items-center gap-2">
+        <ToggleGroup
+          type="single"
+          value={category}
+          onValueChange={(value) => {
+            if (!value) return;
+            setCategory(value as McpCategory);
+            syncUrl({ category: value });
           }}
         >
-          全部用途
-        </Chip>
-        {categoryOptions.map((o) => (
-          <Chip
-            key={o.value}
-            active={category === o.value}
-            onClick={() => {
-              setCategory(o.value as McpCategory);
-              syncUrl({ category: o.value });
-            }}
-          >
-            {o.label}
-          </Chip>
-        ))}
+          <ToggleGroupItem value="all">全部用途</ToggleGroupItem>
+          {categoryOptions.map((o) => (
+            <ToggleGroupItem key={o.value} value={o.value}>
+              {o.label}
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
       </div>
 
       <div className="mt-2.5 flex flex-wrap items-center gap-2">
         <span className="mr-1 text-label text-dim">门槛</span>
-        <Chip
-          active={!freeOnly}
-          onClick={() => {
-            setFreeOnly(false);
-            syncUrl({ free: "all" });
+        <ToggleGroup
+          type="single"
+          variant="subtle"
+          value={freeOnly ? "free" : "all"}
+          onValueChange={(value) => {
+            if (!value) return;
+            const next = value === "free";
+            setFreeOnly(next);
+            syncUrl({ free: next ? "1" : "all" });
           }}
-          subtle
         >
-          不限
-        </Chip>
-        <Chip
-          active={freeOnly}
-          onClick={() => {
-            setFreeOnly(true);
-            syncUrl({ free: "1" });
-          }}
-          subtle
-        >
-          免 Key / Key 可选
-        </Chip>
+          <ToggleGroupItem value="all">不限</ToggleGroupItem>
+          <ToggleGroupItem value="free">免 Key / Key 可选</ToggleGroupItem>
+        </ToggleGroup>
       </div>
 
       <div className="mt-6 flex flex-wrap items-baseline justify-between gap-2 text-label text-dim">
@@ -210,33 +218,5 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
         </div>
       )}
     </div>
-  );
-}
-
-function Chip({
-  active,
-  onClick,
-  children,
-  subtle,
-}: {
-  active: boolean;
-  onClick: () => void;
-  children: React.ReactNode;
-  subtle?: boolean;
-}) {
-  return (
-    <button
-      onClick={onClick}
-      aria-pressed={active}
-      className={
-        active
-          ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand transition"
-          : `rounded-full border border-line bg-panel px-3 py-1 text-label transition hover:border-brand/30 hover:text-fg ${
-              subtle ? "text-dim" : "text-muted"
-            }`
-      }
-    >
-      {children}
-    </button>
   );
 }

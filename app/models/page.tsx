@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import { getModels } from "@/lib/store";
 import { ModelsExplorer } from "@/components/models-explorer";
+import { ExplorerSkeleton } from "@/components/content-skeleton";
 
 export const metadata = {
   title: "模型库",
@@ -23,7 +24,7 @@ export default async function ModelsPage() {
 
       <div className="mt-9">
         <Suspense
-          fallback={<div className="h-40 animate-pulse rounded-xl border border-line bg-panel" />}
+          fallback={<ExplorerSkeleton />}
         >
           <ModelsExplorer models={models} />
         </Suspense>

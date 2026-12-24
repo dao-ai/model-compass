@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import { getAllNews, getNewsStats } from "@/lib/news";
 import { NewsView } from "@/components/news-view";
+import { NewsSkeleton } from "@/components/content-skeleton";
 
 export const metadata = {
   title: "资讯动态",
@@ -22,9 +23,7 @@ export default async function NewsPage() {
         </p>
       </div>
 
-      <Suspense
-        fallback={<div className="mt-6 h-40 animate-pulse rounded-xl border border-line bg-panel" />}
-      >
+      <Suspense fallback={<NewsSkeleton className="mt-6" />}>
         <NewsView
           items={items}
           stats={{

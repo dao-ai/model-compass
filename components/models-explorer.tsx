@@ -6,8 +6,27 @@ import type { Model } from "@/lib/types";
 import { modelTypeOptions, modelTypeLabels } from "@/data/models";
 import { createSearcher } from "@/lib/search";
 import { ModelCard } from "@/components/model-card";
+import {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import {
+  ToggleGroup,
+  ToggleGroupItem,
+} from "@/components/ui/toggle-group";
 
 type SortKey = "default" | "new" | "context";
+
+/** Radix Select 2.x 的 SelectValue 不再自动回填选中项文本，需显式给它 children */
+const sortLabels: Record<SortKey, string> = {
+  default: "最新代优先",
+  new: "最近更新",
+  context: "上下文从大到小",
+};
 
 /**
  * 与 /agents 一致的筛选状态回写：replaceState，不产生历史记录；
@@ -164,35 +183,49 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
         </div>
 
         <div className="flex gap-2">
-          <select
+          <Select
             value={vendor}
-            aria-label="按厂商筛选"
-            onChange={(e) => {
-              setVendor(e.target.value);
-              syncUrl({ vendor: e.target.value });
+            onValueChange={(value) => {
+              setVendor(value);
+              syncUrl({ vendor: value });
             }}
-            className="h-11 rounded-xl border border-line bg-panel px-3 text-note text-muted outline-none focus:border-brand/50"
           >
-            <option value="all">全部厂商</option>
-            {vendorStats.map(([v, count]) => (
-              <option key={v} value={v}>
-                {v} ({count})
-              </option>
-            ))}
-          </select>
-          <select
+            <SelectTrigger aria-label="按厂商筛选" className="min-w-[8.5rem]">
+              <SelectValue placeholder="全部厂商">
+                {vendor === "all"
+                  ? "全部厂商"
+                  : `${vendor} (${vendorStats.find(([v]) => v === vendor)?.[1] ?? 0})`}
+              </SelectValue>
+            </SelectTrigger>
+            <SelectContent>
+              <SelectGroup>
+                <SelectItem value="all">全部厂商</SelectItem>
+                {vendorStats.map(([v, count]) => (
+                  <SelectItem key={v} value={v}>
+                    {v} ({count})
+                  </SelectItem>
+                ))}
+              </SelectGroup>
+            </SelectContent>
+          </Select>
+          <Select
             value={sort}
-            aria-label="排序方式"
-            onChange={(e) => {
-              setSort(e.target.value as SortKey);
-              syncUrl({ sort: e.target.value });
+            onValueChange={(value) => {
+              setSort(value as SortKey);
+              syncUrl({ sort: value });
             }}
-            className="h-11 rounded-xl border border-line bg-panel px-3 text-note text-muted outline-none focus:border-brand/50"
           >
-            <option value="default">最新代优先</option>
-            <option value="new">最近更新</option>
-            <option value="context">上下文从大到小</option>
-          </select>
+            <SelectTrigger aria-label="排序方式" className="min-w-[9rem]">
+              <SelectValue placeholder="最新代优先">{sortLabels[sort]}</SelectValue>
+            </SelectTrigger>
+            <SelectContent>
+              <SelectGroup>
+                <SelectItem value="default">最新代优先</SelectItem>
+                <SelectItem value="new">最近更新</SelectItem>
+                <SelectItem value="context">上下文从大到小</SelectItem>
+              </SelectGroup>
+            </SelectContent>
+          </Select>
         </div>
       </div>
 
@@ -202,45 +235,38 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
           <SlidersHorizontal className="h-3.5 w-3.5" />
           类型
         </span>
-        <Chip
-          active={type === "all"}
-          onClick={() => {
-            setType("all");
-            syncUrl({ type: "all" });
+        <ToggleGroup
+          type="single"
+          value={type}
+          onValueChange={(value) => {
+            // Radix 单选允许点已选项取消，这里忽略空值，保持"始终有一个分类"
+            if (!value) return;
+            setType(value);
+            syncUrl({ type: value });
           }}
         >
-          全部
-        </Chip>
-        {modelTypeOptions.map((o) => (
-          <Chip
-            key={o.value}
-            active={type === o.value}
-            onClick={() => {
-              setType(o.value);
-              syncUrl({ type: o.value });
-            }}
-          >
-            {o.label}
-          </Chip>
-        ))}
+          <ToggleGroupItem value="all">全部</ToggleGroupItem>
+          {modelTypeOptions.map((o) => (
+            <ToggleGroupItem key={o.value} value={o.value}>
+              {o.label}
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
 
         <span className="ml-3 mr-1 text-label text-dim">开源状态</span>
-        {[
-          { value: "all", label: "不限" },
-          { value: "open", label: "开源" },
-          { value: "closed", label: "闭源" },
-        ].map((o) => (
-          <Chip
-            key={o.value}
-            active={openness === o.value}
-            onClick={() => {
-              setOpenness(o.value);
-              syncUrl({ openness: o.value });
-            }}
-          >
-            {o.label}
-          </Chip>
-        ))}
+        <ToggleGroup
+          type="single"
+          value={openness}
+          onValueChange={(value) => {
+            if (!value) return;
+            setOpenness(value);
+            syncUrl({ openness: value });
+          }}
+        >
+          <ToggleGroupItem value="all">不限</ToggleGroupItem>
+          <ToggleGroupItem value="open">开源</ToggleGroupItem>
+          <ToggleGroupItem value="closed">闭源</ToggleGroupItem>
+        </ToggleGroup>
       </div>
 
       {/* 厂商快捷筛选（完整列表见上方下拉，两者状态同步） */}
@@ -249,31 +275,25 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
           <Building2 className="h-3.5 w-3.5" />
           厂商
         </span>
-        <Chip
-          active={vendor === "all"}
-          onClick={() => {
-            setVendor("all");
-            syncUrl({ vendor: "all" });
+        <ToggleGroup
+          type="single"
+          value={vendor}
+          onValueChange={(value) => {
+            if (!value) return;
+            setVendor(value);
+            syncUrl({ vendor: value });
           }}
         >
-          全部
-        </Chip>
-        {quickVendors.map((v) => (
-          <Chip
-            key={v}
-            active={vendor === v}
-            onClick={() => {
-              const next = vendor === v ? "all" : v;
-              setVendor(next);
-              syncUrl({ vendor: next });
-            }}
-          >
-            {v}
-            <span className="ml-1 font-mono opacity-60">
-              {vendorStats.find(([name]) => name === v)?.[1]}
-            </span>
-          </Chip>
-        ))}
+          <ToggleGroupItem value="all">全部</ToggleGroupItem>
+          {quickVendors.map((v) => (
+            <ToggleGroupItem key={v} value={v}>
+              {v}
+              <span className="ml-1 font-mono opacity-60">
+                {vendorStats.find(([name]) => name === v)?.[1]}
+              </span>
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
       </div>
 
       <div className="mt-6 flex items-center justify-between text-label text-dim">
@@ -301,29 +321,5 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
         </div>
       )}
     </div>
-  );
-}
-
-function Chip({
-  active,
-  onClick,
-  children,
-}: {
-  active: boolean;
-  onClick: () => void;
-  children: React.ReactNode;
-}) {
-  return (
-    <button
-      onClick={onClick}
-      aria-pressed={active}
-      className={
-        active
-          ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand transition"
-          : "rounded-full border border-line bg-panel px-3 py-1 text-label text-muted transition hover:border-brand/30 hover:text-fg"
-      }
-    >
-      {children}
-    </button>
   );
 }

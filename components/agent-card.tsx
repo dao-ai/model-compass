@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { AgentProduct } from "@/lib/types";
 import { categoryLabels, kindLabels, pricingLabels } from "@/data/agents";
 import { Tag } from "@/components/model-card";
+import { Badge } from "@/components/ui/badge";
 
 export function AgentCard({ agent }: { agent: AgentProduct }) {
   const platforms = agent.platforms ?? [];
@@ -19,9 +20,7 @@ export function AgentCard({ agent }: { agent: AgentProduct }) {
             {agent.vendor} · {categoryLabels[agent.category]} · {kindLabels[agent.kind]}
           </div>
         </div>
-        <span className="shrink-0 rounded-full border border-brand/25 bg-brand/10 px-2 py-0.5 text-caption text-brand">
-          {pricingLabels[agent.pricing]}
-        </span>
+        <Badge variant="brand">{pricingLabels[agent.pricing]}</Badge>
       </div>
 
       <p className="mt-3 line-clamp-2 text-note leading-relaxed text-muted">

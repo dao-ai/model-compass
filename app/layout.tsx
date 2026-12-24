@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
+import { TooltipProvider } from "@/components/ui/tooltip";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_ORIGIN, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -50,9 +51,11 @@ export default function RootLayout({
           }}
         />
         <div className="relative z-10">
-          <SiteNav />
-          {children}
-          <SiteFooter />
+          <TooltipProvider delayDuration={300}>
+            <SiteNav />
+            {children}
+            <SiteFooter />
+          </TooltipProvider>
         </div>
       </body>
     </html>

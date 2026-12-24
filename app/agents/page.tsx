@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import { getAgents } from "@/lib/store";
 import { AgentsExplorer } from "@/components/agents-explorer";
+import { ExplorerSkeleton } from "@/components/content-skeleton";
 
 export const metadata = {
   title: "Agent 库",
@@ -25,7 +26,7 @@ export default async function AgentsPage() {
 
       <div className="mt-9">
         <Suspense
-          fallback={<div className="h-40 animate-pulse rounded-xl border border-line bg-panel" />}
+          fallback={<ExplorerSkeleton />}
         >
           <AgentsExplorer agents={agents} />
         </Suspense>

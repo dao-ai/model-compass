@@ -1,6 +1,11 @@
 "use client";
 
 import { Moon, Sun } from "lucide-react";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
 
 /** 与 app/layout.tsx 里防闪烁脚本共用的存储键 */
 const STORAGE_KEY = "model-compass-theme";
@@ -23,15 +28,19 @@ export function ThemeToggle() {
   };
 
   return (
-    <button
-      type="button"
-      onClick={toggle}
-      aria-label="切换深浅色主题"
-      title="切换深浅色主题"
-      className="flex h-9 w-9 items-center justify-center rounded-lg border border-line text-muted transition hover:border-brand/40 hover:text-fg"
-    >
-      <Sun className="theme-icon-sun h-4 w-4" aria-hidden="true" />
-      <Moon className="theme-icon-moon h-4 w-4" aria-hidden="true" />
-    </button>
+    <Tooltip>
+      <TooltipTrigger asChild>
+        <button
+          type="button"
+          onClick={toggle}
+          aria-label="切换深浅色主题"
+          className="flex h-9 w-9 items-center justify-center rounded-lg border border-line text-muted transition hover:border-brand/40 hover:text-fg"
+        >
+          <Sun className="theme-icon-sun h-4 w-4" aria-hidden="true" />
+          <Moon className="theme-icon-moon h-4 w-4" aria-hidden="true" />
+        </button>
+      </TooltipTrigger>
+      <TooltipContent>切换深浅色主题</TooltipContent>
+    </Tooltip>
   );
 }

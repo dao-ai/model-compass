@@ -5,6 +5,7 @@ import { getSkills } from "@/lib/store";
 import { skillsVerifiedAt } from "@/data/skills";
 import { SkillCard } from "@/components/skill-card";
 import { SkillExplorer } from "@/components/skill-explorer";
+import { ExplorerSkeleton } from "@/components/content-skeleton";
 
 export const metadata = {
   title: "热门 Skills",
@@ -106,7 +107,7 @@ export default async function SkillsPage() {
           </p>
         </div>
         <Suspense
-          fallback={<div className="h-40 animate-pulse rounded-xl border border-line bg-panel" />}
+          fallback={<ExplorerSkeleton />}
         >
           <SkillExplorer skills={skills} />
         </Suspense>

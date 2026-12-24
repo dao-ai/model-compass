@@ -3,6 +3,12 @@ import { ShieldAlert } from "lucide-react";
 import type { Skill } from "@/lib/types";
 import { skillCategoryLabels, skillRiskLabels } from "@/data/skills";
 import { formatStars, installKindLabel } from "@/lib/skills";
+import { Badge } from "@/components/ui/badge";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
 
 /** Skill 卡片：一眼看清「能干什么 / 怎么装 / 要不要脚本」 */
 export function SkillCard({ skill }: { skill: Skill }) {
@@ -20,11 +26,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
             {skill.author} · {skillCategoryLabels[skill.category]}
           </div>
         </div>
-        {skill.official && (
-          <span className="shrink-0 rounded-full border border-open/30 bg-open/10 px-2 py-0.5 text-caption text-open">
-            官方
-          </span>
-        )}
+        {skill.official && <Badge variant="open">官方</Badge>}
       </div>
 
       <p className="mt-3 line-clamp-2 text-note leading-relaxed text-muted">
@@ -43,39 +45,28 @@ export function SkillCard({ skill }: { skill: Skill }) {
       </div>
 
       <div className="mt-3 flex flex-wrap gap-1.5">
-        {skill.archived && (
-          <span className="rounded-full border border-retired/30 bg-retired/10 px-2 py-0.5 text-caption text-retired">
-            已归档
-          </span>
-        )}
-        {skill.starter && (
-          <span className="rounded-full border border-brand/30 bg-brand/10 px-2 py-0.5 text-caption text-brand">
-            新手首选
-          </span>
-        )}
+        {skill.archived && <Badge variant="retired">已归档</Badge>}
+        {skill.starter && <Badge variant="brand">新手首选</Badge>}
         {skill.risk.includes("scripts") && (
-          <span
-            className="inline-flex items-center gap-1 rounded-full border border-legacy/30 bg-legacy/10 px-2 py-0.5 text-caption text-legacy"
-            title="会运行仓库自带的脚本或钩子"
-          >
-            <ShieldAlert className="h-3 w-3" /> 带脚本
-          </span>
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <Badge variant="legacy">
+                <ShieldAlert data-icon="inline-start" /> 带脚本
+              </Badge>
+            </TooltipTrigger>
+            <TooltipContent>会运行仓库自带的脚本或钩子</TooltipContent>
+          </Tooltip>
         )}
         {skill.risk.includes("network") && (
-          <span
-            className="rounded-full border border-legacy/30 bg-legacy/10 px-2 py-0.5 text-caption text-legacy"
-            title="执行时会访问外部数据源"
-          >
-            {skillRiskLabels.network}
-          </span>
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <Badge variant="legacy">{skillRiskLabels.network}</Badge>
+            </TooltipTrigger>
+            <TooltipContent>执行时会访问外部数据源</TooltipContent>
+          </Tooltip>
         )}
         {skill.tags.slice(0, 2).map((t) => (
-          <span
-            key={t}
-            className="rounded-full border border-line bg-panel-2 px-2 py-0.5 text-caption text-muted"
-          >
-            {t}
-          </span>
+          <Badge key={t}>{t}</Badge>
         ))}
       </div>
     </Link>

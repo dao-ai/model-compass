@@ -7,6 +7,10 @@ import { balanceItems } from "@/lib/balance";
 import { monthLabel } from "@/lib/format";
 import { newsCategoryLabels } from "@/data/news";
 import type { NewsItem } from "@/lib/types";
+import {
+  ToggleGroup,
+  ToggleGroupItem,
+} from "@/components/ui/toggle-group";
 
 const cats = ["all", "release", "industry", "paper", "tool"] as const;
 
@@ -163,20 +167,20 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
           <CalendarDays className="h-3.5 w-3.5" />
           时间窗
         </span>
-        {WINDOWS.map((w) => (
-          <button
-            key={w.k}
-            type="button"
-            onClick={() => apply({ win: w.k })}
-            className={
-              win === w.k
-                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand"
-                : "rounded-full border border-line bg-panel px-3 py-1 text-label text-dim transition hover:border-brand/30 hover:text-fg"
-            }
-          >
-            {w.label}
-          </button>
-        ))}
+        <ToggleGroup
+          type="single"
+          value={win}
+          onValueChange={(value) => {
+            if (!value) return;
+            apply({ win: value });
+          }}
+        >
+          {WINDOWS.map((w) => (
+            <ToggleGroupItem key={w.k} value={w.k}>
+              {w.label}
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
         {win !== "all" && (
           <span className="text-caption text-dim">
             只看 {WINDOWS.find((w) => w.k === win)?.label}内 ·{" "}
@@ -192,41 +196,36 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
       </div>
 
       <div className="mt-5 flex flex-wrap items-center gap-2">
-        {cats.map((c) => (
-          <button
-            key={c}
-            type="button"
-            onClick={() => apply({ cat: c })}
-            className={
-              cat === c
-                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand"
-                : "rounded-full border border-line bg-panel px-3 py-1 text-label text-muted transition hover:border-brand/30 hover:text-fg"
-            }
-          >
-            {c === "all"
-              ? "全部"
-              : newsCategoryLabels[c as keyof typeof newsCategoryLabels]}
-          </button>
-        ))}
+        <ToggleGroup
+          type="single"
+          value={cat}
+          onValueChange={(value) => {
+            if (!value) return;
+            apply({ cat: value });
+          }}
+        >
+          {cats.map((c) => (
+            <ToggleGroupItem key={c} value={c}>
+              {c === "all"
+                ? "全部"
+                : newsCategoryLabels[c as keyof typeof newsCategoryLabels]}
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
         <span className="mx-1 text-caption text-line">|</span>
-        {[
-          { k: "all", label: "全部来源" },
-          { k: "auto", label: "仅自动" },
-          { k: "manual", label: "仅人工" },
-        ].map((o) => (
-          <button
-            key={o.k}
-            type="button"
-            onClick={() => apply({ src: o.k })}
-            className={
-              src === o.k
-                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand"
-                : "rounded-full border border-line bg-panel px-3 py-1 text-label text-dim transition hover:border-brand/30 hover:text-fg"
-            }
-          >
-            {o.label}
-          </button>
-        ))}
+        <ToggleGroup
+          type="single"
+          variant="subtle"
+          value={src}
+          onValueChange={(value) => {
+            if (!value) return;
+            apply({ src: value });
+          }}
+        >
+          <ToggleGroupItem value="all">全部来源</ToggleGroupItem>
+          <ToggleGroupItem value="auto">仅自动</ToggleGroupItem>
+          <ToggleGroupItem value="manual">仅人工</ToggleGroupItem>
+        </ToggleGroup>
       </div>
 
       <div className="mt-2.5 flex flex-wrap items-center gap-2">
@@ -234,23 +233,18 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
           <Shuffle className="h-3.5 w-3.5" />
           排序
         </span>
-        {[
-          { k: "balanced", label: "来源均衡" },
-          { k: "time", label: "纯时间序" },
-        ].map((o) => (
-          <button
-            key={o.k}
-            type="button"
-            onClick={() => apply({ order: o.k })}
-            className={
-              order === o.k
-                ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand"
-                : "rounded-full border border-line bg-panel px-3 py-1 text-label text-dim transition hover:border-brand/30 hover:text-fg"
-            }
-          >
-            {o.label}
-          </button>
-        ))}
+        <ToggleGroup
+          type="single"
+          variant="subtle"
+          value={order}
+          onValueChange={(value) => {
+            if (!value) return;
+            apply({ order: value });
+          }}
+        >
+          <ToggleGroupItem value="balanced">来源均衡</ToggleGroupItem>
+          <ToggleGroupItem value="time">纯时间序</ToggleGroupItem>
+        </ToggleGroup>
         <span className="ml-1 text-caption text-dim">
           {order === "time"
             ? "严格按发布时间倒序"

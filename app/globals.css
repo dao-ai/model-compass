@@ -1,4 +1,9 @@
 @import "tailwindcss";
+/* shadcn/ui 组件依赖的入场/出场动画类（animate-in / fade-in-0 / slide-in-from-right 等） */
+@import "tw-animate-css";
+
+/* shadcn/ui 的 dark: 变体绑到本项目的 data-theme，而不是它默认的 .dark 类 */
+@custom-variant dark (&:is([data-theme="dark"] *));
 
 @theme {
   /* 深色为默认主题。浅色主题在下方用 :root[data-theme="light"] 覆盖同名变量；
@@ -37,6 +42,31 @@
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "PingFang SC",
     "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* ── shadcn/ui 语义变量映射 ────────────────────────────────────
+     shadcn 组件写的是 bg-background / text-foreground / border-border 这类语义类，
+     这里把每个语义名指向本项目已有的 token（--color-ink、--color-fg…），
+     于是 shadcn 组件自动跟随 data-theme 深浅切换，无需再维护第二套主题变量。
+     注意：--color-muted 在本项目里是「文字灰」，与 shadcn 的「灰底」语义冲突，
+     故 shadcn 的灰底统一走 accent（次级/悬停底色），组件里的 bg-muted 需换成 bg-accent。 */
+  --color-background: var(--color-ink);
+  --color-foreground: var(--color-fg);
+  --color-card: var(--color-panel);
+  --color-card-foreground: var(--color-fg);
+  --color-popover: var(--color-panel);
+  --color-popover-foreground: var(--color-fg);
+  --color-primary: var(--color-brand);
+  --color-primary-foreground: var(--color-ink);
+  --color-secondary: var(--color-panel-2);
+  --color-secondary-foreground: var(--color-fg);
+  --color-accent: var(--color-panel-2);
+  --color-accent-foreground: var(--color-fg);
+  --color-muted-foreground: var(--color-muted);
+  --color-destructive: var(--color-retired);
+  --color-destructive-foreground: var(--color-ink);
+  --color-border: var(--color-line);
+  --color-input: var(--color-line);
+  --color-ring: var(--color-brand);
 }
 
 /* 装饰色无法直接用 Tailwind 颜色类表达，抽成变量供两套主题各自覆盖 */
@@ -112,8 +142,14 @@ textarea:focus-visible,
   outline-offset: 2px;
 }
 
-* {
-  border-color: var(--color-line);
+/* 默认描边色（等价 shadcn 的 border-border）。
+   必须放在 @layer base 里：写成 unlayered 会盖掉所有 @layer utilities 中的
+   border-line/60、hover:border-brand/30、data-[state=on]:border-brand/40 等
+   带透明度或品牌色的边框类，使它们全部失效。 */
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
 }
 
 html {

@@ -5,6 +5,7 @@ import { getMcpServers } from "@/lib/store";
 import { mcpVerifiedAt } from "@/data/mcp";
 import { McpCard } from "@/components/mcp-card";
 import { McpExplorer } from "@/components/mcp-explorer";
+import { ExplorerSkeleton } from "@/components/content-skeleton";
 
 export const metadata = {
   title: "MCP 服务",
@@ -109,7 +110,7 @@ export default async function McpPage() {
           </p>
         </div>
         <Suspense
-          fallback={<div className="h-40 animate-pulse rounded-xl border border-line bg-panel" />}
+          fallback={<ExplorerSkeleton />}
         >
           <McpExplorer servers={servers} />
         </Suspense>

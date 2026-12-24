@@ -2,28 +2,14 @@ import Link from "next/link";
 import type { Model } from "@/lib/types";
 import { modelTypeLabels } from "@/data/models";
 import { formatContext } from "@/lib/format";
+import { Badge } from "@/components/ui/badge";
+import { cn } from "@/lib/utils";
 
 export function Tag({ children }: { children: React.ReactNode }) {
   const label = String(children);
-  if (label === "已停用") {
-    return (
-      <span className="rounded-full border border-retired/30 bg-retired/10 px-2 py-0.5 text-caption text-retired">
-        已停用
-      </span>
-    );
-  }
-  if (label === "上一代") {
-    return (
-      <span className="rounded-full border border-legacy/30 bg-legacy/10 px-2 py-0.5 text-caption text-legacy">
-        上一代
-      </span>
-    );
-  }
-  return (
-    <span className="rounded-full border border-line bg-panel-2 px-2 py-0.5 text-caption text-muted">
-      {children}
-    </span>
-  );
+  if (label === "已停用") return <Badge variant="retired">已停用</Badge>;
+  if (label === "上一代") return <Badge variant="legacy">上一代</Badge>;
+  return <Badge>{children}</Badge>;
 }
 
 export function OpennessDot({ openness }: { openness: Model["openness"] }) {
@@ -31,11 +17,10 @@ export function OpennessDot({ openness }: { openness: Model["openness"] }) {
   return (
     <span className="inline-flex items-center gap-1.5 text-caption">
       <span
-        className={
-          open
-            ? "h-1.5 w-1.5 rounded-full bg-open"
-            : "h-1.5 w-1.5 rounded-full bg-closed"
-        }
+        className={cn(
+          "h-1.5 w-1.5 rounded-full",
+          open ? "bg-open" : "bg-closed",
+        )}
       />
       <span className={open ? "text-open" : "text-closed"}>
         {open ? "开源" : "闭源"}
@@ -49,11 +34,10 @@ export function ModelCard({ model }: { model: Model }) {
   return (
     <Link
       href={`/models/${model.slug}`}
-      className={
-        retired
-          ? "card-hover group flex h-full flex-col rounded-xl border border-line bg-panel p-4 opacity-60"
-          : "card-hover group flex h-full flex-col rounded-xl border border-line bg-panel p-4"
-      }
+      className={cn(
+        "card-hover group flex h-full flex-col rounded-xl border border-line bg-panel p-4",
+        retired && "opacity-60",
+      )}
     >
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">

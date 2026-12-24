@@ -13,6 +13,18 @@ import {
 } from "@/data/agents";
 import { createSearcher } from "@/lib/search";
 import { AgentCard } from "@/components/agent-card";
+import {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import {
+  ToggleGroup,
+  ToggleGroupItem,
+} from "@/components/ui/toggle-group";
 
 type AgentSortKey = "new" | "old" | "name";
 
@@ -20,6 +32,13 @@ const sortLabels: Record<AgentSortKey, string> = {
   new: "按上线时间倒序",
   old: "按上线时间正序",
   name: "按名称 A–Z",
+};
+
+/** 下拉按钮里显示的短文案（长句留给结果说明用） */
+const sortTriggerLabels: Record<AgentSortKey, string> = {
+  new: "最新上线",
+  old: "最早上线",
+  name: "名称 A–Z",
 };
 
 /**
@@ -177,98 +196,88 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
             </button>
           )}
         </div>
-        <select
+        <Select
           value={sort}
-          aria-label="排序方式"
-          onChange={(e) => {
-            setSort(e.target.value as AgentSortKey);
-            syncUrl({ sort: e.target.value });
+          onValueChange={(value) => {
+            setSort(value as AgentSortKey);
+            syncUrl({ sort: value });
           }}
-          className="h-11 rounded-xl border border-line bg-panel px-3 text-note text-muted outline-none focus:border-brand/50"
         >
-          <option value="new">最新上线</option>
-          <option value="old">最早上线</option>
-          <option value="name">名称 A–Z</option>
-        </select>
+          <SelectTrigger aria-label="排序方式" className="min-w-[8.5rem]">
+            <SelectValue placeholder="最新上线">{sortTriggerLabels[sort]}</SelectValue>
+          </SelectTrigger>
+          <SelectContent>
+            <SelectGroup>
+              <SelectItem value="new">最新上线</SelectItem>
+              <SelectItem value="old">最早上线</SelectItem>
+              <SelectItem value="name">名称 A–Z</SelectItem>
+            </SelectGroup>
+          </SelectContent>
+        </Select>
       </div>
 
-      <div className="mt-4 flex flex-wrap gap-2">
-        <Chip
-          active={category === "all"}
-          onClick={() => {
-            setCategory("all");
-            syncUrl({ category: "all" });
+      <div className="mt-4 flex flex-wrap items-center gap-2">
+        <ToggleGroup
+          type="single"
+          value={category}
+          onValueChange={(value) => {
+            if (!value) return;
+            setCategory(value);
+            syncUrl({ category: value });
           }}
         >
-          全部场景
-        </Chip>
-        {categoryOptions.map((o) => (
-          <Chip
-            key={o.value}
-            active={category === o.value}
-            onClick={() => {
-              setCategory(o.value);
-              syncUrl({ category: o.value });
-            }}
-          >
-            {o.label}
-          </Chip>
-        ))}
+          <ToggleGroupItem value="all">全部场景</ToggleGroupItem>
+          {categoryOptions.map((o) => (
+            <ToggleGroupItem key={o.value} value={o.value}>
+              {o.label}
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
       </div>
 
       <div className="mt-2.5 flex flex-wrap items-center gap-2">
         <span className="mr-1 text-label text-dim">产品形态</span>
-        <Chip
-          active={kind === "all"}
-          onClick={() => {
-            setKind("all");
-            syncUrl({ kind: "all" });
+        <ToggleGroup
+          type="single"
+          variant="subtle"
+          value={kind}
+          onValueChange={(value) => {
+            if (!value) return;
+            setKind(value);
+            syncUrl({ kind: value });
           }}
-          subtle
         >
-          不限
-        </Chip>
-        {kindOptions.map((o) => (
-          <Chip
-            key={o.value}
-            active={kind === o.value}
-            onClick={() => {
-              setKind(o.value);
-              syncUrl({ kind: o.value });
-            }}
-            subtle
-          >
-            {o.label}
-            <span className="ml-1 font-mono text-dim">{kindCounts[o.value] ?? 0}</span>
-          </Chip>
-        ))}
+          <ToggleGroupItem value="all">不限</ToggleGroupItem>
+          {kindOptions.map((o) => (
+            <ToggleGroupItem key={o.value} value={o.value}>
+              {o.label}
+              <span className="ml-1 font-mono opacity-60">
+                {kindCounts[o.value] ?? 0}
+              </span>
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
       </div>
 
       <div className="mt-2.5 flex flex-wrap items-center gap-2">
         <span className="mr-1 text-label text-dim">付费模式</span>
-        <Chip
-          active={pricing === "all"}
-          onClick={() => {
-            setPricing("all");
-            syncUrl({ pricing: "all" });
+        <ToggleGroup
+          type="single"
+          variant="subtle"
+          value={pricing}
+          onValueChange={(value) => {
+            if (!value) return;
+            setPricing(value);
+            syncUrl({ pricing: value });
           }}
-          subtle
         >
-          不限
-        </Chip>
-        {Object.entries(pricingLabels).map(([k, label]) => (
-          <Chip
-            key={k}
-            active={pricing === k}
-            onClick={() => {
-              setPricing(k);
-              syncUrl({ pricing: k });
-            }}
-            subtle
-          >
-            {label}
-          </Chip>
-        ))}
+          <ToggleGroupItem value="all">不限</ToggleGroupItem>
+          {Object.entries(pricingLabels).map(([k, label]) => (
+            <ToggleGroupItem key={k} value={k}>
+              {label}
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
       </div>
 
       <div className="mt-6 flex flex-wrap items-baseline justify-between gap-2 text-label text-dim">
@@ -305,33 +314,5 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
         </div>
       )}
     </div>
-  );
-}
-
-function Chip({
-  active,
-  onClick,
-  children,
-  subtle,
-}: {
-  active: boolean;
-  onClick: () => void;
-  children: React.ReactNode;
-  subtle?: boolean;
-}) {
-  return (
-    <button
-      onClick={onClick}
-      aria-pressed={active}
-      className={
-        active
-          ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand transition"
-          : `rounded-full border border-line bg-panel px-3 py-1 text-label transition hover:border-brand/30 hover:text-fg ${
-              subtle ? "text-dim" : "text-muted"
-            }`
-      }
-    >
-      {children}
-    </button>
   );
 }

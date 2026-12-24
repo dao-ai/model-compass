@@ -5,6 +5,18 @@ import { Search, X } from "lucide-react";
 import type { Skill, SkillCategory } from "@/lib/types";
 import { skillCategoryLabels, skillCategoryOptions } from "@/data/skills";
 import { SkillCard } from "@/components/skill-card";
+import {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import {
+  ToggleGroup,
+  ToggleGroupItem,
+} from "@/components/ui/toggle-group";
 
 type SortKey = "recommended" | "stars" | "updated" | "name";
 
@@ -129,69 +141,65 @@ export function SkillExplorer({ skills }: { skills: Skill[] }) {
             </button>
           )}
         </div>
-        <select
+        <Select
           value={sort}
-          aria-label="排序方式"
-          onChange={(e) => {
-            setSort(e.target.value as SortKey);
-            syncUrl({ sort: e.target.value });
+          onValueChange={(value) => {
+            setSort(value as SortKey);
+            syncUrl({ sort: value });
           }}
-          className="h-11 rounded-xl border border-line bg-panel px-3 text-note text-muted outline-none focus:border-brand/50"
         >
-          {Object.entries(sortLabels).map(([value, label]) => (
-            <option key={value} value={value}>
-              {label}
-            </option>
-          ))}
-        </select>
+          <SelectTrigger aria-label="排序方式" className="min-w-[9rem]">
+            <SelectValue placeholder={sortLabels.recommended}>
+              {sortLabels[sort]}
+            </SelectValue>
+          </SelectTrigger>
+          <SelectContent>
+            <SelectGroup>
+              {Object.entries(sortLabels).map(([value, label]) => (
+                <SelectItem key={value} value={value}>
+                  {label}
+                </SelectItem>
+              ))}
+            </SelectGroup>
+          </SelectContent>
+        </Select>
       </div>
 
-      <div className="mt-4 flex flex-wrap gap-2">
-        <Chip
-          active={category === "all"}
-          onClick={() => {
-            setCategory("all");
-            syncUrl({ category: "all" });
+      <div className="mt-4 flex flex-wrap items-center gap-2">
+        <ToggleGroup
+          type="single"
+          value={category}
+          onValueChange={(value) => {
+            if (!value) return;
+            setCategory(value as SkillCategory);
+            syncUrl({ category: value });
           }}
         >
-          全部分类
-        </Chip>
-        {categoryOptions.map((o) => (
-          <Chip
-            key={o.value}
-            active={category === o.value}
-            onClick={() => {
-              setCategory(o.value as SkillCategory);
-              syncUrl({ category: o.value });
-            }}
-          >
-            {o.label}
-          </Chip>
-        ))}
+          <ToggleGroupItem value="all">全部分类</ToggleGroupItem>
+          {categoryOptions.map((o) => (
+            <ToggleGroupItem key={o.value} value={o.value}>
+              {o.label}
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
       </div>
 
       <div className="mt-2.5 flex flex-wrap items-center gap-2">
         <span className="mr-1 text-label text-dim">门槛</span>
-        <Chip
-          active={!textOnly}
-          onClick={() => {
-            setTextOnly(false);
-            syncUrl({ text: "all" });
+        <ToggleGroup
+          type="single"
+          variant="subtle"
+          value={textOnly ? "text" : "all"}
+          onValueChange={(value) => {
+            if (!value) return;
+            const next = value === "text";
+            setTextOnly(next);
+            syncUrl({ text: next ? "1" : "all" });
           }}
-          subtle
         >
-          不限
-        </Chip>
-        <Chip
-          active={textOnly}
-          onClick={() => {
-            setTextOnly(true);
-            syncUrl({ text: "1" });
-          }}
-          subtle
-        >
-          纯文本，不带脚本
-        </Chip>
+          <ToggleGroupItem value="all">不限</ToggleGroupItem>
+          <ToggleGroupItem value="text">纯文本，不带脚本</ToggleGroupItem>
+        </ToggleGroup>
       </div>
 
       <div className="mt-6 flex flex-wrap items-baseline justify-between gap-2 text-label text-dim">
@@ -223,33 +231,5 @@ export function SkillExplorer({ skills }: { skills: Skill[] }) {
         </div>
       )}
     </div>
-  );
-}
-
-function Chip({
-  active,
-  onClick,
-  children,
-  subtle,
-}: {
-  active: boolean;
-  onClick: () => void;
-  children: React.ReactNode;
-  subtle?: boolean;
-}) {
-  return (
-    <button
-      onClick={onClick}
-      aria-pressed={active}
-      className={
-        active
-          ? "rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-label text-brand transition"
-          : `rounded-full border border-line bg-panel px-3 py-1 text-label transition hover:border-brand/30 hover:text-fg ${
-              subtle ? "text-dim" : "text-muted"
-            }`
-      }
-    >
-      {children}
-    </button>
   );
 }
