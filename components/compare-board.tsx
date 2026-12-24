@@ -328,16 +328,16 @@ export function CompareBoard({ models }: { models: Model[] }) {
 
           {/* Command 只负责键盘导航与选中态，模糊过滤由上面的 pool 自己做（要匹配厂商标签、按新一代排序） */}
           <div className="mt-3 overflow-hidden rounded-xl border border-line bg-ink focus-within:border-brand/50">
-            <Command shouldFilter={false}>
+            <Command shouldFilter={false} label="搜索可加入对比的模型">
               <CommandInput
-                aria-label="搜索可加入的模型"
                 value={q}
                 onValueChange={setQ}
                 placeholder="搜索可加入的模型…"
               />
-              {/* cmdk 把 listbox 的 aria-label 硬编码成 "Suggestions"（1.1.1 无法覆盖），
-                  中文语境靠外层「已选 n/4」与输入框 aria-label 提供上下文 */}
-              <CommandList className="max-h-[420px]">
+              {/* cmdk 1.1.1 的 listbox 名不是走 aria-label 而是 CommandList 的 label prop
+                  （源码里 `label = "Suggestions"` 后又硬写 `"aria-label": label`），
+                  所以要在 label 上给中文，直接传 aria-label 会被它覆盖掉 */}
+              <CommandList label="可加入对比的模型" className="max-h-[420px]">
                 <CommandEmpty>没有更多可加入的模型</CommandEmpty>
                 {pool.map((m) => (
                   <CommandItem

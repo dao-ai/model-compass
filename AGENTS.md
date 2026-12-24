@@ -51,7 +51,7 @@ npm run export:site         # 导出站点
 - **CLI 的两个坑**：① 生成的代码可能是 `import { cn } from "cn"`，会把 npm 上的 `cn` 包装进依赖，落地后改回 `@/lib/utils` 并 `npm uninstall cn`；② `add command` 会连带生成 `dialog.tsx`，本项目只用内联 Command，不用 `CommandDialog`，已删，别加回来。
 - **Radix Select（2.5.1）的坑**：`SelectValue` 不读选中项做回填，必须显式传 children（`<SelectValue>{当前标签}</SelectValue>`），否则渲染成空框。
 - **新增组件落地后先调排版**：`npx shadcn@latest add <name>` 生成的默认 `text-sm` / `md:text-sm` / `rounded-md` 要按本项目 token 改成 `text-caption|label|note|body` 与 `rounded-lg|xl`，默认字号会直接破坏上面那套 7 级体系。
-- **Command 的读屏名是硬编码**：`shouldFilter={false}` 让过滤仍走自己的 `pool`；cmdk 1.1.1 把 listbox 的 `aria-label` 写死成 `"Suggestions"`，传 `CommandList` 的 `aria-label` 覆盖不掉，中文语境靠输入框自身的 `aria-label` 与外层「已选 n/4」交代。
+- **Command 的读屏名走 `label`，不是 `aria-label`**：`shouldFilter={false}` 让过滤仍走自己的 `pool`。cmdk 1.1.1 的 `CommandList` 在源码里是 `label = "Suggestions"` 之后又硬写 `"aria-label": label`，所以直接传 `aria-label` 会被覆盖成英文；**要传 `label`**（`<CommandList label="可加入对比的模型">`）。根节点的 `<Command label="…">` 会渲染一个 `.sr-only` 隐藏 label，输入框的 `aria-labelledby` 指向它，两处都要给中文，否则读屏念的是空名字。
 - **Skeleton 的底色与适用范围**：加载态用 `components/content-skeleton.tsx` 的 `ExplorerSkeleton` / `NewsSkeleton`（与真实布局同构），Skeleton 底色是 `bg-fg/10` 而不是 `bg-panel-2`（后者在深色下与卡片几乎同色，看不出在加载）。`CollectFreshness` 这类「挂载后才算出来的相对时间」不要套 Skeleton：首帧渲染的是 SSR 一致的绝对时间，加占位块只会多闪一下。
 
 ### 已收敛的位置（别退回手写）
