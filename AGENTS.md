@@ -13,6 +13,7 @@
 - 交互组件用 `fuse.js` 搜索、`lucide-react` 图标、`html-to-image` 导出对比图、`pinyin-pro` 拼音排序
 - 框架 API 以 `node_modules/next/dist/docs/`（随包内置、版本匹配）为准；本机旧版 `.next-docs/` 已删，不要再引用
 - 16 的几处硬约束：请求 API（`params`/`searchParams`/`cookies`/`headers`）**只能 await**；`next lint` 已移除，本项目的 lint 脚本改成了 `npm run typecheck`；`revalidateTag` 需要第二个 `cacheLife` 参数；本项目**没开** `cacheComponents`、`reactCompiler`，不要顺手打开
+- UI 原子组件用 **shadcn/ui**（Radix + cva）：组件在 `components/ui/`，配置在 `components.json`，语义变量已映射到本项目 token（见下文「UI 组件：shadcn/ui」）
 
 ## 常用命令
 
@@ -36,6 +37,37 @@ npm run export:site         # 导出站点
 4. **筛选/排序在客户端**：列表页的筛选、排序、URL 回写都由 `*-explorer.tsx` 承担，加筛选条件时同步改 URL 参数，保证可分享、可回退。
 5. **中文文案为主**：界面文案、数据字段描述统一简体中文；英文资讯的中文译稿在 `data/news.zh.json`。
 6. **内容是给人看的**：新增条目要写清"能干什么/怎么装/多少钱"，面向小白，不要堆术语。
+
+## UI 组件：shadcn/ui
+
+写任何界面之前先看 `components/ui/` 有没有现成的；没有就 `npx shadcn@latest add <name>` 再按本节改写，不要回退到手搓 `<button>` / `<select>` / Chip / 抽屉 / 骨架屏。
+
+- **语义变量不另起一套**：`app/globals.css` 的 `@theme` 把 shadcn 的 `background / foreground / card / popover / accent / border / input / ring / destructive` 映射到本项目的 `ink / fg / panel / panel-2 / line / brand / retired`。深浅色由 `data-theme` 驱动，`dark:` 变体已改绑 `[data-theme="dark"] *`，不是 `.dark` 类。
+- **`--color-muted` 在本项目是「文字灰」**，与 shadcn 的「灰底」撞名：灰底一律写 `accent`（= panel-2），不要写 `bg-muted`，文字仍用 `text-muted`。
+- **依赖形态**：统一 `radix-ui` 元包（用 `Slot.Root`，不是 `Slot`），不要再装 `@radix-ui/react-*` 分包；配套 `class-variance-authority`、`tailwind-merge`、`clsx`、`tw-animate-css`、`cmdk`。
+- **字号**：`text-caption / label / note / body / section / title / display / hero` 已在 `lib/utils.ts` 的 `extendTailwindMerge` 登记为 font-size。**新增字号 token 必须同步登记**，否则 twMerge 把它当文字色删掉，组件字号会静默回退到 16px。
+- **描边**：`* { border-color: var(--color-line) }` 必须留在 `@layer base`；写成 unlayered 会压掉所有 `border-line/60`、`hover:border-brand/30` 这类工具类。
+- **图标**：调用方只写 `data-icon="inline-start|inline-end"`，不要给图标加 `size-4`、`mr-2`——尺寸与间距由 Button 基类负责。
+- **CLI 的两个坑**：① 生成的代码可能是 `import { cn } from "cn"`，会把 npm 上的 `cn` 包装进依赖，落地后改回 `@/lib/utils` 并 `npm uninstall cn`；② `add command` 会连带生成 `dialog.tsx`，本项目只用内联 Command，不用 `CommandDialog`，已删，别加回来。
+- **Radix Select（2.5.1）的坑**：`SelectValue` 不读选中项做回填，必须显式传 children（`<SelectValue>{当前标签}</SelectValue>`），否则渲染成空框。
+
+### 已收敛的位置（别退回手写）
+
+| 位置 | 现在用什么 |
+|---|---|
+| 5 处原生 `<select>`（models / agents / mcp / skill explorer） | `Select` |
+| 6 处筛选胶囊 `Chip` | `ToggleGroup` + `Toggle`（单选时 `onValueChange` 要判空） |
+| 卡片与详情页的标签 | `Badge`（default / brand / brand2 / outline / open / closed / retired / legacy） |
+| 移动端导航抽屉 | `Sheet`（必须有 `SheetTitle`，`bg-panel` 不要用 `bg-ink`；遮罩用 `bg-black/50`） |
+| 安装面板的客户端切换 | `Tabs`（`skill-install.tsx`、`mcp-install.tsx`） |
+| 复制按钮 | `components/copy-button.tsx`，全站唯一实现 |
+| 原生 `title` 提示（图标按钮、风险徽章） | `Tooltip`；`TooltipProvider` 只在 `app/layout.tsx` 挂一层 |
+| 对比页「搜模型加入」 | `Command`（`shouldFilter={false}`，过滤仍走自己的 `pool`） |
+| 列表 / 资讯页 Suspense fallback | `components/content-skeleton.tsx` |
+
+### 有意不换的
+
+首页 Hero、`model-timeline-chart.tsx`（自绘 SVG 曲线）、`compare-board` 的对比表、`theme-toggle` 的 `data-theme` 机制、卡片外层 `.card-hover`。表格里的来源 / 原始值提示也保留原生 `title`——气泡会遮挡相邻单元格。
 
 ## 本机构建的两个坑
 
