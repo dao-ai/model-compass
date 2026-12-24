@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-24T05:55:50.295Z",
+  "updatedAt": "2026-12-24T18:40:21.288Z",
   "items": [
+    {
+      "id": "203f54f22471",
+      "date": "2026-12-24",
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "category": "release",
+      "source": "量子位",
+      "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出RGB-Mini LED 2027开年力作，“十年最强影游旗舰”海信E8T系列。此次发布的E8T和E8T Pro同步开启预售，国补后到手价分别为12999元起和14999元起。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/519330.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "7250fe0ac9e4",
+      "date": "2026-12-24",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "在抗体-抗原复合物结构预测上， 天花板再次被打破 。 分子之心 正式发布技术白皮书，自研结构预测模型MMFold的成绩同时披露： 在FoldBench基准全部172个抗体-抗原界面上，首选预测（Top-1）的成功率达到了82.0%，其中43.6%达到高质量标准；在与Protenix-v2、Mol-1等模型相同的160个界面上，MMFold的Top-1预测成功率更是达83.8%，…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/519324.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "d23df77e63c0",
+      "date": "2026-12-24",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "category": "release",
+      "source": "量子位",
+      "summary": "万万没想到，有一天， AI也开始催人搞科研了 。 想象一下，你是个做口服多肽新药研究的科研人员。 早上8点，手机上突然弹出两条消息： 三个月前你说，那个项目先放一放，有新证据再说。昨晚新发了一篇论文。作者最看好的候选分子，也遇到了稳定性问题。 下午组会要不要看看？我把相关段落和你们上次的讨论记录放在一起了。 发消息的，既不是导师，也不是你的同门，而是一个AI。关键是，…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/519301.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "dfdc7d5d549d",
+      "date": "2026-12-24",
+      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "杰西卡 发自 ROBO-车 量子位ROBO | 公众号 AI4ROBO 见证历史了！ 特斯拉Cybercab ，刚刚完成首次私人交付，售价 29990美元 （约合人民币20万元）。而且车主连提车都省了，新车自己送货上门。 马斯克亲自转发确认交付： 没错，就是那台没有方向盘、没有油门和刹车踏板，甚至连传统外后视镜都取消了的自动驾驶汽车。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/519293.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "e287f8f9762f",
+      "date": "2026-12-24",
+      "title": "Claude Code之父自曝已告别命令行",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "Claude Code的亲爹，现在写代码已经基本不打开本地CLI终端了。 没错，说的就是 Boris Cherny ——Anthropic核心技术成员、在2024年一手创造出Claude Code的那个男人。 刚刚，他在X上连发长帖，交出了自己最新的 Claude Code终极工作流秘籍 。 极客们还在津津乐道怎么在本地终端里开十几个标签页、用各种骚操作切git worktree…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/519147.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "91e03c4b1a47",
+      "date": "2026-12-24",
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "当面锣对面鼓，回应来了。 事情起因是GPT-Ada亲自上手控制机器人的实测demo亮相后，具身圈的新一轮震动已经开始—— 什么开锁、操作3D打印机，这些需要精细力反馈的灵巧操作任务，它挨个演示了一遍。 更神的是，GPT-Ada操纵机器人从3D打印机里取出了一个花瓶，中途发现花瓶歪了，它还知道调动另一只机械臂，给自己补个视角，再把花瓶扶正。 这操作，透着一股子“活人感”。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/519232.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "3c764dec64cc",
+      "date": "2026-12-24",
+      "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "91fcf9ee46af",
+      "date": "2026-12-24",
+      "title": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "在 2026 火山引擎 FORCE 原动力大会多模态 AI 应用论坛上，火山引擎视频云负责人梁建指出：“多年来，视频云一直在做一件事，就是把人和视频、人和人连接起来；如今，Agent（智能体）和模型也成为我们连接的重要一端。如何让模型真正进入真实业务、转化成可被衡量的增长价值，是当下最核心的命题。”",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/Il2JDxUoMkVl9rtV8swV?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "350aca63f1c5",
+      "date": "2026-12-24",
+      "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "1245383c2f13",
       "date": "2026-12-24",
@@ -748,136 +883,6 @@
       "link": "https://arxiv.org/abs/2612.31614",
       "auto": true,
       "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "62a3d624d2dd",
-      "date": "2026-12-22",
-      "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.31619v1 Announce Type: new Abstract: Increasing the number of agents in a multi-agent team is a promising new axis for scaling, but most prior attempts have scaled only proprietary models,…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.31619",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "ab94c1a216f0",
-      "date": "2026-12-22",
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.31364",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "42c4d6c67bb7",
-      "date": "2026-12-22",
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.31382",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "93c4d2c5cd69",
-      "date": "2026-12-22",
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.31455",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "37fd21d374dd",
-      "date": "2026-12-22",
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.31466",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "14324a0fa93c",
-      "date": "2026-12-22",
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.31511",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "32f097ffb203",
-      "date": "2026-12-22",
-      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "AI时代的博士生能有多惨？伯克利数学系最近上演了血淋淋的真实案例。 伯克利一数学博士生自个儿花1年多时间证明的数学问题， 被伯克利同系教授带着博士后用ChatGPT Astra一个周末抢先完成，最后还早于博士生10几小时公开发在arXiv。 允悲！ 前情提要，这位教授此前就知道她在研究这个课题，但还是发来邮件，通知她自己打算两周内发论文。 据这名博士生透露，ChatGPT…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518871.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "85451de35d0b",
-      "date": "2026-12-22",
-      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-      "category": "release",
-      "source": "量子位",
-      "summary": "12月22日，Physical AI 基础设施平台公司厘清智能发布 Litchi World 白皮书，介绍其面向机器人训练与评估的多尺度物理仿真平台。Litchi World 由编程智能体（Coding Agent）参与构建训练环境、扩展物理机制，以人的观察与反馈确定建模方向，通过真实测量校准模型，并以独立的真机试验检验训练结果。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518852.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "7f4587aef4ed",
-      "date": "2026-12-22",
-      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "果然啊，只要大脑好，形态和场景都不是问题…… 什么双足结构和五指灵巧手压根用不上。 靠一颗足够泛化的通用模型大脑，加上一副轻巧灵活的身体—— 如今的小机器人就能把酒店、康养、文旅这些难搞的 生活服务场景 统统梭哈！！！ 一套自研夹爪、可选配的三指灵巧手，再加上底部轮式底盘，就能实现灵活移动与双臂协同操作，干活一点不含糊：…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518834.html",
-      "auto": true,
-      "sourceId": "qbitai"
     }
   ]
 }
