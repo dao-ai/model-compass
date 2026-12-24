@@ -1,6 +1,240 @@
 {
-  "updatedAt": "2026-12-23T18:57:10.095Z",
+  "updatedAt": "2026-12-24T05:55:50.295Z",
   "items": [
+    {
+      "id": "1245383c2f13",
+      "date": "2026-12-24",
+      "title": "Decision Assistants",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.37771v1 Announce Type: new Abstract: As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.37771",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "240cf887aa3c",
+      "date": "2026-12-24",
+      "title": "Evaluating Language Instruction Adherence in Open-Weight LLMs for Indic Languages",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.37846v1 Announce Type: new Abstract: Multilingual text generation requires both task fulfillment and compliance with the requested response language. We evaluate language instruction…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.37846",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "dec477e036fc",
+      "date": "2026-12-24",
+      "title": "Generating Data for Evidence-Grounded Scientific Question Answering",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.37856v1 Announce Type: new Abstract: Large Language Models may generate plausible yet unsupported scientific answers when the available evidence is incomplete or insufficient. We introduce…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.37856",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "1b42291a6892",
+      "date": "2026-12-24",
+      "title": "HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.37883v1 Announce Type: new Abstract: Alignment of large language models (LLMs) depends on human preference data, yet almost none exists for African languages. We present HausaPref, a pilot…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.37883",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "90af7593504c",
+      "date": "2026-12-24",
+      "title": "Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification",
+      "category": "paper",
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.37895v1 Announce Type: new Abstract: Verifying LLM-agent claims against fixed evidence typically pairs a sentence selector with a stronger verifier. We ask when a higher selection score…",
+      "tags": [
+        "论文",
+        "NLP"
+      ],
+      "link": "https://arxiv.org/abs/2612.37895",
+      "auto": true,
+      "sourceId": "arxiv-cl"
+    },
+    {
+      "id": "e63e52fb5a40",
+      "date": "2026-12-24",
+      "title": "(Why) Are AI Models Dishonest?",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.37768",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "bb9c75c3b070",
+      "date": "2026-12-24",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.37838",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "c787554bcaca",
+      "date": "2026-12-24",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.37840",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "0b4b8d8f52a7",
+      "date": "2026-12-24",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.37875",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "e5d8f178a6d6",
+      "date": "2026-12-24",
+      "title": "Rethinking Abstraction in AI",
+      "category": "paper",
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly…",
+      "tags": [
+        "论文"
+      ],
+      "link": "https://arxiv.org/abs/2612.37879",
+      "auto": true,
+      "sourceId": "arxiv-ai"
+    },
+    {
+      "id": "1fbe0e65ce8c",
+      "date": "2026-12-24",
+      "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+      "category": "tool",
+      "source": "量子位",
+      "summary": "AI越强大，越会使用软件，传统软件的价值反而可能越大。 这听起来可能有点反直觉，毕竟在「AI重做一切」的叙事里，传统软件似乎天然属于被颠覆的一方。 过去的软件，本质上是对人类专业能力的一种 「封装」 。 比如，Excel封装了大量数学、统计、财务计算能力；PPT封装了视觉设计、信息组织、图形渲染能力；Word封装了文字排版、出版规范等专业能力。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/519165.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "8d97d5c9c9ee",
+      "date": "2026-12-24",
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "盯着需求文档里那句「小雨、中雨不退出，大雨退出」，上汽大众智驾工程师潘震宇琢磨起了一个看似简单的问题。 「大雨」到底是多大？ 平时聊起天气，大家对雨下得大不大多少有个概念。可到了给车出考题的时候，这个「大」字，又该如何定义。 他只能去翻阅气象国标，抠出毫米级的降水量定义，再一点点敲进测试用例表里。 而这，仅仅是智驾测试用例编写这座「冰山」的一角。…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/519077.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "61259d841aa0",
+      "date": "2026-12-24",
+      "title": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "624e001abb17",
+      "date": "2026-12-24",
+      "title": "AI 开发中的伦理与监管差异",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "该源未提供摘要，点原文查看",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/UNrf3QuU4K9goh9m5OFw?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "5221888b47b7",
+      "date": "2026-12-24",
+      "title": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "企业通过线上直播开展全员AI认知对齐，解决跨职能团队对AI理解碎片化问题。培训以行业背景、标杆产品解析、Agent/多模态应用、AI原生工作法为四大模块，强调共建语境而非单向知识传递。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/TD1Ja5hxkUspAEWrRLIX?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "11af01232ac1",
+      "date": "2026-12-23",
+      "title": "A Sonnet for Another Machine",
+      "category": "release",
+      "source": "OpenAI News",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "tags": [
+        "OpenAI"
+      ],
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "auto": true,
+      "sourceId": "openai"
+    },
     {
       "id": "47c8b3394061",
       "date": "2026-12-23",
@@ -644,243 +878,6 @@
       "link": "https://www.qbitai.com/2026/12/518834.html",
       "auto": true,
       "sourceId": "qbitai"
-    },
-    {
-      "id": "73f982d56e57",
-      "date": "2026-12-22",
-      "title": "腾势Z9S预售，迪迪虾也要上车了",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "30多万元的纯电轿车，续航已经开始奔着1100km去了—— 腾势Z9S正式开启预售，共推出三款车型，分别为闪充尊荣型、闪充旗舰型和易三方闪充性能型，预售价31.98万—38.98万元。 作为腾势9系的新成员，Z9S延续了腾势Z的高性能技术路线，同时把产品重点放在了豪华舒适、长续航和智能化体验上。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518830.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "f4f037e9eab2",
-      "date": "2026-12-22",
-      "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "12 月 17 日下午，2026 火山引擎 FORCE 原动力大会的多模态 AI 应用论坛，将讨论重心聚焦于智能内容生产、生成式直播、实时多模态传输与交互等核心应用场景。字节跳动视频架构负责人王悦在论坛上发表了题为《模型之上：视频 AI 的技术演进》的演讲，为行业下一阶段的技术演进划出了一条清晰的分界线： 模型决定智能的上限，多模态能力决定 AI 落地的边界…",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "91d558a089a8",
-      "date": "2026-12-22",
-      "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，分别强化复杂编程/视觉理解与日常开发能力，API 定价不变，Sonnet 5.6 成免费版默认模型；但同步强化的安全机制导致部分合理研究场景被误拦截。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/v697jzVFC2VAusJpOJRf?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "272597df1d7f",
-      "date": "2026-12-22",
-      "title": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "海光信息技术股份有限公司（以下简称“海光”）持续推进 CPU+DCU 双轮布局，并与龙蜥社区围绕处理器适配、内核优化和 AI 推理开展合作。海光生态发展部总经理、龙蜥社区副理事长郑臣明在接受 InfoQ 采访时表示，双方的合作已从早期的架构适配和基础功能验证，逐步深入到真实 AI 负载下的系统级优化。与此同时，Agent…",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "d79d153617dc",
-      "date": "2026-12-22",
-      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-      "category": "release",
-      "source": "量子位",
-      "summary": "无需佩戴数据手套或手部传感器，8台同步相机以400Hz捕捉人手与物体的高速交互，构建并标注千万帧高精度交互数据。 东阳光北京未来实验室，正积极探索面向新一代机器人灵巧操作的数据采集范式。 引言…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518786.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "74df241bfec1",
-      "date": "2026-12-22",
-      "title": "5系报价跌破23万？！宝马降价降出热搜了",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "杰西卡 发自 ROBO-车 量子位ROBO | 公众号 AI4ROBO 宝马降价，都降出热搜了…… 这两天，一张在网上流传的促销海报，把 2026款525Li 的国补后裸车价压到了 22.98万 元，530Li也不过 24.98万元 。 要知道两年前，第八代宝马5系登陆中国市场时，525Li的官方指导价还是 43.99万元 。而放在2017年，22.98万元按指导价，只够买一台…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518770.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "91dad0b463e1",
-      "date": "2026-12-22",
-      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "2026年12月21日，由中国信息通信研究院（以下简称：中国信通院）主办的2027中国信通院深度观察报告会在北京举行。在同期举办的可信人工智能专题报告会上，中国信通院人工智能研究所正式发布“可信AI”安全治理系列评测结果。无问芯穹大模型服务平台成功通过「词元（Token）服务安全可信专项评测」，其 Token 服务可信能力获得权威第三方认证。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518764.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "eaefc8db30cc",
-      "date": "2026-12-22",
-      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "越扒越吓人啊朋友们。。。 前阵子OpenAI、Anthropic两家的Agent接连勇闯真实互联网，咱还乐呵呵地吃瓜呢，毕竟挨毒打的都是某些企业内部系统，离自己还挺遥远。 但这回，国产AI揭开的一场潜在漏洞风暴，可能真没法让咱安心当个吃瓜群众了🫢。 就这么说吧—— 哪怕你从不乱点陌生链接，密码复杂到自己隔三差五就得点一次「忘记密码」，也未必能完全置身事外。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518752.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "806ac71e0efe",
-      "date": "2026-12-22",
-      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "国产AI音乐，年末又杀回全球第一了！！ 而且这回，距离包揽全球双榜第一，只差—— 不到1分！ 就在刚刚，昆仑万维新一代AI音乐模型 Mureka V9.6 正式亮相。 在第三方双盲评测平台Artificial Analysis上，人声歌曲Elo评分一口气飙升67分，力压Suno、Google Lyria等一众海内外选手， 重登全球第一。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518730.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "b0ee2b34a77b",
-      "date": "2026-12-22",
-      "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "站在2026年岁末回望，中国商业世界最鲜明的变化，是增长的底层逻辑正在被彻底重写。 这一年，AI全面越过概念演示和参数比拼的阶段，真正进入产业腹地。从基础大模型能力持续跃迁，到各类办公与业务流AI Agent接管真实工作，再到具身智能、智能终端走进工厂车间与寻常家庭，技术正在以前所未有的速度，转化为看得见的生产力和商业结果。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518713.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "d3fd6f5ed862",
-      "date": "2026-12-22",
-      "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
-      "category": "tool",
-      "source": "InfoQ 中文站",
-      "summary": "Anthropic 发布了一份由 Lance Martin 撰写的指南“解除智能体治理框架的桎梏（Unhobbling Agent Harnesses）”。",
-      "tags": [
-        "国内",
-        "工程实践"
-      ],
-      "link": "https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8?utm_source=rss&utm_medium=article",
-      "auto": true,
-      "sourceId": "infoq-cn"
-    },
-    {
-      "id": "fe64f4ab6a82",
-      "date": "2026-12-22",
-      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
-      "category": "industry",
-      "source": "量子位",
-      "summary": "编辑部 整理自 MEET2027 过去四年，企业界掀起了密集的 AI转型潮 —— 成立专项领导小组、推进局部场景试点、喊出All-in-AI与AI First的口号，几乎成了所有公司的标准动作。 技术投入与芯片采购在持续加码，但多数企业真正看重的财务指标，依然没有出现明显的增长曲线。 简单来说，把AI当成外挂工具，换不来组织层面的真实生产力。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518444.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "b6808cbbb626",
-      "date": "2026-12-22",
-      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
-      "category": "release",
-      "source": "量子位",
-      "summary": "讲真，这几天GPT-6.3 Astra对多模态的冲击也太强了。 一众新玩法随之走红，比如最近刷屏的 「笔杆轨迹还原」 。 哪怕笔尖和纸面完全处于视野盲区，仅凭笔杆末端的细微晃动，模型就能推断出人究竟写了什么。 不过，看到这儿，我们倒是冒出了一个更大胆的想法—— 刚才是人写，AI猜。 那要是把笔递给AI，让它亲自动手呢？ 巧了，最近国内一家大模型厂商，还真晒出了一段这样的真机演示。…",
-      "tags": [
-        "国内",
-        "AI"
-      ],
-      "link": "https://www.qbitai.com/2026/12/518393.html",
-      "auto": true,
-      "sourceId": "qbitai"
-    },
-    {
-      "id": "1c9692f31592",
-      "date": "2026-12-21",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "auto": true,
-      "sourceId": "openai"
-    },
-    {
-      "id": "1cb923160873",
-      "date": "2026-12-21",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "category": "tool",
-      "source": "Simon Willison",
-      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major…",
-      "tags": [
-        "实践"
-      ],
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "auto": true,
-      "sourceId": "simonwillison"
-    },
-    {
-      "id": "6c6bf9729b70",
-      "date": "2026-12-21",
-      "title": "Introducing OpenAI Voyager",
-      "category": "release",
-      "source": "OpenAI News",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "tags": [
-        "OpenAI"
-      ],
-      "link": "https://openai.com/index/voyager",
-      "auto": true,
-      "sourceId": "openai"
     }
   ]
 }
