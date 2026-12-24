@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Rss, RefreshCw, Shuffle, ChevronDown, CalendarDays } from "lucide-react";
 import { balanceItems } from "@/lib/balance";
 import { monthLabel } from "@/lib/format";
+import { Button } from "@/components/ui/button";
 import { newsCategoryLabels } from "@/data/news";
 import type { NewsItem } from "@/lib/types";
 import {
@@ -184,13 +185,15 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
         {win !== "all" && (
           <span className="text-caption text-dim">
             只看 {WINDOWS.find((w) => w.k === win)?.label}内 ·{" "}
-            <button
+            <Button
               type="button"
+              variant="link"
+              size="xs"
               onClick={() => apply({ win: "all" })}
-              className="text-brand/80 hover:text-brand"
+              className="h-auto px-0 text-brand/80 hover:text-brand"
             >
               全部 {list.length} 条
-            </button>
+            </Button>
           </span>
         )}
       </div>
@@ -319,14 +322,15 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
 
       {rest > 0 && (
         <div className="mt-8 flex flex-col items-center gap-2">
-          <button
+          <Button
             type="button"
+            variant="outline"
             onClick={() => setShown((v) => v + STEP)}
-            className="inline-flex items-center gap-1.5 rounded-full border border-line bg-panel px-4 py-2 text-note text-muted transition hover:border-brand/40 hover:text-brand"
+            className="rounded-full hover:text-brand"
           >
-            <ChevronDown className="h-3.5 w-3.5" />
+            <ChevronDown data-icon="inline-start" />
             加载更多（还有 {rest} 条）
-          </button>
+          </Button>
           <span className="text-caption text-dim">
             已显示 {visible.length} / {windowed.length} 条
           </span>
@@ -345,13 +349,15 @@ export function NewsView({ items, stats }: { items: NewsItem[]; stats: Stats }) 
             {WINDOWS.find((w) => w.k === win)?.label ?? "最近 7 天"}内没有新内容
           </p>
           <p className="mt-1 text-label text-dim">
-            <button
+            <Button
               type="button"
+              variant="link"
+              size="xs"
               onClick={() => apply({ win: "all" })}
-              className="text-brand/80 hover:text-brand"
+              className="h-auto px-0 text-brand/80 hover:text-brand"
             >
               展开全部 {list.length} 条历史资讯 →
-            </button>
+            </Button>
           </p>
         </div>
       )}

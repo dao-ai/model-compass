@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu } from "lucide-react";
 
+import { Button } from "@/components/ui/button";
 import {
   Sheet,
   SheetContent,
@@ -40,13 +41,14 @@ export function MobileNav() {
     <div className="md:hidden">
       <Sheet open={open} onOpenChange={setOpen}>
         <SheetTrigger asChild>
-          <button
+          <Button
             type="button"
+            variant="outline"
+            size="icon"
             aria-label="打开菜单"
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-line text-muted transition hover:border-brand/40 hover:text-fg"
           >
-            <Menu className="h-5 w-5" />
-          </button>
+            <Menu className="size-5" />
+          </Button>
         </SheetTrigger>
 
         <SheetContent

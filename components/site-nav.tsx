@@ -2,6 +2,8 @@ import Link from "next/link";
 import { Github, Sparkles } from "lucide-react";
 import { MobileNav } from "./mobile-nav";
 import { ThemeToggle } from "./theme-toggle";
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 import {
   Tooltip,
   TooltipContent,
@@ -49,7 +51,10 @@ export function SiteNav() {
         <div className="ml-auto flex items-center gap-3">
           <Link
             href="/models"
-            className="hidden rounded-lg border border-line px-3 py-1.5 text-note text-muted transition hover:border-brand/40 hover:text-fg sm:block"
+            className={cn(
+              buttonVariants({ variant: "outline", size: "default" }),
+              "hidden px-3 sm:inline-flex",
+            )}
           >
             搜索模型
           </Link>
@@ -60,9 +65,9 @@ export function SiteNav() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub 仓库"
-                className="flex h-9 w-9 items-center justify-center rounded-lg border border-line text-muted transition hover:border-brand/40 hover:text-fg"
+                className={buttonVariants({ variant: "outline", size: "icon" })}
               >
-                <Github className="h-4 w-4" />
+                <Github data-icon="inline-start" />
               </a>
             </TooltipTrigger>
             <TooltipContent>GitHub 仓库</TooltipContent>

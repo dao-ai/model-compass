@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { Check, Download, Plus, X } from "lucide-react";
 import { toPng } from "html-to-image";
+import { Button } from "@/components/ui/button";
 import {
   Command,
   CommandEmpty,
@@ -312,13 +313,16 @@ export function CompareBoard({ models }: { models: Model[] }) {
               已选 {selected.length}/{MAX}
             </span>
             {selected.length > 0 && (
-              <button
+              <Button
+                type="button"
+                variant="ghost"
+                size="xs"
                 onClick={() => setSelected([])}
                 aria-label="清空已选模型"
-                className="text-label text-dim hover:text-fg"
+                className="h-auto px-1 text-dim"
               >
                 清空
-              </button>
+              </Button>
             )}
           </div>
 
@@ -368,14 +372,16 @@ export function CompareBoard({ models }: { models: Model[] }) {
             <span className="text-label text-dim">
               共 {picked.length} 个模型 · 青色描边为最优项
             </span>
-            <button
+            <Button
+              type="button"
+              variant="outline"
+              size="xs"
               onClick={exportPng}
               disabled={exporting}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-panel px-2.5 py-1.5 text-label text-muted transition hover:border-brand/50 hover:text-fg disabled:opacity-50"
             >
-              <Download className="h-3.5 w-3.5" />
+              <Download data-icon="inline-start" />
               {exporting ? "导出中…" : "导出为图片"}
-            </button>
+            </Button>
           </div>
           <p className="mb-2 text-caption text-dim md:hidden">
             ← 左右滑动查看全部模型，维度列已固定
@@ -406,13 +412,16 @@ export function CompareBoard({ models }: { models: Model[] }) {
                       >
                         {m.name}
                       </Link>
-                      <button
+                      <Button
+                        type="button"
+                        variant="ghost"
+                        size="icon-xs"
                         onClick={() => toggle(m.slug)}
                         className="no-export mt-0.5 text-dim hover:text-fg"
                         aria-label="移除"
                       >
-                        <X className="h-3.5 w-3.5" />
-                      </button>
+                        <X className="size-3.5" />
+                      </Button>
                     </div>
                   </th>
                 ))}

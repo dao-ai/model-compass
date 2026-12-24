@@ -5,6 +5,7 @@ import { Search, X } from "lucide-react";
 import type { McpCategory, McpServer } from "@/lib/types";
 import { mcpCategoryLabels, mcpCategoryOptions } from "@/data/mcp";
 import { McpCard } from "@/components/mcp-card";
+import { Button } from "@/components/ui/button";
 import {
   Select,
   SelectContent,
@@ -119,16 +120,19 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
             className="h-11 w-full rounded-xl border border-line bg-panel pl-10 pr-9 text-note outline-none transition placeholder:text-dim focus:border-brand/50 focus:bg-panel-2"
           />
           {q && (
-            <button
+            <Button
+              type="button"
+              variant="ghost"
+              size="icon-xs"
               onClick={() => {
                 setQ("");
                 syncUrl({ q: "" });
               }}
               aria-label="清空搜索"
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-dim hover:text-fg"
+              className="absolute right-2 top-1/2 -translate-y-1/2 text-dim hover:text-fg"
             >
-              <X className="h-4 w-4" />
-            </button>
+              <X className="size-4" />
+            </Button>
           )}
         </div>
         <Select
@@ -197,9 +201,15 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
         </span>
         <div className="flex items-baseline gap-3">
           {active > 0 && (
-            <button onClick={resetAll} className="text-label text-muted hover:text-fg">
+            <Button
+              type="button"
+              variant="ghost"
+              size="xs"
+              onClick={resetAll}
+              className="text-label"
+            >
               重置
-            </button>
+            </Button>
           )}
           <span className="text-caption">收录不代表推荐 · 带「可读写」的接之前先看清楚</span>
         </div>

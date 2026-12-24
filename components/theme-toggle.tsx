@@ -1,6 +1,7 @@
 "use client";
 
 import { Moon, Sun } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import {
   Tooltip,
   TooltipContent,
@@ -30,15 +31,16 @@ export function ThemeToggle() {
   return (
     <Tooltip>
       <TooltipTrigger asChild>
-        <button
+        <Button
           type="button"
+          variant="outline"
+          size="icon"
           onClick={toggle}
           aria-label="切换深浅色主题"
-          className="flex h-9 w-9 items-center justify-center rounded-lg border border-line text-muted transition hover:border-brand/40 hover:text-fg"
         >
-          <Sun className="theme-icon-sun h-4 w-4" aria-hidden="true" />
-          <Moon className="theme-icon-moon h-4 w-4" aria-hidden="true" />
-        </button>
+          <Sun className="theme-icon-sun" aria-hidden="true" />
+          <Moon className="theme-icon-moon" aria-hidden="true" />
+        </Button>
       </TooltipTrigger>
       <TooltipContent>切换深浅色主题</TooltipContent>
     </Tooltip>
