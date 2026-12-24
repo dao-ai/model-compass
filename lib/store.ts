@@ -12,8 +12,10 @@ import resources from "@/data/resources.json";
 import mcpServers from "@/data/mcp-servers.json";
 import mcpVerifyReport from "@/data/mcp-verify-report.json";
 import skills from "@/data/skills.json";
+import hardware from "@/data/hardware.json";
 import type {
   AgentProduct,
+  Hardware,
   McpServer,
   McpVerifyReport,
   Model,
@@ -73,4 +75,12 @@ export async function getSkills(): Promise<Skill[]> {
 
 export async function getSkill(slug: string): Promise<Skill | undefined> {
   return (skills as Skill[]).find((s) => s.slug === slug);
+}
+
+export async function getHardware(): Promise<Hardware[]> {
+  return hardware as Hardware[];
+}
+
+export async function getHardwareItem(slug: string): Promise<Hardware | undefined> {
+  return (hardware as Hardware[]).find((h) => h.slug === slug);
 }

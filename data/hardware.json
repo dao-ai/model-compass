@@ -1,0 +1,902 @@
+[
+  {
+    "slug": "tesla-optimus",
+    "name": "Optimus（第三代）",
+    "vendor": "特斯拉",
+    "category": "humanoid",
+    "status": "pilot",
+    "form": "双足全尺寸",
+    "summary": "12 月 4 日 2026 股东大会上，马斯克给出 Optimus 的量产时间表：弗里蒙特产线已开始爬坡，首批达到量产品质标准的机器人已下线，目标年产能 100 万台，2027 年四季度前后规模化生产，2027 年底前后开始向公司以外的客户交付；得州奥斯汀第二座人形机器人工厂在建。初期用于危险、重复、需全天候作业的工业场景，随后进入家庭，长期口径是人形机器人贡献特斯拉约 80% 营收。",
+    "highlights": [
+      "弗里蒙特产线爬坡，首批量产标准机已下线",
+      "目标年产能 100 万台，奥斯汀二厂在建",
+      "2027Q4 规模化，2027 年底对外交付",
+      "AI5 芯片 2027Q2 量产，Optimus Academy 攒训练数据"
+    ],
+    "specs": [
+      { "label": "形态", "value": "双足全尺寸" },
+      { "label": "产线", "value": "弗里蒙特（量产爬坡）、奥斯汀（在建）" },
+      { "label": "目标产能", "value": "100 万台/年（远期）" },
+      { "label": "算力", "value": "AI5，2027Q2 量产" },
+      { "label": "量产攻坚点", "value": "灵巧手、齿轮、耐久性" }
+    ],
+    "price": "未公布（公司称成本正接近 Cybercab 预期水平）",
+    "releaseDate": "2026-10",
+    "updated": "2026-12",
+    "tags": ["人形机器人", "双足", "工业场景", "量产爬坡", "特斯拉"],
+    "url": "https://www.tesla.com/optimus",
+    "sources": [
+      { "label": "上海证券报：2026 特斯拉股东大会", "url": "http://www.cnstock.com/commonDetail/838287" },
+      { "label": "国金证券机器人行业周报（2026-12-05）", "url": "https://pdf.dfcfw.com/pdf/H3_AP202612061832422798_1.pdf" }
+    ]
+  },
+  {
+    "slug": "unitree-g1",
+    "name": "G1",
+    "vendor": "宇树科技",
+    "category": "humanoid",
+    "status": "mass",
+    "form": "双足（含 EDU 开发版）",
+    "summary": "宇树走量的入门级人形：约 132 cm、35 kg，23–43 个关节自由度，主打二次开发、舞台展演与教学。2026 年前三季度宇树人形机器人出货约 1.12 万台，其中 G1 约 7,900 台，是当下科研教育与商演市场最常见的本体之一；WAIC 2026 上四台 G1 做群控舞蹈、两台做格斗对打。",
+    "highlights": [
+      "国内走量最大的消费级人形本体之一",
+      "23–43 自由度，可做群控与格斗演示",
+      "9.9 万元起，教育版带深度相机与 3D 激光雷达"
+    ],
+    "specs": [
+      { "label": "身高", "value": "1.32 m" },
+      { "label": "重量", "value": "35 kg" },
+      { "label": "自由度", "value": "23–43" },
+      { "label": "续航", "value": "2 h" },
+      { "label": "参考价", "value": "9.9 万元起" }
+    ],
+    "price": "9.9 万–15.5 万元（版本差异）",
+    "releaseDate": "2024-05",
+    "updated": "2026-12",
+    "tags": ["人形机器人", "宇树", "科研教育", "二次开发"],
+    "url": "https://www.unitree.com/g1",
+    "sources": [
+      { "label": "宇树全系参数与价格对照（2026）", "url": "https://robotics.hellobike.com/routes/unitree-full-lineup-price-spec-guide-2026" },
+      { "label": "华龙证券：人形机器人行业专题周报（2026-12）", "url": "https://pdf.dfcfw.com/pdf/H3_AP202612081832488064_1.pdf" }
+    ]
+  },
+  {
+    "slug": "unitree-h2",
+    "name": "H2",
+    "vendor": "宇树科技",
+    "category": "humanoid",
+    "status": "mass",
+    "form": "双足全尺寸",
+    "summary": "宇树的全尺寸机型：1.82 m、70 kg（含电池），31 个自由度、7 kg 额定载荷、3 小时续航，机身用航空铝、钛合金与高强度工程塑料，配大视场仿人双目相机与阵列麦克风。2026 年 WAIC 现场完成重拳、高抬腿踢击、快速转身等力量型格斗动作，公开参考价约 19.9 万元，属于国内少数量产交付的全尺寸人形。",
+    "highlights": [
+      "1.82 m / 70 kg 全尺寸，7 kg 负载",
+      "31 自由度，侧重关节扭矩与力量型任务",
+      "19.9 万元级定价，已量产在售"
+    ],
+    "specs": [
+      { "label": "身高", "value": "1.82 m" },
+      { "label": "重量", "value": "70 kg（含电池）" },
+      { "label": "自由度", "value": "31" },
+      { "label": "额定载荷", "value": "7 kg" },
+      { "label": "续航", "value": "3 h" }
+    ],
+    "price": "约 19.9 万元",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": ["人形机器人", "全尺寸", "宇树", "格斗演示"],
+    "url": "https://www.unitree.com/h2",
+    "sources": [
+      { "label": "盖世汽车：WAIC 2026 宇树全产品矩阵", "url": "https://www.gasgoo.com/robot/news/70466394-waic-2026-%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%85%A8%E4%BA%A7%E5%93%81%E7%9F%A9%E9%98%B5%E4%BA%AE%E7%9B%B8/" }
+    ]
+  },
+  {
+    "slug": "unitree-r1",
+    "name": "R1",
+    "vendor": "宇树科技",
+    "category": "humanoid",
+    "status": "mass",
+    "form": "双足轻量化",
+    "summary": "宇树把价格打到 2.99 万元起的轻量人形：约 29 kg、1.23 m，26–40 个高精度关节，配仿人双目相机与 4 阵列麦克风，面向开发者与轻量服务场景。渠道报价显示 R1 标准版约 5.39 万元、Edu 标准版 6.99 万元；与 G1、H2 一起构成宇树从三万到二十万的人形价格阶梯。",
+    "highlights": [
+      "2.99 万元起，人形本体的价格下限",
+      "29 kg / 26–40 自由度，单人可搬运",
+      "面向开发者与教育，支持二次开发"
+    ],
+    "specs": [
+      { "label": "身高", "value": "1.23 m" },
+      { "label": "重量", "value": "29 kg" },
+      { "label": "自由度", "value": "26–40" },
+      { "label": "续航", "value": "约 1 h" },
+      { "label": "起售价", "value": "2.99 万元" }
+    ],
+    "price": "2.99 万元起（Edu 版约 6.99 万元）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": ["人形机器人", "轻量化", "开发者", "宇树"],
+    "url": "https://www.unitree.com/r1",
+    "sources": [
+      { "label": "盖世汽车：WAIC 2026 宇树全产品矩阵", "url": "https://www.gasgoo.com/robot/news/70466394-waic-2026-%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%85%A8%E4%BA%A7%E5%93%81%E7%9F%A9%E9%98%B5%E4%BA%AE%E7%9B%B8/" },
+      { "label": "ZOL 宇树 R1 系列报价", "url": "https://detail.zol.com.cn/intelligent_robot/unitree/cheap_pic.html" }
+    ]
+  },
+  {
+    "slug": "agibot-genie-g2",
+    "name": "精灵 G2 / G2 Max",
+    "vendor": "智元机器人",
+    "category": "humanoid",
+    "status": "mass",
+    "form": "移动双臂",
+    "summary": "智元面向工业与公共服务的主力机型。2026 年 10 月创新日发布的 G2 Max 把作业范围拉到地面至 2.5 米、双臂合计负载 40 kg，支持双电池热插拔；精灵 G2 已在龙旗工厂覆盖平板量产质检工段，并在广州地铁部署 120 台承担安检、咨询与巡逻。同场还发布了第三代硬件架构 AHA3、灵巧手家族与具身基座模型 GO-3 Preview。",
+    "highlights": [
+      "双臂合计负载 40 kg，作业高度至 2.5 m",
+      "双电池热插拔，面向连续作业",
+      "工厂质检与地铁服务已实际部署"
+    ],
+    "specs": [
+      { "label": "形态", "value": "移动双臂" },
+      { "label": "负载", "value": "40 kg（双臂合计）" },
+      { "label": "作业高度", "value": "地面–2.5 m" },
+      { "label": "供电", "value": "双电池热插拔" },
+      { "label": "已落地场景", "value": "平板质检、工业搬运、地铁安检巡逻" }
+    ],
+    "price": "未公开（按项目部署报价）",
+    "releaseDate": "2026-10",
+    "updated": "2026-12",
+    "tags": ["人形机器人", "智元", "工业部署", "具身智能"],
+    "url": "https://www.agibot.com",
+    "sources": [
+      { "label": "中国工信新闻网：2026 智元创新日", "url": "https://www.cnii.com.cn/gxxww/rmydb/202610/t20261030_767160.html" },
+      { "label": "投资界：2026 智元创新日", "url": "https://news.pedaily.cn/202610/571062.shtml" }
+    ]
+  },
+  {
+    "slug": "ubtech-walker-s3",
+    "name": "Walker S3",
+    "vendor": "优必选",
+    "category": "humanoid",
+    "status": "preorder",
+    "form": "双足工业人形",
+    "summary": "2026 年 11 月 29 日发布的工业人形，公司口径为身高 1.74 m、59.3 kg、51 个自由度、行走 2 m/s、单次可工作 8 小时、机载算力 2,070 TOPS，支持不停机双电池热插拔（媒体转述为 30 秒换电、3,000 次循环）。上一代 Walker S2 已量产交付：2025 年全尺寸人形收入 8.2 亿元、交付 1,079 台，八成进入工业场景；S3 的售价与实际交付量尚未公布。",
+    "highlights": [
+      "51 自由度、2,070 TOPS 机载算力",
+      "8 小时工作时段 + 不停机换电",
+      "上一代 Walker S2 已千台级交付工业客户"
+    ],
+    "specs": [
+      { "label": "身高", "value": "1.74 m" },
+      { "label": "重量", "value": "59.3 kg" },
+      { "label": "自由度", "value": "51" },
+      { "label": "行走速度", "value": "2 m/s" },
+      { "label": "续航", "value": "8 h（公司口径）" }
+    ],
+    "price": "未公布",
+    "releaseDate": "2026-11",
+    "updated": "2026-12",
+    "tags": ["人形机器人", "工业", "优必选", "量产交付"],
+    "url": "https://www.ubtrobot.com",
+    "sources": [
+      { "label": "Venture Atlas：UBTECH 产品与量产进度", "url": "https://www.ventureatlas.org/company/ubtech-robotics" }
+    ]
+  },
+  {
+    "slug": "xpeng-iron",
+    "name": "IRON",
+    "vendor": "小鹏汽车",
+    "category": "humanoid",
+    "status": "preorder",
+    "form": "双足全尺寸",
+    "summary": "小鹏的全尺寸人形：178 cm、70 kg、全身 82 个主动自由度（手部 22 个），搭载 3 颗自研图灵 AI 芯片。2026 年 9 月机器人产线启用，IRON 自主走下产线；按 2026 年 11 月财报电话会口径，2027 年一季度首批量产机型进入部分门店试用，二季度面向外部商业客户发布。",
+    "highlights": [
+      "82 个主动自由度，手部 22 个",
+      "3 颗自研图灵 AI 芯片",
+      "2027Q1 门店试用，Q2 对外发布"
+    ],
+    "specs": [
+      { "label": "身高", "value": "178 cm" },
+      { "label": "重量", "value": "70 kg" },
+      { "label": "主动自由度", "value": "82（手部 22）" },
+      { "label": "算力", "value": "3× 图灵 AI 芯片" },
+      { "label": "节点", "value": "2027Q1 门店试用" }
+    ],
+    "price": "未公布",
+    "releaseDate": "2026-09",
+    "updated": "2026-12",
+    "tags": ["人形机器人", "小鹏", "门店服务", "自研芯片"],
+    "url": "https://www.xiaopeng.com",
+    "sources": [
+      { "label": "IT之家：2026 人形机器人产业白皮书", "url": "https://www.ithome.com/1/031/693.htm" }
+    ]
+  },
+  {
+    "slug": "figure-03",
+    "name": "Figure 03",
+    "vendor": "Figure AI",
+    "category": "humanoid",
+    "status": "pilot",
+    "form": "双足全尺寸",
+    "summary": "2026 年 6 月进入宝马集团斯帕坦堡工厂 Hall 52 承担物流排序作业，上一代 Figure 02 已在装配线参与 3 万辆汽车装配。自研 Helix 02 是像素到动作的 VLA 模型，模型与本体在同一家公司内闭环；截至 2026 年 4 月累计出货 350 台，BotQ 工厂月产能 150 台、规划年产 12,000 台。",
+    "highlights": [
+      "宝马工厂物流排序作业，客户即场景",
+      "Helix 02：像素到动作的 VLA 模型",
+      "BotQ 规划年产 12,000 台"
+    ],
+    "specs": [
+      { "label": "落地场景", "value": "汽车工厂物流排序" },
+      { "label": "模型", "value": "Helix 02（VLA）" },
+      { "label": "累计出货", "value": "350 台（2026-04）" },
+      { "label": "规划产能", "value": "12,000 台/年" }
+    ],
+    "price": "未公布（按客户项目交付）",
+    "releaseDate": "2026-06",
+    "updated": "2026-12",
+    "tags": ["人形机器人", "Figure", "汽车工厂", "VLA"],
+    "url": "https://www.figure.ai",
+    "sources": [
+      { "label": "IT之家：2026 人形机器人产业白皮书", "url": "https://www.ithome.com/1/031/693.htm" },
+      { "label": "华龙证券：人形机器人行业专题周报（2026-12）", "url": "https://pdf.dfcfw.com/pdf/H3_AP202612081832488064_1.pdf" }
+    ]
+  },
+  {
+    "slug": "unitree-go2",
+    "name": "Go2",
+    "vendor": "宇树科技",
+    "category": "quadruped",
+    "status": "mass",
+    "form": "四足消费级",
+    "summary": "宇树最走量的消费级机器狗：12 个关节、约 15 kg 整机、7 kg 负载、约 1 小时续航，配超广角 4D 激光雷达与广角相机，支持智能伴随 2.0、探物避障、语音交互、图传与图形化编程。价格从万元内的入门款到约 8 万元的 EDU 激光智能版，是科研教学、巡检原型和个人玩家最常见的四足平台。",
+    "highlights": [
+      "万元级入门，四足里最普及的一档",
+      "4D 激光雷达 + 广角相机，支持跟随避障",
+      "EDU 版开放二次开发与足端力传感器"
+    ],
+    "specs": [
+      { "label": "自由度", "value": "12" },
+      { "label": "整机重量", "value": "约 15 kg" },
+      { "label": "额定载荷", "value": "7 kg" },
+      { "label": "续航", "value": "约 1 h" },
+      { "label": "参考价", "value": "9,997–29,900 元（EDU 激光版约 8 万元）" }
+    ],
+    "price": "9,997 元起",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": ["机器狗", "四足", "宇树", "消费级"],
+    "url": "https://www.unitree.com/go2",
+    "sources": [
+      { "label": "宇树全系参数与价格对照（2026）", "url": "https://robotics.hellobike.com/routes/unitree-full-lineup-price-spec-guide-2026" },
+      { "label": "ZOL 宇树 Go2 报价", "url": "https://detail.zol.com.cn/intelligent_robot/unitree/cheap_pic.html" }
+    ]
+  },
+  {
+    "slug": "unitree-b2",
+    "name": "B2",
+    "vendor": "宇树科技",
+    "category": "quadruped",
+    "status": "mass",
+    "form": "四足工业级",
+    "summary": "宇树的工业级四足：64.5 cm 站高、60 kg 整机、40 kg 最大站立负载、约 4 小时续航，最高速度 6 m/s，IP67 防护，配 3D 激光雷达与双深度相机，可选 Orin 算力模块。已用于电力巡检、消防救援与应急救援，公开参考价 40–68 万元，属于四足里的重型工作机。",
+    "highlights": [
+      "40 kg 站立负载，IP67 防护",
+      "6 m/s 最高速度，4 小时续航",
+      "电力巡检与消防救援的成熟方案"
+    ],
+    "specs": [
+      { "label": "站高", "value": "64.5 cm" },
+      { "label": "整机重量", "value": "60 kg" },
+      { "label": "最大站立负载", "value": "40 kg" },
+      { "label": "最高速度", "value": "6 m/s" },
+      { "label": "参考价", "value": "40 万–68 万元" }
+    ],
+    "price": "40 万–68 万元",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": ["机器狗", "四足", "工业巡检", "IP67"],
+    "url": "https://www.unitree.com/b2",
+    "sources": [
+      { "label": "盖世汽车：WAIC 2026 宇树全产品矩阵", "url": "https://www.gasgoo.com/robot/news/70466394-waic-2026-%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%85%A8%E4%BA%A7%E5%93%81%E7%9F%A9%E9%98%B5%E4%BA%AE%E7%9B%B8/" },
+      { "label": "宇树全系参数与价格对照（2026）", "url": "https://robotics.hellobike.com/routes/unitree-full-lineup-price-spec-guide-2026" }
+    ]
+  },
+  {
+    "slug": "unitree-as2",
+    "name": "As2",
+    "vendor": "宇树科技",
+    "category": "quadruped",
+    "status": "mass",
+    "form": "四足行业级",
+    "summary": "2026 年 WAIC 上领衔宇树四足矩阵的行业级新品，与 A2、轮足版 A2-W 一起覆盖巡检、安防与工业场景。机身配高清相机、阵列麦克风与千兆以太网口，支持 4G / Wi-Fi 6 / 蓝牙 5.2 与 OTA，EDU 激光智能版渠道报价约 8 万元，面向二次开发与行业集成。",
+    "highlights": [
+      "宇树 2026 年四足产品线的门面机型",
+      "4G + Wi-Fi 6 联网，支持 OTA 与二次开发",
+      "EDU 激光智能版约 8 万元"
+    ],
+    "specs": [
+      { "label": "类别", "value": "行业级四足" },
+      { "label": "联网", "value": "4G / Wi-Fi 6 / 蓝牙 5.2" },
+      { "label": "接口", "value": "千兆以太网等" },
+      { "label": "参考价", "value": "约 8 万元（EDU 激光智能版）" }
+    ],
+    "price": "约 8 万元起",
+    "releaseDate": "2026-07",
+    "updated": "2026-12",
+    "tags": ["机器狗", "四足", "行业应用", "宇树"],
+    "url": "https://www.unitree.com/as2",
+    "sources": [
+      { "label": "盖世汽车：WAIC 2026 宇树全产品矩阵", "url": "https://www.gasgoo.com/robot/news/70466394-waic-2026-%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%85%A8%E4%BA%A7%E5%93%81%E7%9F%A9%E9%98%B5%E4%BA%AE%E7%9B%B8/" },
+      { "label": "ZOL 宇树 As2 报价", "url": "https://detail.zol.com.cn/intelligent_robot/unitree/pic.html" }
+    ]
+  },
+  {
+    "slug": "unitree-uni-doggie",
+    "name": "UNI-DOGGIE",
+    "vendor": "宇树科技",
+    "category": "quadruped",
+    "status": "mass",
+    "form": "四足收藏级",
+    "summary": "2026 年 11 月 6 日在进博会首发的收藏级机器狗，站立尺寸 72×37×71 cm、约 19 kg，四条腿共 12 个铝合金精密电机，最高速度 2 m/s，可上 16 cm 台阶、40° 斜坡。鼻部内置相机，跟随主人拍照录像，4G 远程控制并支持 OTA，售价 43,900 元、全球限量 2,000 台。",
+    "highlights": [
+      "43,900 元，全球限量 2,000 台",
+      "12 个铝合金关节电机，2 m/s 最高速度",
+      "鼻部相机 + 4G 远程 + OTA 升级"
+    ],
+    "specs": [
+      { "label": "站立尺寸", "value": "72 × 37 × 71 cm" },
+      { "label": "重量", "value": "约 19 kg" },
+      { "label": "关节电机", "value": "12 个铝合金精密电机" },
+      { "label": "最高速度", "value": "2 m/s" },
+      { "label": "售价", "value": "43,900 元" }
+    ],
+    "price": "43,900 元",
+    "releaseDate": "2026-11",
+    "updated": "2026-12",
+    "tags": ["机器狗", "收藏级", "宇树", "消费级"],
+    "url": "https://www.unitree.com",
+    "sources": [
+      { "label": "CPG：UNI-DOGGIE 规格与售价", "url": "https://en.clickpetroleoegas.com.br/unitree-launches-uni-doggie-a-collectible-robot-dog-with-12-joint-motors-a-19-kg-weight-a-snout-mounted-camera-a-top-speed-of-2-ms-and-a-mhbb01/" }
+    ]
+  },
+  {
+    "slug": "waymo-driver",
+    "name": "Waymo Driver",
+    "vendor": "Waymo（Alphabet）",
+    "category": "robotaxi",
+    "status": "mass",
+    "form": "无人驾驶出租车",
+    "summary": "2026 年从 5 个城市扩到 15 个美国城市，车队超过 7,000 辆，12 月 22 日公布的一周乘车量超过 92.5 万次，累计全无人驾驶里程超 4.2 亿英里、其中一半以上产生于 2026 年；每周行驶 700 万英里。第六代 Driver 首搭车型 Ojai 已投入商业运营，年内新增服务面积超 1,200 平方英里。加州高速无人驾驶运营仍受 DMV 限制，需证明整改有效后才恢复。",
+    "highlights": [
+      "15 城商业运营，车队 7,000+ 辆",
+      "周乘车 92.5 万次，累计 4.2 亿英里",
+      "第六代 Driver 与 Ojai 车型投入运营"
+    ],
+    "specs": [
+      { "label": "运营城市", "value": "15 个（美国）" },
+      { "label": "车队规模", "value": "7,000+ 辆" },
+      { "label": "周乘车量", "value": "925,000+ 次" },
+      { "label": "累计无人里程", "value": "4.2 亿英里以上" },
+      { "label": "车型", "value": "捷豹 I-PACE、Ojai（第六代）" }
+    ],
+    "price": "按里程计费（各城市不同）",
+    "releaseDate": "2018-12",
+    "updated": "2026-12",
+    "tags": ["自动驾驶", "Robotaxi", "Waymo", "全无人"],
+    "url": "https://waymo.com",
+    "sources": [
+      { "label": "EV：Waymo 车队破 7,000 辆、周单 92.5 万", "url": "https://eletric-vehicles.com/waymo/waymo-fleet-tops-7000-robotaxis-as-weekly-rides-reach-925000/" },
+      { "label": "Learn My EV：Waymo 2026 年度回顾", "url": "https://www.learnmyev.com/post/waymo-2026-year-in-review-15-cities-7000-robotaxis-925000-weekly-rides" }
+    ]
+  },
+  {
+    "slug": "tesla-cybercab",
+    "name": "Cybercab / Robotaxi",
+    "vendor": "特斯拉",
+    "category": "robotaxi",
+    "status": "mass",
+    "form": "双座无人驾驶车",
+    "summary": "特斯拉专为无人驾驶出行设计的双座车型，无方向盘与踏板，起售价 29,990 美元。2026 年 9 月 3 日起在奥斯汀用 Cybercab 提供商业载客，12 月开始向首批私人买家交付；截至 12 月 23 日，得州登记获准无人驾驶运营的车辆达 2,862 辆（Cybercab 2,128 辆、Model Y 734 辆），超过 Waymo 在得州的 1,612 辆。Robotaxi 服务累计无人驾驶里程约 1,000 万英里，覆盖得州、佛州 8 城。",
+    "highlights": [
+      "29,990 美元起，无方向盘双座设计",
+      "得州登记 2,862 辆，Cybercab 占 74%",
+      "8 城运营，累计无人驾驶约 1,000 万英里"
+    ],
+    "specs": [
+      { "label": "座位", "value": "双座" },
+      { "label": "起售价", "value": "29,990 美元" },
+      { "label": "得州登记", "value": "2,862 辆（2026-12-23）" },
+      { "label": "运营城市", "value": "得州、佛州共 8 城" },
+      { "label": "累计无人里程", "value": "约 1,000 万英里" }
+    ],
+    "price": "29,990 美元起（受限地理围栏内使用）",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["自动驾驶", "Robotaxi", "特斯拉", "Cybercab"],
+    "url": "https://www.tesla.com/robotaxi",
+    "sources": [
+      { "label": "新浪财经：得州新增 416 辆 Cybercab", "url": "https://t.cj.sina.cn/articles/view/1826017320/6cd6d028020020vvx" },
+      { "label": "凤凰网科技：2026 特斯拉股东大会", "url": "https://tech.ifeng.com/c/8yZcpoZuuDq" }
+    ]
+  },
+  {
+    "slug": "apollo-go",
+    "name": "萝卜快跑（Apollo Go）",
+    "vendor": "百度",
+    "category": "robotaxi",
+    "status": "mass",
+    "form": "无人驾驶出租车",
+    "summary": "国内规模最大的无人驾驶出租车服务，截至 2026 年 8 月累计无人驾驶里程 2.4 亿公里，第三方统计口径车队规模约千辆级，运营城市覆盖武汉、北京、深圳等地，部分城市已实现全无人收费运营。与 Waymo 相比里程和车队仍有差距，但单城密度与低价策略是国内市场的参照样本。",
+    "highlights": [
+      "累计无人驾驶 2.4 亿公里（2026-08）",
+      "国内多城全无人收费运营",
+      "车队约千辆级（第三方估算）"
+    ],
+    "specs": [
+      { "label": "累计无人里程", "value": "2.4 亿公里" },
+      { "label": "车队规模", "value": "约 1,000 辆（2025-06 估算）" },
+      { "label": "运营形态", "value": "全无人收费（部分城市）" }
+    ],
+    "price": "按里程计费（各地补贴后价格差异大）",
+    "releaseDate": "2021-08",
+    "updated": "2026-12",
+    "tags": ["自动驾驶", "Robotaxi", "百度", "国内"],
+    "url": "https://apollo.auto",
+    "sources": [
+      { "label": "Venture Atlas：Robotaxi 行业数据", "url": "https://www.ventureatlas.org/industry/robotaxis" }
+    ]
+  },
+  {
+    "slug": "weride-gxr",
+    "name": "GXR（右舵 Robotaxi）",
+    "vendor": "文远知行",
+    "category": "robotaxi",
+    "status": "preorder",
+    "form": "无人驾驶出租车（右舵）",
+    "summary": "2026 年 12 月 18 日，首台工厂量产、右舵版 Robotaxi GXR 下线，由文远知行与吉利远程合作打造，先投新加坡与香港，预计 2027 年右舵车队达到 200–300 辆。相比改装车路线，量产下线意味着自动驾驶套件开始按整车工艺装配，是出海右舵市场的关键一步。",
+    "highlights": [
+      "首台量产右舵 Robotaxi 下线",
+      "先投新加坡、香港市场",
+      "2027 年右舵车队目标 200–300 辆"
+    ],
+    "specs": [
+      { "label": "形态", "value": "右舵 Robotaxi" },
+      { "label": "合作方", "value": "吉利远程" },
+      { "label": "首批市场", "value": "新加坡、香港" },
+      { "label": "车队目标", "value": "2027 年 200–300 辆" }
+    ],
+    "price": "未公布",
+    "releaseDate": "2026-12",
+    "updated": "2026-12",
+    "tags": ["自动驾驶", "Robotaxi", "文远知行", "出海"],
+    "url": "https://www.weride.ai",
+    "sources": [
+      { "label": "Venture Atlas：Robotaxi 行业动态", "url": "https://www.ventureatlas.org/industry/robotaxis" }
+    ]
+  },
+  {
+    "slug": "neuralink-n1",
+    "name": "N1 植入体（LINK 关键性试验）",
+    "vendor": "Neuralink",
+    "category": "bci",
+    "status": "research",
+    "form": "植入式（皮层穿刺）",
+    "summary": "2026 年 11 月 25 日获 FDA 批准开展 LINK 关键性临床试验，面向 ALS 所致严重瘫痪成人，是美国首个植入式脑机接口关键性试验，评估用意念操作数字设备的能力与长期安全性；此前美加英已有 30 余名参与者累计使用数千小时，用于学习、打游戏与和家人沟通。电极数 1,024，需刺入皮层，信号丰富但手术风险高于硬膜外路线；目前尚未获得销售许可。",
+    "highlights": [
+      "美国首个植入式 BCI 关键性试验（LINK）",
+      "30+ 参与者累计数千小时使用",
+      "1,024 电极皮层穿刺，信号更丰富"
+    ],
+    "specs": [
+      { "label": "路线", "value": "皮层内穿刺" },
+      { "label": "电极数", "value": "1,024" },
+      { "label": "试验", "value": "LINK 关键性试验（FDA 2026-11-25）" },
+      { "label": "适应症", "value": "ALS 严重瘫痪" },
+      { "label": "上市状态", "value": "未获批销售" }
+    ],
+    "price": "未公布",
+    "releaseDate": "2026-11",
+    "updated": "2026-12",
+    "tags": ["脑机接口", "植入式", "Neuralink", "临床试验"],
+    "url": "https://neuralink.com",
+    "sources": [
+      { "label": "Dataconomy：Neuralink 获 FDA 关键性试验批准", "url": "https://dataconomy.com/2026/11/26/neuralink-wins-fda-approval-for-pivotal-brain-implant-trial/" },
+      { "label": "CKGSB Knowledge：中美脑机接口进度对比", "url": "https://english.ckgsb.edu.cn/knowledge/article/china-won-the-first-leg-of-the-brain-interface-race-the-rest-is-wide-open/" }
+    ]
+  },
+  {
+    "slug": "neuracle-neo",
+    "name": "NEO",
+    "vendor": "博睿康（Neuracle）",
+    "category": "bci",
+    "status": "mass",
+    "form": "植入式（硬膜外）",
+    "summary": "全球首个获批上市的侵入式脑机接口医疗器械：2026 年 3 月 13 日获 NMPA 三类证，7 月 13 日在华山医院完成首例商业化植入，11 月中旬已在 7 个省份完成 12 例。硬币大小、8 个电极贴在硬膜外，不刺入脑组织，帮颈段脊髓损伤患者用脑信号驱动气动手套抓握；注册试验中术后 6 个月单手抓握评分平均提高 6.53 分。挂网价 47.5 万元/套，置入服务费多在 6,000–6,600 元/次。",
+    "highlights": [
+      "全球首个获批上市的侵入式 BCI 器械",
+      "8 电极硬膜外，不刺入脑组织",
+      "7 省 12 例商业植入，挂网 47.5 万元/套"
+    ],
+    "specs": [
+      { "label": "路线", "value": "硬膜外（不穿刺皮层）" },
+      { "label": "电极数", "value": "8" },
+      { "label": "获批", "value": "NMPA 三类证（2026-03-13）" },
+      { "label": "适应症", "value": "颈段脊髓损伤手部抓握代偿" },
+      { "label": "价格", "value": "挂网 47.5 万元/套" }
+    ],
+    "price": "47.5 万元/套（挂网价）",
+    "releaseDate": "2026-03",
+    "updated": "2026-12",
+    "tags": ["脑机接口", "植入式", "博睿康", "已上市"],
+    "url": "https://www.neuracle.cn",
+    "sources": [
+      { "label": "东方证券：脑机接口行业专题报告（2026-11）", "url": "http://m.hibor.com.cn/wap_detail.aspx?id=189bfc54ec247b13dad608d04fb88079" },
+      { "label": "36 氪：脑机接口商业化切口", "url": "https://36kr.com/p/4076607880631170" }
+    ]
+  },
+  {
+    "slug": "zhiran-leap",
+    "name": "LEAP 系统",
+    "vendor": "智冉医疗",
+    "category": "bci",
+    "status": "research",
+    "form": "植入式（超百通道）",
+    "summary": "2026 年 5 月 18 日在北京天坛医院启动 LEAP 研究，是国内首个超百通道植入式脑机接口系统的前瞻性、多中心注册临床试验，覆盖六大区域 16 个省份 20 余家医院，已进入国家药监局创新医疗器械特别审查通道。2026 年 11 月脑机接口大会首次公开天坛医院「离屏脑控」影像：高位脊髓损伤患者术后半年仅凭意念驱动轮椅、操控光标与气动手套，并联动具身智能机器人。",
+    "highlights": [
+      "国内首个超百通道植入式 BCI 注册临床",
+      "20+ 医院、16 省多中心推进",
+      "术后半年实现离屏脑控轮椅与机器人"
+    ],
+    "specs": [
+      { "label": "路线", "value": "植入式，超百通道" },
+      { "label": "试验", "value": "LEAP 多中心注册临床（2026-05 启动）" },
+      { "label": "覆盖", "value": "16 省 20 余家医院" },
+      { "label": "审评", "value": "创新医疗器械特别审查通道" }
+    ],
+    "price": "未公布",
+    "releaseDate": "2026-05",
+    "updated": "2026-12",
+    "tags": ["脑机接口", "植入式", "智冉医疗", "多中心临床"],
+    "url": "https://www.chinatimes.net.cn/article/157374.html",
+    "sources": [
+      { "label": "华夏时报：脑机接口的「半年答卷」", "url": "https://m.chinatimes.net.cn/article/157374.html" }
+    ]
+  },
+  {
+    "slug": "beinao-1",
+    "name": "北脑一号",
+    "vendor": "芯智达",
+    "category": "bci",
+    "status": "research",
+    "form": "植入式（硬膜外）",
+    "summary": "北京脑科学与类脑研究所体系孵化的硬膜外植入式脑机接口，2026 年已完成注册临床入组，计划 2027 年初申报。国内路线整体偏好硬膜外：不刺入脑组织、手术风险更低，代价是信号密度不及皮层穿刺。截至 2026 年 7 月，国内共有博睿康、智冉医疗、阶梯医疗等企业的 4 款产品进入创新医疗器械特别审查通道。",
+    "highlights": [
+      "硬膜外路线，已完成注册临床入组",
+      "计划 2027 年初提交注册申报",
+      "国内 4 款 BCI 产品进入创新通道之一"
+    ],
+    "specs": [
+      { "label": "路线", "value": "硬膜外植入" },
+      { "label": "进度", "value": "注册临床入组完成" },
+      { "label": "申报", "value": "计划 2027 年初" }
+    ],
+    "price": "未公布",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": ["脑机接口", "植入式", "芯智达", "注册临床"],
+    "url": "http://m.hibor.com.cn/wap_detail.aspx?id=189bfc54ec247b13dad608d04fb88079",
+    "sources": [
+      { "label": "东方证券：脑机接口行业专题报告（2026-11）", "url": "http://m.hibor.com.cn/wap_detail.aspx?id=189bfc54ec247b13dad608d04fb88079" }
+    ]
+  },
+  {
+    "slug": "meta-rayban-display",
+    "name": "Ray-Ban Display",
+    "vendor": "Meta",
+    "category": "glasses",
+    "status": "mass",
+    "form": "AI 眼镜（带显示）",
+    "summary": "Meta 把 AI 眼镜从拍摄音频推进到「看得见信息」：右眼镜片内嵌显示，配 EMG 神经腕带做手势输入，可在不掏手机的情况下看消息、导航与实时翻译。全球 AI 眼镜市场仍是 Meta 一家独大——2025 年全球出货 870 万副，Meta 占 85.2%（Omdia 口径）；国内厂商的合围尚未改变这一格局。",
+    "highlights": [
+      "右眼单目显示 + EMG 腕带手势",
+      "全球 AI 眼镜份额 85.2%（2025）",
+      "拍摄、通话、导航与实时翻译一体"
+    ],
+    "specs": [
+      { "label": "形态", "value": "AI 眼镜 + 腕带" },
+      { "label": "显示", "value": "单目镜片内显示" },
+      { "label": "交互", "value": "EMG 手势、语音、触控" }
+    ],
+    "price": "799 美元（2025 年上市价）",
+    "releaseDate": "2025-09",
+    "updated": "2026-12",
+    "tags": ["AI 眼镜", "Meta", "带显示", "腕带交互"],
+    "url": "https://www.meta.com",
+    "sources": [
+      { "label": "界面新闻：中国 AI 眼镜为何还在混战", "url": "https://www.jiemian.com/article/15358460.html" }
+    ]
+  },
+  {
+    "slug": "rokid-glasses-2",
+    "name": "Rokid Glasses 2",
+    "vendor": "Rokid（乐奇）",
+    "category": "glasses",
+    "status": "mass",
+    "form": "AI 眼镜（单绿 LEDoS）",
+    "summary": "Rokid 的工具型主力眼镜，主打提词、翻译、导航等「看一眼就要用」的场景。TrendForce 预估 2026 年 Rokid 以 20 万台出货居中国 AR 眼镜品牌首位（约 20% 份额），Glasses 2 预计 2027 年在海内外放量；全彩 LEDoS 旗舰 Rokid Color 计划 2027 年二季度出货。2026 年 9 月微信支付智能眼镜 SDK 上线，Rokid 是首款完成适配的产品。",
+    "highlights": [
+      "中国 AR 眼镜出货第一（2026 预估 20 万台）",
+      "微信支付眼镜 SDK 首款适配",
+      "全彩 LEDoS 旗舰 2027Q2 出货"
+    ],
+    "specs": [
+      { "label": "显示", "value": "单绿 LEDoS + 光波导" },
+      { "label": "2026 出货", "value": "约 20 万台（TrendForce 预估）" },
+      { "label": "旗舰规划", "value": "Rokid Color 全彩，2027Q2" }
+    ],
+    "price": "未公布（上一代约 2,500 元级）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": ["AI 眼镜", "Rokid", "提词翻译", "LEDoS"],
+    "url": "https://www.rokid.com",
+    "sources": [
+      { "label": "TrendForce：2026 中国 AR 眼镜出货", "url": "https://cj.sina.com.cn/articles/view/5835524730/15bd30a7a02002dr0k" },
+      { "label": "界面新闻：中国 AI 眼镜市场格局", "url": "https://www.jiemian.com/article/15358460.html" }
+    ]
+  },
+  {
+    "slug": "rayneo-io-plus",
+    "name": "雷鸟 iO+ / GT Max",
+    "vendor": "雷鸟创新（RayNeo）",
+    "category": "glasses",
+    "status": "mass",
+    "form": "AI 眼镜（双技术路线）",
+    "summary": "雷鸟走双线：GT Max 用 OLEDoS 主打观影大屏，iO / iO+ 用 LEDoS 做轻量信息提示，iO+ 已上全彩 LEDoS。CINNO 数据显示 2026 年三季度国内消费级 AI/AR 设备市场雷鸟以 34% 份额排第一；TrendForce 预估全年出货 19 万台、居中国品牌第二。公司称双 11 登顶京东智能眼镜与 XR 设备两大品牌榜。",
+    "highlights": [
+      "国内消费级 AI/AR 份额 34%（2026Q3）",
+      "OLEDoS 观影 + LEDoS 提示双线",
+      "全彩 LEDoS 已上 iO+"
+    ],
+    "specs": [
+      { "label": "技术", "value": "OLEDoS（GT Max）/ LEDoS（iO+）" },
+      { "label": "2026 出货", "value": "约 19 万台（TrendForce 预估）" },
+      { "label": "国内份额", "value": "34%（CINNO 2026Q3）" }
+    ],
+    "price": "按机型分档（数千元级）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": ["AI 眼镜", "雷鸟", "全彩 LEDoS", "观影"],
+    "url": "https://www.rayneo.com",
+    "sources": [
+      { "label": "TrendForce：2026 中国 AR 眼镜出货", "url": "https://cj.sina.com.cn/articles/view/5835524730/15bd30a7a02002dr0k" },
+      { "label": "界面新闻：中国 AI 眼镜市场格局", "url": "https://www.jiemian.com/article/15358460.html" }
+    ]
+  },
+  {
+    "slug": "xreal-aura",
+    "name": "XREAL AURA",
+    "vendor": "XREAL",
+    "category": "glasses",
+    "status": "mass",
+    "form": "AR 眼镜（Android XR）",
+    "summary": "2026 年 10 月与谷歌联合发布，搭载 Android XR 系统与 Gemini：XREAL 负责光学显示与硬件设计，谷歌提供系统与应用生态，定位高端观影与大屏办公。TrendForce 预估 2026 年出货 17 万台、居中国品牌第三。接入统一系统能省下自研平台成本，但也意味着要在同一操作系统上与更多厂商正面竞争。",
+    "highlights": [
+      "Android XR + Gemini，谷歌生态",
+      "XREAL 负责光学与硬件设计",
+      "2026 出货约 17 万台（预估）"
+    ],
+    "specs": [
+      { "label": "系统", "value": "Android XR" },
+      { "label": "AI", "value": "Gemini" },
+      { "label": "2026 出货", "value": "约 17 万台（TrendForce 预估）" }
+    ],
+    "price": "未公布（高端档）",
+    "releaseDate": "2026-10",
+    "updated": "2026-12",
+    "tags": ["AR 眼镜", "XREAL", "Android XR", "大屏观影"],
+    "url": "https://www.xreal.com",
+    "sources": [
+      { "label": "TrendForce：2026 中国 AR 眼镜出货", "url": "https://cj.sina.com.cn/articles/view/5835524730/15bd30a7a02002dr0k" },
+      { "label": "界面新闻：XREAL 与谷歌合作", "url": "https://www.jiemian.com/article/15358460.html" }
+    ]
+  },
+  {
+    "slug": "quark-ai-glasses",
+    "name": "千问 AI 眼镜 N1 / 夸克 S1",
+    "vendor": "阿里巴巴",
+    "category": "glasses",
+    "status": "mass",
+    "form": "AI 眼镜（带显示）",
+    "summary": "阿里在 2026 年下半年发布的千问 AI 眼镜 N1 系列，在拍摄与 AI 交互之外加入眼动控制与虹膜支付，把「看—说—付」串成一条链路；夸克 AI 眼镜 S1 则是双 11 的走量机型。Omdia 数据显示 2026 年上半年阿里以 17.4% 份额居中国 AI 眼镜市场第一，但前三名合计不到一半，格局仍分散。",
+    "highlights": [
+      "眼动控制 + 虹膜支付",
+      "2026H1 中国份额 17.4%，排名第一",
+      "夸克 S1 为双 11 走量机型"
+    ],
+    "specs": [
+      { "label": "交互", "value": "眼动控制、语音、触控、虹膜支付" },
+      { "label": "国内份额", "value": "17.4%（Omdia 2026H1）" },
+      { "label": "生态", "value": "千问大模型 + 支付宝" }
+    ],
+    "price": "未公布（S1 为千元级档位）",
+    "releaseDate": "2026-09",
+    "updated": "2026-12",
+    "tags": ["AI 眼镜", "阿里", "眼动控制", "虹膜支付"],
+    "url": "https://www.alibaba.com",
+    "sources": [
+      { "label": "界面新闻：中国 AI 眼镜市场格局", "url": "https://www.jiemian.com/article/15358460.html" }
+    ]
+  },
+  {
+    "slug": "dji-mini-5-pro",
+    "name": "DJI Mini 5 Pro",
+    "vendor": "大疆",
+    "category": "drone",
+    "status": "mass",
+    "form": "折叠航拍无人机",
+    "summary": "249 克级里第一次塞进 1 英寸 5000 万像素 CMOS：f/1.8 大光圈、4K/60fps HDR 与 4K/120fps 慢动作，云台支持 225° 横滚实现无损竖拍。机身正面加了前视激光雷达，配合全向视觉做夜景级主动避障；O4+ 图传最远 20 公里，内置 42GB 存储，标准电池 36 分钟、长续航电池 52 分钟。国内售价 4,788 元起。",
+    "highlights": [
+      "249 g 机身 + 1 英寸 5000 万像素",
+      "前视激光雷达，夜景级全向避障",
+      "4K/120fps、225° 云台无损竖拍"
+    ],
+    "specs": [
+      { "label": "重量", "value": "约 249 g" },
+      { "label": "影像", "value": "1 英寸 CMOS、5000 万像素" },
+      { "label": "视频", "value": "4K/60fps HDR、4K/120fps 慢动作" },
+      { "label": "续航", "value": "36 分钟（长续航电池 52 分钟）" },
+      { "label": "图传", "value": "O4+，最远 20 公里" }
+    ],
+    "price": "4,788 元起（畅飞套装 5,799 元）",
+    "releaseDate": "2025-09",
+    "updated": "2026-12",
+    "tags": ["无人机", "大疆", "航拍", "249 克"],
+    "url": "https://store.dji.com/cn/product/dji-mini-5-pro",
+    "sources": [
+      { "label": "DJI 商城：Mini 5 Pro", "url": "https://store.dji.com/cn/product/dji-mini-5-pro" },
+      { "label": "Daily Review：2026 无人机选购对比", "url": "https://dailyreview.com.au/electronics/drones/" }
+    ]
+  },
+  {
+    "slug": "dji-mavic-4-pro",
+    "name": "DJI Mavic 4 Pro",
+    "vendor": "大疆",
+    "category": "drone",
+    "status": "mass",
+    "form": "旗舰航拍无人机",
+    "summary": "大疆的影像旗舰：4/3 CMOS 一亿像素哈苏主摄，配 70 mm 与 168 mm 双长焦，三摄共用 360° 旋转万象云台，可 6K/60fps HDR 录制，0.1 Lux 照度下仍能做全向主动避障，最长飞行 51 分钟。国内 13,888 元起，512GB 创作者套装约 23,988 元，是旅拍与商业航拍的主力机型。",
+    "highlights": [
+      "4/3 CMOS 一亿像素哈苏 + 双长焦",
+      "360° 万象云台，6K/60fps HDR",
+      "51 分钟续航，0.1 Lux 夜景避障"
+    ],
+    "specs": [
+      { "label": "主摄", "value": "4/3 CMOS，1 亿像素哈苏" },
+      { "label": "长焦", "value": "70 mm + 168 mm 双长焦" },
+      { "label": "视频", "value": "6K/60fps HDR" },
+      { "label": "续航", "value": "最长 51 分钟" },
+      { "label": "起飞重量", "value": "约 1,063 g" }
+    ],
+    "price": "13,888 元起",
+    "releaseDate": "2025-05",
+    "updated": "2026-12",
+    "tags": ["无人机", "大疆", "旗舰", "哈苏"],
+    "url": "https://store.dji.com/cn",
+    "sources": [
+      { "label": "DJI 商城：Mavic 4 Pro", "url": "https://store.dji.com/cn" },
+      { "label": "Daily Review：2026 无人机选购对比", "url": "https://dailyreview.com.au/electronics/drones/" }
+    ]
+  },
+  {
+    "slug": "dji-neo-2",
+    "name": "DJI Neo 2",
+    "vendor": "大疆",
+    "category": "drone",
+    "status": "mass",
+    "form": "掌上自拍无人机",
+    "summary": "151 克的掌上机型，不用遥控器也能起飞，靠机身按键与 App 完成跟随、环绕与一键短片，主打「会飞的跟拍摄影师」。1/2 英寸 1200 万像素传感器，最高 4K/60fps，全向视觉加前视激光雷达做避障，单次飞行约 19 分钟，国内 1,999 元起，是入门与旅拍最低门槛的一档。",
+    "highlights": [
+      "151 克，免遥控器直接起飞",
+      "全向视觉 + 前视激光避障",
+      "1,999 元起，入门门槛最低"
+    ],
+    "specs": [
+      { "label": "重量", "value": "约 151 g" },
+      { "label": "影像", "value": "1/2 英寸 1200 万像素" },
+      { "label": "视频", "value": "最高 4K/60fps" },
+      { "label": "续航", "value": "约 19 分钟" }
+    ],
+    "price": "1,999 元起",
+    "releaseDate": "2026-09",
+    "updated": "2026-12",
+    "tags": ["无人机", "大疆", "自拍", "轻量"],
+    "url": "https://store.dji.com/cn",
+    "sources": [
+      { "label": "DJI 商城", "url": "https://store.dji.com/cn" },
+      { "label": "Daily Review：2026 无人机选购对比", "url": "https://dailyreview.com.au/electronics/drones/" }
+    ]
+  },
+  {
+    "slug": "vigx-pi6",
+    "name": "π6 系列",
+    "vendor": "VIGX 肯綮",
+    "category": "exoskeleton",
+    "status": "mass",
+    "form": "消费级髋部外骨骼",
+    "summary": "2026 年 10 月 23 日发布的「随身派」外骨骼：主机 1.2 kg、整机约 2.1 kg，主机折叠后 27×9×9 cm 可塞进背包，柔性腰带可独立穿着、约 3 秒脱卸。Pro 版用 dToF 雷达加全高清摄像头和 4 核 1.5GHz AI 处理器，能识别 9 种地形、6 种动作并提前切换助力策略；电池 47.7 Wh，续航 10–20 公里，同时可当 10W 应急电源。π6 / Plus / Pro 分别 6,899 / 7,699 / 8,899 元。",
+    "highlights": [
+      "主机 1.2 kg，分体式可拆卸",
+      "dToF + 摄像头做地形预判",
+      "6,899 元起，续航 10–20 公里"
+    ],
+    "specs": [
+      { "label": "主机重量", "value": "1.2 kg（整机约 2.1 kg）" },
+      { "label": "感知", "value": "IMU / dToF 雷达 / 全高清摄像头（分档）" },
+      { "label": "额定扭矩", "value": "10 / 12 / 14 N·m（按型号）" },
+      { "label": "续航", "value": "10–20 公里" },
+      { "label": "售价", "value": "6,899 / 7,699 / 8,899 元" }
+    ],
+    "price": "6,899 元起",
+    "releaseDate": "2026-10",
+    "updated": "2026-12",
+    "tags": ["外骨骼", "助行", "消费级", "肯綮"],
+    "url": "https://www.vigx.cn",
+    "sources": [
+      { "label": "中国日报：口袋级 AI 外骨骼 π6 发布", "url": "https://sz.chinadaily.com.cn/a/202610/31/WS6ae56d52e4b09a165c792b9d.html" },
+      { "label": "VIGX 肯綮 π6 产品解读", "url": "http://m.toutiao.com/group/7707606262619439658/" }
+    ]
+  },
+  {
+    "slug": "hypershell-halo",
+    "name": "Hypershell X / Halo",
+    "vendor": "极壳科技",
+    "category": "exoskeleton",
+    "status": "mass",
+    "form": "户外助力外骨骼",
+    "summary": "极壳把外骨骼做成户外装备：X 系列整机约 2 kg、800 W 输出、17.5 公里续航，X Carbon 减到 1.8 kg，X Ultra 续航 30 公里；2026 年国内有源产品售价覆盖 6,999–13,999 元，Halo 创始版定价 15,999 元、限量 200 台，打法接近高端相机。2025 年 12 月用户数超 3 万，线下体验触点近 200 个。",
+    "highlights": [
+      "1.8–2 kg 机身，800–1,000 W 输出",
+      "Halo 创始版 15,999 元限量 200 台",
+      "2025 年底用户超 3 万"
+    ],
+    "specs": [
+      { "label": "重量", "value": "1.8–2 kg" },
+      { "label": "功率", "value": "800–1,000 W" },
+      { "label": "续航", "value": "17.5–30 公里" },
+      { "label": "价格", "value": "6,999–13,999 元；Halo 创始版 15,999 元" }
+    ],
+    "price": "6,999 元起",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": ["外骨骼", "户外", "极壳", "消费级"],
+    "url": "https://www.hypershell.com",
+    "sources": [
+      { "label": "36 氪：消费级外骨骼如何跨过第一个市场", "url": "https://36kr.com/p/3984390275717000" },
+      { "label": "外骨骼产业与公司数据研究（2026-10）", "url": "https://www.adlegacy.cn/adl-update-1022/adl-exoskeleton-research-20261016.pdf" }
+    ]
+  },
+  {
+    "slug": "chengtian-easygo",
+    "name": "EasyGo / GoGo-H Pro",
+    "vendor": "程天科技",
+    "category": "exoskeleton",
+    "status": "mass",
+    "form": "无源 / 有源助行外骨骼",
+    "summary": "从医疗康复走向消费的代表厂商：无源 EasyGo 售价 2,599 元，上线后 15 秒售罄，把外骨骼价格拉到两千元档；有源 GoGo-H Pro 整机 2.2 kg、单电池 18 公里。公司靠五年拿到医疗器械注册证，产品进入全国上千家医疗机构、累计服务超 92 万人次，景区租赁与适老化改造是当前主要增量渠道。",
+    "highlights": [
+      "无源款 2,599 元，15 秒售罄",
+      "GoGo-H Pro 2.2 kg、18 公里续航",
+      "上千家医疗机构、累计 92 万人次"
+    ],
+    "specs": [
+      { "label": "产品线", "value": "无源 EasyGo / 有源 GoGo-H Pro" },
+      { "label": "重量", "value": "2.2 kg（GoGo-H Pro）" },
+      { "label": "续航", "value": "18 公里（单电池）" },
+      { "label": "价格", "value": "2,599 元起" }
+    ],
+    "price": "2,599 元起",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": ["外骨骼", "康复", "程天科技", "低价"],
+    "url": "https://www.roboct.com",
+    "sources": [
+      { "label": "36 氪：消费级外骨骼如何跨过第一个市场", "url": "https://36kr.com/p/3984390275717000" },
+      { "label": "外骨骼产业与公司数据研究（2026-10）", "url": "https://www.adlegacy.cn/adl-update-1022/adl-exoskeleton-research-20261016.pdf" }
+    ]
+  }
+]

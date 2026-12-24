@@ -251,6 +251,52 @@ export interface Skill {
   verifiedAt: string;
 }
 
+export type HardwareCategory =
+  | "humanoid"
+  | "quadruped"
+  | "robotaxi"
+  | "bci"
+  | "glasses"
+  | "drone"
+  | "exoskeleton";
+
+/** 进度口径：能买到 / 已进产线 / 已开订 / 还在临床 */
+export type HardwareStatus = "mass" | "pilot" | "preorder" | "research";
+
+export interface HardwareSpec {
+  label: string;
+  value: string;
+}
+
+export interface HardwareSource {
+  label: string;
+  url: string;
+}
+
+export interface Hardware {
+  slug: string;
+  name: string;
+  vendor: string;
+  category: HardwareCategory;
+  status: HardwareStatus;
+  /** 形态，如「双足全尺寸」「四足消费级」「植入式（硬膜外）」 */
+  form: string;
+  /** 一两段能看懂的介绍：它是什么、现在到哪一步了 */
+  summary: string;
+  highlights: string[];
+  specs: HardwareSpec[];
+  /** 价格原样记录，未公开就写未公开，不折算 */
+  price: string | null;
+  /** 首发或首个关键节点；不确定时为 null，页面不猜 */
+  releaseDate: string | null;
+  /** 最近核对月份 */
+  updated: string;
+  tags: string[];
+  url: string;
+  /** 关键数据的出处，详情页逐条列出 */
+  sources?: HardwareSource[];
+}
+
 export interface Resource {
   id: string;
   title: string;

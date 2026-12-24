@@ -1,0 +1,69 @@
+import Link from "next/link";
+import type { Hardware } from "@/lib/types";
+import {
+  hardwareCategoryLabels,
+  hardwareStatusLabels,
+} from "@/data/hardware";
+import { Badge } from "@/components/ui/badge";
+import { Tag } from "@/components/model-card";
+
+/** 状态徽章的配色：能买到的最好认，临床阶段的最需要区分 */
+const statusVariant: Record<
+  Hardware["status"],
+  "open" | "brand" | "closed" | "brand2"
+> = {
+  mass: "open",
+  pilot: "brand",
+  preorder: "closed",
+  research: "brand2",
+};
+
+export function HardwareStatusBadge({ status }: { status: Hardware["status"] }) {
+  return (
+    <Badge variant={statusVariant[status]}>{hardwareStatusLabels[status]}</Badge>
+  );
+}
+
+export function HardwareCard({ item }: { item: Hardware }) {
+  return (
+    <Link
+      href={`/hardware/${item.slug}`}
+      className="card-hover flex h-full flex-col rounded-xl border border-line bg-panel p-4"
+    >
+      <div className="flex items-start justify-between gap-2">
+        <div className="min-w-0">
+          <div className="truncate text-body font-semibold tracking-tight">
+            {item.name}
+          </div>
+          <div className="mt-0.5 truncate text-label text-muted">
+            {item.vendor} · {hardwareCategoryLabels[item.category]}
+          </div>
+        </div>
+        <HardwareStatusBadge status={item.status} />
+      </div>
+
+      <p className="mt-3 line-clamp-2 text-note leading-relaxed text-muted">
+        {item.summary}
+      </p>
+
+      <div className="mt-3 grid grid-cols-2 gap-2 border-t border-line/70 pt-3 text-label">
+        <div className="min-w-0">
+          <div className="text-dim">参考价</div>
+          <div className="mt-0.5 truncate text-fg/90" title={item.price ?? "未公布"}>
+            {item.price ?? "未公布"}
+          </div>
+        </div>
+        <div>
+          <div className="text-dim">核对</div>
+          <div className="mt-0.5 font-mono text-fg/90">{item.updated}</div>
+        </div>
+      </div>
+
+      <div className="mt-3 flex flex-wrap gap-1.5">
+        {item.tags.slice(0, 3).map((t) => (
+          <Tag key={t}>{t}</Tag>
+        ))}
+      </div>
+    </Link>
+  );
+}

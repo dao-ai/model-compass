@@ -17,6 +17,7 @@ import { cn } from "@/lib/utils";
 const links = [
   { href: "/models", label: "模型库" },
   { href: "/agents", label: "Agent 库" },
+  { href: "/hardware", label: "智能硬件" },
   { href: "/mcp", label: "MCP 服务" },
   { href: "/skills", label: "Skills" },
   { href: "/news", label: "资讯" },
@@ -38,7 +39,8 @@ export function MobileNav() {
   }, [pathname]);
 
   return (
-    <div className="md:hidden">
+    // 导航加到 8 项后 md 宽度放不下，抽屉的断点与 SiteNav 的 lg 对齐
+    <div className="lg:hidden">
       <Sheet open={open} onOpenChange={setOpen}>
         <SheetTrigger asChild>
           <Button

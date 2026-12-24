@@ -13,6 +13,7 @@ import {
 const links = [
   { href: "/models", label: "模型库" },
   { href: "/agents", label: "Agent 库" },
+  { href: "/hardware", label: "智能硬件" },
   { href: "/mcp", label: "MCP 服务" },
   { href: "/skills", label: "Skills" },
   { href: "/news", label: "资讯" },
@@ -23,7 +24,7 @@ const links = [
 export function SiteNav() {
   return (
     <header className="sticky top-0 z-50 border-b border-line/80 bg-ink/80 backdrop-blur-xl">
-      <div className="page-shell flex h-16 items-center gap-8">
+      <div className="page-shell flex h-16 items-center gap-6">
         <Link href="/" className="flex items-center gap-2.5">
           <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-brand to-brand-2 text-ink">
             <Sparkles className="h-4 w-4" strokeWidth={2.4} />
@@ -36,12 +37,12 @@ export function SiteNav() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-1 md:flex">
+        <nav className="hidden items-center gap-0.5 lg:flex">
           {links.map((l) => (
             <Link
               key={l.href}
               href={l.href}
-              className="rounded-md px-3 py-1.5 text-note text-muted transition hover:bg-panel-2 hover:text-fg"
+              className="rounded-md px-2.5 py-1.5 text-note text-muted transition hover:bg-panel-2 hover:text-fg"
             >
               {l.label}
             </Link>
@@ -53,7 +54,8 @@ export function SiteNav() {
             href="/models"
             className={cn(
               buttonVariants({ variant: "outline", size: "default" }),
-              "hidden px-3 sm:inline-flex",
+              // 导航加到 8 项后，lg 宽度只剩给链接的余量，这颗按钮从 xl 起才显示
+              "hidden px-3 xl:inline-flex",
             )}
           >
             搜索模型

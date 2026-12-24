@@ -1,0 +1,49 @@
+import type { Hardware } from "@/lib/types";
+
+/** 种子数据（data/hardware.json 是唯一真源） */
+import raw from "./hardware.json";
+
+/**
+ * 这批智能硬件资料的统一核对月份。
+ * 硬件不像模型有「版本号」，价格与进度以核对月份的公开信息为准，
+ * 列表页、详情页与 sitemap 的 lastModified 共用这个值。
+ */
+export const hardwareVerifiedAt = "2026-12";
+
+export const hardware = raw as unknown as Hardware[];
+
+export const hardwareCategoryLabels: Record<Hardware["category"], string> = {
+  humanoid: "人形机器人",
+  quadruped: "四足机器狗",
+  robotaxi: "自动驾驶",
+  bci: "脑机接口",
+  glasses: "AI / AR 眼镜",
+  drone: "无人机",
+  exoskeleton: "外骨骼",
+};
+
+/** 分类的一句话说明，列表页与首页共用，避免读者对着分类名猜 */
+export const hardwareCategoryNotes: Record<Hardware["category"], string> = {
+  humanoid: "双足或轮式的人形本体，看自由度、负载与交付量",
+  quadruped: "机器狗，从万元级玩具到工业巡检的工作机",
+  robotaxi: "无人驾驶出租车与载人无人车，看城市、车队与里程",
+  bci: "脑机接口，区分植入式与非植入式、临床还是已上市",
+  glasses: "AI / AR 眼镜，看显示方案与能不能天天戴",
+  drone: "航拍与行业无人机，看重量、影像与避障",
+  exoskeleton: "外骨骼，看助力方式、重量与按次还是买断",
+};
+
+export const hardwareCategoryOptions = Object.entries(hardwareCategoryLabels).map(
+  ([value, label]) => ({ value: value as Hardware["category"], label }),
+);
+
+export const hardwareStatusLabels: Record<Hardware["status"], string> = {
+  mass: "量产在售",
+  pilot: "试点 / 小批量",
+  preorder: "发布待交付",
+  research: "临床 / 研究",
+};
+
+export const hardwareStatusOptions = Object.entries(hardwareStatusLabels).map(
+  ([value, label]) => ({ value: value as Hardware["status"], label }),
+);

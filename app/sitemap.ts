@@ -1,20 +1,28 @@
 import type { MetadataRoute } from "next";
-import { getAgents, getMcpServers, getModels, getSkills } from "@/lib/store";
+import {
+  getAgents,
+  getHardware,
+  getMcpServers,
+  getModels,
+  getSkills,
+} from "@/lib/store";
 import { SITE_URL } from "@/lib/site";
 import { agentsVerifiedAt } from "@/data/agents";
 import { mcpVerifiedAt } from "@/data/mcp";
 import { skillsVerifiedAt } from "@/data/skills";
+import { hardwareVerifiedAt } from "@/data/hardware";
 
 // 静态导出要求：Metadata Route 必须显式声明为 force-static
 export const dynamic = "force-static";
 
-/** 静态 sitemap：主导航页 + 全部模型/Agent 详情页（构建时生成） */
+/** 静态 sitemap：主导航页 + 全部模型/Agent/硬件详情页（构建时生成） */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [models, agents, mcp, skills] = await Promise.all([
+  const [models, agents, mcp, skills, hardware] = await Promise.all([
     getModels(),
     getAgents(),
     getMcpServers(),
     getSkills(),
+    getHardware(),
   ]);
   const lastModified = new Date();
 
@@ -22,6 +30,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "", changeFrequency: "daily" as const, priority: 1 },
     { path: "/models", changeFrequency: "daily" as const, priority: 0.9 },
     { path: "/agents", changeFrequency: "weekly" as const, priority: 0.8 },
+    { path: "/hardware", changeFrequency: "weekly" as const, priority: 0.8 },
     { path: "/mcp", changeFrequency: "weekly" as const, priority: 0.8 },
     { path: "/mcp/guide", changeFrequency: "monthly" as const, priority: 0.6 },
     { path: "/skills", changeFrequency: "weekly" as const, priority: 0.8 },
@@ -66,5 +75,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...modelRoutes, ...agentRoutes, ...mcpRoutes, ...skillRoutes];
+  // 硬件与 Agent 同为「在售/在研」的实物或服务，同样用整批核对月份做 lastModified
+  const hardwareRoutes = hardware.map((h) => ({
+    url: `${SITE_URL}/hardware/${h.slug}/`,
+    lastModified: new Date(`${hardwareVerifiedAt}-01`),
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
+  return [
+    ...staticRoutes,
+    ...modelRoutes,
+    ...agentRoutes,
+    ...hardwareRoutes,
+    ...mcpRoutes,
+    ...skillRoutes,
+  ];
 }

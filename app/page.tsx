@@ -1,11 +1,23 @@
 import Link from "next/link";
-import { ArrowRight, Search, Layers, Bot, Plug, Puzzle, Newspaper, LineChart } from "lucide-react";
+import {
+  ArrowRight,
+  Search,
+  Layers,
+  Bot,
+  Plug,
+  Puzzle,
+  Newspaper,
+  LineChart,
+  Cpu,
+} from "lucide-react";
 import { agentsVerifiedAt, kindLabels, kindOptions } from "@/data/agents";
+import { hardwareVerifiedAt } from "@/data/hardware";
 import { getBalancedNews, getNewsStats, newsCategoryLabels } from "@/lib/news";
-import { getAgents, getModels } from "@/lib/store";
-import type { AgentProduct, Model } from "@/lib/types";
+import { getAgents, getHardware, getModels } from "@/lib/store";
+import type { AgentProduct, Hardware, Model } from "@/lib/types";
 import { ModelCard } from "@/components/model-card";
 import { AgentCard } from "@/components/agent-card";
+import { HardwareCard } from "@/components/hardware-card";
 import { ModelTimelineChart } from "@/components/model-timeline-chart";
 
 const entries = [
@@ -14,6 +26,7 @@ const entries = [
   { href: "/models?type=image", icon: Layers, title: "图像生成", desc: "文生图 / 编辑" },
   { href: "/models?type=video", icon: Layers, title: "视频生成", desc: "短片与多镜头" },
   { href: "/agents", icon: Bot, title: "Agent 产品", desc: "四级形态 / 场景筛选" },
+  { href: "/hardware", icon: Cpu, title: "智能硬件", desc: "机器人 / 无人车 / BCI" },
   { href: "/mcp", icon: Plug, title: "MCP 服务", desc: "照着装就能用" },
   { href: "/skills", icon: Puzzle, title: "热门 Skills", desc: "给 AI 装做事流程" },
   { href: "/news", icon: Newspaper, title: "资讯动态", desc: "发布与行业变化" },
@@ -35,15 +48,26 @@ const FEATURED_MODEL_TYPES = [
   "embedding",
 ] as const;
 const FEATURED_AGENT_KINDS = ["agent", "platform", "framework", "tool"] as const;
+// 硬件按「最容易被问到」的四类各取一个最新节点代表：人形、机器狗、无人车、脑机接口
+const FEATURED_HARDWARE_CATEGORIES: Hardware["category"][] = [
+  "humanoid",
+  "quadruped",
+  "robotaxi",
+  "bci",
+];
 const byModelFreshness = (a: Model, b: Model) =>
   String(b.updated).localeCompare(String(a.updated)) ||
   String(b.releaseDate).localeCompare(String(a.releaseDate));
 const byAgentFreshness = (a: AgentProduct, b: AgentProduct) =>
   String(b.releaseDate).localeCompare(String(a.releaseDate));
+const byHardwareFreshness = (a: Hardware, b: Hardware) =>
+  (b.releaseDate ?? "").localeCompare(a.releaseDate ?? "") ||
+  a.name.localeCompare(b.name, "zh-CN");
 
 export default async function HomePage() {
   const models = await getModels();
   const agents = await getAgents();
+  const hardware = await getHardware();
   const newsStats = await getNewsStats();
   const featured = FEATURED_MODEL_TYPES.flatMap((type) => {
     const hit = models.filter((m) => m.type === type).sort(byModelFreshness)[0];
@@ -59,6 +83,12 @@ export default async function HomePage() {
         (a) => a.releaseDate === newest && !usedCategories.has(a.category),
       ) ?? candidates[0];
     if (hit) usedCategories.add(hit.category);
+    return hit ? [hit] : [];
+  });
+  const featuredHardware = FEATURED_HARDWARE_CATEGORIES.flatMap((category) => {
+    const hit = hardware
+      .filter((h) => h.category === category)
+      .sort(byHardwareFreshness)[0];
     return hit ? [hit] : [];
   });
   const latestNews = (await getBalancedNews()).slice(0, 4);
@@ -80,7 +110,8 @@ export default async function HomePage() {
         <div className="relative page-shell pb-14 pt-16 md:pt-24">
           <div className="fade-up inline-flex items-center gap-2 rounded-full border border-line bg-panel/60 px-3 py-1 text-label text-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-brand" />
-            已收录 {models.length} 个模型 · {agents.length} 个 Agent 产品 · {vendorCounts.size} 个厂商
+            已收录 {models.length} 个模型 · {agents.length} 个 Agent 产品 ·{" "}
+            {hardware.length} 款智能硬件 · {vendorCounts.size} 个厂商
           </div>
 
           <h1 className="fade-up mt-6 max-w-4xl text-balance text-display font-semibold leading-[1.15] tracking-tight md:text-hero">
@@ -144,7 +175,7 @@ export default async function HomePage() {
           </div>
 
           {/* 分类入口 */}
-          <div className="fade-up mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <div className="fade-up mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3">
             {entries.map((e) => (
               <Link
                 key={e.title}
@@ -199,6 +230,21 @@ export default async function HomePage() {
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {featuredAgents.map((a) => (
             <AgentCard key={a.slug} agent={a} />
+          ))}
+        </div>
+      </section>
+
+      {/* 智能硬件 */}
+      <section className="page-shell mt-16">
+        <SectionHead
+          title="智能硬件"
+          desc="人形机器人、机器狗、无人驾驶、脑机接口各取一个最新节点代表；另有 AI 眼镜、无人机与外骨骼"
+          href="/hardware"
+          linkText="全部硬件"
+        />
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {featuredHardware.map((h) => (
+            <HardwareCard key={h.slug} item={h} />
           ))}
         </div>
       </section>
@@ -263,7 +309,7 @@ export default async function HomePage() {
       <section id="data-note" className="page-shell mt-16">
         <div className="rounded-xl border border-line/70 bg-panel/40 p-5 text-note leading-relaxed text-muted">
           <span className="font-medium text-fg">数据说明：</span>
-          {`模型参数与价格按厂商公开资料人工整理，统一折算为每百万 tokens；Agent 产品资料核对至 ${agentsVerifiedAt}；资讯由 ${newsStats.totalSources} 个源每天定时采集，`}
+          {`模型参数与价格按厂商公开资料人工整理，统一折算为每百万 tokens；Agent 产品资料核对至 ${agentsVerifiedAt}；智能硬件价格与产能多为厂商口径，核对至 ${hardwareVerifiedAt}；资讯由 ${newsStats.totalSources} 个源每天定时采集，`}
           <Link
             href="/sources"
             className="text-brand underline decoration-brand/40 underline-offset-2 hover:text-brand/80"
