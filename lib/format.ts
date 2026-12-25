@@ -31,3 +31,15 @@ export function nodeMonth(value: string | null | undefined): string {
   if (!m) return "";
   return `${m[1]}-${m[2] ?? "01"}`;
 }
+
+/**
+ * 节点是否晚于「资料核对至」的月份，即尚未发生的计划节点（如 Atlas 的 2028 部署）。
+ * 以核对月份作基准而不是当前时间，静态导出与客户端渲染取同一口径，避免水合差异。
+ */
+export function isPlannedNode(
+  value: string | null | undefined,
+  asOf: string,
+): boolean {
+  const key = nodeMonth(value);
+  return key !== "" && key > asOf;
+}

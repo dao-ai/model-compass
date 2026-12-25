@@ -19,7 +19,7 @@ import { ModelCard } from "@/components/model-card";
 import { AgentCard } from "@/components/agent-card";
 import { HardwareCard } from "@/components/hardware-card";
 import { ModelTimelineChart } from "@/components/model-timeline-chart";
-import { nodeMonth } from "@/lib/format";
+import { isPlannedNode, nodeMonth } from "@/lib/format";
 
 const entries = [
   { href: "/models?type=llm", icon: Layers, title: "语言模型", desc: "对话、推理、代码" },
@@ -61,9 +61,15 @@ const byModelFreshness = (a: Model, b: Model) =>
   String(b.releaseDate).localeCompare(String(a.releaseDate));
 const byAgentFreshness = (a: AgentProduct, b: AgentProduct) =>
   String(b.releaseDate).localeCompare(String(a.releaseDate));
-const byHardwareFreshness = (a: Hardware, b: Hardware) =>
-  nodeMonth(b.releaseDate).localeCompare(nodeMonth(a.releaseDate)) ||
-  a.name.localeCompare(b.name, "zh-CN");
+const byHardwareFreshness = (a: Hardware, b: Hardware) => {
+  const pa = isPlannedNode(a.releaseDate, hardwareVerifiedAt);
+  const pb = isPlannedNode(b.releaseDate, hardwareVerifiedAt);
+  if (pa !== pb) return pa ? 1 : -1;
+  return (
+    nodeMonth(b.releaseDate).localeCompare(nodeMonth(a.releaseDate)) ||
+    a.name.localeCompare(b.name, "zh-CN")
+  );
+};
 
 export default async function HomePage() {
   const models = await getModels();

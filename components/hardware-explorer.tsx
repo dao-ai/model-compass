@@ -9,9 +9,10 @@ import {
   hardwareCategoryOptions,
   hardwareStatusLabels,
   hardwareStatusOptions,
+  hardwareVerifiedAt,
 } from "@/data/hardware";
 import { createSearcher } from "@/lib/search";
-import { nodeMonth } from "@/lib/format";
+import { isPlannedNode, nodeMonth } from "@/lib/format";
 import { HardwareCard } from "@/components/hardware-card";
 import { DEFAULT_PAGE_SIZE, PaginationNav } from "@/components/pagination-nav";
 import { Button } from "@/components/ui/button";
@@ -149,13 +150,17 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
     });
     let out = search(q, filtered);
 
-    // 默认「最新节点」：字段可能带说明文字，用 nodeMonth 归一成 YYYY-MM 再倒序
+    // 默认「最新节点」：已发生的按新到旧在前，尚未发生的计划节点沉到末尾
     if (sort === "new") {
-      out = [...out].sort(
-        (a, b) =>
+      out = [...out].sort((a, b) => {
+        const pa = isPlannedNode(a.releaseDate, hardwareVerifiedAt);
+        const pb = isPlannedNode(b.releaseDate, hardwareVerifiedAt);
+        if (pa !== pb) return pa ? 1 : -1;
+        return (
           nodeMonth(b.releaseDate).localeCompare(nodeMonth(a.releaseDate)) ||
-          a.name.localeCompare(b.name, "zh-CN"),
-      );
+          a.name.localeCompare(b.name, "zh-CN")
+        );
+      });
     } else if (sort === "name") {
       out = [...out].sort((a, b) => a.name.localeCompare(b.name, "zh-CN"));
     }

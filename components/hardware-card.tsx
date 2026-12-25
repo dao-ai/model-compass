@@ -4,10 +4,11 @@ import type { Hardware } from "@/lib/types";
 import {
   hardwareCategoryLabels,
   hardwareStatusLabels,
+  hardwareVerifiedAt,
 } from "@/data/hardware";
 import { Badge } from "@/components/ui/badge";
 import { Tag } from "@/components/model-card";
-import { nodeMonth } from "@/lib/format";
+import { isPlannedNode, nodeMonth } from "@/lib/format";
 
 /** 状态徽章的配色：能买到的最好认，临床阶段的最需要区分 */
 const statusVariant: Record<
@@ -75,10 +76,17 @@ export function HardwareCard({ item }: { item: Hardware }) {
         <div className="min-w-0">
           <div className="text-dim">节点</div>
           <div
-            className="mt-0.5 truncate font-mono text-fg/90"
+            className="mt-0.5 flex items-center gap-1 text-fg/90"
             title={item.releaseDate ?? "未公开"}
           >
-            {nodeMonth(item.releaseDate) || "未公开"}
+            <span className="truncate font-mono">
+              {nodeMonth(item.releaseDate) || "未公开"}
+            </span>
+            {isPlannedNode(item.releaseDate, hardwareVerifiedAt) ? (
+              <span className="shrink-0 rounded-sm border border-line px-1 text-[10px] leading-4 text-dim">
+                计划
+              </span>
+            ) : null}
           </div>
         </div>
       </div>
