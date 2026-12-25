@@ -27,7 +27,7 @@ const entries = [
   { href: "/models?type=image", icon: Layers, title: "图像生成", desc: "文生图 / 编辑" },
   { href: "/models?type=video", icon: Layers, title: "视频生成", desc: "短片与多镜头" },
   { href: "/agents", icon: Bot, title: "Agent 产品", desc: "四级形态 / 场景筛选" },
-  { href: "/hardware", icon: Cpu, title: "智能硬件", desc: "机器人 / 无人车 / BCI" },
+  { href: "/hardware", icon: Cpu, title: "智能硬件", desc: "机器人 / 无人机 / 3D 打印" },
   { href: "/mcp", icon: Plug, title: "MCP 服务", desc: "照着装就能用" },
   { href: "/skills", icon: Puzzle, title: "热门 Skills", desc: "给 AI 装做事流程" },
   { href: "/news", icon: Newspaper, title: "资讯动态", desc: "发布与行业变化" },
@@ -245,7 +245,7 @@ export default async function HomePage() {
       <section className="page-shell mt-16">
         <SectionHead
           title="智能硬件"
-          desc="人形机器人、机器狗、无人驾驶、脑机接口各取一个最新节点代表；另有 AI 眼镜、无人机与外骨骼"
+          desc="人形机器人、机器狗、无人驾驶、脑机接口各取一个最新节点代表；另有 AI 眼镜、无人机、外骨骼与 3D 打印"
           href="/hardware"
           linkText="全部硬件"
         />

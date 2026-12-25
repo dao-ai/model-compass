@@ -4889,5 +4889,320 @@
       { "label": "百科词条：2025-05-07 首次自主连续空投多件货物", "url": "https://www.baike.com/wikiid/7406149997757300755" },
       { "label": "中新网四川：应用场景写明森林草原消防灭火（2024-08-26）", "url": "https://www.sc.chinanews.com/cjbd/2024-08-26/214787.html" }
     ]
+  },
+  {
+    "slug": "bambu-a2l",
+    "image": "/hardware/bambu-a2l.webp",
+    "imageCredit": "拓竹科技 Bambu Lab",
+    "name": "A2L",
+    "vendor": "拓竹科技",
+    "category": "print3d",
+    "status": "mass",
+    "form": "开架 FDM（330 × 320 × 325 mm）",
+    "summary": "拓竹 2026 年 6 月给 A 系列加的大号成员：成型 330 × 320 × 325 mm，比 A1 多出一倍多空间，单机 2,549 元、多色套装 3,449 元起。它接的是「模型生成 → 实物」这条链的最后一公里——MakerWorld 上点一下就能直接打到机器上，头盔、道具、大摆件不用再切两半粘起来。开架、无封闭腔，只能上 PLA、PETG、TPU 这类常温材料；换刀切模组能切卡纸，换画笔模组能写贺卡画图案。",
+    "highlights": [
+      "单机 2,549 元，330 mm 级大件一次成型",
+      "首搭自适应振动补偿 + 颗粒阻尼器，高件不晃",
+      "可选刀切 / 画笔模组，切卡纸、写贺卡",
+      "MakerWorld 一键打印，每周新增 2 万多个模型"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "330 × 320 × 325 mm（比 A1 大 105%）" },
+      { "label": "喷嘴 / 热床", "value": "300 °C / 80 °C（开架不封箱）" },
+      { "label": "打印速度", "value": "500 mm/s" },
+      { "label": "多色", "value": "最高 19 色（AMS lite + AMS）" },
+      { "label": "噪音", "value": "静音模式 49 dB" }
+    ],
+    "price": "2,549 元（单机）／3,449 元起（多色套装）",
+    "releaseDate": "2026-06",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "大尺寸",
+      "多色",
+      "开架",
+      "拓竹"
+    ],
+    "url": "https://bambulab.cn/zh-cn/a2l",
+    "sources": [
+      { "label": "拓竹官方博客：A2L 发布与完整规格（2026-06-01）", "url": "https://blog.bambulab.com/bambu-lab-a2l-creative-playground-extra-large/" },
+      { "label": "IT之家（新浪转载）：2,549 元起，四档套装与振动补偿（2026-06-01）", "url": "https://finance.sina.com.cn/tech/digi/2026-06-01/doc-inhzxmek3811572.shtml" },
+      { "label": "中金公司：MakerWorld 公开模型超 300 万、接入混元 3D 做场景化建模（2026-12-18）", "url": "https://mkt.ciccwm.com/cc-content/detail/cms_a884ebaec786425fb396af36759ba62a?channel=db" }
+    ]
+  },
+  {
+    "slug": "bambu-x2d",
+    "image": "/hardware/bambu-x2d.webp",
+    "imageCredit": "拓竹科技 Bambu Lab",
+    "name": "X2D",
+    "vendor": "拓竹科技",
+    "category": "print3d",
+    "status": "mass",
+    "form": "封箱双喷嘴 FDM（256 × 256 × 260 mm）",
+    "summary": "2026 年 4 月接 X1C 班的中端主力，也是拓竹最像「家电」的一台：双喷嘴（主喷嘴 + 辅助喷嘴）负责双色与可溶支撑，256 × 256 × 260 mm 成型，300 °C 热端、65 °C 主动腔温加热，能打 ABS、ASA、PC 这类工程料。31 个传感器加一颗 AI 监测相机，开打前会扫打印板上有没有异物、板子放得正不正。国内单机 3,999 元、多色套装 5,499 元，美国 649 / 899 美元。",
+    "highlights": [
+      "单机 3,999 元，双喷嘴 + 65 °C 主动腔温",
+      "31 个传感器 + AI 相机，扫异物、认板位",
+      "堵料、缠料、空打全链路检测，最高 25 色",
+      "MakerWorld 月活超 1,000 万，模型一键打"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "256 × 256 × 260 mm" },
+      { "label": "喷嘴 / 腔温", "value": "300 °C / 65 °C（主动加热）" },
+      { "label": "速度 / 加速度", "value": "1,000 mm/s / 20,000 mm/s²" },
+      { "label": "多色", "value": "最高 25 色（AMS 2 Pro / AMS HT）" },
+      { "label": "精度选配", "value": "Vision Encoder，重复精度 50 μm" }
+    ],
+    "price": "3,999 元（单机）／5,499 元（多色套装）；美国 $649 / $899",
+    "releaseDate": "2026-04",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "双喷嘴",
+      "多色",
+      "AI 检测",
+      "拓竹"
+    ],
+    "url": "https://bambulab.cn/zh-cn/x2d",
+    "sources": [
+      { "label": "拓竹官方博客：X2D 发布、各国定价与规格（2026-04-14）", "url": "https://blog.bambulab.com/xcellence-made-simple-bambu-lab-presents-the-x2d/" },
+      { "label": "IT之家（新浪转载）：3,999 / 5,499 元，31 个传感器与 AI 监测相机（2026-04-14）", "url": "https://finance.sina.com.cn/stock/t/2026-04-14/doc-inhunttw4022940.shtml" },
+      { "label": "中金公司：MakerWorld 注册用户超 5,000 万、月活超 1,000 万（2026-12-18）", "url": "https://mkt.ciccwm.com/cc-content/detail/cms_a884ebaec786425fb396af36759ba62a?channel=db" }
+    ]
+  },
+  {
+    "slug": "bambu-p3c",
+    "image": "/hardware/bambu-p3c.webp",
+    "imageCredit": "拓竹科技 Bambu Lab",
+    "name": "P3C",
+    "vendor": "拓竹科技",
+    "category": "print3d",
+    "status": "mass",
+    "form": "封箱多头切换 FDM（7 工位）",
+    "summary": "2026 年 11 月发布、12 月初开始发货，把旗舰 H3C（2,499 美元）那套 Swaptek 多头闪切换成 7,999 元的标准版：7 个工位、标配 5 个打印工具，换工具 3.4 秒、换料 6 秒，单次切换废料只有 0.038 g。单喷嘴多色机每换一次色都要吐一截料，一年下来是实打实的耗材差价。机内集成 AMS 3P，最多 22 色，同时吃 1.75 / 2.85 mm 两种线径和 75A 软胶，配 AI 监控与触屏故障指引。",
+    "highlights": [
+      "7 个工位 Swaptek，标配 5 个打印工具",
+      "换工具 3.4 s、换料 6 s，单次废料 0.038 g",
+      "标准版 7,999 元，首发叠加国补 6,374 元",
+      "最多 22 色，兼容 1.75 / 2.85 mm 双线径"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "256 × 256 × 260 mm（封箱）" },
+      { "label": "工具系统", "value": "7 槽 Swaptek，标配 5 个 PrintTools" },
+      { "label": "换料 / 换工具", "value": "6 s / 3.4 s" },
+      { "label": "多色", "value": "最高 22 色（AMS 3P）" },
+      { "label": "耗材", "value": "1.75 / 2.85 mm，含 75A TPU" }
+    ],
+    "price": "7,999 元（标准版）；美国 $1,149",
+    "releaseDate": "2026-11",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "多头切换",
+      "多材料",
+      "封箱",
+      "拓竹"
+    ],
+    "url": "https://bambulab.cn/zh-cn/p3c",
+    "sources": [
+      { "label": "拓竹官方博客：P3C 7 槽 Swaptek、$1,149 起（2026-11-24）", "url": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/" },
+      { "label": "3D Printing：同代 Swaptek 换工具 3.4 s、换料 6 s、单次废料 0.038 g（2026-11-03）", "url": "https://3dprinting.com/news/bambu-lab-launches-h3c-nine-tool-changer-3d-printer-priced-from-2499/" },
+      { "label": "新世界时报：P3C 标准版定价 7,999 元、国补后到手 6,374 元（2026-12-04）", "url": "https://www.newworldtimes.us/newspaperfiles/20261204/120426_34.pdf" }
+    ]
+  },
+  {
+    "slug": "creality-k3",
+    "image": "/hardware/creality-k3.webp",
+    "imageCredit": "创想三维 Creality",
+    "name": "K3",
+    "vendor": "创想三维 Creality",
+    "category": "print3d",
+    "status": "mass",
+    "form": "封箱四喷嘴 FDM（260 mm 立方）",
+    "summary": "创想三维 2026 年 10 月预售的旗舰，4 条独立料路 + 4 个喷嘴，走的是「不共用喷嘴」这条路线：换嘴约 5 秒、换料 15 秒以内，官方口径比传统单喷嘴多色机省 80% 打印时间、85% 耗材。国内首发 4,599 元、海外 849 美元。CMYK 四色料靠材料透光做物理混色，能出渐变全彩的成品；TPU 支持不同硬度混打，机身开放 Root 权限，方便自己改固件和扩硬件。",
+    "highlights": [
+      "4 通道 4 喷嘴，换嘴约 5 秒",
+      "官方口径省 80% 打印时间、85% 耗材",
+      "CMYK 混色 + TPU 软硬混打",
+      "国内首发 4,599 元，海外 $849"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "260 × 260 × 260 mm" },
+      { "label": "喷嘴", "value": "4 个，0.2 / 0.4 / 0.6 / 0.8 mm" },
+      { "label": "速度 / 加速度", "value": "500 mm/s / 20,000 mm/s²" },
+      { "label": "温度", "value": "喷嘴 300 °C / 热床 100 °C" },
+      { "label": "传感器", "value": "37 个，其中 12 个专盯换嘴" }
+    ],
+    "price": "4,599 元（国内首发）／$849",
+    "releaseDate": "2026-10",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "四喷嘴",
+      "CMYK 混色",
+      "开源",
+      "创想三维"
+    ],
+    "url": "https://www.creality.cn/",
+    "sources": [
+      { "label": "IT之家（新浪转载）：K3 首发 4,599 元、4 通道 4 喷嘴与 37 个传感器（2026-10-11）", "url": "https://finance.sina.com.cn/tech/digi/2026-10-11/doc-iniuvhur7354774.shtml" },
+      { "label": "3D Printing：K3 海外 $849 与完整规格（2026-11-09）", "url": "https://3dprinting.com/news/creality-k3-launch/" }
+    ]
+  },
+  {
+    "slug": "snapmaker-u1",
+    "image": "/hardware/snapmaker-u1.webp",
+    "imageCredit": "Snapmaker",
+    "name": "U1",
+    "vendor": "Snapmaker 快造",
+    "category": "print3d",
+    "status": "mass",
+    "form": "封箱四工具头 FDM（270 mm 立方）",
+    "summary": "2025 年在 Kickstarter 筹到约 2,060 万美元、创下 3D 打印机众筹纪录的那台，2026 年起规模交付（官方称已出货 20 万台，有玩具厂一次上了 2,300 台做打印农场）。四颗独立工具头挂在机内，换头 5 秒、基本没有擦料塔，270 mm 立方成型，官方价 999 美元、促销 699 美元，国内渠道 5,000—7,000 元。2 MP 摄像头带 AI 打印失败检测，固件基于开源 Klipper。半封闭结构，打 ABS / ASA 要另配顶盖。",
+    "highlights": [
+      "Kickstarter 筹 2,060 万美元，3D 打印机纪录",
+      "4 个独立工具头，换头 5 秒、几乎零擦料",
+      "官方称已交付 20 万台，进了打印农场",
+      "2 MP 摄像头 + AI 失败检测，Klipper 固件"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "270 × 270 × 270 mm" },
+      { "label": "工具头", "value": "4 个独立喷头（SnapSwap）" },
+      { "label": "速度 / 加速度", "value": "500 mm/s / 20,000 mm/s²" },
+      { "label": "温度", "value": "喷嘴 300 °C / 热床 100 °C" },
+      { "label": "交付", "value": "官方称已出货 20 万台" }
+    ],
+    "price": "$999（官方）／促销 $699；国内渠道约 5,099—6,998 元",
+    "releaseDate": "2025（众筹首发）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "工具切换",
+      "众筹爆款",
+      "AI 检测",
+      "Snapmaker"
+    ],
+    "url": "https://www.snapmaker.com/",
+    "sources": [
+      { "label": "3D Printing Industry：U1 四工具头、$900 以内、固件加 AI 失败检测（2026-11-27）", "url": "https://3dprintingindustry.com/news/snapmaker-u1-brings-purge-free-four-toolhead-printing-to-the-desktop-for-under-900-257284/" },
+      { "label": "BGR 评测：Kickstarter 筹 2,060 万美元、$999、已出货 20 万台（2026-12-23）", "url": "https://www.bgr.com/2355362/snapmaker-u1-review/" }
+    ]
+  },
+  {
+    "slug": "anycubic-kobra-x",
+    "image": "/hardware/anycubic-kobra-x.webp",
+    "imageCredit": "纵维立方 Anycubic",
+    "name": "Kobra X",
+    "vendor": "纵维立方 Anycubic",
+    "category": "print3d",
+    "status": "mass",
+    "form": "开架四色 FDM（260 mm 立方）",
+    "summary": "目前最便宜的四色一体机之一：299 美元就能把 4 条料路做进喷头，换色约 35 秒（拓竹 A1 要 90 秒以上），再加一台 ACE 2 Pro 能扩到 19 色，软硬料混打也支持。260 mm 立方、600 mm/s 上限、300 °C 热端，开架结构、48 dB 以内，带 720P 摄像头和 3.5 英寸触屏。它的定位很直白——把「模型出图、四色打出来」这件事的门槛压到 300 美元档。",
+    "highlights": [
+      "299 美元起，4 条料路做进喷头",
+      "换色约 35 秒，加 ACE 2 Pro 扩到 19 色",
+      "600 mm/s 上限，48 dB 以内",
+      "开架结构，260 mm 立方成型"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "260 × 260 × 260 mm" },
+      { "label": "多色", "value": "原生 4 色，最高 19 色（ACE 2 Pro）" },
+      { "label": "速度", "value": "600 mm/s 上限（建议 300 mm/s）" },
+      { "label": "温度", "value": "喷嘴 300 °C / 热床 100 °C" },
+      { "label": "噪音", "value": "≤ 48 dB，720P 摄像头" }
+    ],
+    "price": "$299（单机）／$529（Combo）",
+    "releaseDate": "2026-01（开放预售）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "四色",
+      "入门",
+      "开架",
+      "纵维立方"
+    ],
+    "url": "https://store.anycubic.com/products/kobra-x",
+    "sources": [
+      { "label": "Anycubic 官方：Kobra X 规格、原生 4 色 / 最高 19 色（2026）", "url": "https://store.anycubic.com/products/kobra-x" },
+      { "label": "Robotsforthat 横评：换色约 35 秒、对比 A1 的 90 秒（2026-11-02）", "url": "https://robotsforthat.com/for/printer/" }
+    ]
+  },
+  {
+    "slug": "eufymake-e1",
+    "image": "/hardware/eufymake-e1.webp",
+    "imageCredit": "eufyMake（安克创新）",
+    "name": "E1 3D 纹理 UV 印刷机",
+    "vendor": "eufyMake（安克创新）",
+    "category": "print3d",
+    "status": "mass",
+    "form": "桌面 UV 直喷（平面 / 物体表面）",
+    "summary": "安克创新旗下 eufyMake 做的桌面 UV 打印机，Kickstarter 筹到 4,600 万美元、是平台史上最高纪录。它不挤塑料，而是把 UV 墨水直接喷在平面或物体表面：最高堆 5 mm 立体纹理、1,440 dpi、300 多种材质，平面幅面 330 × 420 mm，能印 100 mm 厚、1.5 kg 的物件。对「模型生成」这条链来说它是另一条出口——生成的是图案，落到贴纸、手机壳、木板、皮革、金属片这些实物上；配旋转 / 覆膜 / 卷材模组还能印水杯和最长 10 米的卷材。",
+    "highlights": [
+      "Kickstarter 4,600 万美元，平台史上最高",
+      "UV 直喷，最高 5 mm 立体纹理、1,440 dpi",
+      "330 × 420 mm 幅面，300 多种材质",
+      "基础套装 2,409 美元，可选旋转 / 卷材模组"
+    ],
+    "specs": [
+      { "label": "成型方式", "value": "UV 直喷（平面 / 物体表面）" },
+      { "label": "幅面 / 物件", "value": "330 × 420 mm，物件厚 ≤ 100 mm" },
+      { "label": "分辨率", "value": "1,440 dpi" },
+      { "label": "纹理高度", "value": "最高 5 mm（Amass3D）" },
+      { "label": "墨水 / 相机", "value": "CMYK + 白 + 光油，8 MP 摄像头" }
+    ],
+    "price": "$2,409（基础套装）",
+    "releaseDate": "2026-03（上市）",
+    "updated": "2026-12",
+    "tags": [
+      "UV 打印",
+      "立体纹理",
+      "平面输出",
+      "安克",
+      "eufyMake"
+    ],
+    "url": "https://www.eufymake.com/products/eufymake-e1",
+    "sources": [
+      { "label": "eufyMake 官方产品页：1,440 dpi、330 × 420 mm、5 mm 纹理、$2,409", "url": "https://www.eufymake.com/products/eufymake-e1" },
+      { "label": "eufyMake 官方博客：Kickstarter 筹 4,600 万美元、平台史上最高（2026-03-04）", "url": "https://www.eufymake.com/blogs/news/introducing-eufymake-e1" }
+    ]
+  },
+  {
+    "slug": "formlabs-form-4",
+    "image": "/hardware/formlabs-form-4.webp",
+    "imageCredit": "Formlabs",
+    "name": "Form 4",
+    "vendor": "Formlabs",
+    "category": "print3d",
+    "status": "mass",
+    "form": "桌面光固化 MSLA（树脂）",
+    "summary": "树脂（MSLA）路线里最成熟的一台：200 × 125 × 210 mm 成型、50 μm 像素、每小时最高 100 mm，多数件两小时内出；官方材料库 23 种，工程、牙科、珠宝铸造各有专用树脂，也能开 Open Material Mode 用第三方料。它面向的不是摆件，而是「模型生成的结构件能不能真装上去」——公差 ±0.15%，表面接近注塑件。基础套装 2,625 美元起，洗完固化还得另配 Wash / Cure。",
+    "highlights": [
+      "MSLA 树脂，50 μm 像素、100 mm/h",
+      "23 种官方树脂，可开第三方材料模式",
+      "公差 ±0.15%，表面接近注塑件",
+      "基础套装 2,625 美元起，Wash / Cure 另配"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "200 × 125 × 210 mm（5.25 L）" },
+      { "label": "光源", "value": "60 颗 405 nm LED（Low Force Display）" },
+      { "label": "分辨率", "value": "50 μm XY" },
+      { "label": "材料", "value": "23 种官方树脂 + Open Material Mode" },
+      { "label": "监控", "value": "5 MP 摄像头、树脂自动加热" }
+    ],
+    "price": "$2,625 起（Basic）／$5,461（Complete）",
+    "releaseDate": "2024-04",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "光固化",
+      "树脂",
+      "工程件",
+      "Formlabs"
+    ],
+    "url": "https://formlabs.com/3d-printers/form-4/",
+    "sources": [
+      { "label": "Formlabs 官方：Form 4 技术规格与 23 种材料库", "url": "https://formlabs.com/uk/products/form-4-complete-package/" },
+      { "label": "Print3DIndex：Basic $2,625 / Complete $5,461、50 μm、100 mm/h", "url": "https://www.print3dindex.com/printers/formlabs-form-4" }
+    ]
   }
 ]

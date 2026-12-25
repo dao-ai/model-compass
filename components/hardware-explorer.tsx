@@ -381,7 +381,7 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
 
       <p className="mt-4 text-label leading-relaxed text-dim">
         {category === "all"
-          ? "人形机器人、机器狗、自动驾驶、脑机接口只是其中四类：往下还有 AI 眼镜、无人机与外骨骼。"
+          ? "人形机器人、机器狗、自动驾驶、脑机接口只是其中四类：往下还有 AI 眼镜、无人机、外骨骼，以及把模型做成实物的 3D 打印。"
           : hardwareCategoryNotes[category as Hardware["category"]]}
       </p>
 

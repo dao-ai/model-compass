@@ -7,7 +7,7 @@ import { hardwareVerifiedAt } from "@/data/hardware";
 export const metadata = {
   title: "智能硬件",
   description:
-    "人形机器人、机器狗、无人驾驶、脑机接口、AI 眼镜、无人机与外骨骼：按品类与进度查知名智能硬件，看参数、价格与落地到哪一步。",
+    "人形机器人、机器狗、无人驾驶、脑机接口、AI 眼镜、无人机、外骨骼与 3D 打印：按品类与进度查知名智能硬件，看参数、价格与落地到哪一步。",
 };
 
 export default async function HardwarePage() {
@@ -20,6 +20,10 @@ export default async function HardwarePage() {
           具身智能与它周边的知名硬件：人形机器人、四足机器狗、自动驾驶、脑机接口，
           以及 AI 眼镜、无人机、外骨骼。每条都标了进度——能量产在售、还在试点，
           还是只在临床与研究阶段。
+        </p>
+        <p className="mt-2 text-note leading-relaxed text-muted">
+          最后一类 3D 打印不算严格意义上的智能硬件，但它是「模型生成的物件」落成实物最直接的一条路：
+          同一批条目里既有多色桌面机，也有 UV 直喷与树脂机，看的是成型尺寸、能不能不用自己调平。
         </p>
         <p className="mt-2 text-label leading-relaxed text-dim">
           资料核对至 {hardwareVerifiedAt}：价格与产能多为厂商口径，交付量以公开披露为准，
