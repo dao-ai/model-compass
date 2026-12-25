@@ -2649,5 +2649,271 @@
       { "label": "东吴证券：新兴产业 +96% 与仿生臂（2026-08-30）", "url": "http://m.hibor.net/wap_detail.aspx?id=cd6989255d3dca3923bc233ea958ffd1" },
       { "label": "IR-CS10 产品页（负载与臂长）", "url": "https://www.ntrob.cn/post/5596.html" }
     ]
+  },
+{
+    "slug": "leju-kuavo",
+    "image": "/hardware/leju-kuavo.webp",
+    "imageCredit": "乐聚智能",
+    "name": "夸父 Kuavo",
+    "vendor": "乐聚智能 Leju Robot",
+    "category": "humanoid",
+    "status": "mass",
+    "form": "全尺寸人形（工业 / 展厅 / 科研）",
+    "summary": "创业板第四套上市标准的首单申报企业：2026 年 5 月 19 日受理、拟募资 26 亿元，因财务资料过期自 9 月 30 日起中止审核（属程序性中止）。2025 年营收 2.58 亿元、近三年复合增长 118.68%，其中夸父系列 1.78 亿元、占 68.86%、同比增约 12 倍，但归母净亏 6978 万元；全尺寸夸父 2025 年卖出 577 台（2024 年只有 32 台），均价下调约四分之一。佛山南海基地自动化产线最快 30 分钟下线一台，年产能超万台，国产化率超 95%，并接入华为 CloudRobo 具身智能平台。",
+    "highlights": [
+      "2025 年营收 2.58 亿元，三年复合增速 118.68%",
+      "夸父系列 2025 年卖 577 台，同比增约 12 倍",
+      "佛山基地 30 分钟下线一台，年产能超万台",
+      "创业板 IPO 因财务资料过期中止审核"
+    ],
+    "specs": [
+      { "label": "2025 营收", "value": "2.58 亿元（夸父占 68.86%）" },
+      { "label": "2025 销量", "value": "577 台（2024 年 32 台）" },
+      { "label": "国产化率", "value": "超 95%" },
+      { "label": "2025 净利", "value": "-6,978 万元" }
+    ],
+    "price": "约 30 万元（按 2025 年夸父收入 / 销量推算，未公开统一零售价）",
+    "releaseDate": "2023-12（夸父三代发布）",
+    "updated": "2026-12",
+    "tags": [
+      "人形机器人",
+      "乐聚",
+      "鸿蒙",
+      "IPO"
+    ],
+    "url": "https://www.lejurobot.com/",
+    "sources": [
+      { "label": "南方+：乐聚 IPO 中止与产能（2026-12-01）", "url": "https://www.nfnews.com/content/v6JN7NDm6G.html" },
+      { "label": "Robots Maker：577 台与 2025 财务（2026-12-11）", "url": "https://robots-maker.com/leju-robotics-kuavo-ipo/" },
+      { "label": "澎湃：创业板第四套标准首单（2026-05-20）", "url": "https://m.thepaper.cn/newsDetail_forward_33200994" }
+    ]
+  },
+  {
+    "slug": "kepler-k2",
+    "image": "/hardware/kepler-k2.webp",
+    "imageCredit": "开普勒机器人",
+    "name": "Forerunner K2 大黄蜂",
+    "vendor": "开普勒机器人 Kepler",
+    "category": "humanoid",
+    "status": "mass",
+    "form": "工业级人形（175cm / 75kg）",
+    "summary": "全球首款量产行星滚柱丝杠人形机器人：175cm、75kg、52 个自由度，行星滚柱丝杠执行器与精旋旋转执行器串并联，单臂负载 15kg、双臂 30kg，充电 1 小时可连干 8 小时（极限测试里一次坐姿拉伸 8 小时 12 分钟、累计拉动 105 吨），自研灵巧手单手 11 个关节、单指 25 个力触点，配六维力传感腕。2025 年 9 月 26 日进入量产交付，售价 24.8 万元起，已在上汽、HZF 等工厂上岗，在手订单超 4700 万元；2026 年 11 月 25 日顺德基地首批量产交付，基地具备年产 1000–2000 台产能，核心零部件自研率超 80%。",
+    "highlights": [
+      "全球首款量产行星滚柱丝杠人形机器人",
+      "单臂 15kg / 双臂 30kg，充电 1 小时干 8 小时",
+      "售价 24.8 万元起，已在上汽等工厂作业",
+      "顺德基地 110 天落地，规划年产 1000–2000 台"
+    ],
+    "specs": [
+      { "label": "身高 / 体重", "value": "175 cm / 75 kg" },
+      { "label": "自由度", "value": "52" },
+      { "label": "单臂 / 双臂负载", "value": "15 kg / 30 kg" },
+      { "label": "续航", "value": "8 小时（充电 1 小时）" }
+    ],
+    "price": "24.8 万元起",
+    "releaseDate": "2025-09（量产交付）",
+    "updated": "2026-12",
+    "tags": [
+      "人形机器人",
+      "工业级",
+      "开普勒",
+      "量产"
+    ],
+    "url": "https://www.keplerbot.com/",
+    "sources": [
+      { "label": "新浪财经：AWE2026 现场与 8 小时续航测试（2026）", "url": "https://www.shangyexinzhi.com/article/31356913.html" },
+      { "label": "界面新闻：K2 售价、订单与产能（2026-05-29）", "url": "https://m.jiemian.com/article/14491691.html" },
+      { "label": "佛山市顺德区政府：顺德基地首批量产交付（2026-11-26）", "url": "https://www.shunde.gov.cn/fssdwgdltj/gkmlpt/content/7/7360/post_7360990.html?jump=true" }
+    ]
+  },
+  {
+    "slug": "gausium-mira",
+    "image": "/hardware/gausium-mira.webp",
+    "imageCredit": "高仙机器人 Gausium",
+    "name": "Mira 智能洗地机器人",
+    "vendor": "高仙机器人 Gausium",
+    "category": "service",
+    "status": "mass",
+    "form": "扫洗一体商用清洁机",
+    "summary": "按 IDC《Worldwide Annual Commercial Cleaning Robotics Tracker》口径，高仙连续多年全球商用清洁机器人出货量与营收双第一，并在其统计的全部核心细分场景以及欧美、亚太主要市场保持第一；2025 年这个市场 7.6 亿美元、同比增长 48.5%，高仙客户超 6500 家、覆盖 70 多个国家。Mira 是它的主力机型：3D 激光雷达边走边建图，3000㎡ 商超最快 20 分钟就能部署完，最窄能过 66cm 通道、950mm 内掉头，前置滚刷加后置双盘刷一次通行完成扫洗；2026 年 12 月联手英国 ICE 为 Tesco 1300 家 Express 门店部署，既是英国纪录，也是高仙全球最大单项目。",
+    "highlights": [
+      "全球商用清洁机器人出货量与营收双第一",
+      "3000㎡ 商超最快 20 分钟部署",
+      "最窄通道 66cm，一次通行完成扫洗",
+      "Tesco 1300 家门店，英国最大规模部署"
+    ],
+    "specs": [
+      { "label": "全球地位", "value": "出货 + 营收双第一（IDC）" },
+      { "label": "部署效率", "value": "3,000㎡ / 20 分钟" },
+      { "label": "通道 / 掉头", "value": "66 cm / 950 mm" },
+      { "label": "客户规模", "value": "6,500+ 家 / 70+ 国家" }
+    ],
+    "price": "未公开（按租赁或项目报价，同系 Scrubber 75 渠道价约 12.9 万元级）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "商用清洁",
+      "零售",
+      "高仙",
+      "出海"
+    ],
+    "url": "https://www.gs-robot.com/",
+    "sources": [
+      { "label": "高仙：Tesco 1300 店与 Mira 参数（2026-12-24）", "url": "https://www.gs-robot.com/news/gausium-mira-1300-tesco-stores-uk-record/" },
+      { "label": "高仙：IDC 2025 双第一与 7.6 亿美元市场（2026-07-14）", "url": "https://www.gs-robot.com/news/idc%E6%9D%83%E5%A8%81%E6%8A%A5%E5%91%8A%E9%AA%8C%E8%AF%81%E9%AB%98%E4%BB%99%E7%8E%87%E5%85%88%E8%BF%88%E5%85%A5%E8%A7%84%E6%A8%A1%E5%8C%96%E5%A4%8D%E5%88%B6%E6%9C%9F/" },
+      { "label": "高仙：地库案例与效率数据（2026-12-02）", "url": "https://www.gs-robot.com/news/cpmi-ceo-speech-caseshow/" }
+    ]
+  },
+  {
+    "slug": "yunji-robot",
+    "image": "/hardware/yunji-robot.webp",
+    "imageCredit": "云迹科技",
+    "name": "格格 PRO 酒店送物机器人",
+    "vendor": "云迹科技 Yunji",
+    "category": "service",
+    "status": "mass",
+    "form": "双舱送物 + 自主乘梯",
+    "summary": "港股主板上市的酒店机器人第一股（02670.HK）：2026 上半年营收 1.88 亿元、同比 +71.6%，机器人及功能套件 1.57 亿元（+93.8%）占 83.6%；前九个月产品累计覆盖超 4.5 万家酒店，日均同时在线机器人同比增 20–25%、完成任务量增 25–30%。格格 PRO 是双舱送物机：490×420×975mm、63kg、舱内负重 20kg，上舱 41L 下舱 30L，最小通过 55cm，速度 0.9–1.5m/s，10.1 寸屏，能自己叫电梯、把外卖送到房门口再电话提醒；生态侧已接淘宝闪购与美团订单，另在交付 1000 台野鸟、100 台润翼（医院）订单。",
+    "highlights": [
+      "2026H1 营收 1.88 亿元，同比 +71.6%",
+      "累计覆盖 4.5 万家酒店",
+      "双舱 41L + 30L，负重 20kg，最小通过 55cm",
+      "接入淘宝闪购 / 美团订单，探索履约分成"
+    ],
+    "specs": [
+      { "label": "尺寸 / 重量", "value": "490×420×975 mm / 63 kg" },
+      { "label": "舱容 / 负重", "value": "41 L + 30 L / 20 kg" },
+      { "label": "最小通过宽度", "value": "55 cm" },
+      { "label": "覆盖酒店", "value": "45,000+ 家" }
+    ],
+    "price": "约 1.98 万元起（渠道价，按配置）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "服务机器人",
+      "酒店",
+      "云迹",
+      "履约网络"
+    ],
+    "url": "https://www.yunjichina.com/",
+    "sources": [
+      { "label": "云迹 2026 中期报告（2026-09-24）", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400034_c.pdf" },
+      { "label": "云迹自愿公告：4.5 万家酒店与订单交付（2026-10-16）", "url": "https://pdf.dfcfw.com/pdf/H2_AN202610161830574636_1.pdf" },
+      { "label": "格格 PRO 规格（云采商城）", "url": "https://www.yuecai-mall.com/item/71241" }
+    ]
+  },
+  {
+    "slug": "jouav-cw15",
+    "image": "/hardware/jouav-cw15.webp",
+    "imageCredit": "纵横股份 JOUAV",
+    "name": "CW-15 垂直起降固定翼",
+    "vendor": "纵横股份 JOUAV",
+    "category": "drone",
+    "status": "mass",
+    "form": "复合翼 VTOL 工业无人机",
+    "summary": "科创板「工业无人机第一股」：2026 上半年营收 1.77 亿元（+31.22%），其中无人机系统 1.5 亿元、同比 +62.4%、占 85%，毛利率 50.5%，归母净亏 2527 万元、同比减亏 1107 万元。自研云龙-1P 吨级无人机完成首飞，云龙-1 中空长航时系统拿到「国内首台套」，中标河南新野 6518 万元低空综合治理项目，巴中、梁平、彭州、绍兴等地的「无人值守系统 + 纵横云 + AI」运营已落地。CW-15 是它的经典机型：机身 1.7m、翼展 3.54m、起飞重量 16.5kg，垂直起降不需要跑道，满载航时最高 160 分钟，4500m 海拔可起飞、巡航高度 8000m，任务舱能换正射、倾斜摄影、多光谱、航磁和光电吊舱。",
+    "highlights": [
+      "2026H1 营收 +31.22%，系统收入 +62.4%",
+      "CW-15 满载航时 160 分钟，4500m 海拔起飞",
+      "中标 6518 万元低空综合治理项目",
+      "云龙-1 获「国内首台套」，吨级 1P 已首飞"
+    ],
+    "specs": [
+      { "label": "机身 / 翼展", "value": "1.7 m / 3.54 m" },
+      { "label": "最大起飞重量", "value": "16.5 kg" },
+      { "label": "航时 / 升限", "value": "最高 160 分钟 / 8,000 m" },
+      { "label": "系统毛利率", "value": "50.5%（2026H1）" }
+    ],
+    "price": "未公开（按载荷与系统配置报价）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "工业无人机",
+      "垂直起降",
+      "纵横",
+      "低空经济"
+    ],
+    "url": "https://www.jouav.com/",
+    "sources": [
+      { "label": "纵横 2026 半年报（2026-08-27）", "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225510703.PDF" },
+      { "label": "国海证券：系统收入 +62.4% 与 6518 万元中标（2026-08-31）", "url": "http://huiyunyan.com/doc-47418625d7af24457fe54f5cc14408ef.html" },
+      { "label": "CW-15 技术参数", "url": "http://www.bolay.com.cn/mobile/sell/show-26268.html" }
+    ]
+  },
+  {
+    "slug": "uatair-r6000",
+    "image": "/hardware/uatair-r6000.webp",
+    "imageCredit": "联合飞机集团",
+    "name": "镧影 R6000 倾转旋翼",
+    "vendor": "联合飞机集团 UATAIR",
+    "category": "drone",
+    "status": "pilot",
+    "form": "六吨级倾转旋翼（载货 / 载人）",
+    "summary": "全球首款六吨级倾转旋翼飞行器：起飞重量 6.1 吨、最大载荷不低于 2 吨、最大航程 4000 公里（载货版标称 1500 公里以上）、巡航 550km/h，垂直起飞时靠旋翼、巡航时旋翼前倾由机翼承担升力，因此既不需要跑道、又有固定翼的速度。2024 年发布、2025 年完成首飞，首发即拿下约 10 亿元意向订单，2026 年底将有 7 架下线；载人版「空中 MPV」于 2026 年 12 月珠海航展发布，6–12 座、机翼桨叶折叠后只占四个车位，目标运营成本每人每公里 1 元，载人版还在做适航。成都研发、德阳什邡制造，全面投产后年产 50 架。",
+    "highlights": [
+      "全球首款六吨级倾转旋翼，航程 4000km",
+      "首发拿下约 10 亿元意向订单，2026 年底下线 7 架",
+      "载人版 6–12 座，目标每人每公里 1 元",
+      "什邡基地全面投产年产 50 架"
+    ],
+    "specs": [
+      { "label": "起飞重量 / 载荷", "value": "6.1 t / ≥2 t" },
+      { "label": "航程 / 速度", "value": "4,000 km / 550 km/h" },
+      { "label": "载人版座舱", "value": "6–12 人" },
+      { "label": "运营成本目标", "value": "1 元 / 人·公里" }
+    ],
+    "price": "未公开（载人版尚未定价，2024 年已签约 10 亿元意向订单）",
+    "releaseDate": "2024（发布）/ 2025（首飞）",
+    "updated": "2026-12",
+    "tags": [
+      "倾转旋翼",
+      "低空经济",
+      "联合飞机",
+      "载人"
+    ],
+    "url": "https://www.uatair.com/",
+    "sources": [
+      { "label": "财经网：「空中 MPV」发布与运营成本目标（2026-12-10）", "url": "https://stock.caijing.com.cn/20261210/5196661.shtml" },
+      { "label": "人民网四川：10 亿元意向订单与年底 7 架下线（2026-08-03）", "url": "http://sc.people.com.cn/n2/2026/0803/c345167-41657220.html" },
+      { "label": "四川在线：什邡基地年产 50 架与性能指标（2026-11-27）", "url": "http://deyang.scol.com.cn/m/sh/202611/83364183.html" }
+    ]
+  },
+  {
+    "slug": "ehang-eh216s",
+    "image": "/hardware/ehang-eh216s.webp",
+    "imageCredit": "亿航智能",
+    "name": "EH216-S 无人驾驶载人 eVTOL",
+    "vendor": "亿航智能 EHang",
+    "category": "drone",
+    "status": "mass",
+    "form": "双座多旋翼载人 eVTOL",
+    "summary": "全球第一个把无人驾驶载人 eVTOL 的型号合格证（TC）、生产许可证（PC）、标准适航证（AC）和运营合格证（OC）四证走齐的机型，也是这条赛道商业化最靠前的样本——但 2026 年三季度的数字很冷：只交付 3 架 EH216 系列（去年同期 45 架、上季度 35 架），营收 1510 万元、同比 -85.1%，净亏 1.31 亿元，毛利率仍守住 61.4%。管理层把原因说得很直白：约束已经从「能不能取证」变成「付费运营能不能获批、客户能不能持续挣到钱」，因此主动放缓国内签约和交付，希望节奏匹配客户真实的运营准备；同期无人机编队表演贡献了 28% 收入，账面现金及投资 8.447 亿元。",
+    "highlights": [
+      "全球首个 TC / PC / AC / OC 四证齐全的载人 eVTOL",
+      "2026Q3 仅交付 3 架，营收同比 -85.1%",
+      "毛利率仍守住 61.4%，净亏 1.31 亿元",
+      "编队表演占收入 28%，现金 8.447 亿元"
+    ],
+    "specs": [
+      { "label": "2026Q3 交付", "value": "3 架（去年同期 45 架）" },
+      { "label": "2026Q3 营收", "value": "1,510 万元（-85.1%）" },
+      { "label": "毛利率", "value": "61.4%" },
+      { "label": "现金及投资", "value": "8.447 亿元（9-30）" }
+    ],
+    "price": "未公开统一报价（按运营包与配置定价）",
+    "releaseDate": "2023（TC 取证）",
+    "updated": "2026-12",
+    "tags": [
+      "eVTOL",
+      "载人",
+      "亿航",
+      "适航"
+    ],
+    "url": "https://www.ehang.com/",
+    "sources": [
+      { "label": "亿航 2026 三季报（2026-12-15）", "url": "https://np-annex.dfcfw.com/pdf/TH2_AN202612161832783033_1.pdf" },
+      { "label": "新浪财经：交付 3 架与监管节奏（2026-12-16）", "url": "http://finance.sina.cn/2026-12-16/detail-inkehysw1264876.d.html" },
+      { "label": "Rotor Brief：国内载人商业运营仍受限（2026-12-15）", "url": "https://rotorbrief.com/evtol-advanced-air-mobility/ehang-delivers-three-eh216s-in-q3-as-china-passenger-flights-stay-on-hold/" }
+    ]
   }
 ]
