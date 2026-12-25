@@ -11,12 +11,13 @@ import { Tag } from "@/components/model-card";
 /** 状态徽章的配色：能买到的最好认，临床阶段的最需要区分 */
 const statusVariant: Record<
   Hardware["status"],
-  "open" | "brand" | "closed" | "brand2"
+  "open" | "brand" | "closed" | "brand2" | "retired"
 > = {
   mass: "open",
   pilot: "brand",
   preorder: "closed",
   research: "brand2",
+  archived: "retired",
 };
 
 export function HardwareStatusBadge({ status }: { status: Hardware["status"] }) {

@@ -1392,5 +1392,352 @@
     { "label": "Exoskeleton Index：2026 消费级外骨骼价格（2026-12-13）", "url": "https://exoskeletonindex.com/exoskeleton-prices/" },
     { "label": "Tom's Guide：Dnsys X1 实测", "url": "https://www.tomsguide.com/ai/dnsys-x1-exoskeleton-review" }
   ]
+},
+{
+  "slug": "lovot",
+  "image": "/hardware/lovot.webp",
+  "imageCredit": "GROOVE X",
+  "name": "LOVOT",
+  "vendor": "GROOVE X",
+  "category": "service",
+  "status": "mass",
+  "form": "轮式萌宠陪伴",
+  "summary": "最纯粹的情感陪伴机器人：戴 OLED 眼睛、能滚动、会「索求抱抱」，37℃ 体表温度和 50 多个传感器让它像一个有脾气的宠物。2018 年 12 月上市，到 2026 年 6 月底全球有效契约约 2 万台；公司 2026 年 1 月数据称 1000 日留存率高达 90%，也就是三年后仍有九成用户每天和它交互一小时以上。价格近 4000 美元起（约 3 万元人民币），LOVOT 3.0 含终身费用的第三方报价约 107 万日元。",
+  "highlights": [
+    "1000 日留存率 90%（公司 2026-01 数据）",
+    "七年半累计有效契约约 2 万台",
+    "43cm / 4.3kg，50+ 传感器、37℃ 体表",
+    "刻意「不干活」：只做陪伴这一个功能"
+  ],
+  "specs": [
+    { "label": "身高 / 体重", "value": "约 43 cm / 4.3 kg" },
+    { "label": "传感器", "value": "50 个以上（温度/光线/声音/触碰）" },
+    { "label": "体表温度", "value": "约 37℃" },
+    { "label": "累计服务", "value": "约 2 万台（2026-06）" },
+    { "label": "价格", "value": "近 4,000 美元起" }
+  ],
+  "price": "近 4,000 美元起（约 3 万元人民币）",
+  "releaseDate": "2018-12（上市）",
+  "updated": "2026-12",
+  "tags": [
+    "陪伴机器人",
+    "GROOVE X",
+    "情感陪伴",
+    "留存"
+  ],
+  "url": "https://lovot.life/",
+  "sources": [
+    { "label": "钛媒体：陪伴机器人的留存与销量对照（2026-11-23）", "url": "http://m.toutiao.com/group/7711300605301588518/" },
+    { "label": "华泰：LOVOT 1000 日留存 90%（2026-08-12）", "url": "https://finance.sina.com.cn/stock/stockzmt/2026-08-12/doc-inimzcpt7023259.shtml" },
+    { "label": "The Gadgeteer：LOVOT 3.0 报价（2026-05-17）", "url": "https://the-gadgeteer.com/2026/05/17/emotional-ai-companion-robots/" }
+  ]
+},
+{
+  "slug": "ubtech-u1",
+  "image": "/hardware/ubtech-u1.webp",
+  "imageCredit": "UBTECH",
+  "name": "优世界 U1",
+  "vendor": "优必选（UBTECH）",
+  "category": "service",
+  "status": "mass",
+  "form": "全尺寸超仿生（陪伴）",
+  "summary": "把人形机器人卖给家庭的一次大试验：2026 年 6 月 30 日发布，88 个自由度、双支点仿生颈椎、仿生皮肤做到毛孔血管级，情感大模型可识别 20 多种情绪（准确率宣称 >90%），语音到唇形延迟 20ms 内。定价 Lite 半身 11.98 万、Pro 全身 16.98 万、Ultra 男版 99 万/女版 88 万元；发布当天全渠道订单 13361 台（京东预售 5300+），9 月 16 日起交付，但 CFO 在 8 月财报会上把全年交付预期下调到 1500–2000 台，产能是硬门槛。",
+  "highlights": [
+    "88 自由度，面部 33、颈椎 5 个主动自由度",
+    "发布当天订单 13361 台，超去年 Walker 全年销量 10 倍",
+    "9-16 开始交付，全年实际交付预期 1500–2000 台",
+    "情感大模型：20+ 情绪识别、20ms 唇形同步"
+  ],
+  "specs": [
+    { "label": "身高 / 体重", "value": "男 183cm/42kg；女 168cm/35.2kg" },
+    { "label": "自由度", "value": "88（面部 33 + 颈椎 5 主动）" },
+    { "label": "价格", "value": "11.98 万 / 16.98 万 / 88–99 万元" },
+    { "label": "订单 / 交付", "value": "13,361 台 / 2026 年交付 1,500–2,000 台" }
+  ],
+  "price": "11.98 万元（Lite）– 99 万元（Ultra）",
+  "releaseDate": "2026-09-16（首批交付）",
+  "updated": "2026-12",
+  "tags": [
+    "陪伴机器人",
+    "优必选",
+    "仿生人形",
+    "消费级"
+  ],
+  "url": "https://www.ubtrobot.com/",
+  "sources": [
+    { "label": "证券时报：U1 订单突破 13361 台（2026-06-30）", "url": "https://www.stcn.com/article/detail/3989850.html" },
+    { "label": "DoNews：U1 三档定价与 88 自由度（2026-07-06）", "url": "https://www.donews.com/news/detail/4/6621846.html" },
+    { "label": "36 氪：交付预期缩水到 1500–2000 台（2026-09-23）", "url": "https://36kr.com/p/3995751852150917" }
+  ]
+},
+{
+  "slug": "samsung-ballie",
+  "image": "/hardware/samsung-ballie.webp",
+  "imageCredit": "Samsung",
+  "name": "Ballie",
+  "vendor": "三星 Samsung",
+  "category": "service",
+  "status": "archived",
+  "form": "球形移动 AI 管家（未上市）",
+  "summary": "家用机器人最典型的一次「高开低走」：2020 年 CES 是个网球大小、跟着人走的小球；2024 年改版变大、内置投影，能巡逻、视频通话、把画面投到墙上；2025 年 4 月宣布接入 Gemini，计划当年夏天在美韩开卖。结果始终没上市——2026 年 1 月三星确认项目「无限期搁置」，转为内部的「活跃创新平台」，用来验证空间感知与 ambient AI，售价至今从未公布。留着这一条，是为了记住概念和量产之间那道坎。",
+  "highlights": [
+    "2020 CES 概念 → 2024 改版带投影",
+    "2025-04 宣布 Gemini 版当年夏天在美韩上市",
+    "2026-01 确认无限期搁置，转内部平台",
+    "售价从未公布，官网注册页已下线"
+  ],
+  "specs": [
+    { "label": "形态", "value": "球形轮式 + 内置投影" },
+    { "label": "首次亮相", "value": "2020 CES" },
+    { "label": "原计划上市", "value": "2025 年夏（美/韩）" },
+    { "label": "现状", "value": "2026-01 无限期搁置" }
+  ],
+  "price": "从未公布",
+  "releaseDate": null,
+  "updated": "2026-12",
+  "tags": [
+    "家用机器人",
+    "三星",
+    "已搁置",
+    "投影"
+  ],
+  "url": "https://www.samsung.com/",
+  "sources": [
+    { "label": "Engadget：三星确认 Ballie 不会面向消费者发售（2026-01-08）", "url": "https://www.engadget.com/home/smart-home/you-wont-be-able-to-buy-samsungs-household-ballie-robot-after-all-104529942.html" },
+    { "label": "Robots Rated：Ballie 时间线与现状（2026-12）", "url": "https://robotsrated.com/au/robots/samsung-ballie/" }
+  ]
+},
+{
+  "slug": "inspire-rh56",
+  "image": "/hardware/inspire-rh56.webp",
+  "imageCredit": "因时机器人",
+  "name": "RH56 系列",
+  "vendor": "因时机器人 INSPIRE-ROBOTS",
+  "category": "dexterity",
+  "status": "mass",
+  "form": "仿人五指灵巧手（连杆 + 微型电缸）",
+  "summary": "国产灵巧手里出货量最大的一支：6 个主动自由度带动 12 个关节，内部 6 个自研力控微型伺服电缸，±0.2mm 定位精度、指力 15N/10N，540 克，RS485/CAN 接口、掉电自锁，能弹琴、泡茶、无损抓鸡蛋。2025 年交付超过 1 万台，2026 年公司目标 3–5 万只；价格从早期的 8 万元一路降到约 1.5–5 万元区间，海外渠道标价 4,500–6,500 美元。",
+  "highlights": [
+    "6 主动自由度 / 12 关节，540g",
+    "2025 年交付超 1 万台，2026 目标 3–5 万只",
+    "±0.2mm 精度、掉电自锁、核心部件可单换",
+    "价格进入 1.5 万–5 万元区间"
+  ],
+  "specs": [
+    { "label": "主动自由度", "value": "6（12 个运动关节）" },
+    { "label": "重量", "value": "540 g" },
+    { "label": "指力", "value": "拇指 15N / 其余 10N" },
+    { "label": "定位精度", "value": "±0.2 mm" },
+    { "label": "接口", "value": "RS485 / CAN（高端支持 EtherCAT）" },
+    { "label": "累计交付", "value": "10,000+ 台（2025）" }
+  ],
+  "price": "约 1.5 万–5 万元（型号而异）",
+  "releaseDate": "2020（商业化量产）",
+  "updated": "2026-12",
+  "tags": [
+    "灵巧手",
+    "因时机器人",
+    "零部件",
+    "量产"
+  ],
+  "url": "https://www.inspire-robots.com/",
+  "sources": [
+    { "label": "RobotG：RH56 全系列参数与累计交付", "url": "https://www.cobotg.com/inspire-robots/products/dexterous-hand.html" },
+    { "label": "36 氪：灵巧手价格战与出货格局（2026-12-23）", "url": "https://m.36kr.com/p/4124445382137735" },
+    { "label": "科普中国：RH56 价格从 8 万降到 1.5 万（2026-10-10）", "url": "https://cloud.kepuchina.cn/newSearch/imgText?id=7508285771947765760" }
+  ]
+},
+{
+  "slug": "unitree-dex5s",
+  "image": "/hardware/unitree-dex5s.webp",
+  "imageCredit": "Unitree",
+  "name": "Dex5-S",
+  "vendor": "宇树科技 Unitree",
+  "category": "dexterity",
+  "status": "mass",
+  "form": "22 自由度直驱灵巧手",
+  "summary": "2026 年 9 月 21 日发布，1:1 真人手尺寸（102×187×26mm）、620 克，22 个电机全部直驱且可反驱、双编码控制，每关节带极限冲击力矩保护，小指额外加了 roll 轴。单手峰值负载 2kg、持续 1kg，峰值功率 200W，15–65V 供电，千兆网下控制频率 1000Hz，掌心相机可直连免走线。标准版 3.99 万元起（海外 6,350–6,999 美元），Pro 版加触觉，官方演示拧瓶盖、转魔方、剪刀裁纸。",
+  "highlights": [
+    "22 自由度直驱，1:1 真人手尺寸",
+    "620 g、峰值负载 2 kg、200W 峰值功率",
+    "1000Hz 控制频率，掌心相机直连",
+    "3.99 万元起，比一台 R1 人形还贵"
+  ],
+  "specs": [
+    { "label": "自由度", "value": "22（拇指 5 / 小指 5 / 其余各 4）" },
+    { "label": "尺寸 / 重量", "value": "102×187×26 mm / 620 g" },
+    { "label": "负载", "value": "峰值 2 kg / 持续 1 kg" },
+    { "label": "控制", "value": "最高 1000Hz（千兆网）" },
+    { "label": "价格", "value": "3.99 万元起" }
+  ],
+  "price": "3.99 万元起",
+  "releaseDate": "2026-09-21（发布）",
+  "updated": "2026-12",
+  "tags": [
+    "灵巧手",
+    "宇树",
+    "直驱",
+    "开发者"
+  ],
+  "url": "https://www.unitree.com/",
+  "sources": [
+    { "label": "凤凰网科技：Dex5-S 发布与参数（2026-09）", "url": "https://tech.ifeng.com/c/8wcXH4svBbP" },
+    { "label": "Lapaas Voice：22 自由度与商用节奏（2026-09-22）", "url": "https://lapaasvoice.com/unitree-dex5-s-dexterous-hand/" },
+    { "label": "36 氪：一只手 3.99 万元（2026-12-23）", "url": "https://m.36kr.com/p/4124445382137735" }
+  ]
+},
+{
+  "slug": "linker-hand",
+  "image": "/hardware/linker-hand.webp",
+  "imageCredit": "灵心巧手",
+  "name": "Linker Hand L30 / O6",
+  "vendor": "灵心巧手 LINKERBOT",
+  "category": "dexterity",
+  "status": "mass",
+  "form": "直驱 / 连杆灵巧手",
+  "summary": "把灵巧手价格拉开一个数量级的公司：旗舰 L30 单手成交价近 10 万元，入门 O6 连杆方案 6,666 元、O6 Lite 补贴后 3,999 元，2026 年又推出 O30 直驱 20 自由度、740 克、额定 30kg，主打强化学习的数据采集与训练。行业侧背景是 IDC 预计 2026 年全球灵巧手出货约 2.5 万台、中国厂商占比超 85%，而单手成本压到 1 万元以下被普遍视为「替代经济学」的临界线。",
+  "highlights": [
+    "O6 Lite 3,999 元，把门槛拉到千元级",
+    "L30 旗舰单手近 10 万元",
+    "O30：20 自由度、740g、额定 30kg",
+    "2026 全球灵巧手出货预计约 2.5 万台"
+  ],
+  "specs": [
+    { "label": "产品线", "value": "L30 旗舰 / O6 入门 / O30 直驱" },
+    { "label": "价格跨度", "value": "3,999 元 – 约 10 万元" },
+    { "label": "O30", "value": "20 自由度 / 740 g / 额定 30 kg" },
+    { "label": "路线", "value": "直驱 + 连杆" }
+  ],
+  "price": "3,999 元（O6 Lite）– 约 10 万元（L30）",
+  "releaseDate": null,
+  "updated": "2026-12",
+  "tags": [
+    "灵巧手",
+    "灵心巧手",
+    "低价",
+    "数据采集"
+  ],
+  "url": "https://www.linkerbot.cn/",
+  "sources": [
+    { "label": "36 氪：L30 近 10 万元、IDC 出货预测（2026-12-23）", "url": "https://m.36kr.com/p/4124445382137735" },
+    { "label": "科普中国：O6 Lite 3,999 元、成本临界线（2026-10-10）", "url": "https://cloud.kepuchina.cn/newSearch/imgText?id=7508285771947765760" },
+    { "label": "arXiv 综述：O6 / O30 规格（2026-11）", "url": "https://arxiv.org/html/2611.06724v1" }
+  ]
+},
+{
+  "slug": "plaud-notepin",
+  "image": "/hardware/plaud-notepin.webp",
+  "imageCredit": "PLAUD",
+  "name": "NotePin",
+  "vendor": "PLAUD",
+  "category": "wearable",
+  "status": "mass",
+  "form": "磁吸 / 挂坠 AI 录音",
+  "summary": "把「会议纪要」做成一个 17 克的小方块：磁吸别在衣领、夹在包上或当挂坠，按一下开始录，20 小时连续录音、40 天待机、64GB 本地存储；112 种语言转写、自动区分说话人、1 万多种模板生成摘要。159 美元（活动价 126.99），免费每月 300 分钟，Pro 8.33 美元/月起。Plaud 靠这一条产品线做到 2026 年 6 月累计出货 200 万台、软件 ARR 2.5 亿美元，12 月融资 7300 万美元、估值超 10 亿美元。",
+  "highlights": [
+    "17 g 机身，20 小时录音 / 40 天待机",
+    "112 语言转写 + 说话人区分 + 1 万+ 模板",
+    "累计出货 200 万台、ARR 2.5 亿美元（2026-06）",
+    "2026-12 融资 7300 万美元，估值破 10 亿美元"
+  ],
+  "specs": [
+    { "label": "重量 / 尺寸", "value": "0.59 oz / 51×21×11 mm" },
+    { "label": "录音 / 待机", "value": "20 小时 / 40 天" },
+    { "label": "存储", "value": "64 GB 本地" },
+    { "label": "免费额度", "value": "300 分钟/月" },
+    { "label": "价格", "value": "159 美元" }
+  ],
+  "price": "159 美元（活动价 126.99，NotePin S 179 美元）",
+  "releaseDate": null,
+  "updated": "2026-12",
+  "tags": [
+    "AI 录音",
+    "PLAUD",
+    "随身硬件",
+    "订阅制"
+  ],
+  "url": "https://www.plaud.ai/",
+  "sources": [
+    { "label": "PLAUD 官网：NotePin 规格与定价", "url": "https://www.plaud.ai/products/plaud-notepin" },
+    { "label": "Entrepreneur Loop：Plaud 7300 万美元 A 轮（2026-12-22）", "url": "https://entrepreneurloop.com/plaud-73-million-series-a-ai-note-taker-1-billion-valuation/" },
+    { "label": "36 氪：AI 录音卡片的软硬闭环（2026-11-13）", "url": "https://36kr.com/p/4068082247701634" }
+  ]
+},
+{
+  "slug": "limitless-pendant",
+  "image": "/hardware/limitless-pendant.webp",
+  "imageCredit": "Limitless",
+  "name": "Pendant",
+  "vendor": "Limitless（已被 Meta 收购）",
+  "category": "wearable",
+  "status": "archived",
+  "form": "常听式吊坠",
+  "summary": "常听式 AI 记忆吊坠的开创者：磁吸夹在衣领，全天录下你愿意录的对话，转写成可搜索的「第二大脑」，还首创 Consent Mode——检测到新声音就响一声并询问是否同意。原价 199 美元，含 20 小时/月转写，Pro 20 美元、Unlimited 29 美元/月，续航宣称约 100 小时。2025 年 12 月 5 日被 Meta 收购后停止向新用户销售，老用户免费升级 Unlimited 并支持到 2026 年底，欧盟、英国等地服务已终止——这类硬件的全部风险，它一次演完了。",
+  "highlights": [
+    "首款常听式 AI 记忆吊坠，199 美元",
+    "Consent Mode：检测新声音先询问再录",
+    "2025-12-05 Meta 收购，同日停售",
+    "老用户免费 Unlimited，支持到 2026 年底"
+  ],
+  "specs": [
+    { "label": "价格", "value": "199 美元（原价）" },
+    { "label": "续航", "value": "约 100 小时（官方口径）" },
+    { "label": "订阅", "value": "Pro 20 / Unlimited 29 美元每月" },
+    { "label": "现状", "value": "2025-12-05 起停售，Meta 收购" }
+  ],
+  "price": "199 美元（已停售）",
+  "releaseDate": null,
+  "updated": "2026-12",
+  "tags": [
+    "AI 吊坠",
+    "Limitless",
+    "已停售",
+    "隐私"
+  ],
+  "url": "https://www.limitless.ai/",
+  "sources": [
+    { "label": "Layer3Labs：2026 吊坠横评与停售时间（2026-10-04）", "url": "https://api.layer3labs.io/guides/best-ai-wearable-pendants-2026" },
+    { "label": "The Gadgeteer：Meta 收购与现状（2026-05-05）", "url": "https://the-gadgeteer.com/2026/05/05/best-ai-wearables-2026/" },
+    { "label": "Moe Lueker：收购后老用户权益（2026-09-05）", "url": "https://moelueker.com/blog/limitless-ai-pendant-review-5-use-cases-worth-199" }
+  ]
+},
+{
+  "slug": "bee-ai-wearable",
+  "image": "/hardware/bee-ai-wearable.webp",
+  "imageCredit": "Bee / Amazon",
+  "name": "Bee Frontier / Eclipse",
+  "vendor": "Bee（Amazon）",
+  "category": "wearable",
+  "status": "mass",
+  "form": "夹扣 / 腕带 + 磁吸卡片",
+  "summary": "亚马逊 2025 年 7 月收购 Bee 之后的两条产品线：Frontier 可腕戴或夹在衣领，74.99 美元，7 天以上续航、IP67；Eclipse 信用卡大小、磁吸在手机背面，续航超 21 天，99.99 美元。功能是把对话实时变成主题分段摘要、要点和待办，订阅 12 美元/月，目前在美区、iOS 优先。它的定位很明确：比 Plaud 更便宜、比 Pendant 更「活着」。",
+  "highlights": [
+    "Frontier 74.99 美元 / Eclipse 99.99 美元",
+    "Eclipse 磁吸手机背面，续航 21 天+",
+    "7 天+ 续航、IP67，订阅 12 美元/月",
+    "亚马逊 2025-07 收购后首条自有产品线"
+  ],
+  "specs": [
+    { "label": "形态", "value": "腕带/夹扣（Frontier）、磁吸卡片（Eclipse）" },
+    { "label": "续航", "value": "7 天+ / 21 天+" },
+    { "label": "防护", "value": "IP67" },
+    { "label": "订阅", "value": "12 美元/月" },
+    { "label": "平台", "value": "iOS（美区先行）" }
+  ],
+  "price": "74.99 美元（Frontier）/ 99.99 美元（Eclipse）",
+  "releaseDate": "2026-10（Frontier / Eclipse 发布）",
+  "updated": "2026-12",
+  "tags": [
+    "AI 随身硬件",
+    "Amazon",
+    "常听",
+    "订阅制"
+  ],
+  "url": "https://bee.computer/",
+  "sources": [
+    { "label": "The Daily Tech Feed：Bee 两款新品定价（2026-10-15）", "url": "https://thedailytechfeed.com/amazons-bee-unveils-bee-frontier-bee-eclipse-personal-ai-devices-from-75/" },
+    { "label": "MacMyths：Bee Frontier 规格与订阅（2026-10-29）", "url": "https://macmyths.com/amazon-bee-vs-limitless-pendant-which-ai-wearable-is-better-for-conversation-memory/" },
+    { "label": "Heooo：Bee 系列产品线与价格（2026-10）", "url": "https://www.heooo.com/news/5898.html" }
+  ]
 }
 ]

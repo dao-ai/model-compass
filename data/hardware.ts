@@ -20,6 +20,9 @@ export const hardwareCategoryLabels: Record<Hardware["category"], string> = {
   glasses: "AI / AR 眼镜",
   drone: "无人机",
   exoskeleton: "外骨骼",
+  service: "服务与陪伴机器人",
+  dexterity: "灵巧手与机械臂",
+  wearable: "AI 随身硬件",
 };
 
 /** 分类的一句话说明，列表页与首页共用，避免读者对着分类名猜 */
@@ -31,6 +34,9 @@ export const hardwareCategoryNotes: Record<Hardware["category"], string> = {
   glasses: "AI / AR 眼镜，看显示方案与能不能天天戴",
   drone: "航拍与行业无人机，看重量、影像与避障",
   exoskeleton: "外骨骼，看助力方式、重量与按次还是买断",
+  service: "陪伴、家用与桌面服务机器人，看留存和交付，不看参数堆料",
+  dexterity: "灵巧手与机械臂，看自由度、负载与单手成本",
+  wearable: "AI 随身硬件，看是不是真能被天天戴出门",
 };
 
 export const hardwareCategoryOptions = Object.entries(hardwareCategoryLabels).map(
@@ -42,8 +48,10 @@ export const hardwareStatusLabels: Record<Hardware["status"], string> = {
   pilot: "试点 / 小批量",
   preorder: "发布待交付",
   research: "临床 / 研究",
+  archived: "已停售 / 搁置",
 };
 
 export const hardwareStatusOptions = Object.entries(hardwareStatusLabels).map(
   ([value, label]) => ({ value: value as Hardware["status"], label }),
 );
+

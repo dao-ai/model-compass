@@ -258,10 +258,19 @@ export type HardwareCategory =
   | "bci"
   | "glasses"
   | "drone"
-  | "exoskeleton";
+  | "exoskeleton"
+  | "service"
+  | "dexterity"
+  | "wearable";
 
 /** 进度口径：能买到 / 已进产线 / 已开订 / 还在临床 */
-export type HardwareStatus = "mass" | "pilot" | "preorder" | "research";
+export type HardwareStatus =
+  | "mass"
+  | "pilot"
+  | "preorder"
+  | "research"
+  /** 已停售 / 项目搁置，保留在库里是为了讲清楚它为什么没成 */
+  | "archived";
 
 export interface HardwareSpec {
   label: string;
