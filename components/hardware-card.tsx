@@ -68,9 +68,13 @@ export function HardwareCard({ item }: { item: Hardware }) {
             {item.price ?? "未公布"}
           </div>
         </div>
+        {/* 逐条印「核对月份」没有区分度（整批同月），卡片改放节点：
+            它与「最新节点」排序同源，卡片上的时间即排序依据 */}
         <div>
-          <div className="text-dim">核对</div>
-          <div className="mt-0.5 font-mono text-fg/90">{item.updated}</div>
+          <div className="text-dim">节点</div>
+          <div className="mt-0.5 font-mono text-fg/90">
+            {item.releaseDate ?? "未公开"}
+          </div>
         </div>
       </div>
 
