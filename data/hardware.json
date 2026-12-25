@@ -5643,5 +5643,245 @@
       { "label": "Creality AU 官方博客：四镜头、0.02 mm @ 60 mm、10–2,000 mm（2026-10-22）", "url": "https://www.creality.store/blogs/news/creality-otter-3d-scanner-australia" },
       { "label": "idealo：欧洲零售价 €628–699（2026-12）", "url": "https://www.idealo.fr/prix/204734271/creality-3d-otter.html" }
     ]
+  },
+  {
+    "slug": "bambu-h2d",
+    "image": "/hardware/bambu-h2d.webp",
+    "imageCredit": "拓竹科技 Bambu Lab",
+    "name": "H2D",
+    "vendor": "拓竹科技 Bambu Lab",
+    "category": "print3d",
+    "status": "mass",
+    "form": "封箱双喷嘴 FDM（350 × 320 × 325 mm）",
+    "summary": "拓竹的旗舰「个人智造中心」：双喷嘴（可一水溶性支撑、一主体，或两种材料同时打）、350 °C 热端配 65 °C 主动腔体加热，ABS / PC / PA-CF 这类工程料不用自己搭 enclosure；顶上加装 10W 或 40W 激光模块后能雕刻、切割木板，H2 系列号称四合一——打印、激光雕刻、刀切、绘图。多色最多 25 色（4 台 AMS 2 Pro + 8 台 AMS HT，共 24 槽）。国内初上市 11,999 元，美国标价 1,549 美元、现售 1,449。",
+    "highlights": [
+      "双喷嘴，多材料 + 可溶支撑一次成型",
+      "350 °C 热端 + 65 °C 主动腔温",
+      "可加装 10W / 40W 激光，打印切割一机",
+      "最高 25 色，视觉编码器 5 μm 校准"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "单喷嘴 325 × 320 × 325 mm；双喷嘴并集 350 × 320 × 325 mm" },
+      { "label": "速度", "value": "最高 600 mm/s" },
+      { "label": "温度", "value": "喷嘴 350 °C／腔体主动加热 65 °C" },
+      { "label": "多色", "value": "最高 25 色（AMS 2 Pro ×4 + AMS HT ×8）" },
+      { "label": "扩展", "value": "10W / 40W 激光模块、刀切模块（选配）" }
+    ],
+    "price": "国内 11,999 元（初上市）／美国 $1,449（标价 $1,549），AMS 套装 $1,649",
+    "releaseDate": "2025（上市）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "双喷嘴",
+      "激光雕刻",
+      "工程材料",
+      "拓竹"
+    ],
+    "url": "https://bambulab.com/zh/series/h2",
+    "sources": [
+      { "label": "拓竹官方：H2 系列四合一能力、H2D 350 × 320 × 325 mm 与 $1,729 起", "url": "https://bambulab.com/zh/series/h2" },
+      { "label": "拓竹中国站机型对比：H2D 初上市价 ¥11,999、双喷嘴三种成型尺寸", "url": "https://bambulab.cn/zh-cn/compare?sort=h2c%2Ch2d%2Ch2s" },
+      { "label": "BambuHub 价格日志：2026-12-01 美国站 H2D $1,449（标价 $1,549）、AMS 套装 $1,649", "url": "https://bambuhub.net/printers/h2d" }
+    ]
+  },
+  {
+    "slug": "prusa-core-one",
+    "image": "/hardware/prusa-core-one.webp",
+    "imageCredit": "Prusa Research",
+    "name": "CORE One",
+    "vendor": "Prusa Research（捷克）",
+    "category": "print3d",
+    "status": "mass",
+    "form": "封箱 CoreXY FDM（250 × 220 × 270 mm）",
+    "summary": "开源 3D 打印圈的老牌厂商 Prusa 第一台封箱 CoreXY：250 × 220 × 270 mm，占地比 MK4S 少一半、成型体积反而大 30%，带主动腔体温度控制，打 ASA / PC 不用自己加罩子。整机每一块板都能用螺丝刀拆开，没有胶水也没有焊死的地方，官方提供 200 多种耗材的预置参数、兼容 MMU3 多色。整机 1,199 美元、自己装的套件 949 美元（欧洲 1,349 / 1,049 欧元）。它卖的不是参数，是十年积累的固件和可维护性。",
+    "highlights": [
+      "Prusa 首台封箱 CoreXY + 主动腔温",
+      "整机全螺丝装配，可逐件拆修",
+      "200+ 耗材预置参数，兼容 MMU3",
+      "整机 $1,199，套件 $949"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "250 × 220 × 270 mm" },
+      { "label": "结构", "value": "全封闭 CoreXY，0.9° X/Y 步进电机" },
+      { "label": "挤出", "value": "Nextruder 直驱 + 高流量 CHT 0.4 mm 喷嘴" },
+      { "label": "层厚", "value": "0.05–0.30 mm" },
+      { "label": "整机", "value": "22.5 kg，415 × 444 × 555 mm" }
+    ],
+    "price": "$1,199（整机）／$949（套件，不含税）；欧洲 €1,349／€1,049",
+    "releaseDate": "2025-01（整机出货）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "CoreXY",
+      "封箱",
+      "开源",
+      "Prusa"
+    ],
+    "url": "https://www.prusa3d.com/product/prusa-core-one/",
+    "sources": [
+      { "label": "Prusa 官方博客：CORE One 发布、整机 1,199 USD / 套件 949 USD，2025-01 起发货（2024-11-19）", "url": "https://blog.prusa3d.com/fr/voici-la-prusa-core-one-notre-nouvelle-imprimante-3d-corexy-entierement-fermee-avec-controle-actif-de-la-temperature-de-la-chambre_105477/" },
+      { "label": "Prusa 官方产品页：250 × 220 × 270 mm、0.05–0.30 mm 层厚、22.5 kg", "url": "https://www.prusa3d.com/de/product/prusa-core-one-kit/" },
+      { "label": "CGMagazine 评测：MSRP $1,199，9/10（2026-03-04）", "url": "https://www.cgmagonline.com/review/hardware/prusa-core-one-3d-printer/" }
+    ]
+  },
+  {
+    "slug": "elegoo-centauri-carbon",
+    "image": "/hardware/elegoo-centauri-carbon.webp",
+    "imageCredit": "爱乐酷 ELEGOO（智能派）",
+    "name": "Centauri Carbon",
+    "vendor": "爱乐酷 ELEGOO（智能派）",
+    "category": "print3d",
+    "status": "mass",
+    "form": "封箱 CoreXY FDM（256 × 256 × 256 mm）",
+    "summary": "2025 年初把「封箱 CoreXY」打到 299 美元的那台，价格战就是它开的头：256 mm 立方、500 mm/s、20,000 mm/s²、320 °C 硬化钢喷嘴、121 点自动调平、活性炭过滤、腔体摄像头，碳纤/玻纤增强料能直接打。Tom's Hardware 给了 Editor's Choice。初代在 2026 年 11 月已被官方 US 站下架、只剩二手 239.99 美元起，接替它的是 Centauri Carbon 2（$329，原价 $359）。要买新机看 Carbon 2，要看「一台封箱机怎么把价格打下来」就看这条。",
+    "highlights": [
+      "299 美元级封箱 CoreXY 的价格起点",
+      "500 mm/s、20,000 mm/s²",
+      "320 °C 硬化钢喷嘴，支持碳纤料",
+      "初代已停产，由 Carbon 2 接替"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "256 × 256 × 256 mm" },
+      { "label": "速度 / 加速度", "value": "500 mm/s / 20,000 mm/s²" },
+      { "label": "温度", "value": "喷嘴 320 °C／热床 110 °C" },
+      { "label": "料盘", "value": "碳纤、玻纤增强料与 PLA/PETG/ABS/ASA/TPU/PET/PC/PA" },
+      { "label": "整机", "value": "17.5 kg，398 × 404 × 490 mm，4.3 英寸触屏" }
+    ],
+    "price": "上市 $299.99；2026-11 起官方 US 站新机下架，二手 $239.99 起（接替款 Centauri Carbon 2 $329／原价 $359）",
+    "releaseDate": "2025-02（上市）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "CoreXY",
+      "封箱",
+      "性价比",
+      "爱乐酷"
+    ],
+    "url": "https://us.elegoo.com/products/centauri-carbon",
+    "sources": [
+      { "label": "ELEGOO 官方规格页：256³、500 mm/s、20,000 mm/s²、320 °C 与 121 点调平", "url": "https://us.elegoo.com/products/centauri-carbon" },
+      { "label": "3DPrintGearLab：2026-11-11 官方 US 站仅列二手 $239.99、无保修；Carbon 2 为 $349（标价 $359），Tom's Hardware 2025-02 评 Editor's Choice", "url": "https://3dprintgearlab.com/guides/elegoo-centauri-carbon-review/" },
+      { "label": "ELEGOO US 系列页：Centauri Carbon 2 $329（原价 $359）、Carbon 2 Combo $369（2026-12）", "url": "https://us.elegoo.com/collections/elegoo-centauri-series" }
+    ]
+  },
+  {
+    "slug": "creality-cr-scan-raptor",
+    "image": "/hardware/creality-cr-scan-raptor.webp",
+    "imageCredit": "创想三维 Creality",
+    "name": "CR-Scan Raptor",
+    "vendor": "创想三维 Creality",
+    "category": "3dscan",
+    "status": "mass",
+    "form": "手持 3D 扫描仪（蓝光激光 + 红外结构光双模）",
+    "summary": "扫小零件用的那一档：7 条蓝色平行激光，单帧精度最高 0.02 mm、蓝光模式 60 fps，5 mm 到 2 m 通吃；切到红外双目结构光就变成免贴点的面扫描，扫人脸、人体、文物不会因为贴点破坏表面。1920 × 1200 相机 + 全玻璃镜头，372 g、215 × 50 × 74 mm，黑色件和金属件能直接扫不喷粉，还带 24 位彩色纹理。促销 879 美元（原价 1,499），欧洲约 1,795 欧元。要扫螺栓、齿轮、注塑件反求尺寸，是 1,000 美元以内最靠谱的选择之一。",
+    "highlights": [
+      "7 线蓝激光 + 红外结构光双模",
+      "0.02 mm 最高精度，蓝光 60 fps",
+      "372 g，5 mm–2 m 通吃",
+      "黑色 / 金属件免喷粉，带彩色纹理"
+    ],
+    "specs": [
+      { "label": "光源", "value": "7 条蓝色平行激光 / 红外双目结构光" },
+      { "label": "精度", "value": "蓝光最高 0.02 mm；红外 0.1 mm" },
+      { "label": "速度", "value": "蓝光 60 fps / 红外 20 fps" },
+      { "label": "范围", "value": "5 mm–2,000 mm；工作距 150–400 mm（蓝光）" },
+      { "label": "其他", "value": "1920 × 1200 相机、24 位彩色、372 g、OBJ/STL/PLY" }
+    ],
+    "price": "$879（促销价，原价 $1,499，至 2027-01-01）／欧洲约 €1,795",
+    "releaseDate": "2024（上市）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 扫描",
+      "蓝光激光",
+      "逆向工程",
+      "计量级",
+      "创想三维"
+    ],
+    "url": "https://store.creality.com/products/cr-scan-raptor-3d-scanner",
+    "sources": [
+      { "label": "Creality 官方店：$879（原价 $1,499）、7 线蓝激光、0.02 mm、60 fps、372 g（2026-12）", "url": "https://store.creality.com/products/cr-scan-raptor-3d-scanner" },
+      { "label": "创想三维中文站：蓝光 7 线 + 红外结构光、230 万像素相机、5 mm–2,000 mm", "url": "https://www.crealitycloud.com/zh/product/scanner/CR-Scan-Raptor-6618f0555fb511ebac961ecc" },
+      { "label": "Conrad：欧洲零售 €1,795（含税），372 g、OBJ/PLY/STL", "url": "https://www.conrad.com/en/p/creality-raptor-3d-scanner-3398943.html" }
+    ]
+  },
+  {
+    "slug": "einscan-hx2",
+    "image": "/hardware/einscan-hx2.webp",
+    "imageCredit": "先临三维 SHINING 3D",
+    "name": "EinScan HX2",
+    "vendor": "先临三维 SHINING 3D",
+    "category": "3dscan",
+    "status": "mass",
+    "form": "手持 3D 扫描仪（蓝色 LED + 蓝色激光双光源）",
+    "summary": "国产工业扫描的代表机型，一台机器两套光源：蓝色 LED 散斑模式 120 万点/秒、20 fps，420 × 440 mm 大幅面，快速过一遍整体形状；切到 13 线交叉蓝激光，精度 0.04 mm、160 万点/秒 120 fps，专门啃边缘和小特征。体积精度 0.04 mm + 0.06 mm/m，745 g，输出 obj/stl/asc/ply/p3/3mf 直接进 CAD 逆向。价格走厂商报价制，主要卖汽车零部件、模具、文博和逆向工程这类工业场景。",
+    "highlights": [
+      "蓝 LED + 蓝激光双光源一台机",
+      "激光模式 0.04 mm，160 万点/秒",
+      "LED 模式 420 × 440 mm 大场面",
+      "体积精度 0.04 mm + 0.06 mm/m"
+    ],
+    "specs": [
+      { "label": "光源", "value": "蓝色 LED 散斑 / 13 线交叉蓝色激光" },
+      { "label": "精度", "value": "激光 0.04 mm；LED 0.05 mm" },
+      { "label": "速度", "value": "激光 160 万点/秒 120 fps；LED 120 万点/秒 20 fps" },
+      { "label": "幅面", "value": "LED 420 × 440 mm；激光 380 × 400 mm" },
+      { "label": "其他", "value": "745 g、基准工作距 470 mm、USB 3.0、输出 6 种格式" }
+    ],
+    "price": "面议（厂商报价制，工业渠道）",
+    "releaseDate": "2024（上市）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 扫描",
+      "双光源",
+      "蓝激光",
+      "逆向工程",
+      "先临三维"
+    ],
+    "url": "https://www.einscan.com/handheld-3d-scanner/einscan-hx2/",
+    "sources": [
+      { "label": "仪器信息网（先临官方面向渠道）：160 万点/秒、0.04 mm、745 g、420 × 440 mm、六种输出格式（2026-04-30）", "url": "https://www.instrument.com.cn/netshow/sh104659/c580031.htm" },
+      { "label": "Ricoh 官方代理规格表：LED / 激光两种模式的精度、幅面、景深与 13 线交叉蓝激光", "url": "https://www.ricoh.co.jp/3dp/scanner/einscan-hx" },
+      { "label": "EinScan HX2 使用手册：0.04 mm + 0.06 mm/m 体积精度、120 fps、380 × 400 mm 激光幅面", "url": "http://www.shturl.cc/b9715e165bae96498afedfdfec6e15e1" }
+    ]
+  },
+  {
+    "slug": "revopoint-pop-4",
+    "image": "/hardware/revopoint-pop-4.webp",
+    "imageCredit": "知象光电 Revopoint",
+    "name": "POP 4",
+    "vendor": "知象光电 Revopoint",
+    "category": "3dscan",
+    "status": "mass",
+    "form": "手持 3D 扫描仪（蓝激光 + 红外结构光，五种模式）",
+    "summary": "2026 年 5 月在 Kickstarter 上起的那台「一台顶五台」：30 线交叉蓝激光打快速面、单线激光钻进深孔和窄槽、全幅面红外结构光免贴点扫人脸、VCSEL 结构光顶到 10 万 lux 的户外、再有一个混合 HD 模式兼顾速度和细节。单帧 0.03 mm（激光）、体积精度 0.03 mm + 0.05 mm × L(m)，105 fps，10 mm–2 m，286 g，还带实时 AI 分割跟踪和照片级高斯泼溅。众筹早鸟 579 美元、现售 755（原价 839）。想扫完直接 3D 打印，它的输出格式和「可打印模型」流程是最省事的。",
+    "highlights": [
+      "五种模式：30 线 / 单线 / 全幅面 / VCSEL / 混合",
+      "单帧 0.03 mm，105 fps，10 mm–2 m",
+      "AI 实时分割 + 高斯泼溅",
+      "286 g，众筹早鸟 $579、现售 $755"
+    ],
+    "specs": [
+      { "label": "光源", "value": "30 线交叉蓝激光 + 近红外全幅面 + VCSEL" },
+      { "label": "精度", "value": "单帧 0.03 mm（激光）/0.08 mm（全幅面）" },
+      { "label": "速度", "value": "最高 105 fps（NVIDIA GPU）／60 fps（CPU）" },
+      { "label": "范围", "value": "10 mm–2 m；最近工作距 170 mm" },
+      { "label": "其他", "value": "286 g，160 × 30 × 72 mm，Wi-Fi 6，输出含 3MF/GLTF" }
+    ],
+    "price": "$755（现售）／$839（原价）；众筹早鸟 $579（MSRP $919）",
+    "releaseDate": "2026-05（众筹上线）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 扫描",
+      "混合光源",
+      "高斯泼溅",
+      "AI 跟踪",
+      "知象光电"
+    ],
+    "url": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner",
+    "sources": [
+      { "label": "Revopoint 官方：五模式、0.03 mm + 0.05 mm × L(m)、105 fps、现售 $755（原价 $839）", "url": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner" },
+      { "label": "Basic Tutorials 评测规格表：各模式单帧精度、10 mm–2 m、扫描速度（2026-12-23）", "url": "https://basic-tutorials.com/reviews/gadget-reviews/revopoint-pop-4-review/" },
+      { "label": "Revopoint 官方博客：2026-05-07 Kickstarter 上线，早鸟 $579、MSRP $919", "url": "https://store.revopoint3d.com/ia/blogs/news/revopoint-launches-pop-4-on-kickstarter-a-hybrid-3d-scanner-with-blue-laser-and-infrared-technology" }
+    ]
   }
 ]

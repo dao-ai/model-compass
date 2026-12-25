@@ -28,7 +28,8 @@ export default async function HardwarePage() {
         </p>
         <p className="mt-2 text-note leading-relaxed text-muted">
           最后还收了 3D 扫描：把实物扫成网格，是「生成 ↔ 实物」这条路往回走的那半段——
-          想改一个真实存在的零件，得先有它的模型。
+          想改一个真实存在的零件，得先有它的模型。从几百美元的手持机、一体机，到工业级双光源手持机都有收录，
+          看的是单帧精度、能扫多大、要不要贴点喷粉。
         </p>
         <p className="mt-2 text-label leading-relaxed text-dim">
           资料核对至 {hardwareVerifiedAt}：价格与产能多为厂商口径，交付量以公开披露为准，
