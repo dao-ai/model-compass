@@ -33,6 +33,7 @@ export const hardwareCategoryLabels: Record<Hardware["category"], string> = {
   firefighting: "消防应急",
   uavinfra: "低空基础设施",
   print3d: "3D 打印",
+  "3dscan": "3D 扫描",
 };
 
 /** 分类的一句话说明，列表页与首页共用，避免读者对着分类名猜 */
@@ -57,6 +58,7 @@ export const hardwareCategoryNotes: Record<Hardware["category"], string> = {
   firefighting: "火场里替人往前冲的那一档，看防爆等级、射程和单台下限价",
   uavinfra: "无人机机巢、起降点与地面站，决定「无人值守」是不是真的无人",
   print3d: "把模型变成实物：看成型尺寸、能上几色、要不要自己调平",
+  "3dscan": "反过来把实物变成模型：精度看单帧误差，范围看最小和最大能扫多大",
 };
 
 export const hardwareCategoryOptions = Object.entries(hardwareCategoryLabels).map(

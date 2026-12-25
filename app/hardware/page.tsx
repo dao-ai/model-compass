@@ -7,7 +7,7 @@ import { hardwareVerifiedAt } from "@/data/hardware";
 export const metadata = {
   title: "智能硬件",
   description:
-    "人形机器人、机器狗、无人驾驶、脑机接口、AI 眼镜、无人机、外骨骼与 3D 打印：按品类与进度查知名智能硬件，看参数、价格与落地到哪一步。",
+    "人形机器人、机器狗、无人驾驶、脑机接口、AI 眼镜、无人机、外骨骼，以及 3D 打印与 3D 扫描：按品类与进度查知名智能硬件，看参数、价格与落地到哪一步。",
 };
 
 export default async function HardwarePage() {
@@ -25,6 +25,10 @@ export default async function HardwarePage() {
           最后一类 3D 打印不算严格意义上的智能硬件，但它是「模型生成的物件」落成实物最直接的一条路：
           从千元级多色桌面机、光固化树脂机，到全彩材料喷射与工业金属机都有收录，看的是成型尺寸、能上几色、
           打出来的件能不能直接拿去用。
+        </p>
+        <p className="mt-2 text-note leading-relaxed text-muted">
+          最后还收了 3D 扫描：把实物扫成网格，是「生成 ↔ 实物」这条路往回走的那半段——
+          想改一个真实存在的零件，得先有它的模型。
         </p>
         <p className="mt-2 text-label leading-relaxed text-dim">
           资料核对至 {hardwareVerifiedAt}：价格与产能多为厂商口径，交付量以公开披露为准，

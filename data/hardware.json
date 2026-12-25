@@ -5444,5 +5444,204 @@
       { "label": "铂力特 2026 年半年报：三十余型号装备清单与营收 7.70 亿元（2026-08-24）", "url": "https://4g.stockstar.com/detail/SN2026082400038071" },
       { "label": "西南证券研报：2026H1 消费电子占比 14.67%、累计配置激光超 6,300 个（2026-12-20）", "url": "https://www.microbell.com/docdetail_5311591.html" }
     ]
+  },
+  {
+    "slug": "formlabs-fuse-1-30w",
+    "image": "/hardware/formlabs-fuse-1-30w.webp",
+    "imageCredit": "Formlabs",
+    "name": "Fuse 1+ 30W",
+    "vendor": "Formlabs",
+    "category": "print3d",
+    "status": "mass",
+    "form": "桌面工业级 SLS（165 × 165 × 300 mm）",
+    "summary": "塑料件里最省心的一种工艺：SLS 用激光烧结尼龙粉末，未烧结的粉就是支撑，不用加支撑、也不用剪支撑——中空、套叠、带内腔的结构，直接扔进去就能出来。Fuse 1+ 30W 是 Formlabs 的紧凑型 SLS：165 × 165 × 300 mm、30W 光纤激光、110 μm 层厚，粉末循环利用率最低 20%，材料有尼龙 12 / 12 Tough / 11、玻纤与碳纤增强、TPU 90A。整机 24,649 美元、Starter 套装 25,797 美元，面向小批量生产，不是桌面玩具。",
+    "highlights": [
+      "30W 光纤激光，110 μm 层厚",
+      "粉末即支撑，中空套叠件免支撑",
+      "粉末循环利用率最低 20%",
+      "整机 $24,649，Starter 套装 $25,797"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "165 × 165 × 300 mm" },
+      { "label": "激光", "value": "30W 镱光纤，光斑 330 μm" },
+      { "label": "层厚", "value": "110 μm" },
+      { "label": "材料", "value": "尼龙 12 / 12 Tough / 12 White / 11 / 12 GF / 11 CF / TPU 90A" },
+      { "label": "循环率", "value": "最低 20%，可开 Open Material Mode" }
+    ],
+    "price": "$24,649（整机）／$25,797（Starter）／$57,617（Complete）",
+    "releaseDate": "2022（发布）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "SLS",
+      "尼龙",
+      "小批量生产",
+      "Formlabs"
+    ],
+    "url": "https://formlabs.com/products/fuse-1-30w/",
+    "sources": [
+      { "label": "Formlabs 官方：Fuse 1+ 30W 三档价格与 165 × 165 × 300 mm", "url": "https://formlabs.com/products/fuse-1-30w/" },
+      { "label": "DELRAY Systems 规格页：110 μm 层厚、330 μm 光斑、材料清单与 20% 循环率", "url": "https://www.3d-printer.com/3D_Printers/Formlabs_Printers/formlabs-fuse-1" }
+    ]
+  },
+  {
+    "slug": "anycubic-photon-p1",
+    "image": "/hardware/anycubic-photon-p1.webp",
+    "imageCredit": "纵维立方 Anycubic",
+    "name": "Photon P1",
+    "vendor": "纵维立方 Anycubic",
+    "category": "print3d",
+    "status": "mass",
+    "form": "桌面光固化 MSLA（223 × 126 × 230 mm）",
+    "summary": "纵维立方 2025 年 12 月在 Kickstarter 上做的「准生产级」树脂机，早鸟 499 美元，众筹 2,107 人、约 1,235 万港元。卖点是把工业机的东西搬进桌面：Z 轴用工业滚珠丝杠，一万次循环内重复精度 ±0.01 mm；能推 8,000 cps 的高粘度工程树脂和弹性料（多数桌面机到 2,000 cps 就顶了）；剥离力靠 Wave Release 结构降 60%。双色双材料、10.1 英寸 14K 屏、自动调平 3.0、AI 检测摄像头。",
+    "highlights": [
+      "早鸟 $499，众筹 2,107 人",
+      "±0.01 mm Z 轴重复精度（1 万次循环）",
+      "支持 8,000 cps 高粘度工程树脂",
+      "双色双材料 + 10.1 英寸 14K 屏"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "223 × 126 × 230 mm（6.5 L）" },
+      { "label": "屏幕 / 像素", "value": "10.1 英寸 14K 单色屏，16.8 × 24.8 μm" },
+      { "label": "层厚 / 速度", "value": "0.02–0.15 mm / 25–35 mm/h（0.05 mm 层）" },
+      { "label": "光源", "value": "COB + 菲涅尔，5,000 μW/cm²" },
+      { "label": "结构", "value": "工业滚珠丝杠 Z 轴，剥离力 -60%" }
+    ],
+    "price": "$499（众筹早鸟）／渠道现价约 $529–699",
+    "releaseDate": "2025-12（众筹上线）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "光固化",
+      "树脂",
+      "双色双材料",
+      "纵维立方"
+    ],
+    "url": "https://store.anycubic.com/products/anycubic-photon-p1",
+    "sources": [
+      { "label": "Anycubic 官方：223 × 126 × 230 mm、14K 屏、8,000 cps 与双色双材料", "url": "https://store.anycubic.com/products/anycubic-photon-p1" },
+      { "label": "南极熊（搜狐）：众筹上线破 70 万美元、早鸟 $499、Z 轴 ±0.01 mm（2026-02-04）", "url": "https://m.sohu.com/a/983679967_181700" },
+      { "label": "Unik3D 渠道页：现价 $529（原价 $699）", "url": "https://www.unik3d.com/product/photon-p1-deposit/" }
+    ]
+  },
+  {
+    "slug": "elegoo-saturn-4-ultra-16k",
+    "image": "/hardware/elegoo-saturn-4-ultra-16k.webp",
+    "imageCredit": "爱乐酷 ELEGOO（智能派）",
+    "name": "Saturn 4 Ultra 16K",
+    "vendor": "爱乐酷 ELEGOO（智能派）",
+    "category": "print3d",
+    "status": "mass",
+    "form": "桌面光固化 MSLA（218.88 × 122.88 × 220 mm）",
+    "summary": "桌面树脂里卖得最多的一档。16K 单色屏（15120 × 6230，XY 14 × 19 μm）、最快 150 mm/h、倾斜离型一层 5.5 秒，料槽自动加热到 30 °C 让树脂好流动，全自动调平，200 万像素 AI 摄像头盯着空打和模型变形。标价 649.99 美元，常年 400 美元上下；国内政府采购 6,800 元一台。手办、牙模、珠宝蜡模这类「要细节、不要强度」的件，它是性价比最高的一档。",
+    "highlights": [
+      "16K 屏，XY 14 × 19 μm",
+      "150 mm/h，单层 5.5 秒",
+      "料槽恒温 30 °C，全自动调平",
+      "AI 摄像头盯空打与模型变形"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "218.88 × 122.88 × 220 mm" },
+      { "label": "屏幕", "value": "10 英寸 16K 单色 LCD（15120 × 6230）" },
+      { "label": "层厚", "value": "0.01–0.2 mm" },
+      { "label": "速度", "value": "峰值 150 mm/h（倾斜离型）" },
+      { "label": "连接", "value": "Wi-Fi、U 盘离线、集群打印" }
+    ],
+    "price": "$649.99（标价）／常见促销 $399–409；国内采购价约 6,800 元",
+    "releaseDate": "2025（上市）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "光固化",
+      "16K",
+      "手办",
+      "爱乐酷"
+    ],
+    "url": "https://www.elegoo.com.cn/index/product/detail/id/64.html",
+    "sources": [
+      { "label": "爱乐酷中国官网：16K、倾斜离型、料槽加热与 AI 摄像头", "url": "https://www.elegoo.com.cn/index/product/detail/id/64.html" },
+      { "label": "ELEGOO 全球站：标价 $624 / 现售 $409 起（2026-12）", "url": "https://global.elegoo.com/collections/lcd-printers" },
+      { "label": "黑龙江省政府采购中标明细：Saturn 4 Ultra 16K 单价 6,800 元（2026-12-10）", "url": "https://hljcg.hlj.gov.cn/gpx-public-file?accessCode=eyJhbGciOiJNRDUiLCJ0eXBlIjoiMDQifQ==.b6127ea816f923038027077d166758bb" }
+    ]
+  },
+  {
+    "slug": "revopoint-miraco",
+    "image": "/hardware/revopoint-miraco.webp",
+    "imageCredit": "知象光电 Revopoint",
+    "name": "MIRACO",
+    "vendor": "知象光电 Revopoint",
+    "category": "3dscan",
+    "status": "mass",
+    "form": "一体式手持 3D 扫描仪（红外结构光）",
+    "summary": "把实物扫成模型的那一环——要让大模型「改」一个真实物件，得先有它的网格。MIRACO 是知象光电的一体机：不接电脑，机身上 6 英寸 2K AMOLED 屏直接扫、直接编，四相机红外结构光，单帧精度最高 0.05 mm、单帧重复 0.02 mm，10 mm 到 4 m 的东西都能扫，48 MP 彩色相机带纹理，整机 750 g、内置电池。官方 1,999 美元，常见 1,899。2026 年 11 月又出了 MIRACO 2，主打「扫描交给机器、建模交给 AI 智能体」：单帧 0.02 mm、每秒 1,000 万点，仍在众筹。",
+    "highlights": [
+      "一体机，不接电脑直接扫 + 编辑",
+      "单帧重复精度 0.02 mm",
+      "10 mm–4 m 通吃，48 MP 彩色纹理",
+      "红点 2024 best of the best"
+    ],
+    "specs": [
+      { "label": "技术", "value": "四相机红外结构光（Class 1 红外）" },
+      { "label": "精度", "value": "单帧 0.05 mm，重复 0.02 mm" },
+      { "label": "范围", "value": "10 mm–4 m，工作距离 100–1000 mm" },
+      { "label": "屏幕 / 相机", "value": "6 英寸 2K AMOLED，48 MP RGB" },
+      { "label": "重量 / 存储", "value": "750 g，256 GB eMMC" }
+    ],
+    "price": "$1,999（常见促销 $1,899）",
+    "releaseDate": "2024（上市）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 扫描",
+      "一体机",
+      "逆向工程",
+      "彩色纹理",
+      "知象光电"
+    ],
+    "url": "https://www.revopoint3d.com/products/standalone-3d-scanner-miraco",
+    "sources": [
+      { "label": "Revopoint 官方：MIRACO 规格与 $1,999 / 现价 $1,899", "url": "https://www.revopoint3d.com/products/standalone-3d-scanner-miraco" },
+      { "label": "Revopoint 日本官方：6 英寸 2K AMOLED、10 mm–4 m、256 GB、750 g", "url": "https://www.revopoint3d.jp/pages/standalone-3d-scanner-miraco" },
+      { "label": "GadgetLabs：MIRACO 2 六种模式、单帧 0.02 mm、1000 万点/秒、早鸟 $1,494（2026-12）", "url": "https://gadget-labs.com/jyfx/6717.html" }
+    ]
+  },
+  {
+    "slug": "creality-cr-scan-otter",
+    "image": "/hardware/creality-cr-scan-otter.webp",
+    "imageCredit": "创想三维 Creality",
+    "name": "CR-Scan Otter",
+    "vendor": "创想三维 Creality",
+    "category": "3dscan",
+    "status": "mass",
+    "form": "手持 3D 扫描仪（红外结构光，四镜头）",
+    "summary": "想把现实里的零件扫进电脑改，这是最便宜的正规选择之一：959 美元、390 克，四镜头立体视觉——一组焦距扫小件细节、一组广角扫大件，10 mm 到 2 m 通吃，精度 0.02 mm @ 60 mm，最高 20 fps，24 位彩色，输出 OBJ / STL / PLY，直接丢进切片软件或 CAD 逆向。黑色件和反光金属也能直接扫，不用喷显影剂；防抖靠机身 IMU。欧洲零售 628–699 欧元。",
+    "highlights": [
+      "$959、390 g 的手持机",
+      "四镜头：小件细节 + 大件幅面",
+      "0.02 mm 精度，最高 20 fps",
+      "黑色 / 金属件免喷粉直接扫"
+    ],
+    "specs": [
+      { "label": "技术", "value": "红外结构光，四镜头立体视觉" },
+      { "label": "精度", "value": "0.02 mm @ 60 mm" },
+      { "label": "分辨率 / 速度", "value": "0.05–2 mm / 最高 20 fps" },
+      { "label": "范围", "value": "10 mm–2 m，工作距离 110–1000 mm" },
+      { "label": "输出", "value": "OBJ / STL / PLY，24 位彩色，USB-C" }
+    ],
+    "price": "$959（官方建议价）／欧洲 €628–699",
+    "releaseDate": "2024（上市）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 扫描",
+      "手持",
+      "逆向工程",
+      "四镜头",
+      "创想三维"
+    ],
+    "url": "https://www.crealitycloud.com/product/scanner/CR-Scan-Otter-6618ecd4408e4e7ff697e0aa",
+    "sources": [
+      { "label": "Creality Cloud 产品页：RRP $959 与完整规格表", "url": "https://www.crealitycloud.com/product/scanner/CR-Scan-Otter-6618ecd4408e4e7ff697e0aa" },
+      { "label": "Creality AU 官方博客：四镜头、0.02 mm @ 60 mm、10–2,000 mm（2026-10-22）", "url": "https://www.creality.store/blogs/news/creality-otter-3d-scanner-australia" },
+      { "label": "idealo：欧洲零售价 €628–699（2026-12）", "url": "https://www.idealo.fr/prix/204734271/creality-3d-otter.html" }
+    ]
   }
 ]
