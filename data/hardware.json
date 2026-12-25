@@ -87,12 +87,13 @@
       { "label": "续航", "value": "3 h" }
     ],
     "price": "约 19.9 万元",
-    "releaseDate": null,
+    "releaseDate": "2025-10",
     "updated": "2026-12",
     "tags": ["人形机器人", "全尺寸", "宇树", "格斗演示"],
     "url": "https://www.unitree.com/h2",
     "sources": [
-      { "label": "盖世汽车：WAIC 2026 宇树全产品矩阵", "url": "https://www.gasgoo.com/robot/news/70466394-waic-2026-%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%85%A8%E4%BA%A7%E5%93%81%E7%9F%A9%E9%98%B5%E4%BA%AE%E7%9B%B8/" }
+      { "label": "盖世汽车：WAIC 2026 宇树全产品矩阵", "url": "https://www.gasgoo.com/robot/news/70466394-waic-2026-%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%85%A8%E4%BA%A7%E5%93%81%E7%9F%A9%E9%98%B5%E4%BA%AE%E7%9B%B8/" },
+      { "label": "宇树官网：产品发布里程碑（H2 于 2025-10-20 发布）", "url": "https://www.unitree.com/cn/about/" }
     ]
   },
   {
@@ -118,13 +119,14 @@
       { "label": "起售价", "value": "2.99 万元" }
     ],
     "price": "2.99 万元起（Edu 版约 6.99 万元）",
-    "releaseDate": null,
+    "releaseDate": "2025-07",
     "updated": "2026-12",
     "tags": ["人形机器人", "轻量化", "开发者", "宇树"],
     "url": "https://www.unitree.com/r1",
     "sources": [
       { "label": "盖世汽车：WAIC 2026 宇树全产品矩阵", "url": "https://www.gasgoo.com/robot/news/70466394-waic-2026-%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%85%A8%E4%BA%A7%E5%93%81%E7%9F%A9%E9%98%B5%E4%BA%AE%E7%9B%B8/" },
-      { "label": "ZOL 宇树 R1 系列报价", "url": "https://detail.zol.com.cn/intelligent_robot/unitree/cheap_pic.html" }
+      { "label": "ZOL 宇树 R1 系列报价", "url": "https://detail.zol.com.cn/intelligent_robot/unitree/cheap_pic.html" },
+      { "label": "IT之家：Unitree R1 发布，3.99 万元起（2025-07-25）", "url": "https://m.ithome.com/html/870746.htm" }
     ]
   },
   {
@@ -275,13 +277,14 @@
       { "label": "参考价", "value": "9,997–29,900 元（EDU 激光版约 8 万元）" }
     ],
     "price": "9,997 元起",
-    "releaseDate": null,
+    "releaseDate": "2023-07",
     "updated": "2026-12",
     "tags": ["机器狗", "四足", "宇树", "消费级"],
     "url": "https://www.unitree.com/go2",
     "sources": [
       { "label": "宇树全系参数与价格对照（2026）", "url": "https://robotics.hellobike.com/routes/unitree-full-lineup-price-spec-guide-2026" },
-      { "label": "ZOL 宇树 Go2 报价", "url": "https://detail.zol.com.cn/intelligent_robot/unitree/cheap_pic.html" }
+      { "label": "ZOL 宇树 Go2 报价", "url": "https://detail.zol.com.cn/intelligent_robot/unitree/cheap_pic.html" },
+      { "label": "宇树官网：Go2 于 2023-07-12 发布，9997 元起", "url": "https://www.unitree.com/cn/news/13/" }
     ]
   },
   {
@@ -307,13 +310,14 @@
       { "label": "参考价", "value": "40 万–68 万元" }
     ],
     "price": "40 万–68 万元",
-    "releaseDate": null,
+    "releaseDate": "2023-11",
     "updated": "2026-12",
     "tags": ["机器狗", "四足", "工业巡检", "IP67"],
     "url": "https://www.unitree.com/b2",
     "sources": [
       { "label": "盖世汽车：WAIC 2026 宇树全产品矩阵", "url": "https://www.gasgoo.com/robot/news/70466394-waic-2026-%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%85%A8%E4%BA%A7%E5%93%81%E7%9F%A9%E9%98%B5%E4%BA%AE%E7%9B%B8/" },
-      { "label": "宇树全系参数与价格对照（2026）", "url": "https://robotics.hellobike.com/routes/unitree-full-lineup-price-spec-guide-2026" }
+      { "label": "宇树全系参数与价格对照（2026）", "url": "https://robotics.hellobike.com/routes/unitree-full-lineup-price-spec-guide-2026" },
+      { "label": "中新网：宇树发布 Unitree B2 工业四足机器人（2023-11-03）", "url": "http://www.sh.chinanews.com/kjjy/2023-11-03/117988.shtml" }
     ]
   },
   {
@@ -616,12 +620,13 @@
       { "label": "申报", "value": "计划 2027 年初" }
     ],
     "price": "未公布",
-    "releaseDate": null,
+    "releaseDate": "2025-02",
     "updated": "2026-12",
     "tags": ["脑机接口", "植入式", "芯智达", "注册临床"],
     "url": "http://m.hibor.com.cn/wap_detail.aspx?id=189bfc54ec247b13dad608d04fb88079",
     "sources": [
-      { "label": "东方证券：脑机接口行业专题报告（2026-11）", "url": "http://m.hibor.com.cn/wap_detail.aspx?id=189bfc54ec247b13dad608d04fb88079" }
+      { "label": "东方证券：脑机接口行业专题报告（2026-11）", "url": "http://m.hibor.com.cn/wap_detail.aspx?id=189bfc54ec247b13dad608d04fb88079" },
+      { "label": "北京市科委：北脑一号首例植入手术（2025-02-27）", "url": "http://kw.beijing.gov.cn/xwdt/mtbd/202506/t20250620_4117908.html" }
     ]
   },
   {
@@ -674,13 +679,14 @@
       { "label": "旗舰规划", "value": "Rokid Color 全彩，2027Q2" }
     ],
     "price": "未公布（上一代约 2,500 元级）",
-    "releaseDate": null,
+    "releaseDate": "2026-10",
     "updated": "2026-12",
     "tags": ["AI 眼镜", "Rokid", "提词翻译", "LEDoS"],
     "url": "https://www.rokid.com",
     "sources": [
       { "label": "TrendForce：2026 中国 AR 眼镜出货", "url": "https://cj.sina.com.cn/articles/view/5835524730/15bd30a7a02002dr0k" },
-      { "label": "界面新闻：中国 AI 眼镜市场格局", "url": "https://www.jiemian.com/article/15358460.html" }
+      { "label": "界面新闻：中国 AI 眼镜市场格局", "url": "https://www.jiemian.com/article/15358460.html" },
+      { "label": "凤凰科技：Rokid Glasses 2 发布，3699 元起（2026-10-27）", "url": "https://tech.ifeng.com/c/8xZ9WGXV1uU" }
     ]
   },
   {
@@ -704,13 +710,14 @@
       { "label": "国内份额", "value": "34%（CINNO 2026Q3）" }
     ],
     "price": "按机型分档（数千元级）",
-    "releaseDate": null,
+    "releaseDate": "2026-08",
     "updated": "2026-12",
     "tags": ["AI 眼镜", "雷鸟", "全彩 LEDoS", "观影"],
     "url": "https://www.rayneo.com",
     "sources": [
       { "label": "TrendForce：2026 中国 AR 眼镜出货", "url": "https://cj.sina.com.cn/articles/view/5835524730/15bd30a7a02002dr0k" },
-      { "label": "界面新闻：中国 AI 眼镜市场格局", "url": "https://www.jiemian.com/article/15358460.html" }
+      { "label": "界面新闻：中国 AI 眼镜市场格局", "url": "https://www.jiemian.com/article/15358460.html" },
+      { "label": "RayNeo 官方：iO 与 GT / GT Max 发布（2026-08-21，9-04 开售）", "url": "https://www.prnewswire.com/news-releases/rayneo-expands-consumer-ar-lineup-unveiling-rayneo-io-smart-glasses-and-cinematic-rayneo-gt-series-302856495.html" }
     ]
   },
   {
@@ -921,13 +928,14 @@
       { "label": "价格", "value": "6,999–13,999 元；Halo 创始版 15,999 元" }
     ],
     "price": "6,999 元起",
-    "releaseDate": null,
+    "releaseDate": "2024-09",
     "updated": "2026-12",
     "tags": ["外骨骼", "户外", "极壳", "消费级"],
     "url": "https://www.hypershell.com",
     "sources": [
       { "label": "36 氪：消费级外骨骼如何跨过第一个市场", "url": "https://36kr.com/p/3984390275717000" },
-      { "label": "外骨骼产业与公司数据研究（2026-10）", "url": "https://www.adlegacy.cn/adl-update-1022/adl-exoskeleton-research-20261016.pdf" }
+      { "label": "外骨骼产业与公司数据研究（2026-10）", "url": "https://www.adlegacy.cn/adl-update-1022/adl-exoskeleton-research-20261016.pdf" },
+      { "label": "极壳官网里程碑：Hypershell X 系列进入市场（2024-09；Halo 于 2026-09 首发）", "url": "https://hypershell.cn/pages/about-us" }
     ]
   },
   {
@@ -952,13 +960,14 @@
       { "label": "价格", "value": "2,599 元起" }
     ],
     "price": "2,599 元起",
-    "releaseDate": null,
+    "releaseDate": "2025-03",
     "updated": "2026-12",
     "tags": ["外骨骼", "康复", "程天科技", "低价"],
     "url": "https://www.roboct.com",
     "sources": [
       { "label": "36 氪：消费级外骨骼如何跨过第一个市场", "url": "https://36kr.com/p/3984390275717000" },
-      { "label": "外骨骼产业与公司数据研究（2026-10）", "url": "https://www.adlegacy.cn/adl-update-1022/adl-exoskeleton-research-20261016.pdf" }
+      { "label": "外骨骼产业与公司数据研究（2026-10）", "url": "https://www.adlegacy.cn/adl-update-1022/adl-exoskeleton-research-20261016.pdf" },
+      { "label": "36 氪：程天易行 EasyGo 上架 15 秒售罄（2025-03）", "url": "https://www.36kr.com/p/3596072504066050" }
     ]
   },
 {
@@ -1299,7 +1308,7 @@
     { "label": "延伸", "value": "Revo3 灵巧手（21 自由度、全掌触觉）" }
   ],
   "price": "按型号与配置报价（未统一公开）",
-  "releaseDate": null,
+  "releaseDate": "2020-01",
   "updated": "2026-12",
   "tags": [
     "脑机接口",
@@ -1311,7 +1320,8 @@
   "sources": [
     { "label": "Fortune：BrainCo 一年装配 1 万例（2026-12-08）", "url": "https://fortune.com/2026/12/08/brainco-no-brain-surgery-required/" },
     { "label": "澎湃新闻：探访强脑科技、估值超 120 亿（2026-05-07）", "url": "https://www.thepaper.cn/newsDetail_forward_33105217" },
-    { "label": "东方财富：强脑在 WRC 展示灵巧手与脑控平台（2026-08-26）", "url": "https://finance.eastmoney.com/a/202608263855211985.html" }
+    { "label": "东方财富：强脑在 WRC 展示灵巧手与脑控平台（2026-08-26）", "url": "https://finance.eastmoney.com/a/202608263855211985.html" },
+      { "label": "中国经济网：BrainCo 智能仿生手 CES 2020 首展、当年量产", "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202502/16/t20250216_39292798.shtml" }
   ]
 },
 {
@@ -1648,7 +1658,7 @@
     { "label": "价格", "value": "159 美元" }
   ],
   "price": "159 美元（活动价 126.99，NotePin S 179 美元）",
-  "releaseDate": null,
+  "releaseDate": "2024-08",
   "updated": "2026-12",
   "tags": [
     "AI 录音",
@@ -1660,7 +1670,8 @@
   "sources": [
     { "label": "PLAUD 官网：NotePin 规格与定价", "url": "https://www.plaud.ai/products/plaud-notepin" },
     { "label": "Entrepreneur Loop：Plaud 7300 万美元 A 轮（2026-12-22）", "url": "https://entrepreneurloop.com/plaud-73-million-series-a-ai-note-taker-1-billion-valuation/" },
-    { "label": "36 氪：AI 录音卡片的软硬闭环（2026-11-13）", "url": "https://36kr.com/p/4068082247701634" }
+    { "label": "36 氪：AI 录音卡片的软硬闭环（2026-11-13）", "url": "https://36kr.com/p/4068082247701634" },
+      { "label": "PLAUD 官方品牌页：NotePin 于 2024-08-28 推出", "url": "https://tw.plaud.ai/pages/品牌介绍" }
   ]
 },
 {
@@ -1686,7 +1697,7 @@
     { "label": "现状", "value": "2025-12-05 起停售，Meta 收购" }
   ],
   "price": "199 美元（已停售）",
-  "releaseDate": null,
+  "releaseDate": "2024-04",
   "updated": "2026-12",
   "tags": [
     "AI 吊坠",
@@ -1698,7 +1709,8 @@
   "sources": [
     { "label": "Layer3Labs：2026 吊坠横评与停售时间（2026-10-04）", "url": "https://api.layer3labs.io/guides/best-ai-wearable-pendants-2026" },
     { "label": "The Gadgeteer：Meta 收购与现状（2026-05-05）", "url": "https://the-gadgeteer.com/2026/05/05/best-ai-wearables-2026/" },
-    { "label": "Moe Lueker：收购后老用户权益（2026-09-05）", "url": "https://moelueker.com/blog/limitless-ai-pendant-review-5-use-cases-worth-199" }
+    { "label": "Moe Lueker：收购后老用户权益（2026-09-05）", "url": "https://moelueker.com/blog/limitless-ai-pendant-review-5-use-cases-worth-199" },
+      { "label": "Tom's Guide：Limitless Pendant 发布（2024-04-15）", "url": "https://www.tomsguide.com/ai/forget-the-humane-ai-pin-this-new-ai-pendant-from-limitless-actually-looks-useful" }
   ]
 },
 {
@@ -1801,7 +1813,7 @@
       { "label": "国内 2026Q2 销量份额", "value": "14%" }
     ],
     "price": "整机约 7,100–7,950 美元（i5 海外渠道报价）",
-    "releaseDate": null,
+    "releaseDate": "2015-11",
     "updated": "2026-12",
     "tags": [
       "机械臂",
@@ -1813,7 +1825,8 @@
     "sources": [
       { "label": "EVS Robot：AUBO 全球份额与自研率（2026-05-29）", "url": "https://www.evsint.com/top-collaborative-robot-brands/" },
       { "label": "2026 中国协作机器人行业报告：份额表", "url": "https://www.docin.com/p-5030922317.html" },
-      { "label": "遨博 C 系列产品说明（工博士）", "url": "http://m.gongboshi.com/index.php?itemid=1061&moduleid=14" }
+      { "label": "遨博 C 系列产品说明（工博士）", "url": "http://m.gongboshi.com/index.php?itemid=1061&moduleid=14" },
+      { "label": "遨博发展历程：i5 协作机器人 2015-11 全球发布", "url": "https://auborobotics.robot-china.com/introduce/itemid-766.shtml" }
     ]
   },
   {
@@ -1916,7 +1929,7 @@
       { "label": "T10 续航 / 托盘", "value": "8–12 小时 / 3 层" }
     ],
     "price": "约 1.5 万–5 万元（型号与渠道差异大）",
-    "releaseDate": null,
+    "releaseDate": "2023-08",
     "updated": "2026-12",
     "tags": [
       "服务机器人",
@@ -1928,7 +1941,8 @@
     "sources": [
       { "label": "擎朗官网：IDC 22.7% 份额与海外布局（2026-07-03）", "url": "https://www.keenon.com/zh-cn/news/leading-global-market-share-keenon-robotics-coo-speaks-in-seoul-on-how-chinese-service-robots-are-winning-overseas" },
       { "label": "腾讯新闻：对话擎朗 CEO，酒店协同案例（2026-08-22）", "url": "http://news.qq.com/rain/a/20260822A08AUY00?path=a&redirect_pc=1" },
-      { "label": "T10 参数（Intellinnova）", "url": "https://intellinnova.com/zh/product/%E9%A4%90%E9%A3%B2%E9%85%8D%E9%80%81%E6%A9%9F%E5%99%A8%E4%BA%BA-t10/" }
+      { "label": "T10 参数（Intellinnova）", "url": "https://intellinnova.com/zh/product/%E9%A4%90%E9%A3%B2%E9%85%8D%E9%80%81%E6%A9%9F%E5%99%A8%E4%BA%BA-t10/" },
+      { "label": "PR Newswire：擎朗发布 Dinerbot T10（2023-08，当年 Q4 上市）", "url": "https://www.prnewswire.com/news-releases/keenon-robotics-unveils-dinerbot-t10-and-kleenbot-c30-at-world-robot-conference-2023-in-beijing-301905226.html" }
     ]
   },
   {
@@ -2067,7 +2081,7 @@
       { "label": "形态", "value": "桌面毛绒 + 眼神交互" }
     ],
     "price": "约 2,000 元",
-    "releaseDate": null,
+    "releaseDate": "2025-01",
     "updated": "2026-12",
     "tags": [
       "AI 玩具",
@@ -2078,7 +2092,8 @@
     "url": "https://www.ropet.ai/",
     "sources": [
       { "label": "大众日报：Ropet 37℃ 与 4 万台销量（2026-10-25）", "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3771653NDVVUTZWINDXA" },
-      { "label": "Manila Metro：Ropet 定位与销量（2026-10-31）", "url": "https://www.manilametro.com/news/279405776/ai-pets-for-china-lonely-carve-out-market-of-their-own" }
+      { "label": "Manila Metro：Ropet 定位与销量（2026-10-31）", "url": "https://www.manilametro.com/news/279405776/ai-pets-for-china-lonely-carve-out-market-of-their-own" },
+      { "label": "新浪财经：Ropet 在 CES 2025 首次线下亮相", "url": "https://finance.sina.com.cn/jjxw/2025-02-12/doc-inekfsta9240162.shtml" }
     ]
   },
 {
@@ -2332,7 +2347,7 @@
       { "label": "超级棉田", "value": "3000 亩 / 2 人 / 成本 -23%" }
     ],
     "price": "约 4.5–4.8 万元（P150 渠道套装价，按配置）",
-    "releaseDate": null,
+    "releaseDate": "2023-12",
     "updated": "2026-12",
     "tags": [
       "农业机器人",
@@ -2343,7 +2358,8 @@
     "url": "https://www.xa.com/",
     "sources": [
       { "label": "21 世纪经济报道：海外占比与超级棉田（2026-06-29）", "url": "https://m.21jingji.com/article/20260629/herald/1070f30d489faea018fbb8a8f24b9e32_zaker.html" },
-      { "label": "东方财富研报：全球份额 59% / 17.1%（2026-04-11）", "url": "https://pdf.dfcfw.com/pdf/H301_AP202604151821235746_1.pdf" }
+      { "label": "东方财富研报：全球份额 59% / 17.1%（2026-04-11）", "url": "https://pdf.dfcfw.com/pdf/H301_AP202604151821235746_1.pdf" },
+      { "label": "极飞官网：XAAC 2023 发布 P150 / P60（2023-12-11）", "url": "https://www.xa.com/news/official/xai/1629" }
     ]
   },
   {
@@ -2407,7 +2423,7 @@
       { "label": "电力巡检", "value": "300 台+ / 100+ 变电站" }
     ],
     "price": "未公开（行业机型按配置与项目报价）",
-    "releaseDate": null,
+    "releaseDate": "2025-04",
     "updated": "2026-12",
     "tags": [
       "特种机器人",
@@ -2419,7 +2435,8 @@
     "sources": [
       { "label": "科创板问询回复：电力巡检 300 台与里程碑（2026-08-07）", "url": "http://static.sse.com.cn/stock/disclosure/announcement/c/202608/002190_20260807_MP3Z.pdf" },
       { "label": "财经网：山猫 M20 参数与场景（2026-03）", "url": "http://m.caijing.com.cn/s/202603/5149494" },
-      { "label": "新浪科技：50cm 窄道、15kg 负载（2025-10-13）", "url": "http://finance.sina.cn/tech/2025-10-13/detail-infttnsp3014430.d.html" }
+      { "label": "新浪科技：50cm 窄道、15kg 负载（2025-10-13）", "url": "http://finance.sina.cn/tech/2025-10-13/detail-infttnsp3014430.d.html" },
+      { "label": "新浪：云深处发布山猫 M20（2025-04-28）", "url": "https://news.sina.cn/2025-04-28/detail-ineutiyu1918182.d.html" }
     ]
   },
 {
@@ -2445,7 +2462,7 @@
       { "label": "海外收入占比", "value": "60.22%（2026H1）" }
     ],
     "price": "5,499 元起（G30，渠道现约 3,700–4,800 元）",
-    "releaseDate": null,
+    "releaseDate": "2025-01",
     "updated": "2026-12",
     "tags": [
       "清洁机器人",
@@ -2457,7 +2474,8 @@
     "sources": [
       { "label": "人民网：石头量额双第一（2026-12-09）", "url": "http://finance.people.com.cn/n1/2026/1209/c1004-40848519.html" },
       { "label": "环球网：全球前五厂商份额表（2026-12-10）", "url": "https://m.huanqiu.com/article/4UNASYXP93r" },
-      { "label": "IT之家：G30 首发价与底盘升降（2025）", "url": "https://www.ithome.com/0/823/216.htm" }
+      { "label": "IT之家：G30 首发价与底盘升降（2025）", "url": "https://www.ithome.com/0/823/216.htm" },
+      { "label": "IT之家：石头 G30 发布，5499 元起（2025-01-08）", "url": "https://m.ithome.com/html/823216.htm" }
     ]
   },
   {
@@ -2825,7 +2843,7 @@
       { "label": "系统毛利率", "value": "50.5%（2026H1）" }
     ],
     "price": "未公开（按载荷与系统配置报价）",
-    "releaseDate": null,
+    "releaseDate": "2019-03",
     "updated": "2026-12",
     "tags": [
       "工业无人机",
@@ -2837,7 +2855,8 @@
     "sources": [
       { "label": "纵横 2026 半年报（2026-08-27）", "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225510703.PDF" },
       { "label": "国海证券：系统收入 +62.4% 与 6518 万元中标（2026-08-31）", "url": "http://huiyunyan.com/doc-47418625d7af24457fe54f5cc14408ef.html" },
-      { "label": "CW-15 技术参数", "url": "http://www.bolay.com.cn/mobile/sell/show-26268.html" }
+      { "label": "CW-15 技术参数", "url": "http://www.bolay.com.cn/mobile/sell/show-26268.html" },
+      { "label": "通航网：纵横发布 CW-15 大鹏（2019-03-22）", "url": "http://www.ga.cn/2019/0322/7333.html" }
     ]
   },
   {
