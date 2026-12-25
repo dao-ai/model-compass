@@ -3198,5 +3198,242 @@
       { "label": "大疆 T100 用户手册（空机 73 kg、最大起飞 148 kg）", "url": "https://dl.djicdn.com/downloads/t70_t100/20250926/T100_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_v1.2_%E4%B8%AD.pdf" },
       { "label": "大疆官网 T100 技术支持参数", "url": "https://www.dji.com/cn/mobile/support/product/t100" }
     ]
+  },
+{
+    "slug": "galaxea-r1pro",
+    "image": "/hardware/galaxea-r1pro.webp",
+    "imageCredit": "星海图 Galaxea",
+    "name": "星海图 R1 Pro 轮式双臂机器人",
+    "vendor": "星海图 Galaxea",
+    "category": "humanoid",
+    "status": "pilot",
+    "form": "轮式双臂（升降躯干）",
+    "summary": "这批公司里最「不做本体叙事」的一家：2023 年 9 月成立，主打「通用具身智能大脑」，硬件只做轮式双臂 R1 Pro / R1 Lite 两个型号，卖的对象主要是开发者、高校和科研机构——英伟达、李飞飞实验室都拿它做研究。资本侧极猛：2026 年 2 月 10 亿元 B 轮、4 月近 20 亿元 B+ 轮，估值突破 200 亿元，累计融资近 30 亿元；模型侧开源了 G0 / G0 Plus / G0.5 系列 VLA，还发了世界模型 Fast-WAM。真正要盯的是它自己的口径：2026 年「千台级订单」从 4 月的「跑通」到 8 月的「已交付」再到 9 月的「超千台规模」，三次递增，而有公示佐证的整机成交仍是北航、哈工大那几笔几十万元的采购。",
+    "highlights": [
+      "2026 年 4 月近 20 亿元 B+ 轮，估值破 200 亿元",
+      "R1 Lite 公开成交价 22.6 万元/台（北航采购）",
+      "开源 G0 / G0 Plus / G0.5 VLA，发世界模型 Fast-WAM",
+      "「千台级」口径一年三变，实体成交仍以科研采购为主"
+    ],
+    "specs": [
+      { "label": "形态", "value": "轮式底盘 + 双臂 + 升降躯干" },
+      { "label": "型号", "value": "R1 Pro / R1 Lite" },
+      { "label": "R1 Lite 自由度", "value": "23" },
+      { "label": "R1 Lite 负载", "value": "6 kg" },
+      { "label": "R1 Lite 成交价", "value": "22.6 万元（北航公开采购）" },
+      { "label": "估值", "value": "突破 200 亿元（2026-04）" }
+    ],
+    "price": "R1 Lite 约 22.6 万元；R1 Pro 未公开统一报价",
+    "releaseDate": "2025（R1 Pro / R1 Lite 发布）",
+    "updated": "2026-12",
+    "tags": [
+      "人形",
+      "具身大脑",
+      "VLA",
+      "星海图"
+    ],
+    "url": "https://www.galaxea-ai.com/",
+    "sources": [
+      { "label": "财新：G0.5 开源与整机销售阶段判断（2026-06-16）", "url": "https://www.caixin.com/2026-06-16/102454806.html" },
+      { "label": "新浪财经：「千台」口径年内三变（2026-09-20）", "url": "https://finance.sina.com.cn/stock/zqgd/2026-09-20/doc-inisnnkv2562372.shtml" },
+      { "label": "北京经开区：近 20 亿元 B+ 轮、估值破 200 亿元（2026-04-08）", "url": "https://kfqgw.beijing.gov.cn/ywdt/kjcgzhgd/kjqy/202604/t20260408_4576545.html" }
+    ]
+  },
+  {
+    "slug": "spirit-moz1",
+    "image": "/hardware/spirit-moz1.webp",
+    "imageCredit": "千寻智能 Spirit AI",
+    "name": "千寻 Moz1 力控人形机器人",
+    "vendor": "千寻智能 Spirit AI",
+    "category": "humanoid",
+    "status": "pilot",
+    "form": "轮式双臂人形（全身力控）",
+    "summary": "成立两年多跑完 7 轮融资，2026 年 2 月近 20 亿元、4 月 10 亿元（顺为、云锋联合领投）、6 月 15 亿元，三个月近 50 亿元、估值进百亿俱乐部。它的差异化不在本体参数，而在「大脑 + 数据」：Spirit v1.6 在 RoboArena 双盲实测里登顶，压过英伟达 Cosmos3 与 Physical Intelligence 的 Pi0.5；数据侧铺了 35 万个采集点位，2026 年真实交互数据目标 100 万小时。落地也走了少见的三步：2025 年 12 月 Moz1 进宁德时代洛阳中州基地 PACK 产线，接高压电枪做插接，近千块电池零故障、节拍超过熟练工；2026 年 3 月又去京东 MALL 门店当咖啡师。公司自己把 2026 年目标定得很克制——营收 1~1.5 亿元、卖约 200 台。",
+    "highlights": [
+      "3 个月近 50 亿元融资，估值破百亿",
+      "Spirit v1.6 登顶 RoboArena，压过 Cosmos3 与 Pi0.5",
+      "宁德时代 PACK 产线近千块电池零故障，节拍超熟练工",
+      "2026 目标营收 1~1.5 亿元、销量约 200 台"
+    ],
+    "specs": [
+      { "label": "身高 / 重量", "value": "180 cm / 130 kg" },
+      { "label": "总自由度", "value": "26" },
+      { "label": "续航", "value": "约 3 小时" },
+      { "label": "本体尺寸", "value": "1800 × 650 × 650 mm" },
+      { "label": "负载自重比", "value": "1 : 1（官方口径）" },
+      { "label": "模型", "value": "Spirit v1.6（VLA + 世界模型）" }
+    ],
+    "price": "未公开（第三方渠道标注约 64.3 万元，未获官方确认）",
+    "releaseDate": "2025-07（Moz1 发布）",
+    "updated": "2026-12",
+    "tags": [
+      "人形",
+      "力控",
+      "宁德时代",
+      "千寻智能"
+    ],
+    "url": "https://www.spirit-ai.com/",
+    "sources": [
+      { "label": "新浪财经：三个月四轮融资与 200 台目标（2026-04-07）", "url": "https://finance.sina.com.cn/wm/2026-04-07/doc-inhtrqcf5305043.shtml" },
+      { "label": "南方+：Spirit v1.6 登顶 RoboArena、15 亿元 A+ 轮（2026-06-03）", "url": "https://www.nfnews.com/content/Y3MpqWxey1.html" },
+      { "label": "央广网：宁德时代产线与京东 MALL 咖啡师（2026-07-25）", "url": "http://www.cnr.cn/bj/tt/20260725/t20260725_527728358.shtml" },
+      { "label": "京报网：Moz1 一句话收拾客厅、Moz2 首秀（2026-07-21）", "url": "https://xinwen.bjd.com.cn/content/s6a5edd4ad5de3eb7350c5e99.html" }
+    ]
+  },
+  {
+    "slug": "autofly-v2000cg",
+    "image": "/hardware/autofly-v2000cg.webp",
+    "imageCredit": "峰飞航空 AutoFlight",
+    "name": "V2000CG 凯瑞鸥 货运 eVTOL",
+    "vendor": "峰飞航空 AutoFlight（宁德时代生态）",
+    "category": "airlogistics",
+    "status": "mass",
+    "form": "复合翼（垂直起降 + 固定翼巡航）无人货运",
+    "summary": "吨级以上 eVTOL 里进度最快的一架：2024 年 3 月拿到全球首个吨级 TC，2025 年 7 月 22 日集齐 TC / PC / AC「适航三证」并交付首架，2026 年 6 月又拿下印尼民航局 VTC——全球首张 eVTOL 境外型号认可证，等于给「卖到海外去飞」开了口子。参数不花哨但都是真需求：最大起飞重量 2 吨、最大商载 400 公斤、巡航 200 km/h、航程 200 公里，垂直起降不用跑道，已经在海洋平台运维、海岛保障、应急消防里飞过。对印尼这种 1.7 万个岛屿、港口薄弱的地方，它是替代慢海运和高价空运的那一档工具。",
+    "highlights": [
+      "全球首个吨级以上「适航三证」齐活的 eVTOL",
+      "2026-06 拿下全球首张 eVTOL 境外型号认可证（印尼 VTC）",
+      "2 吨起飞 / 400 kg 商载 / 200 km 航程 / 200 km/h",
+      "已在海洋平台运维、海岛运输、应急消防验证"
+    ],
+    "specs": [
+      { "label": "最大起飞重量", "value": "2,000 kg" },
+      { "label": "最大商载", "value": "400 kg" },
+      { "label": "巡航速度", "value": "最高 200 km/h" },
+      { "label": "航程", "value": "200 km" },
+      { "label": "翼展 / 全长", "value": "约 15 m / 11.6 m" },
+      { "label": "动力", "value": "纯电，无人驾驶" }
+    ],
+    "price": "未公开",
+    "releaseDate": "2024-03（取得 TC）",
+    "updated": "2026-12",
+    "tags": [
+      "eVTOL",
+      "货运",
+      "适航",
+      "峰飞"
+    ],
+    "url": "https://www.autoflight.com/",
+    "sources": [
+      { "label": "证券时报：印尼 VTC 与商载 400 kg（2026-06-11）", "url": "https://www.stcn.com/article/detail/3957090.html" },
+      { "label": "新浪财经：全球首张 eVTOL「国际签证」（2026-06-11）", "url": "https://finance.sina.com.cn/jjxw/2026-06-11/doc-iniazihv0829100.shtml" },
+      { "label": "深圳特区报：首架三证齐全机型交付（2025-07-23）", "url": "https://www.cnbayarea.org.cn/city/shenzhen/dtxw/content/mpost_1297923.html" }
+    ]
+  },
+  {
+    "slug": "youlu-ai130s",
+    "image": "/hardware/youlu-ai130s.webp",
+    "imageCredit": "有鹿机器人 UDEER.AI",
+    "name": "有鹿 AI130S 商用巡扫机器人",
+    "vendor": "有鹿机器人 UDEER.AI",
+    "category": "service",
+    "status": "mass",
+    "form": "室外无人巡扫车",
+    "summary": "清洁这条细分里最像「制造业打法」的一家：不做全栈叙事，把具身大脑 Master2000 GEN2 装到清扫车上，然后借绿源的整车制造能力直接上量——2026 年 7 月 WAIC 发布 AI130S，7 月 23 日就完成首批量产交付，从签约到下线只用了 247 天，锁定 1 万台整机订单（首批 1 万台，2027 年交付完）。产品定位很实在：扫宽 1350 mm、每小时 4000 ㎡、爬坡 20%、254 TOPS 算力、-10~45 ℃，主打扫广场、园区、市政道路，已经进过杭州亚运会、广州塔、上海滴水湖。官方还给了个「上午开机、下午交付、第二天就扛作业指标」的开箱即用口径。",
+    "highlights": [
+      "247 天从签约到万台首批量产下线",
+      "锁定 1 万台整机订单，2027 年前交付完",
+      "扫宽 1350 mm、4000 ㎡/h、爬坡 20%",
+      "已落地杭州亚运会、广州塔、上海滴水湖"
+    ],
+    "specs": [
+      { "label": "清扫宽度", "value": "1,350 mm" },
+      { "label": "清扫效率", "value": "4,000 ㎡/h" },
+      { "label": "爬坡能力", "value": "20%" },
+      { "label": "算力", "value": "254 TOPS" },
+      { "label": "工作温度", "value": "-10 ℃ ~ 45 ℃" },
+      { "label": "大脑", "value": "Master2000 GEN2" }
+    ],
+    "price": "未公开",
+    "releaseDate": "2026-07（WAIC 发布并量产交付）",
+    "updated": "2026-12",
+    "tags": [
+      "清洁",
+      "巡扫",
+      "有鹿",
+      "绿源"
+    ],
+    "url": "https://udeerai.com/",
+    "sources": [
+      { "label": "证券日报：万台首批量产交付（2026-07-24）", "url": "http://m.zqrb.cn/gscy/gongsi/2026-07-24/A1784865279334.html" },
+      { "label": "金华开发区：247 天与万台订单（2026-07-28）", "url": "http://kfq.jinhua.gov.cn/col/col1229098118/art/2026/art_ecce0ac3feca434db84d43da4f6c8cf4.html" },
+      { "label": "有鹿 AI130S 产品参数与场景（2026-07）", "url": "http://m.toutiao.com/group/7665249028464067110/" }
+    ]
+  },
+  {
+    "slug": "baaafs-tomato",
+    "image": "/hardware/baaafs-tomato.webp",
+    "imageCredit": "北京日报 / 北京市农林科学院",
+    "name": "设施番茄采—收—运机器人",
+    "vendor": "北京市农林科学院 智能装备技术研究中心",
+    "category": "agri",
+    "status": "pilot",
+    "form": "轨道 / 轮式底盘 + 采摘臂 + 运输机器人",
+    "summary": "采摘机器人这一档最难的从来不是「能不能剪下来」，而是速度、损耗和一年能干多少天。这台由北京市农林科学院参与研发的番茄机器人给了一组相对硬的数字：试验条件下每小时最高采 400 串，综合效率约人工两倍，采净率 70%，靠「采运分离」让一台运输机器人服务多台采摘机器人来摊薄成本——果筐满了运输机器人自动来换筐。它已经入选工信部装备工业一司与农业农村部农业机械化管理司的农业领域机器人典型场景，相关技术也扩到苹果采摘、芽菜收获，装备在全国累计推广近 100 台（套）。",
+    "highlights": [
+      "每小时最高采 400 串，效率约为人工两倍",
+      "采净率 70%，试验条件下保持果品外观完好",
+      "采运分离：一台运输机器人服务多台采摘机",
+      "入选两部委农业机器人典型场景，全国推广近 100 台（套）"
+    ],
+    "specs": [
+      { "label": "适用作物", "value": "设施果串番茄（扩展至苹果、芽菜）" },
+      { "label": "采摘速度", "value": "最高 400 串/小时" },
+      { "label": "采净率", "value": "70%" },
+      { "label": "作业模式", "value": "采运分离，运输机器人换筐" },
+      { "label": "推广量", "value": "全国近 100 台（套）" }
+    ],
+    "price": "未公开",
+    "releaseDate": "2026（入选两部委典型场景）",
+    "updated": "2026-12",
+    "tags": [
+      "采摘",
+      "设施农业",
+      "番茄",
+      "北京市农林科学院"
+    ],
+    "url": "http://news.cyol.com/gb/keji/articles/2026-12/17/content_ajNPmRhLEp.html",
+    "sources": [
+      { "label": "北京日报 / 中青在线：400 串每小时与采净率 70%（2026-12-17）", "url": "http://news.cyol.com/gb/keji/articles/2026-12/17/content_ajNPmRhLEp.html" },
+      { "label": "南通市农业农村局：采摘机器人路线与状态对比（2026-09-18）", "url": "https://nyncj.nantong.gov.cn/ntsnwx/njfz/content/9e03b443-ed7a-46e8-8b01-e18f2577cc11.htm" }
+    ]
+  },
+  {
+    "slug": "jitri-harvester",
+    "image": "/hardware/jitri-harvester.webp",
+    "imageCredit": "央视新闻 / 集萃智造",
+    "name": "集萃 番茄采收机器人",
+    "vendor": "江苏集萃智能制造技术研究所",
+    "category": "agri",
+    "status": "pilot",
+    "form": "陆轨两用底盘 + 协作机械臂",
+    "summary": "江苏省集萃智造牵头，联合江苏省农科院、南京农业大学、农业农村部南京农机化所一起攻的设施番茄采收项目，2024 年入选江苏省农业农村厅科技项目。技术路线与同类不同的一点是底盘——陆轨两用，能在温室轨道和泥土地面之间切换，配合两/多指手爪、视觉相机与自动周转线，做粒采大番茄与串采小番茄的区分。公开口径：连续平稳运行 4 小时以上、运输承重超 120 公斤、国产化率超 95%，已在江苏省农科院试验大棚完成实地测试并进入示范应用，辣椒、草莓的采收机型也在研发。",
+    "highlights": [
+      "陆轨两用底盘，温室轨道与泥土地面无缝切换",
+      "连续运行 4 小时以上，运输承重超 120 kg",
+      "国产化率超 95%，粒采 / 串采双模式",
+      "江苏省农科院大棚实测并进入示范应用"
+    ],
+    "specs": [
+      { "label": "底盘", "value": "陆轨两用（轨道 / 路面快速切换）" },
+      { "label": "机械臂", "value": "协作机械臂 + 两/多指手爪" },
+      { "label": "连续作业", "value": "4 小时以上" },
+      { "label": "运输承重", "value": "超 120 kg" },
+      { "label": "国产化率", "value": "超 95%" }
+    ],
+    "price": "未公开",
+    "releaseDate": "2024（入选江苏省农业农村厅科技项目）",
+    "updated": "2026-12",
+    "tags": [
+      "采摘",
+      "番茄",
+      "集萃智造",
+      "设施农业"
+    ],
+    "url": "https://www.jitri.cn/",
+    "sources": [
+      { "label": "央视新闻：连续 4 小时、承重 120 kg、国产化率 95%（2024-12）", "url": "http://m.toutiao.com/group/7425495644606841359/" },
+      { "label": "集萃智造：陆轨两用与粒采 / 串采技术（2025）", "url": "http://mp.weixin.qq.com/s?__biz=MzI3MzQxODQ1Ng==&idx=2&mid=2247748917&sn=01315557ff2395cd27f5e05ab74cd421" }
+    ]
   }
 ]
