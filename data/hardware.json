@@ -1739,5 +1739,346 @@
     { "label": "MacMyths：Bee Frontier 规格与订阅（2026-10-29）", "url": "https://macmyths.com/amazon-bee-vs-limitless-pendant-which-ai-wearable-is-better-for-conversation-memory/" },
     { "label": "Heooo：Bee 系列产品线与价格（2026-10）", "url": "https://www.heooo.com/news/5898.html" }
   ]
-}
+},
+{
+    "slug": "dobot-cr",
+    "image": "/hardware/dobot-cr.webp",
+    "imageCredit": "越疆科技",
+    "name": "CR 系列协作机械臂",
+    "vendor": "越疆科技 Dobot",
+    "category": "dexterity",
+    "status": "mass",
+    "form": "六轴协作机械臂（3–20 kg）",
+    "summary": "国产协作臂的出货冠军：2025 年出货量全球第一、累计突破 10 万台，客户从 2023 年 736 家增至 2025 年 1501 家、老客户复购率超 60%。2026 上半年营收 3.16 亿元、同比 +106.6%，其中六轴协作臂 1.97 亿元（+110.4%）；具身智能机器人收入 4523 万元、同比增逾 20 倍，占收入 14.3%。CR 系列按负载分档，CR5 臂展 900mm、CR16 本体 40kg 负载 16kg，海外收入占比近 60%、覆盖 80 多个国家。",
+    "highlights": [
+      "2025 年协作臂出货全球第一，累计 10 万台",
+      "2026H1 营收 3.16 亿元，同比 +106.6%",
+      "具身智能收入同比 +20 倍，占 14.3%",
+      "客户 1501 家，复购率超 60%"
+    ],
+    "specs": [
+      { "label": "负载范围", "value": "3–20 kg（CR3/CR5/CR10/CR16…）" },
+      { "label": "CR16", "value": "40 kg 本体 / 16 kg 负载 / 1000mm 半径" },
+      { "label": "累计出货", "value": "10 万台+（2025）" },
+      { "label": "全球份额", "value": "约 13%（第二）" }
+    ],
+    "price": "约 6.8 万元起（CR5 渠道价，按配置）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "机械臂",
+      "协作机器人",
+      "越疆",
+      "工业"
+    ],
+    "url": "https://www.dobot.cn/",
+    "sources": [
+      { "label": "上海证券报：越疆 2026 上半年业绩（2026-08-25）", "url": "http://www.cnstock.com/commonDetail/771480" },
+      { "label": "光大证券：协作臂龙头与具身目标（2026-06-11）", "url": "http://finance.sina.cn/hkstock/ggpj/2026-06-11/detail-iniazpqr4060423.d.html" },
+      { "label": "EVS Robot：2026 协作机器人品牌份额（2026-05-29）", "url": "https://www.evsint.com/top-collaborative-robot-brands/" }
+    ]
+  },
+  {
+    "slug": "aubo-cobot",
+    "image": "/hardware/aubo-cobot.webp",
+    "imageCredit": "遨博智能",
+    "name": "AUBO-C / E / i 系列",
+    "vendor": "遨博智能 AUBO",
+    "category": "dexterity",
+    "status": "mass",
+    "form": "六轴协作机器人（3–16 kg）",
+    "summary": "国产协作机器人的老牌主力：2026 年全球份额约 11.2%（第三），中国收入份额约 8%，2026 年二季度国内销量份额 14%。核心部件自研率超过 90%，产品按场景分三条线——C 系列 3/5kg 面向新零售与餐饮（咖啡拉花、服务机器人基座），E 系列 3–10kg 做教育与科研，i 系列 5–16kg 打工业上下料与装配，重复定位精度 ±0.05mm。",
+    "highlights": [
+      "2026 全球协作臂份额约 11.2%（第三）",
+      "核心部件自研率 >90%",
+      "C / E / i 三条产品线覆盖 3–16kg",
+      "重复定位精度 ±0.05mm"
+    ],
+    "specs": [
+      { "label": "负载", "value": "3–16 kg" },
+      { "label": "重复定位精度", "value": "±0.05 mm" },
+      { "label": "自研部件占比", "value": ">90%" },
+      { "label": "国内 2026Q2 销量份额", "value": "14%" }
+    ],
+    "price": "整机约 7,100–7,950 美元（i5 海外渠道报价）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "机械臂",
+      "协作机器人",
+      "遨博",
+      "新零售"
+    ],
+    "url": "https://www.aubo-robotics.cn/",
+    "sources": [
+      { "label": "EVS Robot：AUBO 全球份额与自研率（2026-05-29）", "url": "https://www.evsint.com/top-collaborative-robot-brands/" },
+      { "label": "2026 中国协作机器人行业报告：份额表", "url": "https://www.docin.com/p-5030922317.html" },
+      { "label": "遨博 C 系列产品说明（工博士）", "url": "http://m.gongboshi.com/index.php?itemid=1061&moduleid=14" }
+    ]
+  },
+  {
+    "slug": "realman-rm75",
+    "image": "/hardware/realman-rm75.webp",
+    "imageCredit": "睿尔曼智能",
+    "name": "RM75 超轻量仿人机械臂",
+    "vendor": "睿尔曼智能 Realman",
+    "category": "dexterity",
+    "status": "mass",
+    "form": "七自由度仿人臂",
+    "summary": "照着成年男性胳膊做的机械臂：七自由度、单臂额定负载 5kg（峰值 9kg）、TCP 线速度 1.8m/s，控制器、驱动器、电机、减速器四大件全自研，平均无故障运行 5 万小时，能瞬时施加 14kg 力去开冰箱门。2025 年一体化关节模组年产能破 10 万台、服务超 8000 家企业并实现经营性盈利；2026 年 3 月完成近 5 亿元战略融资，8 月启动创业板上市辅导，靠「可靠硬件 + 真机数据 + 远程作业网络」做遥操作训练。",
+    "highlights": [
+      "七自由度、额定 5kg / 峰值 9kg",
+      "四大核心部件全自研，MTBF 5 万小时",
+      "关节模组年产 10 万台、服务 8000+ 企业",
+      "2026-03 融资近 5 亿元，8 月启动 IPO 辅导"
+    ],
+    "specs": [
+      { "label": "自由度", "value": "7" },
+      { "label": "额定 / 峰值负载", "value": "5 kg / 9 kg" },
+      { "label": "TCP 线速度", "value": "1.8 m/s" },
+      { "label": "可靠性", "value": "MTBF 50,000 小时" },
+      { "label": "产品矩阵", "value": "RM65 / RM75 / RML63" }
+    ],
+    "price": "约 8.98 万元（RM75-6F 渠道报价）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "机械臂",
+      "超轻量",
+      "睿尔曼",
+      "遥操作"
+    ],
+    "url": "https://www.realman-robotics.com/",
+    "sources": [
+      { "label": "科创板日报：睿尔曼 IPO 辅导与产品参数（2026-08-16）", "url": "https://www.163.com/dy/article/L4FV6NDN0550B1DU.html" },
+      { "label": "中国经济新闻网：近 5 亿元融资与负载参数（2026-03-05）", "url": "https://www.cet.com.cn/wzsy/ycxw/10320945.shtml" },
+      { "label": "南方+：GLN 远程作业网络与 2 万小时真机数据（2026-08-24）", "url": "https://www.nfnews.com/content/ry5OlZzM6Z.html" }
+    ]
+  },
+  {
+    "slug": "pudu-bellabot",
+    "image": "/hardware/pudu-bellabot.webp",
+    "imageCredit": "普渡机器人",
+    "name": "BellaBot 及配送舰队",
+    "vendor": "普渡机器人 Pudu",
+    "category": "service",
+    "status": "mass",
+    "form": "送餐 / 清洁 / 工业 AMR",
+    "summary": "从火锅店托盘起家的十年公司：2026 年全球商用服务机器人收入份额 25%、出货份额 23%、商用清洁收入份额 29%，三项均第一；累计出货 15 万台，覆盖 100 多个国家、16 个行业、900 多个任务场景，海外营收常年超 80%。2025 年营收 10.73 亿元、净亏 1.57 亿元，2026 上半年 7.56 亿元；4 月完成近 10 亿元融资、投后估值约 136 亿元，2026 年还推出 1.7 米人形 D9 与「一脑多形」平台。",
+    "highlights": [
+      "全球收入份额 25%、出货份额 23%，双第一",
+      "累计出货 15 万台，海外营收 >80%",
+      "2025 年营收 10.73 亿元，仍未盈利",
+      "2026 年投后估值约 136 亿元"
+    ],
+    "specs": [
+      { "label": "累计出货", "value": "15 万台+" },
+      { "label": "覆盖", "value": "100+ 国家 / 900+ 任务场景" },
+      { "label": "BellaBot Pro", "value": "1290mm 高 / 4 层托盘 / 载重 40kg" },
+      { "label": "2025 营收", "value": "10.73 亿元（净亏 1.57 亿元）" }
+    ],
+    "price": "约 3.5 万元起（国内渠道）/ 1.4–1.6 万美元起（海外）",
+    "releaseDate": "2019（BellaBot 上市）",
+    "updated": "2026-12",
+    "tags": [
+      "服务机器人",
+      "送餐",
+      "普渡",
+      "出海"
+    ],
+    "url": "https://www.pudurobotics.com/",
+    "sources": [
+      { "label": "财说网：普渡份额、估值与营收（2026-12-22）", "url": "https://www.caishuo.org.cn/newsinfo/11441014.html" },
+      { "label": "HumanoidMegaHub：15 万台出货与中东扩张（2026-11-29）", "url": "https://www.humanoidmegahub.com/news/pudu-shipped-150000-robots" },
+      { "label": "搜狐：普渡 2025 与 2026H1 财务数据（2026-12-24）", "url": "https://m.sohu.com/a/1119323532_121777994/" }
+    ]
+  },
+  {
+    "slug": "keenon-t10",
+    "image": "/hardware/keenon-t10.webp",
+    "imageCredit": "擎朗智能",
+    "name": "T10 及服务机器人矩阵",
+    "vendor": "擎朗智能 KEENON",
+    "category": "service",
+    "status": "mass",
+    "form": "送餐 / 配送 / 清洁 + 人形",
+    "summary": "按 IDC 口径 2025 年全球商用服务机器人出货份额 22.7%、行业第一；累计出货超 10 万台，覆盖 70 多个国家 600 多座城市，海外营收占比超 60%。T10 是主力送餐机型：激光 SLAM 加视觉融合导航、最小通行宽度 59cm、三层托盘、续航 8–12 小时，医疗机构和酒店也在用。人形线按岗位拆解服务流程（XMAN-F1 双足、R1 轮式、L1 小型），2025 年 10 月落地全球首个「人形 + 专用机器人」协同酒店。",
+    "highlights": [
+      "2025 年全球出货份额 22.7%，第一",
+      "累计出货 10 万台+，海外营收 >60%",
+      "T10 最小通行 59cm、续航 8–12 小时",
+      "人形 + 专用协同的首个酒店案例"
+    ],
+    "specs": [
+      { "label": "全球出货份额", "value": "22.7%（IDC 2025）" },
+      { "label": "累计出货", "value": "10 万台+" },
+      { "label": "T10 通行宽度", "value": "最小 59 cm" },
+      { "label": "T10 续航 / 托盘", "value": "8–12 小时 / 3 层" }
+    ],
+    "price": "约 1.5 万–5 万元（型号与渠道差异大）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "服务机器人",
+      "送餐",
+      "擎朗",
+      "岗位化"
+    ],
+    "url": "https://www.keenon.com/",
+    "sources": [
+      { "label": "擎朗官网：IDC 22.7% 份额与海外布局（2026-07-03）", "url": "https://www.keenon.com/zh-cn/news/leading-global-market-share-keenon-robotics-coo-speaks-in-seoul-on-how-chinese-service-robots-are-winning-overseas" },
+      { "label": "腾讯新闻：对话擎朗 CEO，酒店协同案例（2026-08-22）", "url": "http://news.qq.com/rain/a/20260822A08AUY00?path=a&redirect_pc=1" },
+      { "label": "T10 参数（Intellinnova）", "url": "https://intellinnova.com/zh/product/%E9%A4%90%E9%A3%B2%E9%85%8D%E9%80%81%E6%A9%9F%E5%99%A8%E4%BA%BA-t10/" }
+    ]
+  },
+  {
+    "slug": "dreame-cyber-x",
+    "image": "/hardware/dreame-cyber-x.webp",
+    "imageCredit": "追觅科技",
+    "name": "Cyber X 爬楼扫地机",
+    "vendor": "追觅科技 Dreame",
+    "category": "service",
+    "status": "mass",
+    "form": "四履带立体清洁",
+    "summary": "把扫地机从平面推向立体：仿生 QuadTrack 四段式履带腿能爬 42° 坡、跨越 25cm 台阶，2026 年定价 1199 欧元、预计 9 月在欧洲上市，之后才轮到多楼层家庭。它背后是追觅的清洁基本盘——扫地机累计出货 1100 万台（2026-04），2026 年一季度全球销量份额 23.7%、销售额份额 28% 双第一，欧洲前三季度份额 34.1%；仿生机械臂外扩已做到 18cm，相关专利超 2000 件。",
+    "highlights": [
+      "四履带腿，爬 42° 坡、越 25cm 台阶",
+      "1,199 欧元，2026 年 9 月欧洲上市",
+      "扫地机累计出货 1100 万台",
+      "2026Q1 全球销量 23.7%、销额 28% 双第一"
+    ],
+    "specs": [
+      { "label": "越障能力", "value": "爬坡 42° / 台阶 25 cm" },
+      { "label": "定价", "value": "1,199 欧元" },
+      { "label": "累计出货", "value": "1,100 万台（2026-04）" },
+      { "label": "欧洲份额", "value": "出货 34.1% / 销额 35.8%" }
+    ],
+    "price": "1,199 欧元",
+    "releaseDate": "2026-09（欧洲上市）",
+    "updated": "2026-12",
+    "tags": [
+      "清洁机器人",
+      "追觅",
+      "爬楼",
+      "立体清洁"
+    ],
+    "url": "https://www.dreame.tech/",
+    "sources": [
+      { "label": "36 氪：IFA 观察，Cyber X 定价与上市（2026-09-07）", "url": "https://36kr.com/p/3971726380799616" },
+      { "label": "新华网：追觅扫地机累计出货 1100 万台（2026-04-20）", "url": "https://app.xinhuanet.com/news/article.html?articleId=202604203e8e962d32a54e2682409510d0487d7b" },
+      { "label": "凤凰网：欧洲前三季份额第一（2026-12-13）", "url": "https://tech.ifeng.com/c/8yopy6WUzj5" }
+    ]
+  },
+  {
+    "slug": "fuzozo",
+    "image": "/hardware/fuzozo.webp",
+    "imageCredit": "珞博智能",
+    "name": "Fuzozo 芙崽",
+    "vendor": "珞博智能 Robopoet",
+    "category": "service",
+    "status": "mass",
+    "form": "毛绒挂件（五行养成）",
+    "summary": "2025 年 7 月上线，用「五行」人格和毛绒外形做最低门槛的情感陪伴：能挂包随身带，靠触摸、注视和几句闲聊建立关系，售价约 300–600 元。不到一年国内卖出近 30 万台，公司口径累计销量已超 30 万台；2026 上半年国内 AI 玩具线上销售额 8.5 亿元、同比 +183.9%，它是其中出货最大的单品之一。与华为合作的 AI 养成宠物「憨憨」也走同一套人格逻辑。",
+    "highlights": [
+      "累计销量 30 万台+（公司口径）",
+      "售价 300–600 元，挂件随身形态",
+      "2026H1 AI 玩具线上销售 +183.9%",
+      "与华为合作「憨憨」接入小艺大模型"
+    ],
+    "specs": [
+      { "label": "价格", "value": "约 300–600 元（版本而异）" },
+      { "label": "形态", "value": "毛绒挂件 + 五行人格" },
+      { "label": "上线时间", "value": "2025-07" },
+      { "label": "累计销量", "value": "30 万台+" }
+    ],
+    "price": "约 300–600 元",
+    "releaseDate": "2025-07",
+    "updated": "2026-12",
+    "tags": [
+      "AI 玩具",
+      "陪伴",
+      "珞博智能",
+      "低价"
+    ],
+    "url": "https://www.robopoet.com/",
+    "sources": [
+      { "label": "大众日报：芙崽 30 万台、Loona 10 万台、Ropet 4 万台（2026-10-25）", "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3771653NDVVUTZWINDXA" },
+      { "label": "腾讯新闻：AI 玩具价格带与销量（2026-08-02）", "url": "http://news.qq.com/rain/a/20260802A06GMV00" },
+      { "label": "Manila Metro：中国 AI 宠物销量与定位（2026-10-31）", "url": "https://www.manilametro.com/news/279405776/ai-pets-for-china-lonely-carve-out-market-of-their-own" }
+    ]
+  },
+  {
+    "slug": "loona",
+    "image": "/hardware/loona.webp",
+    "imageCredit": "KEYi Tech",
+    "name": "Loona",
+    "vendor": "KEYi Tech",
+    "category": "service",
+    "status": "mass",
+    "form": "轮式桌面宠物",
+    "summary": "四轮的小机器狗：一块大表情屏负责「眼神」，配合手势、抚摸和语音交互，接大模型后能跟着人走、认脸、巡家，也会自己回充电座。定价约 3000 元人民币（海外约 279–300 美元），官方披露全球累计出货超 10 万台，是「能自己动」这一档里出货最多的消费级陪伴机器人之一——比只能摆在桌上的玩具贵一个档，但换来了真正的移动能力。",
+    "highlights": [
+      "四轮移动 + 表情屏，能跟随与人脸识别",
+      "约 3,000 元人民币 / 279–300 美元",
+      "累计出货 10 万台+（2026）",
+      "自动回充、可巡家"
+    ],
+    "specs": [
+      { "label": "形态", "value": "四轮桌面/地面宠物" },
+      { "label": "价格", "value": "约 3,000 元 / 279–300 美元" },
+      { "label": "累计出货", "value": "10 万台+" },
+      { "label": "交互", "value": "表情屏 + 手势 + 语音" }
+    ],
+    "price": "约 3,000 元人民币",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "AI 玩具",
+      "陪伴",
+      "KEYi",
+      "移动"
+    ],
+    "url": "https://www.keyirobot.com/",
+    "sources": [
+      { "label": "大众日报：Loona 约 3000 元、出货 10 万台（2026-10-25）", "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3771653NDVVUTZWINDXA" },
+      { "label": "Manila Metro：Loona 定价与销量（2026-10-31）", "url": "https://www.manilametro.com/news/279405776/ai-pets-for-china-lonely-carve-out-market-of-their-own" }
+    ]
+  },
+  {
+    "slug": "ropet",
+    "image": "/hardware/ropet.webp",
+    "imageCredit": "萌友智能",
+    "name": "Ropet",
+    "vendor": "萌友智能 Ropet",
+    "category": "service",
+    "status": "mass",
+    "form": "桌面毛绒陪伴",
+    "summary": "主打「弱陪伴」的产品哲学：37℃ 恒温体表、毛绒外壳、一双会转的大眼睛，只做抚摸、对视和闲聊，刻意比成年人「笨一点」——创始人说，人只有在比自己更憨的生物面前才放松。售价约 2000 元，累计销量接近 4 万台（2026 年公司口径），桌面形态、面向学生和上班族，是「不干活」这条路线上最克制的一款。",
+    "highlights": [
+      "37℃ 体表温度 + 毛绒外壳",
+      "约 2,000 元，累计近 4 万台",
+      "刻意「弱智能」：只做陪伴不做助理",
+      "桌面场景，学生与上班族"
+    ],
+    "specs": [
+      { "label": "价格", "value": "约 2,000 元" },
+      { "label": "体表温度", "value": "37℃" },
+      { "label": "累计销量", "value": "近 4 万台" },
+      { "label": "形态", "value": "桌面毛绒 + 眼神交互" }
+    ],
+    "price": "约 2,000 元",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "AI 玩具",
+      "陪伴",
+      "萌友智能",
+      "弱陪伴"
+    ],
+    "url": "https://www.ropet.ai/",
+    "sources": [
+      { "label": "大众日报：Ropet 37℃ 与 4 万台销量（2026-10-25）", "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3771653NDVVUTZWINDXA" },
+      { "label": "Manila Metro：Ropet 定位与销量（2026-10-31）", "url": "https://www.manilametro.com/news/279405776/ai-pets-for-china-lonely-carve-out-market-of-their-own" }
+    ]
+  }
 ]
