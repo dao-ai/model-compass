@@ -30,6 +30,7 @@ export const hardwareCategoryLabels: Record<Hardware["category"], string> = {
   industrial: "工业机器人",
   airlogistics: "低空物流",
   inspection: "巡检运维",
+  firefighting: "消防应急",
 };
 
 /** 分类的一句话说明，列表页与首页共用，避免读者对着分类名猜 */
@@ -51,6 +52,7 @@ export const hardwareCategoryNotes: Record<Hardware["category"], string> = {
   industrial: "六轴、SCARA 与半导体机械手，看国产替代走到了哪一步",
   airlogistics: "天上的外卖与跨城快件，看航线数、单量和出海开到了哪",
   inspection: "变电站、隧道与厂区的巡检替人，看精度、续航和替代了哪班岗",
+  firefighting: "火场里替人往前冲的那一档，看防爆等级、射程和单台下限价",
 };
 
 export const hardwareCategoryOptions = Object.entries(hardwareCategoryLabels).map(

@@ -268,7 +268,8 @@ export type HardwareCategory =
   | "home"
   | "industrial"
   | "airlogistics"
-  | "inspection";
+  | "inspection"
+  | "firefighting";
 
 /** 进度口径：能买到 / 已进产线 / 已开订 / 还在临床 */
 export type HardwareStatus =
