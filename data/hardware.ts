@@ -31,6 +31,7 @@ export const hardwareCategoryLabels: Record<Hardware["category"], string> = {
   airlogistics: "低空物流",
   inspection: "巡检运维",
   firefighting: "消防应急",
+  uavinfra: "低空基础设施",
 };
 
 /** 分类的一句话说明，列表页与首页共用，避免读者对着分类名猜 */
@@ -53,6 +54,7 @@ export const hardwareCategoryNotes: Record<Hardware["category"], string> = {
   airlogistics: "天上的外卖与跨城快件，看航线数、单量和出海开到了哪",
   inspection: "变电站、隧道与厂区的巡检替人，看精度、续航和替代了哪班岗",
   firefighting: "火场里替人往前冲的那一档，看防爆等级、射程和单台下限价",
+  uavinfra: "无人机机巢、起降点与地面站，决定「无人值守」是不是真的无人",
 };
 
 export const hardwareCategoryOptions = Object.entries(hardwareCategoryLabels).map(
