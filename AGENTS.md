@@ -67,6 +67,7 @@ npm run export:site         # 导出站点
 | 原生 `title` 提示（图标按钮、风险徽章） | `Tooltip`；`TooltipProvider` 只在 `app/layout.tsx` 挂一层 |
 | 对比页「搜模型加入」 | `Command`（`shouldFilter={false}`，过滤仍走自己的 `pool`） |
 | 列表 / 资讯页 Suspense fallback | `components/content-skeleton.tsx` |
+| 列表分页 | `components/pagination-nav.tsx`（页码 + 上一页/下一页）+ `components/ui/pagination.tsx`（shadcn 原语） |
 
 ### 有意不换的
 

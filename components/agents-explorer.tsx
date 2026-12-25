@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState, useEffect } from "react";
+import { useMemo, useState, useEffect, useRef } from "react";
 import { Search, X } from "lucide-react";
 import type { AgentProduct } from "@/lib/types";
 import {
@@ -13,6 +13,7 @@ import {
 } from "@/data/agents";
 import { createSearcher } from "@/lib/search";
 import { AgentCard } from "@/components/agent-card";
+import { DEFAULT_PAGE_SIZE, PaginationNav } from "@/components/pagination-nav";
 import { Button } from "@/components/ui/button";
 import {
   Select,
@@ -52,6 +53,7 @@ function syncUrl(next: {
   kind?: string;
   pricing?: string;
   sort?: string;
+  page?: string;
 }) {
   if (typeof window === "undefined") return;
   const url = new URL(window.location.href);
@@ -65,6 +67,7 @@ function syncUrl(next: {
   if ("kind" in next) apply("kind", next.kind, ["all"]);
   if ("pricing" in next) apply("pricing", next.pricing, ["all"]);
   if ("sort" in next) apply("sort", next.sort, ["new"]);
+  if ("page" in next) apply("page", next.page, ["", "1"]);
   const qs = url.searchParams.toString();
   window.history.replaceState(
     null,
@@ -79,6 +82,8 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
   const [kind, setKind] = useState("all");
   const [pricing, setPricing] = useState("all");
   const [sort, setSort] = useState<AgentSortKey>("new");
+  const [page, setPage] = useState(1);
+  const listTopRef = useRef<HTMLDivElement>(null);
 
   // 不用 useSearchParams：它会导致静态导出整页退出预渲染
   useEffect(() => {
@@ -88,6 +93,7 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
     const urlKind = sp.get("kind");
     const urlPricing = sp.get("pricing");
     const urlSort = sp.get("sort");
+    const urlPage = Number.parseInt(sp.get("page") ?? "", 10);
     if (urlQ) setQ(urlQ);
     if (urlCat && agentCategoryOptions.some((o) => o.value === urlCat)) setCategory(urlCat);
     if (urlKind && kindOptions.some((o) => o.value === urlKind)) setKind(urlKind);
@@ -95,6 +101,7 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
     if (urlSort && ["new", "old", "name"].includes(urlSort)) {
       setSort(urlSort as AgentSortKey);
     }
+    if (Number.isFinite(urlPage) && urlPage > 1) setPage(urlPage);
   }, []);
 
   // 只展示数据里实际存在的场景，避免出现点了永远 0 结果的空筛选器
@@ -152,6 +159,37 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
     return out;
   }, [agents, search, q, category, kind, pricing, sort]);
 
+  // 分页：客户端切片，page=1 不写进 URL
+  const pageCount = Math.max(1, Math.ceil(list.length / DEFAULT_PAGE_SIZE));
+  const currentPage = Math.min(Math.max(page, 1), pageCount);
+  const pageItems = useMemo(
+    () =>
+      list.slice(
+        (currentPage - 1) * DEFAULT_PAGE_SIZE,
+        currentPage * DEFAULT_PAGE_SIZE,
+      ),
+    [list, currentPage],
+  );
+
+  const changePage = (next: number) => {
+    const target = Math.min(Math.max(next, 1), pageCount);
+    if (target === currentPage) return;
+    setPage(target);
+    syncUrl({ page: String(target) });
+    requestAnimationFrame(() => {
+      const el = listTopRef.current;
+      if (!el) return;
+      window.scrollTo({
+        top: el.getBoundingClientRect().top + window.scrollY - 88,
+        behavior: "smooth",
+      });
+      el.focus({ preventScroll: true });
+    });
+  };
+
+  /** 筛选/排序/搜索变化一律回到第 1 页 */
+  const resetPage = () => setPage(1);
+
   const active =
     (q.trim() ? 1 : 0) +
     (category !== "all" ? 1 : 0) +
@@ -164,7 +202,15 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
     setKind("all");
     setPricing("all");
     setSort("new");
-    syncUrl({ q: "", category: "all", kind: "all", pricing: "all", sort: "new" });
+    resetPage();
+    syncUrl({
+      q: "",
+      category: "all",
+      kind: "all",
+      pricing: "all",
+      sort: "new",
+      page: "1",
+    });
   };
 
   return (
@@ -179,7 +225,8 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
             value={q}
             onChange={(e) => {
               setQ(e.target.value);
-              syncUrl({ q: e.target.value });
+              resetPage();
+              syncUrl({ q: e.target.value, page: "1" });
             }}
             placeholder="搜产品名或场景，支持拼音与模糊，例如 剪辑 / 编程 / tyqw…"
             className="h-11 w-full rounded-xl border border-line bg-panel pl-10 pr-9 text-note outline-none transition placeholder:text-dim focus:border-brand/50 focus:bg-panel-2"
@@ -191,7 +238,8 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
               size="icon-xs"
               onClick={() => {
                 setQ("");
-                syncUrl({ q: "" });
+                resetPage();
+                syncUrl({ q: "", page: "1" });
               }}
               aria-label="清空搜索"
               className="absolute right-2 top-1/2 -translate-y-1/2 text-dim hover:text-fg"
@@ -204,7 +252,8 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
           value={sort}
           onValueChange={(value) => {
             setSort(value as AgentSortKey);
-            syncUrl({ sort: value });
+            resetPage();
+            syncUrl({ sort: value, page: "1" });
           }}
         >
           <SelectTrigger aria-label="排序方式" className="min-w-[8.5rem]">
@@ -227,7 +276,8 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
           onValueChange={(value) => {
             if (!value) return;
             setCategory(value);
-            syncUrl({ category: value });
+            resetPage();
+            syncUrl({ category: value, page: "1" });
           }}
         >
           <ToggleGroupItem value="all">全部场景</ToggleGroupItem>
@@ -248,7 +298,8 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
           onValueChange={(value) => {
             if (!value) return;
             setKind(value);
-            syncUrl({ kind: value });
+            resetPage();
+            syncUrl({ kind: value, page: "1" });
           }}
         >
           <ToggleGroupItem value="all">不限</ToggleGroupItem>
@@ -272,7 +323,8 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
           onValueChange={(value) => {
             if (!value) return;
             setPricing(value);
-            syncUrl({ pricing: value });
+            resetPage();
+            syncUrl({ pricing: value, page: "1" });
           }}
         >
           <ToggleGroupItem value="all">不限</ToggleGroupItem>
@@ -284,9 +336,14 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
         </ToggleGroup>
       </div>
 
-      <div className="mt-6 flex flex-wrap items-baseline justify-between gap-2 text-label text-dim">
-        <span>
+      <div
+        ref={listTopRef}
+        tabIndex={-1}
+        className="mt-6 flex flex-wrap items-baseline justify-between gap-2 text-label text-dim outline-none"
+      >
+        <span aria-live="polite">
           共 <span className="font-mono text-fg">{list.length}</span> 个产品
+          {pageCount > 1 && ` · 第 ${currentPage}/${pageCount} 页`}
           {active > 0 && ` · ${active} 项筛选生效`}
           <span className="ml-2 text-dim">· {sortLabels[sort]}</span>
         </span>
@@ -315,11 +372,17 @@ export function AgentsExplorer({ agents }: { agents: AgentProduct[] }) {
         </div>
       ) : (
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {list.map((a) => (
+          {pageItems.map((a) => (
             <AgentCard key={a.slug} agent={a} />
           ))}
         </div>
       )}
+
+      <PaginationNav
+        page={currentPage}
+        pageCount={pageCount}
+        onPageChange={changePage}
+      />
     </div>
   );
 }

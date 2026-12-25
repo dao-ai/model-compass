@@ -1,11 +1,12 @@
 "use client";
 
-import { useMemo, useState, useEffect } from "react";
+import { useMemo, useState, useEffect, useRef } from "react";
 import { Search, X, SlidersHorizontal, Building2 } from "lucide-react";
 import type { Model } from "@/lib/types";
 import { modelTypeOptions, modelTypeLabels } from "@/data/models";
 import { createSearcher } from "@/lib/search";
 import { ModelCard } from "@/components/model-card";
+import { DEFAULT_PAGE_SIZE, PaginationNav } from "@/components/pagination-nav";
 import { Button } from "@/components/ui/button";
 import {
   Select,
@@ -39,6 +40,7 @@ function syncUrl(next: {
   openness?: string;
   vendor?: string;
   sort?: string;
+  page?: string;
 }) {
   if (typeof window === "undefined") return;
   const url = new URL(window.location.href);
@@ -52,6 +54,7 @@ function syncUrl(next: {
   if ("openness" in next) apply("openness", next.openness, ["all"]);
   if ("vendor" in next) apply("vendor", next.vendor, ["all"]);
   if ("sort" in next) apply("sort", next.sort, ["default"]);
+  if ("page" in next) apply("page", next.page, ["", "1"]);
   const qs = url.searchParams.toString();
   window.history.replaceState(
     null,
@@ -66,6 +69,8 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
   const [openness, setOpenness] = useState<string>("all");
   const [vendor, setVendor] = useState<string>("all");
   const [sort, setSort] = useState<SortKey>("default");
+  const [page, setPage] = useState(1);
+  const listTopRef = useRef<HTMLDivElement>(null);
 
   // 从 URL 同步初始筛选（支持首页搜索跳转、导航分类跳转、分享链接）
   // 注意：不用 useSearchParams——静态导出时它会让整页退出预渲染，页面只剩空壳
@@ -76,6 +81,7 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
     const urlOpenness = sp.get("openness");
     const urlVendor = sp.get("vendor");
     const urlSort = sp.get("sort");
+    const urlPage = Number.parseInt(sp.get("page") ?? "", 10);
     if (urlQ) setQ(urlQ);
     if (urlType && modelTypeOptions.some((o) => o.value === urlType)) setType(urlType);
     if (urlOpenness && ["open", "closed"].includes(urlOpenness)) setOpenness(urlOpenness);
@@ -83,6 +89,7 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
     if (urlSort && ["default", "new", "context"].includes(urlSort)) {
       setSort(urlSort as SortKey);
     }
+    if (Number.isFinite(urlPage) && urlPage > 1) setPage(urlPage);
   }, [models]);
 
   // 按模型数降序排列，方便一眼找到主要厂商；同名厂商已在上游归一化
@@ -137,6 +144,35 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
     return out;
   }, [models, search, q, type, openness, vendor, sort]);
 
+  // 分页：全量在客户端切，URL 里的 page 从 1 开始、等于 1 时不写参数
+  const pageCount = Math.max(1, Math.ceil(list.length / DEFAULT_PAGE_SIZE));
+  const currentPage = Math.min(Math.max(page, 1), pageCount);
+  const pageItems = useMemo(
+    () =>
+      list.slice(
+        (currentPage - 1) * DEFAULT_PAGE_SIZE,
+        currentPage * DEFAULT_PAGE_SIZE,
+      ),
+    [list, currentPage],
+  );
+
+  const changePage = (next: number) => {
+    const target = Math.min(Math.max(next, 1), pageCount);
+    if (target === currentPage) return;
+    setPage(target);
+    syncUrl({ page: String(target) });
+    // 翻页后回到列表顶部（避开吸顶导航），并把焦点交给计数行，读屏能感知内容已换
+    requestAnimationFrame(() => {
+      const el = listTopRef.current;
+      if (!el) return;
+      window.scrollTo({
+        top: el.getBoundingClientRect().top + window.scrollY - 88,
+        behavior: "smooth",
+      });
+      el.focus({ preventScroll: true });
+    });
+  };
+
   const active =
     (q.trim() ? 1 : 0) +
     (type !== "all" ? 1 : 0) +
@@ -149,8 +185,19 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
     setOpenness("all");
     setVendor("all");
     setSort("default");
-    syncUrl({ q: "", type: "all", openness: "all", vendor: "all", sort: "default" });
+    setPage(1);
+    syncUrl({
+      q: "",
+      type: "all",
+      openness: "all",
+      vendor: "all",
+      sort: "default",
+      page: "1",
+    });
   };
+
+  /** 任何筛选/排序/搜索变化都从第 1 页重新开始，否则会停在越界的页码上 */
+  const resetPage = () => setPage(1);
 
   return (
     <div>
@@ -164,7 +211,8 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
             value={q}
             onChange={(e) => {
               setQ(e.target.value);
-              syncUrl({ q: e.target.value });
+              resetPage();
+              syncUrl({ q: e.target.value, page: "1" });
             }}
             placeholder="按名称、厂商、标签搜索，支持拼音与模糊…"
             className="h-11 w-full rounded-xl border border-line bg-panel pl-10 pr-9 text-note outline-none transition placeholder:text-dim focus:border-brand/50 focus:bg-panel-2"
@@ -176,7 +224,8 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
               size="icon-xs"
               onClick={() => {
                 setQ("");
-                syncUrl({ q: "" });
+                resetPage();
+                syncUrl({ q: "", page: "1" });
               }}
               aria-label="清空搜索"
               className="absolute right-2 top-1/2 -translate-y-1/2 text-dim hover:text-fg"
@@ -191,7 +240,8 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
             value={vendor}
             onValueChange={(value) => {
               setVendor(value);
-              syncUrl({ vendor: value });
+              resetPage();
+              syncUrl({ vendor: value, page: "1" });
             }}
           >
             <SelectTrigger aria-label="按厂商筛选" className="min-w-[8.5rem]">
@@ -216,7 +266,8 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
             value={sort}
             onValueChange={(value) => {
               setSort(value as SortKey);
-              syncUrl({ sort: value });
+              resetPage();
+              syncUrl({ sort: value, page: "1" });
             }}
           >
             <SelectTrigger aria-label="排序方式" className="min-w-[9rem]">
@@ -246,7 +297,8 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
             // Radix 单选允许点已选项取消，这里忽略空值，保持"始终有一个分类"
             if (!value) return;
             setType(value);
-            syncUrl({ type: value });
+            resetPage();
+            syncUrl({ type: value, page: "1" });
           }}
         >
           <ToggleGroupItem value="all">全部</ToggleGroupItem>
@@ -264,7 +316,8 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
           onValueChange={(value) => {
             if (!value) return;
             setOpenness(value);
-            syncUrl({ openness: value });
+            resetPage();
+            syncUrl({ openness: value, page: "1" });
           }}
         >
           <ToggleGroupItem value="all">不限</ToggleGroupItem>
@@ -285,7 +338,8 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
           onValueChange={(value) => {
             if (!value) return;
             setVendor(value);
-            syncUrl({ vendor: value });
+            resetPage();
+            syncUrl({ vendor: value, page: "1" });
           }}
         >
           <ToggleGroupItem value="all">全部</ToggleGroupItem>
@@ -300,9 +354,14 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
         </ToggleGroup>
       </div>
 
-      <div className="mt-6 flex items-center justify-between text-label text-dim">
-        <span>
+      <div
+        ref={listTopRef}
+        tabIndex={-1}
+        className="mt-6 flex items-center justify-between text-label text-dim outline-none"
+      >
+        <span aria-live="polite">
           共 <span className="font-mono text-fg">{list.length}</span> 个模型
+          {pageCount > 1 && ` · 第 ${currentPage}/${pageCount} 页`}
           {active > 0 && ` · ${active} 项筛选生效`}
         </span>
         {active > 0 && (
@@ -325,11 +384,17 @@ export function ModelsExplorer({ models }: { models: Model[] }) {
         </div>
       ) : (
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {list.map((m) => (
+          {pageItems.map((m) => (
             <ModelCard key={m.slug} model={m} />
           ))}
         </div>
       )}
+
+      <PaginationNav
+        page={currentPage}
+        pageCount={pageCount}
+        onPageChange={changePage}
+      />
     </div>
   );
 }

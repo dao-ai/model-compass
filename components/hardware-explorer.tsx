@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState, useEffect } from "react";
+import { useMemo, useState, useEffect, useRef } from "react";
 import { Search, X, SlidersHorizontal, Building2 } from "lucide-react";
 import type { Hardware } from "@/lib/types";
 import {
@@ -12,6 +12,7 @@ import {
 } from "@/data/hardware";
 import { createSearcher } from "@/lib/search";
 import { HardwareCard } from "@/components/hardware-card";
+import { DEFAULT_PAGE_SIZE, PaginationNav } from "@/components/pagination-nav";
 import { Button } from "@/components/ui/button";
 import {
   Select,
@@ -45,6 +46,7 @@ function syncUrl(next: {
   status?: string;
   vendor?: string;
   sort?: string;
+  page?: string;
 }) {
   if (typeof window === "undefined") return;
   const url = new URL(window.location.href);
@@ -57,6 +59,7 @@ function syncUrl(next: {
   if ("status" in next) apply("status", next.status, ["all"]);
   if ("vendor" in next) apply("vendor", next.vendor, ["all"]);
   if ("sort" in next) apply("sort", next.sort, ["default"]);
+  if ("page" in next) apply("page", next.page, ["", "1"]);
   const qs = url.searchParams.toString();
   window.history.replaceState(
     null,
@@ -71,6 +74,8 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
   const [status, setStatus] = useState<string>("all");
   const [vendor, setVendor] = useState<string>("all");
   const [sort, setSort] = useState<SortKey>("default");
+  const [page, setPage] = useState(1);
+  const listTopRef = useRef<HTMLDivElement>(null);
 
   // URL 同步放在 effect 里：静态导出时若用 useSearchParams，整页会退出预渲染
   useEffect(() => {
@@ -80,6 +85,7 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
     const urlStatus = sp.get("status");
     const urlVendor = sp.get("vendor");
     const urlSort = sp.get("sort");
+    const urlPage = Number.parseInt(sp.get("page") ?? "", 10);
     if (urlQ) setQ(urlQ);
     if (urlCategory && hardwareCategoryOptions.some((o) => o.value === urlCategory)) {
       setCategory(urlCategory);
@@ -91,6 +97,7 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
     if (urlSort && ["default", "new", "name"].includes(urlSort)) {
       setSort(urlSort as SortKey);
     }
+    if (Number.isFinite(urlPage) && urlPage > 1) setPage(urlPage);
   }, [items]);
 
   const vendorStats = useMemo(() => {
@@ -153,6 +160,37 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
     return out;
   }, [items, search, q, category, status, vendor, sort]);
 
+  // 分页：客户端切片，page=1 不写进 URL
+  const pageCount = Math.max(1, Math.ceil(list.length / DEFAULT_PAGE_SIZE));
+  const currentPage = Math.min(Math.max(page, 1), pageCount);
+  const pageItems = useMemo(
+    () =>
+      list.slice(
+        (currentPage - 1) * DEFAULT_PAGE_SIZE,
+        currentPage * DEFAULT_PAGE_SIZE,
+      ),
+    [list, currentPage],
+  );
+
+  const changePage = (next: number) => {
+    const target = Math.min(Math.max(next, 1), pageCount);
+    if (target === currentPage) return;
+    setPage(target);
+    syncUrl({ page: String(target) });
+    requestAnimationFrame(() => {
+      const el = listTopRef.current;
+      if (!el) return;
+      window.scrollTo({
+        top: el.getBoundingClientRect().top + window.scrollY - 88,
+        behavior: "smooth",
+      });
+      el.focus({ preventScroll: true });
+    });
+  };
+
+  /** 筛选/排序/搜索变化一律回到第 1 页 */
+  const resetPage = () => setPage(1);
+
   const active =
     (q.trim() ? 1 : 0) +
     (category !== "all" ? 1 : 0) +
@@ -165,12 +203,14 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
     setStatus("all");
     setVendor("all");
     setSort("default");
+    resetPage();
     syncUrl({
       q: "",
       category: "all",
       status: "all",
       vendor: "all",
       sort: "default",
+      page: "1",
     });
   };
 
@@ -185,7 +225,8 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
             value={q}
             onChange={(e) => {
               setQ(e.target.value);
-              syncUrl({ q: e.target.value });
+              resetPage();
+              syncUrl({ q: e.target.value, page: "1" });
             }}
             placeholder="搜产品、厂商、形态，例如 机器狗 / 宇树 / 植入式…"
             className="h-11 w-full rounded-xl border border-line bg-panel pl-10 pr-9 text-note outline-none transition placeholder:text-dim focus:border-brand/50 focus:bg-panel-2"
@@ -197,7 +238,8 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
               size="icon-xs"
               onClick={() => {
                 setQ("");
-                syncUrl({ q: "" });
+                resetPage();
+                syncUrl({ q: "", page: "1" });
               }}
               aria-label="清空搜索"
               className="absolute right-2 top-1/2 -translate-y-1/2 text-dim hover:text-fg"
@@ -212,7 +254,8 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
             value={vendor}
             onValueChange={(value) => {
               setVendor(value);
-              syncUrl({ vendor: value });
+              resetPage();
+              syncUrl({ vendor: value, page: "1" });
             }}
           >
             <SelectTrigger aria-label="按厂商筛选" className="min-w-[8.5rem]">
@@ -237,7 +280,8 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
             value={sort}
             onValueChange={(value) => {
               setSort(value as SortKey);
-              syncUrl({ sort: value });
+              resetPage();
+              syncUrl({ sort: value, page: "1" });
             }}
           >
             <SelectTrigger aria-label="排序方式" className="min-w-[7.5rem]">
@@ -265,7 +309,8 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
           onValueChange={(value) => {
             if (!value) return;
             setCategory(value);
-            syncUrl({ category: value });
+            resetPage();
+            syncUrl({ category: value, page: "1" });
           }}
         >
           <ToggleGroupItem value="all">全部</ToggleGroupItem>
@@ -286,7 +331,8 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
           onValueChange={(value) => {
             if (!value) return;
             setStatus(value);
-            syncUrl({ status: value });
+            resetPage();
+            syncUrl({ status: value, page: "1" });
           }}
         >
           <ToggleGroupItem value="all">不限</ToggleGroupItem>
@@ -309,7 +355,8 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
           onValueChange={(value) => {
             if (!value) return;
             setVendor(value);
-            syncUrl({ vendor: value });
+            resetPage();
+            syncUrl({ vendor: value, page: "1" });
           }}
         >
           <ToggleGroupItem value="all">全部</ToggleGroupItem>
@@ -330,9 +377,14 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
           : hardwareCategoryNotes[category as Hardware["category"]]}
       </p>
 
-      <div className="mt-3 flex items-center justify-between text-label text-dim">
-        <span>
+      <div
+        ref={listTopRef}
+        tabIndex={-1}
+        className="mt-3 flex items-center justify-between text-label text-dim outline-none"
+      >
+        <span aria-live="polite">
           共 <span className="font-mono text-fg">{list.length}</span> 款硬件
+          {pageCount > 1 && ` · 第 ${currentPage}/${pageCount} 页`}
           {active > 0 && ` · ${active} 项筛选生效`}
         </span>
         {active > 0 && (
@@ -355,11 +407,17 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
         </div>
       ) : (
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {list.map((i) => (
+          {pageItems.map((i) => (
             <HardwareCard key={i.slug} item={i} />
           ))}
         </div>
       )}
+
+      <PaginationNav
+        page={currentPage}
+        pageCount={pageCount}
+        onPageChange={changePage}
+      />
     </div>
   );
 }

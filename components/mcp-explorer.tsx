@@ -1,10 +1,11 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Search, X } from "lucide-react";
 import type { McpCategory, McpServer } from "@/lib/types";
 import { mcpCategoryLabels, mcpCategoryOptions } from "@/data/mcp";
 import { McpCard } from "@/components/mcp-card";
+import { DEFAULT_PAGE_SIZE, PaginationNav } from "@/components/pagination-nav";
 import { Button } from "@/components/ui/button";
 import {
   Select,
@@ -26,7 +27,7 @@ const sortLabels: Record<SortKey, string> = {
   name: "按名称 A–Z",
 };
 
-function syncUrl(next: { q?: string; category?: string; free?: string; sort?: string }) {
+function syncUrl(next: { q?: string; category?: string; free?: string; sort?: string; page?: string }) {
   if (typeof window === "undefined") return;
   const url = new URL(window.location.href);
   const apply = (key: string, value: string | undefined, defaults: string[]) => {
@@ -37,6 +38,7 @@ function syncUrl(next: { q?: string; category?: string; free?: string; sort?: st
   if ("category" in next) apply("category", next.category, ["all"]);
   if ("free" in next) apply("free", next.free, ["all"]);
   if ("sort" in next) apply("sort", next.sort, ["recommended"]);
+  if ("page" in next) apply("page", next.page, ["", "1"]);
   const qs = url.searchParams.toString();
   window.history.replaceState(null, "", `${url.pathname}${qs ? `?${qs}` : ""}${url.hash}`);
 }
@@ -46,6 +48,8 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
   const [category, setCategory] = useState("all");
   const [freeOnly, setFreeOnly] = useState(false);
   const [sort, setSort] = useState<SortKey>("recommended");
+  const [page, setPage] = useState(1);
+  const listTopRef = useRef<HTMLDivElement>(null);
 
   // 不用 useSearchParams：它会导致静态导出整页退出预渲染
   useEffect(() => {
@@ -54,10 +58,12 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
     const urlCat = sp.get("category");
     const urlFree = sp.get("free");
     const urlSort = sp.get("sort");
+    const urlPage = Number.parseInt(sp.get("page") ?? "", 10);
     if (urlQ) setQ(urlQ);
     if (urlCat && mcpCategoryOptions.some((o) => o.value === urlCat)) setCategory(urlCat);
     if (urlFree === "1") setFreeOnly(true);
     if (urlSort === "name") setSort("name");
+    if (Number.isFinite(urlPage) && urlPage > 1) setPage(urlPage);
   }, []);
 
   const categoryOptions = useMemo(
@@ -93,6 +99,37 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
     return out;
   }, [servers, q, category, freeOnly, sort]);
 
+  // 分页：客户端切片，page=1 不写进 URL
+  const pageCount = Math.max(1, Math.ceil(list.length / DEFAULT_PAGE_SIZE));
+  const currentPage = Math.min(Math.max(page, 1), pageCount);
+  const pageItems = useMemo(
+    () =>
+      list.slice(
+        (currentPage - 1) * DEFAULT_PAGE_SIZE,
+        currentPage * DEFAULT_PAGE_SIZE,
+      ),
+    [list, currentPage],
+  );
+
+  const changePage = (next: number) => {
+    const target = Math.min(Math.max(next, 1), pageCount);
+    if (target === currentPage) return;
+    setPage(target);
+    syncUrl({ page: String(target) });
+    requestAnimationFrame(() => {
+      const el = listTopRef.current;
+      if (!el) return;
+      window.scrollTo({
+        top: el.getBoundingClientRect().top + window.scrollY - 88,
+        behavior: "smooth",
+      });
+      el.focus({ preventScroll: true });
+    });
+  };
+
+  /** 筛选/排序/搜索变化一律回到第 1 页 */
+  const resetPage = () => setPage(1);
+
   const active = (q.trim() ? 1 : 0) + (category !== "all" ? 1 : 0) + (freeOnly ? 1 : 0);
 
   const resetAll = () => {
@@ -100,7 +137,14 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
     setCategory("all");
     setFreeOnly(false);
     setSort("recommended");
-    syncUrl({ q: "", category: "all", free: "all", sort: "recommended" });
+    resetPage();
+    syncUrl({
+      q: "",
+      category: "all",
+      free: "all",
+      sort: "recommended",
+      page: "1",
+    });
   };
 
   return (
@@ -114,7 +158,8 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
             value={q}
             onChange={(e) => {
               setQ(e.target.value);
-              syncUrl({ q: e.target.value });
+              resetPage();
+              syncUrl({ q: e.target.value, page: "1" });
             }}
             placeholder="搜名字或用途，例如 搜索 / 文档 / 浏览器 / 数据库…"
             className="h-11 w-full rounded-xl border border-line bg-panel pl-10 pr-9 text-note outline-none transition placeholder:text-dim focus:border-brand/50 focus:bg-panel-2"
@@ -126,7 +171,8 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
               size="icon-xs"
               onClick={() => {
                 setQ("");
-                syncUrl({ q: "" });
+                resetPage();
+                syncUrl({ q: "", page: "1" });
               }}
               aria-label="清空搜索"
               className="absolute right-2 top-1/2 -translate-y-1/2 text-dim hover:text-fg"
@@ -139,7 +185,8 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
           value={sort}
           onValueChange={(value) => {
             setSort(value as SortKey);
-            syncUrl({ sort: value });
+            resetPage();
+            syncUrl({ sort: value, page: "1" });
           }}
         >
           <SelectTrigger aria-label="排序方式" className="min-w-[9rem]">
@@ -163,7 +210,8 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
           onValueChange={(value) => {
             if (!value) return;
             setCategory(value as McpCategory);
-            syncUrl({ category: value });
+            resetPage();
+            syncUrl({ category: value, page: "1" });
           }}
         >
           <ToggleGroupItem value="all">全部用途</ToggleGroupItem>
@@ -185,7 +233,8 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
             if (!value) return;
             const next = value === "free";
             setFreeOnly(next);
-            syncUrl({ free: next ? "1" : "all" });
+            resetPage();
+            syncUrl({ free: next ? "1" : "all", page: "1" });
           }}
         >
           <ToggleGroupItem value="all">不限</ToggleGroupItem>
@@ -193,9 +242,14 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
         </ToggleGroup>
       </div>
 
-      <div className="mt-6 flex flex-wrap items-baseline justify-between gap-2 text-label text-dim">
-        <span>
+      <div
+        ref={listTopRef}
+        tabIndex={-1}
+        className="mt-6 flex flex-wrap items-baseline justify-between gap-2 text-label text-dim outline-none"
+      >
+        <span aria-live="polite">
           共 <span className="font-mono text-fg">{list.length}</span> 个服务
+          {pageCount > 1 && ` · 第 ${currentPage}/${pageCount} 页`}
           {active > 0 && ` · ${active} 项筛选生效`}
           <span className="ml-2 text-dim">· {sortLabels[sort]}</span>
         </span>
@@ -222,11 +276,17 @@ export function McpExplorer({ servers }: { servers: McpServer[] }) {
         </div>
       ) : (
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {list.map((s) => (
+          {pageItems.map((s) => (
             <McpCard key={s.slug} server={s} />
           ))}
         </div>
       )}
+
+      <PaginationNav
+        page={currentPage}
+        pageCount={pageCount}
+        onPageChange={changePage}
+      />
     </div>
   );
 }
