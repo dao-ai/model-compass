@@ -4444,5 +4444,207 @@
     "sources": [
       { "label": "仪器信息网产品页：39.2 万元报价与三查能力（2026-12-25 更新）", "url": "https://www.instrument.com.cn/netshow/SH103752/C720692.htm" }
     ]
+  },
+{
+    "slug": "guoxing-m40d",
+    "image": "/hardware/guoxing-m40d.webp",
+    "imageCredit": "国兴智能 GUOXING",
+    "name": "国兴智能 RXR-M40D-11KT「小金刚」消防灭火机器人",
+    "vendor": "山东国兴智能科技",
+    "category": "firefighting",
+    "status": "mass",
+    "form": "履带式消防灭火机器人（轻量级）",
+    "summary": "如果说 63 万元那档是给石化厂配的，这台就是给乡镇消防站配的——同一套逻辑，压到 450 公斤、一个人能拖上消防车。RXR-M40D-11KT 是国兴的走量款，整机 ≤450 kg、1300×900×1100 mm，水炮流量 ≥40 L/s、射程 ≥65 m，水与泡沫两用，拖得动一条 80 mm 水带 60 米；履带爬坡 ≥35°、越障 ≥150 mm、直行速度 ≥2 m/s、遥控 1000 米，IP67 车身 / 上装 IP65，满电能连续干 4 小时以上。参数不算炸裂，但每一项都卡在「够用」这条线上：能进楼道、能爬台阶、能顶着热辐射把水打上三四层。产品线往上是 80 L/s 的 880T 和防爆的 MC80BD，往下就是这类四十升机——消防机器人在国内真正的分水岭不是技术，是财政预算给到哪一档。",
+    "highlights": [
+      "水炮 40 L/s、射程 ≥65 m，水/泡沫两用",
+      "整机 ≤450 kg，可拖 80 mm 水带 60 m",
+      "爬坡 ≥35°、越障 ≥150 mm、遥控 1,000 m",
+      "IP67 车身 / IP65 上装，连续作业 ≥4 小时"
+    ],
+    "specs": [
+      { "label": "水炮流量", "value": "≥40 L/s" },
+      { "label": "射程", "value": "≥65 m" },
+      { "label": "整机质量", "value": "≤450 kg" },
+      { "label": "外形尺寸", "value": "≤1300×900×1100 mm" },
+      { "label": "越障 / 爬坡", "value": "≥150 mm / ≥35°" },
+      { "label": "防护与续航", "value": "IP67（上装 IP65）/ ≥4 h" }
+    ],
+    "price": null,
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "消防",
+      "履带",
+      "水炮",
+      "国兴智能"
+    ],
+    "url": "http://www.guoxingtech.com/",
+    "sources": [
+      { "label": "国兴智能产品手册：M40D-11KT 全部参数（2026 版）", "url": "https://huamaoexpo-storage.event-lightning.com/DTP-edrr/webform/default_resource/%E5%9B%BD%E5%85%B4%E6%99%BA%E8%83%BD%E5%AE%A3%E4%BC%A0%E5%86%8C2026-gkGLZz.pdf" },
+      { "label": "产品图与型号对照（RXR-M40D-11KT 40 L/s）", "url": "https://chinese.alibaba.com/g/fire-fighting-mobile-robot-suppliers.html" }
+    ]
+  },
+  {
+    "slug": "lingtian-ym125000d",
+    "image": "/hardware/lingtian-ym125000d.webp",
+    "imageCredit": "北京凌天智能装备",
+    "name": "北京凌天 RXR-YM125000D 排烟灭火机器人",
+    "vendor": "北京凌天智能装备集团",
+    "category": "firefighting",
+    "status": "mass",
+    "form": "履带式正压排烟 + 灭火机器人（3.6 t）",
+    "summary": "火场里致命的不只是火，是烟。隧道、地铁站厅、大型石化装置区这类密闭空间一旦起火，热烟层会先于火焰把人封死——这类机器人的任务不是灭火，是把烟推出去、把通道打开。YM125000D 是这堆装备里最像工程机械的一台：3.6 吨、2.8 m 长、2.6 m 高，ATV 液压自行底盘配帕金斯 106 kW 柴油机，牵引力 28 kN，0—5 km/h 行进，越障 220 mm、侧倾稳定角 30°，有线加无线双控、遥控 1200 米。核心是那台 75 kW 风机：排风量 125 000 m³/h，风机可俯仰 -10°—65°、离地 1.6—2.1 m，正压送风把烟层顶开；同时配增压水泵做水雾，水雾流量 ≥1000 L/min、射程 ≥50 m，既降温又压尘；再叠一门 120 L/s 水炮（回转 ±90°、俯仰 -30°—90°），等于一台车同时干排烟、稀释、灭火三件事。贵州省级抢险救灾物资采购里，凌天这类灭火/排烟机器人是成批进的，说明它的定位是「省级储备、地市调用」，而不是单个中队自购。",
+    "highlights": [
+      "排风量 125,000 m³/h，75 kW 风机可俯仰 -10°—65°",
+      "水炮 120 L/s，水雾 ≥1,000 L/min、射程 ≥50 m",
+      "3.6 t ATV 液压底盘，越障 220 mm、侧倾 30°",
+      "遥控 1,200 m，有线/无线双控"
+    ],
+    "specs": [
+      { "label": "排风量", "value": "125,000 m³/h（风机 75 kW）" },
+      { "label": "水炮流量", "value": "120 L/s，回转 ±90°" },
+      { "label": "水雾", "value": "≥1,000 L/min，射程 ≥50 m" },
+      { "label": "整机质量", "value": "3,600 kg（2800×1650×2600 mm）" },
+      { "label": "底盘", "value": "ATV 液压自行，帕金斯 106 kW" },
+      { "label": "行进 / 遥控", "value": "0—5 km/h / 1,200 m" }
+    ],
+    "price": null,
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "排烟",
+      "正压送风",
+      "隧道",
+      "凌天"
+    ],
+    "url": "http://www.bjlts.com/",
+    "sources": [
+      { "label": "产品页：YM125000D 全部性能参数（2025-10-13）", "url": "https://gc.afzhan.com/st221654/product_14474666.html" },
+      { "label": "公共安全装备网同款参数页", "url": "http://www.e110119.com/sell/show-12612.html" },
+      { "label": "贵州省抢险救灾应急物资采购合同（凌天灭火/排烟机器人）", "url": "http://img.tezhongzhuangbei.com/file/20230227/1677489154214146.pdf" }
+    ]
+  },
+  {
+    "slug": "dji-fc100-fire",
+    "image": "/hardware/dji-fc100-fire.webp",
+    "imageCredit": "DJI 大疆创新",
+    "name": "DJI FlyCart 100 消防灭火配置（吊桶 / 灭火弹）",
+    "vendor": "大疆创新 DJI",
+    "category": "firefighting",
+    "status": "mass",
+    "form": "四轴共轴双旋翼运载无人机 + 消防挂载",
+    "summary": "山火最难受的一段是「人上不去、车开不进、直升机又太贵」，FC100 卡的就是这个空档。机体本身是运载平台：最大起飞重量 149.9 kg，单电模式最大载重 80 kg、双电 65 kg，空载航程 26 km（载重后单电 6 km、双电 12 km），IP55、抗风 12 m/s、最大起飞海拔 4500 m、标配降落伞、9 分钟快充。消防配置靠第三方挂载补：消防吊桶 ≥90 L、泄水时间 ≤10 秒、自重 ≤6 kg、1 分钟装拆；灭火弹抛投挂架按通道给载，单通道 ≥100 kg，带 9—11 L 灭火弹、毫米波雷达定高 200 m，支持指定通道投放与一键全抛，还能回传「投没投成功」。这套东西已经进了政府采购的技术条款——辽宁海城、辽阳的森林灭火无人机招标，把「双电 ≥65 kg / 单电 ≥80 kg、6 000 m 飞行海拔、4G 图传、降落伞 6 m/s 触地」写成了★条款，等于把一个消费级厂商的产品参数变成了行业准入线。标准套装政府采购参考价 89,999 元，挂载另计。",
+    "highlights": [
+      "单电载重 80 kg / 双电 65 kg，最大起飞重量 149.9 kg",
+      "消防吊桶 ≥90 L、泄水 ≤10 秒；灭火弹挂架单通道 ≥100 kg",
+      "IP55、抗风 12 m/s、起飞海拔 4,500 m、标配降落伞",
+      "标准套装政府采购参考价 89,999 元（挂载另计）"
+    ],
+    "specs": [
+      { "label": "最大载重", "value": "80 kg（单电）/ 65 kg（双电）" },
+      { "label": "最大起飞重量", "value": "149.9 kg" },
+      { "label": "航程", "value": "空载 26 km；载重单电 6 km / 双电 12 km" },
+      { "label": "防护与抗风", "value": "IP55 / 12 m/s" },
+      { "label": "升限", "value": "最大起飞海拔 4,500 m，飞行海拔 6,000 m" },
+      { "label": "消防挂载", "value": "90 L 吊桶 / 灭火弹抛投挂架（≥100 kg/通道）" }
+    ],
+    "price": "标准套装参考 89,999 元（挂载另计）",
+    "releaseDate": "2025-12（FC100 发布）",
+    "updated": "2026-12",
+    "tags": [
+      "消防",
+      "运载无人机",
+      "灭火弹",
+      "吊桶"
+    ],
+    "url": "https://www.dji.com/cn/flycart-100",
+    "sources": [
+      { "label": "大疆官网：载重、航程、IP55、降落伞", "url": "https://www.dji.com/cn/flycart-100" },
+      { "label": "用户手册 v1.2：起飞重量、海拔与速度限制", "url": "https://dl.djicdn.com/downloads/DJI_FlyCart_100/20251222/DJI_FlyCart_100_User_Manual_v1.2_zh-cn.pdf" },
+      { "label": "辽阳林草局招标：消防吊桶与灭火弹挂架参数（2026-10-28）", "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202610/t20261028_27575304.htm" },
+      { "label": "黑龙江政府采购：FC100 标准套装 89,999 元", "url": "https://hljcg.hlj.gov.cn/mall-view/product/detail?aType=10&pType=1&skuId=5220582" }
+    ]
+  },
+  {
+    "slug": "yunzhou-dolphin3",
+    "image": "/hardware/yunzhou-dolphin3.webp",
+    "imageCredit": "云洲智能 YunZhou",
+    "name": "云洲智能 海豚3号 水面救生机器人",
+    "vendor": "珠海云洲智能",
+    "category": "firefighting",
+    "status": "mass",
+    "form": "抛投式水面救援机器人（动力救生圈）",
+    "summary": "落水救援里最危险的从来不是水，是最后二十米——溺水者恐慌抓抱，救援者耗尽体力，双亡的新闻年年有。海豚3号的全部设计就为取消「人下水」这一步：一台 1 米级的动力救生圈，从岸上或船上抛进水里，落水即自动开机并自动扶正，双天线秒级定位定向，遥控距离 1400 米，实测航速 7 m/s（对比上一代 3.6 m/s），最大拖曳 1 吨——必要时能当冲锋舟的应急动力；体积比上代小 15%、续航提升 130%，已申请 17 项专利。它的对照组是海豚1号：13 kg、负载 150 kg、有效浮力 32 kg、续航 30 分钟、航速 3.6 m/s、遥控 800 米，主要铺在海水浴场与景观河道。价格可以参照公益捐赠口径：深圳 6 家海水浴场获赠 8 台海豚1号，总价值 24 万元，约合 3 万元/台——一台机器换掉一次「人下水」的风险，这个账在应急采购里很好算。",
+    "highlights": [
+      "实测航速 7 m/s，最大拖曳 1 吨，遥控 1,400 m",
+      "落水自动开机、自动扶正，双天线秒级定位",
+      "体积较上代 -15%，续航 +130%，17 项专利",
+      "海豚1号对照：13 kg / 负载 150 kg / 约 3 万元/台"
+    ],
+    "specs": [
+      { "label": "最大航速", "value": "7 m/s（实测）" },
+      { "label": "拖曳能力", "value": "1,000 kg" },
+      { "label": "遥控距离", "value": "1,400 m" },
+      { "label": "自主能力", "value": "落水自动开机扶正、双天线秒级定位" },
+      { "label": "上代对照", "value": "海豚1号：13 kg / 负载 150 kg / 30 min / 800 m" },
+      { "label": "参考价", "value": "约 3 万元/台（捐赠口径）" }
+    ],
+    "price": "约 3 万元/台（公益捐赠折算，海豚1号）",
+    "releaseDate": "2024-01（海豚3号发布）",
+    "updated": "2026-12",
+    "tags": [
+      "水域救援",
+      "救生",
+      "抛投式",
+      "云洲智能"
+    ],
+    "url": "https://www.yunzhou-tech.com/",
+    "sources": [
+      { "label": "珠海高新区：海豚3号 7 m/s、拖曳 1 t、17 项专利（2024-01-15）", "url": "http://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3623403.html" },
+      { "label": "中国警察网：遥控 1,400 m 与汛期应用（2026-05-14）", "url": "https://zhjw.cpd.com.cn/n30136048/526/t_1232950.html" },
+      { "label": "南方+：8 台海豚1号捐赠总价值 24 万元（2024-10-19）", "url": "https://www.nfnews.com/content/j3kd7MRd6A.html" },
+      { "label": "澎湃新闻：海豚1号 13 kg / 150 kg 负载 / 30 min / 800 m（2024-10-31）", "url": "https://m.thepaper.cn/baijiahao_29195386" }
+    ]
+  },
+  {
+    "slug": "geekbridge-lighting",
+    "image": "/hardware/geekbridge-lighting.webp",
+    "imageCredit": "极客桥 GEEKBRIDGE",
+    "name": "极客桥 便携式系留照明无人机",
+    "vendor": "浙江极客桥智能装备",
+    "category": "firefighting",
+    "status": "mass",
+    "form": "系留式照明无人机（地面供电）",
+    "summary": "夜间救援最缺的不是人，是光。极客桥把「照明塔」做成了一只能飞的灯：整机 13 公斤级、照明组件不到 1 公斤，一个人拎着就能走，遥控器一按 3 分钟内升到 30—50 米，靠一根系留线从地面发电机取电——所以续航理论上没有上限，创始人说测试中「连续飞三个月都没问题」。亮度上，200 W 可照亮 3 000 ㎡，2400 W 机型能覆盖 2.5 万 ㎡；杭州消防支队的拉动测试里，它悬停 50 米照亮地面 8 000 ㎡。环境能力是它的立身之本：抗 7 级风、抗暴雨、海拔 4 500 米可用。这些不是 PPT 参数，是现场的履历：2020 年武汉火神山建设现场、2023 年土耳其地震、甘肃积石山地震、2024 年洞庭湖决堤、2025 年缅甸曼德勒地震、西藏定日地震。公司统计累计出动 1 298 架次、为灾区照明 5 300 多小时、执行救援任务 108 次。一盏能在废墟上亮一整夜的灯，便宜不便宜已经不重要了。",
+    "highlights": [
+      "整机 13 kg 级，3 分钟升空，悬停 30—50 m",
+      "200 W 照 3,000 ㎡，2400 W 覆盖 2.5 万 ㎡",
+      "系留供电，续航无上限；抗 7 级风与暴雨、海拔 4,500 m",
+      "累计 1,298 架次 / 5,300+ 小时 / 108 次救援任务"
+    ],
+    "specs": [
+      { "label": "整机重量", "value": "约 13 kg（照明组件 <1 kg）" },
+      { "label": "升空高度", "value": "30—50 m，3 分钟就位" },
+      { "label": "照明面积", "value": "200 W→3,000 ㎡；2,400 W→2.5 万 ㎡" },
+      { "label": "供电", "value": "系留式，地面发电机持续供电" },
+      { "label": "环境", "value": "抗 7 级风、抗暴雨、海拔 4,500 m" },
+      { "label": "实战记录", "value": "1,298 架次 / 5,300+ 小时 / 108 次" }
+    ],
+    "price": null,
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "应急照明",
+      "系留无人机",
+      "救援",
+      "极客桥"
+    ],
+    "url": "http://www.geekbridge.com/",
+    "sources": [
+      { "label": "每日经济新闻：重量、升空时间、照明面积与 1,298 架次（2026-04-17）", "url": "http://www.nbd.com.cn/articles/2026-04-16/4343273.html" },
+      { "label": "应急管理部：杭州消防拉动测试，50 m 照亮 8,000 ㎡（2025-02-20）", "url": "https://www.mem.gov.cn/xw/jyll/202502/t20250220_516663.shtml" },
+      { "label": "新浪财经：108 次任务、5,300 小时、海拔 4,500 m（2026-12-05）", "url": "http://finance.sina.cn/2026-12-05/detail-inkcahsw4914615.d.html" },
+      { "label": "网易：系留供电续航、缅甸救援现场口径（2025-04-02）", "url": "https://www.163.com/dy/article/JS5AJR5G053469M5.html" }
+    ]
   }
 ]
