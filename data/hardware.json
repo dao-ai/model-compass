@@ -3634,5 +3634,210 @@
       { "label": "亳州新闻网：ExoMotus M4 功能与份额口径（2026-12-09）", "url": "http://www.bozhou.cn/p/416298.html" },
       { "label": "iF 设计奖：M4 产品信息与训练模式", "url": "https://ifdesigncom-website.azurefd.net/en/winner-ranking/project/exomotus-m4-lower-limb-exoskeleton-robot/344752" }
     ]
+  },
+{
+    "slug": "volant-ve25-100",
+    "image": "/hardware/volant-ve25-100.webp",
+    "imageCredit": "沃兰特航空 VOLANT",
+    "name": "沃兰特 VE25-100「天行」载人 eVTOL",
+    "vendor": "沃兰特航空 VOLANT",
+    "category": "drone",
+    "status": "preorder",
+    "form": "复合翼载人 eVTOL（1 飞行员 + 5 乘客）",
+    "summary": "2021 年 6 月成立于上海闵行，选的是复合翼这条「更好取证」的路线：2025 年 5 月首架开发批飞机 AC101 在自贡下线，同年 10 月完成国内该等级 eVTOL 首次有人驾驶飞行；2026 年 5 月在自贡蓝田机场完成国内首次有人驾驶全转换飞行，成为全球第三家掌握该核心技术的公司；8 月适航验证机 AC102 下线并完成首飞与全转换，12 月已飞到 330 米高度、190 km/h 巡航、单次 15.7 公里。商业化同步铺开：2026 年 4 月拿下 3 亿美元 C 轮（阿布扎比磊石领投、红杉中国跟投），是国内客运 eVTOL 最大单笔；10 月川航低空签下 50 架（20 架确认 + 30 架意向）。官方口径是 2027 年完成 TC 取证——所以现在它是「订单在手、证在路上」。",
+    "highlights": [
+      "全球第三家完成有人驾驶全转换飞行的 eVTOL 公司",
+      "2026-04 3 亿美元 C 轮，国内客运 eVTOL 最大单笔",
+      "川航低空 50 架订单（20 确认 + 30 意向）",
+      "官方预计 2027 年完成型号合格证 TC"
+    ],
+    "specs": [
+      { "label": "翼展 / 机身长", "value": "16.0 m / 9.5 m" },
+      { "label": "最大起飞重量", "value": "2,500 kg" },
+      { "label": "商载", "value": "500 kg" },
+      { "label": "座位", "value": "6（含 1 名飞行员）" },
+      { "label": "航程 / 巡航速度", "value": "200—400 km / 235 km/h" },
+      { "label": "单座成本", "value": "20 km 航段约 60 元（与南航通航核算）" }
+    ],
+    "price": "未公开（按架销售，需 TC 后交付）",
+    "releaseDate": "2025-05（AC101 下线）",
+    "updated": "2026-12",
+    "tags": [
+      "eVTOL",
+      "载人",
+      "复合翼",
+      "适航取证"
+    ],
+    "url": "https://www.volantaerotech.com/",
+    "sources": [
+      { "label": "沃兰特官网：VE25-100 性能参数与里程碑", "url": "https://www.volantaerotech.com/en/product.html" },
+      { "label": "上海证券报：首次全转换五边航线飞行试飞数据（2026-12-02）", "url": "http://www.cnstock.com/commonDetail/837601" },
+      { "label": "南方+：3 亿美元 C 轮与 2027 取证预期（2026-04-27）", "url": "https://www.nfnews.com/content/5yppAAbeyp.html" },
+      { "label": "新华财经：川航低空 50 架采购协议（2026-10-15）", "url": "https://m.sohu.com/a/1088020586_122014422/" }
+    ]
+  },
+  {
+    "slug": "neuroxess-santron",
+    "image": "/hardware/neuroxess-santron.webp",
+    "imageCredit": "脑虎科技 NeuroXess",
+    "name": "脑虎「三全」全植入脑机接口系统",
+    "vendor": "脑虎科技 NeuroXess",
+    "category": "bci",
+    "status": "research",
+    "form": "硬膜下皮层植入 + 胸部皮下主机（全植入全无线）",
+    "summary": "和 Neuralink 把针状电极刺进皮层不同，脑虎把柔性电极贴在硬膜下的大脑皮层表面——不侵入脑组织，这是它「不伤脑」的来源；电池、处理与无线充电模块全部放到胸部皮下，让热源远离大脑，这是「不烧脑」；手术复用成熟的 DBS 范式、不需要专用机器人，全国数百家三甲都能做，这是「可复制」。三个设计原则换来的是临床推进速度：2026 年 7 月 7 日在华山医院启动 GCP 注册临床，成为国内首款进入三类证注册临床的硬膜下皮层植入产品，联动 15 家三甲医院；截至 10 月已完成 65 例临床试验。性能上全链路延时低于 50 毫秒、脑控解码 5.2 BPS，柔性 μECoG 电极做到 256 通道、64 通道/平方厘米。产业化则押在江西：赣江新区 1.43 万平方米「超级工厂」目标万套级产能，2026 年下半年投产，「研发在沪、生产在赣」。10 月 28 日完成 7 亿元 B 轮（国投聚力、深创投、勤智资本联合领投），国资主导是这一轮最明显的特征。",
+    "highlights": [
+      "2026-07 华山医院启动 GCP 注册临床，国内首款同路线",
+      "已完成 65 例临床试验，联动 15 家三甲医院",
+      "全链路延时 <50 ms，脑控解码 5.2 BPS",
+      "256 通道 μECoG 电极，密度 64 通道/cm²",
+      "2026-10 完成 7 亿元 B 轮，超级工厂目标万套级"
+    ],
+    "specs": [
+      { "label": "植入路径", "value": "硬膜下皮层表面（不侵入脑组织）" },
+      { "label": "电极", "value": "超柔性 μECoG，最高 256 通道" },
+      { "label": "电极密度", "value": "64 通道/cm²（传统 ECoG 的 64 倍）" },
+      { "label": "全链路延时", "value": "＜50 ms" },
+      { "label": "脑控解码速率", "value": "5.2 BPS" },
+      { "label": "超级工厂", "value": "1.43 万㎡，万套级产能" }
+    ],
+    "price": "未定价（注册临床阶段）",
+    "releaseDate": "2026-07（注册临床启动）",
+    "updated": "2026-12",
+    "tags": [
+      "脑机接口",
+      "半侵入式",
+      "三类证",
+      "脑虎"
+    ],
+    "url": "https://www.neuroxess.com/",
+    "sources": [
+      { "label": "上观新闻：GCP 注册临床与 15 家中心（2026-07）", "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1046829" },
+      { "label": "DoNews：三全系统技术路径与超级工厂", "url": "https://www.donews.com/news/detail/4/6623725.html" },
+      { "label": "上海证券报：65 例临床、1.43 万㎡ 工厂（2026-10-28）", "url": "http://www.cnstock.com/commonDetail/815267" },
+      { "label": "新浪财经：7 亿元 B 轮与半侵入式路线（2026-10-28）", "url": "https://finance.sina.com.cn/stock/zqgd/2026-10-28/doc-iniwuqvs6610254.shtml" }
+    ]
+  },
+  {
+    "slug": "segway-navimow-i2",
+    "image": "/hardware/segway-navimow-i2.webp",
+    "imageCredit": "Segway Navimow 未岚大陆",
+    "name": "Segway Navimow i2 AWD 割草机器人",
+    "vendor": "九号公司 / 未岚大陆",
+    "category": "home",
+    "status": "mass",
+    "form": "无边界（免埋线）四驱割草机器人",
+    "summary": "割草机器人是被中国供应链重做一遍的典型品类：2022 年 Navimow 第一代主打免埋线，卖 3000 台就把盈亏打平；2024 年 i105E 在欧洲把无边界方案压到 999 欧元以内，直接把「几千欧元的高端玩意」变成大众货。到 2026 年，九号半年报里负责割草的未岚大陆上半年营收 25.39 亿元、净利约 2.69 亿元，单半年就超过 2025 全年；全球累计量产突破 100 万台、进入 40 多个国家，经销商网点约 5000 个，规模仅次于富世华。行业口径：2026Q2 全球割草机器人出货 93.9 万台、同比 +59.7%，其中无边界产品占 84.2%，欧洲吃掉约 65% 的量、美国约 30%。券商估算九号 2026 年出货约 80 万台、市占 20% 以上（含渠道口径，非官方数据）。真正的下一站是美国——渗透率还不足 1%，i2 AWD 这类四驱零转向、NRTK+激光雷达+视觉三重融合的机型就是冲着大面积、高地势庭院去的。",
+    "highlights": [
+      "2026 上半年未岚大陆营收 25.39 亿元、净利 2.69 亿元",
+      "全球累计量产破 100 万台，进入 40 多个国家",
+      "2026Q2 全球出货 93.9 万台，无边界占 84.2%",
+      "券商估算 2026 出货约 80 万台、市占 20%+"
+    ],
+    "specs": [
+      { "label": "导航", "value": "NRTK + 视觉 + 激光雷达融合（AWD 机型）" },
+      { "label": "驱动", "value": "四驱零转向，适配大面积与坡地" },
+      { "label": "安装", "value": "免埋线，App 内圈定作业区" },
+      { "label": "参考价", "value": "i105E 约 999 欧元起（2024 年定价）" },
+      { "label": "累计量产", "value": "超 100 万台（2026 年）" }
+    ],
+    "price": "约 999 欧元起（i 系列），AWD 版本更高",
+    "releaseDate": "2022（首代 Navimow 上市）",
+    "updated": "2026-12",
+    "tags": [
+      "割草机器人",
+      "无边界",
+      "出海",
+      "九号"
+    ],
+    "url": "https://navimow.segway.com/",
+    "sources": [
+      { "label": "新浪财经：未岚大陆半年营收与百万台累计（2026-09-07）", "url": "https://cj.sina.com.cn/articles/view/5953466437/162dab0450670bbp3w" },
+      { "label": "博雅天下：i105E 定价与 IDC 出货数据（2026-11-16）", "url": "https://m.boyamedia.com/nd.jsp?id=264" },
+      { "label": "九方智投：2026 出货与市占估算、库存口径（2026-12-22）", "url": "https://www.9fzt.com/9fztgw_1_bottom_B/c621918c064dc5e97f2b74168f89caa9.html" },
+      { "label": "招商证券深度：美国渗透率与三重传感方案（2026-11-29）", "url": "http://m.hibor.com.cn/wap_detail.aspx?id=966d465bb3ec6f4de8f15cf0a1685b54" }
+    ]
+  },
+  {
+    "slug": "eavision-ea-j150",
+    "image": "/hardware/eavision-ea-j150.webp",
+    "imageCredit": "极目机器人 EAVision",
+    "name": "极目 EA-J150 农业无人机",
+    "vendor": "极目机器人 EAVision",
+    "category": "agri",
+    "status": "mass",
+    "form": "四旋翼多功能农业无人机（植保/播撒/吊运）",
+    "summary": "大疆和极飞在大田上打得火热，极目选的是更难的那块地——丘陵山地的果树。它的看家本事是「打深打透」：靠风场与雾滴把药液送进树冠内部，而不是只湿一层叶面，这在柑橘、荔枝这类高冠层作物上是真差别；再配激光雷达与视觉做三维点云，第一次飞完记录路线后就能全自主避障作业，不用人遥控。硬件上是 70L 药箱（单架次约 70 亩）、100L 播撒器（下料 280 kg/min）、63 英寸桨、最大 13.8 m/s、喷幅 15 米，综合作业效率约 540 亩/小时。产能和出海压在了广西：柳州基地 2026 年 4 月试产、5 月就做到 360 台，如今每 15 分钟下线一台整机，上半年产值 1.31 亿元、全年预计 1 万台/3 亿元，产品发往东盟与美洲，覆盖全球六大洲 30 多个国家。账也好算：请人打药 150 元/天还打不到 10 亩，无人机 9 元/亩。",
+    "highlights": [
+      "主打丘陵山地果树，「药液打深打透」是差异化",
+      "70L 药箱 / 100L 播撒器（280 kg/min）",
+      "约 540 亩/小时，最大 13.8 m/s、喷幅 15 m",
+      "柳州基地每 15 分钟下线一台，年产能规划 1 万台",
+      "作业成本约 9 元/亩（人工约 150 元/天不足 10 亩）"
+    ],
+    "specs": [
+      { "label": "药箱 / 播撒器", "value": "70 L / 100 L" },
+      { "label": "播撒下料速度", "value": "280 kg/min" },
+      { "label": "最大航速", "value": "13.8 m/s" },
+      { "label": "喷幅", "value": "15 m" },
+      { "label": "作业效率", "value": "约 540 亩/小时" },
+      { "label": "感知", "value": "激光雷达 + 视觉三维点云自主避障" }
+    ],
+    "price": "未公开（按配置与补贴方案报价）",
+    "releaseDate": "2025（J150 上市）",
+    "updated": "2026-12",
+    "tags": [
+      "植保无人机",
+      "丘陵山地",
+      "果树",
+      "极目"
+    ],
+    "url": "https://cn.eavision.com/",
+    "sources": [
+      { "label": "农机通：EA-J150 参数与 540 亩/小时（产品页）", "url": "https://a.nongjitong.com/product/suzhoujimu_ea-j150_plant_protection_uav.html" },
+      { "label": "柳州市投资促进局：15 分钟一台、1 万台产能（2026-08-24）", "url": "http://tzcjj.liuzhou.gov.cn/xwzx/lzdt/202608/t20260824_3786866.shtml" },
+      { "label": "广西新闻网：9 元/亩成本对比与 30 多国覆盖（2026-09-21）", "url": "https://www.gxnews.com.cn/staticpages/20260921/newgx6ab13445-21996947.shtml" },
+      { "label": "柳创汇：70L 药箱与 280 kg/min 播撒（产品页，2026-01-30）", "url": "https://www.smelz.cn/info/detail-1079.html" }
+    ]
+  },
+  {
+    "slug": "visionnav-vne40",
+    "image": "/hardware/visionnav-vne40.webp",
+    "imageCredit": "未来机器人 VisionNav",
+    "name": "未来机器人 E 系列平衡重无人叉车",
+    "vendor": "未来机器人 VisionNav",
+    "category": "logistics",
+    "status": "mass",
+    "form": "视觉 + 3D 激光 SLAM 平衡重无人叉车",
+    "summary": "这家 2016 年成立、总部在深圳福田的公司，做的是「把存量叉车变成无人叉车」这件事里最难的部分：不改造现场、不改变既有流程，靠视觉与 3D 激光自己认路、自己叉取。早年行业只能在标准化仓库里跑，未来机器人把边界推到了 11.5 米高位存取、2.0 米窄通道、无人装卸车和多层料框堆叠——这几项恰好是人工最贵、事故最多的地方。2026 年 6 月发布的 E 系列平衡重（VNE30/35/40，3/3.5/4 吨）用多雷达 3D SLAM 复合定位，单车重复定位精度 ±10 mm/±0.5°、多车一致性 ±15 mm/±1°，1—1.5 m/s 速度下 25 分钟能建完 1 万㎡ 图，最大行驶 2.2 m/s，带 ±6° 自动调平。商业化层面，业务覆盖 30 多个国家、累计销售 6000 多台、落地 800 多个项目，客户里有 50 多家世界 500 强。",
+    "highlights": [
+      "覆盖 30 多个国家，累计销售 6,000+ 台、800+ 项目",
+      "50+ 世界 500 强客户",
+      "突破 11.5 m 高位存取、2.0 m 窄通道、无人装卸车",
+      "E 系列重复定位 ±10 mm / ±0.5°，多车一致性 ±15 mm"
+    ],
+    "specs": [
+      { "label": "载重（E 系列）", "value": "3.0 / 3.5 / 4.0 t" },
+      { "label": "导航", "value": "多雷达 3D SLAM + 视觉融合" },
+      { "label": "重复定位精度", "value": "±10 mm / ±0.5°（多车 ±15 mm / ±1°）" },
+      { "label": "最大行驶速度", "value": "2.2 m/s" },
+      { "label": "建图效率", "value": "25 分钟 / 10,000 ㎡" },
+      { "label": "其他机型", "value": "VNE20 2.0t/3.0m、VNL45 4.5t/4.0m" }
+    ],
+    "price": "按项目计价（单机约十万级起）",
+    "releaseDate": "2026-06（E 系列发布）",
+    "updated": "2026-12",
+    "tags": [
+      "无人叉车",
+      "视觉导航",
+      "仓储",
+      "未来机器人"
+    ],
+    "url": "https://weilairobotics.com/",
+    "sources": [
+      { "label": "官网：30 多国、6000+ 台、800+ 项目、11.5 m 高位", "url": "https://weilairobotics.com/" },
+      { "label": "518智能装备在线：E 系列参数与建图效率（2026-06-14）", "url": "https://www.zhineng518.com/page119?article_id=6944&brd=1" },
+      { "label": "产品页：VNE20(VL) 与 VNL45 规格", "url": "https://m.zhaosw.com/product/detail/253860921" }
+    ]
   }
 ]
