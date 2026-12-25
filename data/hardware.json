@@ -5204,5 +5204,245 @@
       { "label": "Formlabs 官方：Form 4 技术规格与 23 种材料库", "url": "https://formlabs.com/uk/products/form-4-complete-package/" },
       { "label": "Print3DIndex：Basic $2,625 / Complete $5,461、50 μm、100 mm/h", "url": "https://www.print3dindex.com/printers/formlabs-form-4" }
     ]
+  },
+  {
+    "slug": "bambu-a1-mini",
+    "image": "/hardware/bambu-a1-mini.webp",
+    "imageCredit": "拓竹科技 Bambu Lab",
+    "name": "A1 mini",
+    "vendor": "拓竹科技",
+    "category": "print3d",
+    "status": "mass",
+    "form": "开架 FDM（180 mm 立方）",
+    "summary": "拓竹 2023 年 9 月发布的那台「入门机」，到今天还是「把模型变成实物」最便宜的正规入口：国内 1,599 元、Combo 2,799 元，2026 年京东叠加国补一度到手 976 元，比不少小家电便宜。180 mm 立方、500 mm/s、全自动校准（床、流量、振动共振一起校），配 AMS lite 能上 4 色，49 dB 静音，放书桌上不吵。MakerWorld 上点一下就能直接打到机器上，适合从大模型出图、到手上拿个 18 厘米见方的成品这一档。",
+    "highlights": [
+      "1,599 元起，国补后一度到手 976 元",
+      "全自动校准，开箱不用手动调平",
+      "AMS lite 四色，最多可扩到 16 色",
+      "49 dB 静音，5.5 kg 可搬动"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "180 × 180 × 180 mm" },
+      { "label": "喷嘴 / 热床", "value": "300 °C / 80 °C" },
+      { "label": "速度 / 加速度", "value": "500 mm/s / 10,000 mm/s²" },
+      { "label": "多色", "value": "AMS lite 4 色，经 Hub 最多 16 色" },
+      { "label": "重量 / 噪音", "value": "5.5 kg / 静音 49 dB" }
+    ],
+    "price": "1,599 元（单机）／2,799 元（Combo）；美国 $199 / $299",
+    "releaseDate": "2023-09",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "入门",
+      "四色",
+      "开架",
+      "拓竹"
+    ],
+    "url": "https://bambulab.cn/zh-cn/a1-mini",
+    "sources": [
+      { "label": "拓竹美国商店：A1 mini $199（标价 $299）、Combo 四色与 49 dB", "url": "https://us.store.bambulab.com/products/a1-mini" },
+      { "label": "腾讯新闻（南极熊）：国内 1,599 元、AMS lite 1,499 元、Combo 2,799 元（2023-09-22）", "url": "https://news.qq.com/rain/a/20230922A010RK00" },
+      { "label": "36 氪（Tech 星球）：2026 年京东叠加国补到手 976 元（2026-08-21）", "url": "https://m.36kr.com/p/3949162145479816" }
+    ]
+  },
+  {
+    "slug": "creality-sparkx-i8",
+    "image": "/hardware/creality-sparkx-i8.webp",
+    "imageCredit": "创想三维 Creality",
+    "name": "SPARKX i8",
+    "vendor": "创想三维 Creality",
+    "category": "print3d",
+    "status": "mass",
+    "form": "开架单喷头四通道 FDM（260 × 260 × 255 mm）",
+    "summary": "创想三维面向家庭与新手的新品牌 SPARKX 在 2026 年 9 月众筹的机型：4 条料路塞进同一个喷头，换色不到 1 秒、不吐擦料塔，260 × 260 × 255 mm 开架结构，289 美元超级早鸟价（原价 399 美元）。众筹收了 575 万美元、13,324 人支持，12 月 4 日已发出 8,800 台（约六成订单）。对「模型出图、四色打出来」这件事，它是目前最省料的一档；机器 90% 预装，开箱装喷头就能打。",
+    "highlights": [
+      "单喷头四通道，换色不到 1 秒",
+      "零擦料塔、零外部废料",
+      "289 美元早鸟，260 mm 立方",
+      "众筹 575 万美元，12 月初已发 8,800 台"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "260 × 260 × 255 mm" },
+      { "label": "挤出系统", "value": "QuarTeks 单喷头四通道" },
+      { "label": "速度 / 加速度", "value": "500 mm/s / 10,000 mm/s²" },
+      { "label": "温度", "value": "喷嘴 300 °C / 热床 100 °C" },
+      { "label": "摄像头 / 屏幕", "value": "720p、30 fps / 2.85 英寸" }
+    ],
+    "price": "$289（超级早鸟）／$399（原价）",
+    "releaseDate": "2026-09",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "四色",
+      "零废料",
+      "众筹",
+      "创想三维"
+    ],
+    "url": "https://www.creality.cn/products/sparkx-i8",
+    "sources": [
+      { "label": "PR Newswire：SPARKX i8 在 Indiegogo 上线，$289 早鸟 / $399 原价（2026-09-21）", "url": "https://www.prnewswire.co.uk/news-releases/creality-launches-sparkx-i8-on-indiegogo-at-289-bringing-fastest-no-purge-waste-printing-302884875.html" },
+      { "label": "创想三维官网：QuarTeks 四通道、换色 <1 秒、260 × 260 × 255 mm", "url": "https://www.creality.cn/products/sparkx-i8" },
+      { "label": "GizmoCrowd：众筹 575 万美元 / 13,324 人，12 月 4 日已发 8,800 台（2026-12-23）", "url": "https://www.gizmocrowd.com/post/creality-sparkx-i8-review" }
+    ]
+  },
+  {
+    "slug": "formlabs-form-studio-1",
+    "image": "/hardware/formlabs-form-studio-1.webp",
+    "imageCredit": "Formlabs",
+    "name": "Form Studio 1",
+    "vendor": "Formlabs",
+    "category": "print3d",
+    "status": "mass",
+    "form": "桌面光固化 MSLA（树脂）",
+    "summary": "Formlabs 2026 年 10 月在 TCT 深圳发布、自称「最便宜的专业级树脂机」：699 美元起，把 Form 4 那套 Low Force Display 引擎下放——200 × 125 × 235 mm 成型、35 μm 像素、平均 40 mm/h、峰值 130 mm/h，树脂能加热到 45 °C，多数件两小时内出。和第 4 代一样走盒装树脂自动补料，还拿了 UL GREENGUARD 低排放认证，放在办公室不呛。它适合打完就要装配的手板、牙模、手办，11 月 16 日起发货。",
+    "highlights": [
+      "699 美元起，Form 4 引擎下放",
+      "35 μm 像素，峰值 130 mm/h",
+      "树脂加热 45 °C，盒装自动补料",
+      "UL GREENGUARD 低排放认证"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "200 × 125 × 235 mm（5.9 L）" },
+      { "label": "像素 / 层厚", "value": "35 μm / 25–250 μm" },
+      { "label": "光源", "value": "28 颗 405 nm LED，6 mW/cm²" },
+      { "label": "速度", "value": "平均 40 mm/h，峰值 130 mm/h" },
+      { "label": "屏幕 / 相机", "value": "7 英寸触屏 + 内置摄像头" }
+    ],
+    "price": "$699 起（Basic）／$948（Complete）",
+    "releaseDate": "2026-10",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "光固化",
+      "树脂",
+      "入门专业",
+      "Formlabs"
+    ],
+    "url": "https://formlabs.com/3d-printers/form-studio-1/",
+    "sources": [
+      { "label": "Formlabs 官方产品页：$699 起，与 Form 4 / Form 4L 的参数对比", "url": "https://formlabs.com/3d-printers/form-studio-1/" },
+      { "label": "Makers101：四档套餐价与 35 μm、40 / 130 mm/h 规格（2026-12-07）", "url": "https://makers101.com/form-studio-1/" },
+      { "label": "AM Insight Asia：TCT 深圳发布、$699 起、11 月 16 日起发货（2026-10-18）", "url": "https://aminsightasia.com/events/formlabs-form-studio-1-tct-shenzhen/" }
+    ]
+  },
+  {
+    "slug": "flashforge-cj270",
+    "image": "/hardware/flashforge-cj270.webp",
+    "imageCredit": "闪铸科技 FlashForge",
+    "name": "CJ270",
+    "vendor": "闪铸科技 FlashForge",
+    "category": "print3d",
+    "status": "mass",
+    "form": "桌面材料喷射 MJP（全彩树脂）",
+    "summary": "闪铸 2026 年 9 月发布的桌面全彩机，也是目前最便宜的全彩材料喷射方案：3,999 美元（原价 4,499）、国内到手约 34,999 元。7 颗 Xaar Irix 喷头把青品黄黑加白、透明六种 UV 树脂混在一起喷，官方称 1,000 万色以上，7 μm 层厚，成型 180 × 120 × 100 mm，水溶支撑一泡就掉。打出来的手办、模型直接带颜色，不用再喷漆——这是「模型生成什么颜色、实物就是什么颜色」最直接的一档。12 月起空运发货。",
+    "highlights": [
+      "$3,999，全彩材料喷射第一次进 5,000 美元内",
+      "7 颗 Xaar Irix 喷头，六色树脂混色",
+      "7 μm 层厚，水溶支撑",
+      "国内到手约 34,999 元"
+    ],
+    "specs": [
+      { "label": "成型方式", "value": "MJP 材料喷射 + UV 固化" },
+      { "label": "成型尺寸", "value": "180 × 120 × 100 mm" },
+      { "label": "层厚", "value": "7 μm" },
+      { "label": "颜色", "value": "CMYK + 白 + 透明，官方称 1,000 万色以上" },
+      { "label": "整机 / 噪音", "value": "33.5 kg，55 dB 以下，活性炭过滤" }
+    ],
+    "price": "$3,999（原价 $4,499）／国内到手约 34,999 元",
+    "releaseDate": "2026-09",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "全彩",
+      "材料喷射",
+      "树脂",
+      "闪铸"
+    ],
+    "url": "https://www.flashforge.com/products/flashforge-cj270",
+    "sources": [
+      { "label": "Planet3DP：Xaar 确认 7 颗 Irix 喷头、$3,999 / 原价 $4,499、12 月底批次发货（2026-12-18）", "url": "https://planet3dp.com/flashforge-cj270/" },
+      { "label": "闪铸官方产品页：MJP、180 × 120 × 100 mm、7 μm、水溶支撑", "url": "https://www.flashforge.com/products/flashforge-cj270" },
+      { "label": "南极熊（网易）：Formnext 现场，国内到手约 34,999 元、已陆续发货（2026-11-24）", "url": "https://www.163.com/dy/article/LCGMF1SC051186GP.html" }
+    ]
+  },
+  {
+    "slug": "heygears-g1x",
+    "image": "/hardware/heygears-g1x.webp",
+    "imageCredit": "黑格科技 HeyGears",
+    "name": "G1X 全彩三合一",
+    "vendor": "黑格科技 HeyGears",
+    "category": "print3d",
+    "status": "preorder",
+    "form": "桌面 UV 喷射三合一（全彩 3D + 平面 UV + DTF）",
+    "summary": "黑格 2026 年 8 月在 Kickstarter 上的机器，筹到约 1,819 万美元、4,099 人支持，均价四千多美元——买的人基本是当生产工具。它一台顶三台：全彩 3D 造型、平面 UV 打印、DTF 转印都能干。核心是爱普生 i3200-U1HD 工业喷头，8 个墨道、3,200 个喷嘴，UV 打到 1,440 × 2,400 dpi、1,000 万色以上，层厚 10–20 μm，UV 平面幅面 330 × 420 mm、400 多种材质。全 3D 套装 3,599 美元；首批交付从原定 2026 年 12 月推到 2027 年 3 月，现在只能预订。",
+    "highlights": [
+      "Kickstarter 筹约 1,819 万美元",
+      "一台三用：全彩 3D + UV 平面 + DTF",
+      "爱普生 i3200 喷头，8 通道、1,440 × 2,400 dpi",
+      "全 3D 套装 $3,599，首批推到 2027-03"
+    ],
+    "specs": [
+      { "label": "成型方式", "value": "UV 材料喷射（全彩 3D / 平面 UV / DTF）" },
+      { "label": "喷头", "value": "Epson i3200-U1HD，8 通道 3,200 喷嘴" },
+      { "label": "颜色 / 层厚", "value": "1,000 万色以上 / 10–20 μm" },
+      { "label": "UV 幅面", "value": "330 × 420 mm，400 多种材质" },
+      { "label": "交付", "value": "首批目标 2027-03（原定 2026-12）" }
+    ],
+    "price": "$3,299（UV 版）／$3,599（全 3D 套装）／$4,999（Deluxe）",
+    "releaseDate": "2026-08",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "全彩",
+      "UV 打印",
+      "众筹",
+      "黑格"
+    ],
+    "url": "https://store.heygears.com/",
+    "sources": [
+      { "label": "3D-grenzenlos：三合一能力、各版本众筹价与首批 12 月交付（2026-12-21）", "url": "https://www.3d-grenzenlos.de/magazin/3d-drucker/heygears-g1x-vollfarb-3d-drucker-uv-drucker-271226633/" },
+      { "label": "Makers101：众筹 1,819 万美元 / 4,099 支持者，首批目标 2027-03（2026-09-29）", "url": "https://makers101.com/heygears-g1x-full-color-3d-printer/" },
+      { "label": "南极熊（网易）：Formnext 现场，众筹约 1,819 万美元、尚未规模交付（2026-11-24）", "url": "https://www.163.com/dy/article/LCGMF1SC051186GP.html" }
+    ]
+  },
+  {
+    "slug": "blt-s600",
+    "image": "/hardware/blt-s600.webp",
+    "imageCredit": "铂力特 BLT",
+    "name": "BLT-S600",
+    "vendor": "铂力特 BLT",
+    "category": "print3d",
+    "status": "mass",
+    "form": "工业金属激光选区熔化（650 × 650 × 850 mm）",
+    "summary": "如果要打的不是塑料而是金属件，绕不开的一台：铂力特 S600 系列 2014 年立项，是国产金属增材里装得最多的一档，升级版成形 650 × 650 × 850 mm、最高 16 激光、单刀双向铺粉，带铺粉检测与扫描检测做过程质量追溯。它不卖给个人，按型号和激光配置报价。之所以值得放进这个板块：2026 年上半年铂力特消费电子类收入已占 14.67%（手机中框、折叠屏铰链），也在给人形机器人做微型力传感器零件——大模型设计出来的结构件，最后是这类机器在产线上打出来的。",
+    "highlights": [
+      "650 × 650 × 850 mm，最高 16 激光",
+      "单刀双向铺粉，铺粉/扫描检测可追溯",
+      "2026H1 消费电子收入占比 14.67%",
+      "累计配置激光超 6,300 个"
+    ],
+    "specs": [
+      { "label": "成型尺寸", "value": "650 × 650 × 850 mm（升级版）" },
+      { "label": "激光", "value": "最高可配 16 激光" },
+      { "label": "铺粉", "value": "单刀双向铺粉，含铺粉检测" },
+      { "label": "质量监控", "value": "扫描检测 + 生产监控，全过程追溯" },
+      { "label": "价格", "value": "按型号与激光配置报价，不公开零售价" }
+    ],
+    "price": "按配置报价（不公开零售价）",
+    "releaseDate": "2014（S600 系列首发）",
+    "updated": "2026-12",
+    "tags": [
+      "3D 打印",
+      "金属增材",
+      "16 激光",
+      "工业",
+      "铂力特"
+    ],
+    "url": "https://www.xa-blt.com/",
+    "sources": [
+      { "label": "商业新知：升级版 BLT-S600 成形 650 × 650 × 850 mm、最高 16 激光、单刀双向铺粉", "url": "https://www.shangyexinzhi.com/article/23102422.html" },
+      { "label": "铂力特 2026 年半年报：三十余型号装备清单与营收 7.70 亿元（2026-08-24）", "url": "https://4g.stockstar.com/detail/SN2026082400038071" },
+      { "label": "西南证券研报：2026H1 消费电子占比 14.67%、累计配置激光超 6,300 个（2026-12-20）", "url": "https://www.microbell.com/docdetail_5311591.html" }
+    ]
   }
 ]

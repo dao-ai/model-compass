@@ -23,7 +23,8 @@ export default async function HardwarePage() {
         </p>
         <p className="mt-2 text-note leading-relaxed text-muted">
           最后一类 3D 打印不算严格意义上的智能硬件，但它是「模型生成的物件」落成实物最直接的一条路：
-          同一批条目里既有多色桌面机，也有 UV 直喷与树脂机，看的是成型尺寸、能不能不用自己调平。
+          从千元级多色桌面机、光固化树脂机，到全彩材料喷射与工业金属机都有收录，看的是成型尺寸、能上几色、
+          打出来的件能不能直接拿去用。
         </p>
         <p className="mt-2 text-label leading-relaxed text-dim">
           资料核对至 {hardwareVerifiedAt}：价格与产能多为厂商口径，交付量以公开披露为准，
