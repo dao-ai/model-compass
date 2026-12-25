@@ -26,6 +26,8 @@ export const hardwareCategoryLabels: Record<Hardware["category"], string> = {
   logistics: "物流与仓储机器人",
   medical: "医疗手术机器人",
   agri: "农业与特种机器人",
+  home: "家用清洁机器人",
+  industrial: "工业机器人",
 };
 
 /** 分类的一句话说明，列表页与首页共用，避免读者对着分类名猜 */
@@ -43,6 +45,8 @@ export const hardwareCategoryNotes: Record<Hardware["category"], string> = {
   logistics: "货架到人、料箱与托盘自动化，看单仓吞吐和海外订单",
   medical: "骨科、腔镜与单孔，看装机量、手术例数与耗材收入",
   agri: "天上飞的植保机、地里跑的智驾农机与轮足巡检机，看替代了哪一段人工作业",
+  home: "扫地、洗地、割草与泳池，已经在拼单价、份额和出海",
+  industrial: "六轴、SCARA 与半导体机械手，看国产替代走到了哪一步",
 };
 
 export const hardwareCategoryOptions = Object.entries(hardwareCategoryLabels).map(

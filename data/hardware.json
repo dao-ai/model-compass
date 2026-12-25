@@ -2421,5 +2421,233 @@
       { "label": "财经网：山猫 M20 参数与场景（2026-03）", "url": "http://m.caijing.com.cn/s/202603/5149494" },
       { "label": "新浪科技：50cm 窄道、15kg 负载（2025-10-13）", "url": "http://finance.sina.cn/tech/2025-10-13/detail-infttnsp3014430.d.html" }
     ]
+  },
+{
+    "slug": "roborock-g30",
+    "image": "/hardware/roborock-g30.webp",
+    "imageCredit": "石头科技",
+    "name": "G30 自清洁扫拖机器人",
+    "vendor": "石头科技 Roborock",
+    "category": "home",
+    "status": "mass",
+    "form": "扫拖一体 + 自清洁基站",
+    "summary": "IDC 2026 年前三季度，石头扫地机全球出货 510 万台、份额 23.5%，销售额 33 亿美元、份额 30.9%，量额双第一，已连续三年守住第一；第三季度单季出货 184 万台、份额 27.2%。G30 是它的走量主力：8.98cm 超薄机身、可升降激光雷达（降下去能钻进沙发底）、底盘可抬升越障、三线结构光避障、60℃ 热活水滚筒洗布，配自动集尘与上下水，首发 5499 元起；P30 系列累计销量已接近 35 万台。2026 上半年境外收入 60.73 亿元（+53.77%）、占营收 60.22%，前三季度研发投入 10.45 亿元、研发费用率 6.66%。",
+    "highlights": [
+      "全球出货 510 万台、份额 23.5%，量额双第一",
+      "G30 首发 5,499 元起，8.98cm 超薄 + 可升降激光雷达",
+      "海外收入占比升到 60.22%",
+      "前三季研发投入 10.45 亿元"
+    ],
+    "specs": [
+      { "label": "机身厚度", "value": "79.8 mm（P30 Pro 8.98cm）" },
+      { "label": "全球份额", "value": "23.5%（出货）/ 30.9%（销额）" },
+      { "label": "前三季出货", "value": "510 万台" },
+      { "label": "海外收入占比", "value": "60.22%（2026H1）" }
+    ],
+    "price": "5,499 元起（G30，渠道现约 3,700–4,800 元）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "清洁机器人",
+      "扫地机",
+      "石头",
+      "出海"
+    ],
+    "url": "https://www.roborock.com/",
+    "sources": [
+      { "label": "人民网：石头量额双第一（2026-12-09）", "url": "http://finance.people.com.cn/n1/2026/1209/c1004-40848519.html" },
+      { "label": "环球网：全球前五厂商份额表（2026-12-10）", "url": "https://m.huanqiu.com/article/4UNASYXP93r" },
+      { "label": "IT之家：G30 首发价与底盘升降（2025）", "url": "https://www.ithome.com/0/823/216.htm" }
+    ]
+  },
+  {
+    "slug": "ecovacs-deebot-x11",
+    "image": "/hardware/ecovacs-deebot-x11.webp",
+    "imageCredit": "科沃斯 ECOVACS",
+    "name": "地宝 X11 旋风全能基站",
+    "vendor": "科沃斯 ECOVACS",
+    "category": "home",
+    "status": "mass",
+    "form": "扫拖一体 + 旋风基站",
+    "summary": "科沃斯的旗舰：19,500Pa BLAST 吸力、OZMO Roller 2.0 滚筒活水洗地、167℉ 热水浸泡洗布加 145℉ 热风烘干，基站用 OMNICYCLONE 旋风集尘彻底去掉尘袋，还上了氮化镓快充；TruePass 四驱机械爬坡能过 4cm 门槛，TruEdge 3.0 侧边滚筒可外扩 15mm 贴边。公司 2026 上半年营收 103.41 亿元（+19.18%）、净利 12.48 亿元（+27.40%）、毛利率 48.5%，其中科沃斯品牌服务机器人收入 60.94 亿元（+26.82%）；扫地机全球出货 340 万台、份额 15.7% 排第三，国内线上零售额份额仍居第一；二季度海外收入占比首次超过 50%。",
+    "highlights": [
+      "19,500Pa 吸力 + 滚筒活水洗地，基站无尘袋",
+      "2026H1 营收 103.41 亿元、净利 12.48 亿元",
+      "扫地机全球份额 15.7%，国内线上零售额第一",
+      "二季度海外收入占比首超 50%"
+    ],
+    "specs": [
+      { "label": "吸力", "value": "19,500 Pa" },
+      { "label": "越障", "value": "4 cm（TruePass 四驱）" },
+      { "label": "全球份额", "value": "15.7%（第三）" },
+      { "label": "参考价", "value": "5,998 元（旋风全能基站款）" }
+    ],
+    "price": "5,998 元（X11 旋风全能基站款参考价）",
+    "releaseDate": "2025（IFA 发布）",
+    "updated": "2026-12",
+    "tags": [
+      "清洁机器人",
+      "扫地机",
+      "科沃斯",
+      "旗舰"
+    ],
+    "url": "https://www.ecovacs.cn/",
+    "sources": [
+      { "label": "科沃斯 2026 半年报解读（2026-08-22）", "url": "https://stock.stockstar.com/RB2026082200010069.shtml" },
+      { "label": "IDC 清洁机器人数据（2026-12-09）", "url": "https://cj.sina.com.cn/articles/view/1826017320/6cd6d028020020bk0" },
+      { "label": "Popular Science：X11 参数与快充（IFA 2025）", "url": "https://www.popsci.com/gear/ecovacs-deebot-x11-omnicyclone-fast-charging-ai-robot-vacuum-mop-product-announcement-ifa-2025/" }
+    ]
+  },
+  {
+    "slug": "narwal-j6",
+    "image": "/hardware/narwal-j6.webp",
+    "imageCredit": "云鲸智能 NARWAL",
+    "name": "J6 履带活水洗地机器人",
+    "vendor": "云鲸智能 NARWAL",
+    "category": "home",
+    "status": "mass",
+    "form": "履带拖布 + 超薄基站",
+    "summary": "用履带式拖布加活水实时清洗替代旋转拖布，19.8cm 的超薄基站能直接嵌进橱柜，100℃ 沸腾洗布、25,000Pa 吸力。云鲸 2019 年靠全球首款自带拖布自清洁的 J1 打开局面，2025 年全球出货约 170 万台、份额 5.3% 位列第五，估值破百亿、先后十余轮融资（腾讯、红杉中国、高瓴创投、字节跳动等），2025 年 4 月又完成 1 亿美元融资。但 2026 年三季度国内线上销量份额从 13.7% 掉到 5.5%、排名降至第五，已跌出全球前五，同时外界传出上市节奏不及预期、与九阳等方接洽战略入股——这是行业进入存量博弈后，二线品牌最典型的一份成绩单。",
+    "highlights": [
+      "履带活水洗地，19.8cm 超薄基站可嵌入",
+      "2025 年全球出货 170 万台、份额 5.3%",
+      "2026Q3 国内线上销量份额降至 5.5%",
+      "已跌出全球前五，IPO 节奏承压"
+    ],
+    "specs": [
+      { "label": "基站厚度", "value": "19.8 cm" },
+      { "label": "吸力", "value": "25,000 Pa" },
+      { "label": "洗布温度", "value": "100℃ 沸腾" },
+      { "label": "2025 全球份额", "value": "5.3%（170 万台）" }
+    ],
+    "price": "约 2,688–3,300 元（J6 各版本渠道价）",
+    "releaseDate": "2026",
+    "updated": "2026-12",
+    "tags": [
+      "清洁机器人",
+      "扫地机",
+      "云鲸",
+      "存量竞争"
+    ],
+    "url": "https://www.narwal.com/",
+    "sources": [
+      { "label": "界面新闻：云鲸 2026 份额与出海（2026-12-23）", "url": "https://m.jiemian.com/article/15481492.html" },
+      { "label": "经济观察网：十年创业与百亿估值（2026-06-18）", "url": "http://www.eeo.com.cn/2026/0618/919870.shtml" },
+      { "label": "中华网：IPO 与战略入股洽谈（2026-12-22）", "url": "https://finance.china.com/IPO/13004694/20261222/50072110.html" }
+    ]
+  },
+  {
+    "slug": "estun-er",
+    "image": "/hardware/estun-er.webp",
+    "imageCredit": "埃斯顿 ESTUN",
+    "name": "ER 系列六轴工业机器人",
+    "vendor": "埃斯顿 ESTUN",
+    "category": "industrial",
+    "status": "mass",
+    "form": "六轴工业机器人（3–1200 kg）",
+    "summary": "中国工业机器人出货量第一的自主品牌：MIR 数据 2026 上半年市占率 9.85%、全品牌第一，连续七个季度保持第一、连续八年国产第一；2026 年二季度单季交付破 1 万台，是国内首个单季破万的自主品牌。ER 系列从 3kg 一路覆盖到自研 1200kg 超大负载，ER170B / ER220B / ER270 主打码垛与重载搬运，高精度六轴已批量进入头部车企。2026 上半年营收 25.78 亿元（+1.14%）、归母净利 1.61 亿元（同比增 23 倍），海外收入 9.36 亿元、占 36.33%，建成 75 个全球服务网点，波兰制造基地已投产。",
+    "highlights": [
+      "2026H1 中国市场份额 9.85%，全品牌第一",
+      "Q2 单季交付破 1 万台，首个破万的自主品牌",
+      "负载覆盖 3–1200kg，高精度六轴进头部车企",
+      "海外收入占比 36.33%，波兰基地投产"
+    ],
+    "specs": [
+      { "label": "国内份额", "value": "9.85%（2026H1，第一）" },
+      { "label": "负载范围", "value": "3–1200 kg" },
+      { "label": "2026H1 营收", "value": "25.78 亿元（+1.14%）" },
+      { "label": "综合毛利率", "value": "32.36%（前三季）" }
+    ],
+    "price": "ER170B-2650 约 2.0 万元（跨境渠道挂牌价，按配置）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "工业机器人",
+      "六轴",
+      "埃斯顿",
+      "国产替代"
+    ],
+    "url": "https://www.estun.com/",
+    "sources": [
+      { "label": "同花顺：连续七个季度全品牌第一（2026-12-04）", "url": "https://stock.10jqka.com.cn/20261204/c682565195.shtml" },
+      { "label": "与非网：2026H1 市占 9.85% 与营收（2026-09-04）", "url": "https://www.eefocus.com/article/2080489.html" },
+      { "label": "ZAKER：单季破万台与两代接力（2026-10-22）", "url": "https://app.myzaker.com/news/article.php?pk=6ad9d9e58e9f097a565cd974" }
+    ]
+  },
+  {
+    "slug": "siasun-sr",
+    "image": "/hardware/siasun-sr.webp",
+    "imageCredit": "新松机器人",
+    "name": "SR 系列工业与半导体机器人",
+    "vendor": "新松机器人 SIASUN",
+    "category": "industrial",
+    "status": "mass",
+    "form": "六轴 / 防爆喷涂 / 洁净 / 真空机械手",
+    "summary": "中科院沈阳自动化所孵化的「国家队」：SR 系列覆盖中小负载到重载六轴，SRP 系列做防爆喷涂（SRP16A 臂展 2700mm、IP65 防爆、重复精度 ±0.25mm），洁净版 SR50/80A 达 ISO Class 5、±0.1mm，半导体端的真空机械手、EFEM 与真空传输平台已实现国产替代稳定量产。2026 年前三季度营收 24.37 亿元（+9.87%），第三季度单季 9.86 亿元、同比 +76.60% 创近两年新高，但归母净亏 3.18 亿元、亏损同比扩大近一倍——上半年机器人本体收入 +124.36%，而传统自动化装配、物流仓储集成分别 -52%、-61%，正处在业务结构硬切换的阶段。",
+    "highlights": [
+      "Q3 单季营收 +76.60%，创近两年新高",
+      "上半年机器人本体收入同比 +124.36%",
+      "半导体真空机械手已国产替代稳定量产",
+      "前三季净亏 3.18 亿元，亏损同比扩大"
+    ],
+    "specs": [
+      { "label": "前三季营收", "value": "24.37 亿元（+9.87%）" },
+      { "label": "SRP16A", "value": "臂展 2700mm / 16kg / IP65 防爆" },
+      { "label": "洁净版 SR50/80A", "value": "ISO Class 5 / ±0.1mm" },
+      { "label": "前三季净利", "value": "-3.18 亿元" }
+    ],
+    "price": "未公开（按机型与集成方案报价）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "工业机器人",
+      "六轴",
+      "新松",
+      "半导体"
+    ],
+    "url": "https://www.siasun.com/",
+    "sources": [
+      { "label": "中国经营报：增收不增利与结构切换（2026-11-19）", "url": "https://www.163.com/dy/article/LC4S9GTR05199NHJ.html" },
+      { "label": "新松 2026 三季报（2026-10-29）", "url": "http://www.cnfin.com/announ/detail/index.html?announ=lc&code=300024&dannoun=lcdetail&id=846532463241" },
+      { "label": "SRP16A 参数页", "url": "http://www.76kj.cn/48786.html" }
+    ]
+  },
+  {
+    "slug": "inovance-scara",
+    "image": "/hardware/inovance-scara.webp",
+    "imageCredit": "汇川技术 Inovance",
+    "name": "IR 系列 SCARA 与六轴",
+    "vendor": "汇川技术 Inovance",
+    "category": "industrial",
+    "status": "mass",
+    "form": "SCARA + 六轴 + 机器人视觉",
+    "summary": "从伺服、变频器一路打进整机：按睿工业 2026 上半年出货量口径，汇川工业机器人国内份额 9.2%、排名第三（本土第二），SCARA 份额约 25%、稳居第一。IR-CS / IR-S 系列覆盖 3–50kg 负载、臂长 600–1200mm，靠自研伺服、控制器与视觉做「机器人 + 视觉」融合，主攻 3C、锂电、光伏与食品包装的上下料、装配、点胶、锁螺丝。2026 上半年新兴产业（含机器人、储能）收入 14.7 亿元、同比 +96%；人形方向已发布量产版七自由度仿生臂，无框电机进入头部人形整机厂小批量应用。",
+    "highlights": [
+      "SCARA 国内份额约 25%，排名第一",
+      "工业机器人整体份额 9.2%，全市场第三",
+      "SCARA 覆盖 3–50kg、臂长 600–1200mm",
+      "七自由度仿生臂已发布并完成客户验证"
+    ],
+    "specs": [
+      { "label": "工业机器人份额", "value": "9.2%（第三）" },
+      { "label": "SCARA 份额", "value": "约 25%（第一）" },
+      { "label": "负载 / 臂长", "value": "3–50 kg / 600–1200 mm" },
+      { "label": "新兴产业收入", "value": "14.7 亿元（+96%，H1）" }
+    ],
+    "price": "未公开（IR-CS/S 系列按型号与集成报价）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "工业机器人",
+      "SCARA",
+      "汇川",
+      "机器人视觉"
+    ],
+    "url": "https://www.inovance.com/",
+    "sources": [
+      { "label": "汇川 2026 半年报：9.2% / 25% 份额（2026-08-28）", "url": "https://wap.stockstar.com/detail/SN2026082800042879" },
+      { "label": "东吴证券：新兴产业 +96% 与仿生臂（2026-08-30）", "url": "http://m.hibor.net/wap_detail.aspx?id=cd6989255d3dca3923bc233ea958ffd1" },
+      { "label": "IR-CS10 产品页（负载与臂长）", "url": "https://www.ntrob.cn/post/5596.html" }
+    ]
   }
 ]

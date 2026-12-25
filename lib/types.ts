@@ -264,7 +264,9 @@ export type HardwareCategory =
   | "wearable"
   | "logistics"
   | "medical"
-  | "agri";
+  | "agri"
+  | "home"
+  | "industrial";
 
 /** 进度口径：能买到 / 已进产线 / 已开订 / 还在临床 */
 export type HardwareStatus =
