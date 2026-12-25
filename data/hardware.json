@@ -3435,5 +3435,204 @@
       { "label": "央视新闻：连续 4 小时、承重 120 kg、国产化率 95%（2024-12）", "url": "http://m.toutiao.com/group/7425495644606841359/" },
       { "label": "集萃智造：陆轨两用与粒采 / 串采技术（2025）", "url": "http://mp.weixin.qq.com/s?__biz=MzI3MzQxODQ1Ng==&idx=2&mid=2247748917&sn=01315557ff2395cd27f5e05ab74cd421" }
     ]
+  },
+{
+    "slug": "engineai-t800",
+    "image": "/hardware/engineai-t800.webp",
+    "imageCredit": "众擎机器人 ENGINEAI",
+    "name": "众擎 T800 全尺寸人形机器人",
+    "vendor": "众擎机器人 ENGINEAI",
+    "category": "humanoid",
+    "status": "mass",
+    "form": "双足全尺寸人形",
+    "summary": "赵同阳 2023 年下半年从小鹏体系出来创办，路线是「本体 + 小脑」先跑通，再补大脑——2026 年 4 月原小鹏自动驾驶负责人李力耘加入做 AI 大模型，8 月原小鹏产品副总裁陈永海来做运营与量产。资本与订单同步推进：4 月 2 亿美元 B 轮（立讯精密、河南汇融联合领投）估值破 100 亿元；截至 2026 年 1 月年度框架订单金额超 5 亿元，其中多伦科技一家签了三年 2000 台、超亿元；7 月首批「河南造」T800 在郑州下线。产品线直接把价格摊在桌面上：T800 18 万元起、轻量化 PM01 8.8 万元，2026 年备了四五千台产能，2027—2028 年目标 3—5 万台。",
+    "highlights": [
+      "2026-04 2 亿美元 B 轮，估值破 100 亿元",
+      "T800 18 万元起，PM01 8.8 万元，价格直接对外",
+      "框架订单超 5 亿元，多伦科技 3 年 2000 台",
+      "2026 产能 4—5 千台，2027—28 目标 3—5 万台"
+    ],
+    "specs": [
+      { "label": "身高", "value": "173 cm" },
+      { "label": "整机重量", "value": "约 84.5 kg（Developer 版含电池）" },
+      { "label": "自由度", "value": "25—43（按版本与是否选装灵巧手）" },
+      { "label": "腿部峰值扭矩", "value": "450 N·m" },
+      { "label": "行走 / 奔跑", "value": "1.5 m/s / 硬件＜3 m/s" },
+      { "label": "起售价", "value": "18 万元" }
+    ],
+    "price": "18 万元起（PM01 8.8 万元）",
+    "releaseDate": "2026-07（郑州基地首批下线）",
+    "updated": "2026-12",
+    "tags": [
+      "人形",
+      "众擎",
+      "量产",
+      "低价"
+    ],
+    "url": "https://www.engineai.com.cn/",
+    "sources": [
+      { "label": "南方+：2 亿美元 B 轮、框架订单与产能口径（2026-04-10）", "url": "https://www.nfnews.com/content/O3GAbW80o0.html" },
+      { "label": "凤凰科技：李力耘、陈永海加入与郑州下线（2026-08-06）", "url": "https://tech.ifeng.com/c/8vN255a7fnE" },
+      { "label": "新浪：产品线与售价表（2026-08-06）", "url": "https://finance.sina.com.cn/tech/roll/2026-08-06/doc-inimkncm0623633.shtml" }
+    ]
+  },
+  {
+    "slug": "nobetix-bumi",
+    "image": "/hardware/nobetix-bumi.webp",
+    "imageCredit": "松延动力 NOETIX",
+    "name": "小布米 Bumi 双足人形机器人",
+    "vendor": "松延动力 NOETIX",
+    "category": "humanoid",
+    "status": "mass",
+    "form": "小型双足人形（94 cm）",
+    "summary": "清华博士退学的姜哲源 2023 年创办，靠 2025 年机器人马拉松出圈、2026 年春晚再火一轮，然后用一个动作把行业价格锚点拉了下来：94 厘米、17 公斤、21 个关节的双足人形，卖 9998 元。2026 年春晚后小布米登上京东人形机器人类目销量第一，线下订单翻数倍；3 月完成近 10 亿元 B 轮（晨道资本领投，宁德时代为其 LP），投后估值约 60 亿元。交付是真正的考题：截至 2026 年 9 月累计交付超 5000 台，其中 B 端近 2000 台，而创始人喊的目标是「至少破万台」——等于最后三个月得再翻一倍。彭博社称其已秘密递表港交所。",
+    "highlights": [
+      "9998 元把双足人形拉进万元以内",
+      "截至 2026-09 交付超 5000 台，B 端近 2000 台",
+      "2026-03 近 10 亿元 B 轮，估值约 60 亿元",
+      "春晚同款，京东人形机器人类目销量第一"
+    ],
+    "specs": [
+      { "label": "身高 / 重量", "value": "94 cm / 17 kg" },
+      { "label": "关节数", "value": "21" },
+      { "label": "形态", "value": "双足人形，主打陪伴与教育" },
+      { "label": "售价", "value": "9,998 元（Pro 版约 1.45 万元）" },
+      { "label": "累计交付", "value": "超 5,000 台（2026-09）" }
+    ],
+    "price": "9,998 元起",
+    "releaseDate": "2025（小布米面世）",
+    "updated": "2026-12",
+    "tags": [
+      "人形",
+      "万元级",
+      "松延动力",
+      "陪伴"
+    ],
+    "url": "https://www.noetix.com.cn/",
+    "sources": [
+      { "label": "腾讯新闻：交付 5000 台、B 轮与递表传闻（2026-10-30）", "url": "http://news.qq.com/rain/a/20261030A0A1XS00" },
+      { "label": "财新：B 轮近 10 亿元与春晚亮相（2026-03-02）", "url": "https://www.caixin.com/2026-03-02/102418502.html" },
+      { "label": "界面：收入结构 B 端 + C 端（2026-12-17）", "url": "https://m.jiemian.com/article/15456605.html" }
+    ]
+  },
+  {
+    "slug": "hai-haipick-climb",
+    "image": "/hardware/hai-haipick-climb.webp",
+    "imageCredit": "海柔创新 Hai Robotics",
+    "name": "HaiPick Climb 攀爬式料箱机器人",
+    "vendor": "海柔创新 Hai Robotics",
+    "category": "logistics",
+    "status": "mass",
+    "form": "攀爬货架式料箱机器人（ACR）",
+    "summary": "ACR（箱式仓储机器人）这个品类就是海柔定义的，2026 年它在爬架这条新赛道上跑出了罕见的斜率：8 月 HaiClimber 签约量刚破 1 万台，到 11 月底就翻倍到 2 万台，其中 6 个项目单个签约超 1000 台。最大的一个在欧洲时尚零售商的电商仓——1500 多台、约 32.3 万平方英尺、120 万个双深货位，设计吞吐 2.4 万箱/小时。技术上的取巧之处是「不改造货架」：攀爬通道贴着标准货架一侧装，机器人从货架下方穿过、双侧取箱，最高取到 12 米，1,000 ㎡ 内每小时 4,000 箱。财务侧同样给了硬数字：2025 年收入 20.17 亿元、同比 +48.3%，900+ 客户、2,000+ 签约项目、复购率 89%，并已于 2026 年 9 月递表港交所。注意口径：签约不等于已安装交付。",
+    "highlights": [
+      "签约量 8 月 1 万台 → 11 月底破 2 万台",
+      "6 个项目单个签约超 1,000 台",
+      "欧洲时尚零售商仓：1,500+ 台、120 万货位、2.4 万箱/小时",
+      "2025 年收入 20.17 亿元 +48.3%，已递表港交所"
+    ],
+    "specs": [
+      { "label": "取箱高度", "value": "最高 12 m" },
+      { "label": "行走 / 爬升速度", "value": "4 m/s / 1 m/s" },
+      { "label": "吞吐", "value": "4,000 箱/小时（1,000 ㎡ 内）" },
+      { "label": "签约总量", "value": "超 20,000 台（2026-11）" },
+      { "label": "客户", "value": "900+，复购率 89%" },
+      { "label": "2025 收入", "value": "20.17 亿元（+48.3%）" }
+    ],
+    "price": "按项目计价（未公开单机价）",
+    "releaseDate": "2025-03（HaiPick Climb 发布）",
+    "updated": "2026-12",
+    "tags": [
+      "仓储",
+      "ACR",
+      "料箱",
+      "海柔创新"
+    ],
+    "url": "https://www.hairobotics.com/",
+    "sources": [
+      { "label": "The Robot Report：2 万台签约与欧洲最大项目（2026-12-10）", "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/" },
+      { "label": "RobotToday：签约≠交付的口径提醒（2026-12-09）", "url": "https://robottoday.com/industry-briefing/hai-robotics-reports-more-than-20-000-bin-storage-robot-contracts-including-anta-s-291-unit-fleet/20056" },
+      { "label": "海柔港股申请文件：收入、客户与项目数", "url": "https://www1.hkexnews.hk/app/sehk/2026/108870/a136046/sehk26091300141_c.pdf" }
+    ]
+  },
+  {
+    "slug": "remebot-rd100",
+    "image": "/hardware/remebot-rd100.webp",
+    "imageCredit": "柏惠维康 Remebot",
+    "name": "瑞医博 RD-100 口腔种植手术机器人",
+    "vendor": "柏惠维康 Remebot",
+    "category": "medical",
+    "status": "mass",
+    "form": "导航定位 + 六自由度机械臂（口腔）",
+    "summary": "国内第一款拿到 NMPA 三类证的口腔种植手术机器人（2021 年），打法是把口腔手术拆成「脑、眼、手」：脑做术前规划，眼用自研光学跟踪定位仪每分钟刷新 1000 次患者位置、超过 0.1 mm 位移就能被抓到，手是六自由度机械臂随动锁定——最终精度控制在 1° 与 0.5 mm 以内，覆盖单颗、多颗、对侧牙列种植，还支持 5G 远程手术把专家送到县医院。公司本身是 2010 年成立的老牌国产手术机器人厂商，手里的牌不止一张：睿米神外连续两年国内市占率第一（覆盖 31 个省区市、550+ 医院、累计 5 万例），累计 8 张三类证、9 款机型，售价 100 万到 500 多万元。2025 年整机销量六七十台，2026 年 5 月总部整体南迁重庆涪陵。",
+    "highlights": [
+      "2021 年拿下国内首个口腔种植手术机器人三类证",
+      "精度 1° / 0.5 mm，定位仪每分钟刷新 1,000 次",
+      "睿米神外连续两年国内市占第一，550+ 医院、5 万例",
+      "8 张三类证、9 款机型，售价 100—500 万元"
+    ],
+    "specs": [
+      { "label": "定位精度", "value": "1° / 0.5 mm 以内" },
+      { "label": "机械臂", "value": "六自由度，随动锁定" },
+      { "label": "光学跟踪刷新率", "value": "1,000 次/分钟" },
+      { "label": "检测位移阈值", "value": "0.1 mm" },
+      { "label": "公司整机销量", "value": "2025 年 60—70 台" },
+      { "label": "价格区间", "value": "100 万—500 多万元（9 款机型）" }
+    ],
+    "price": "100 万—500 多万元（按机型与配置）",
+    "releaseDate": "2021（首个口腔种植三类证）",
+    "updated": "2026-12",
+    "tags": [
+      "口腔",
+      "种植牙",
+      "手术机器人",
+      "柏惠维康"
+    ],
+    "url": "http://www.remebot.com.cn/",
+    "sources": [
+      { "label": "柏惠维康官网：瑞医博精度与随动机制", "url": "http://www.remebot.com.cn/newsshow.php?cid=4&id=97" },
+      { "label": "涪陵网：九款机型、售价与 2025 销量（2026-07-16）", "url": "https://www.fulingwx.cn/web/aritcle/1527274324484976640/web/content_1527274324484976640.html" },
+      { "label": "中国工业新闻网：8 张三类证与 550+ 医院（2026-11-09）", "url": "https://h5.cinn.cn/davmu/share/holly/doc/2026/11/eryjvmgD/index.html" },
+      { "label": "MedRobot：2026Q3 口腔公开中标 3 台均为雅客智慧（2026-10-15）", "url": "http://www.cn-witmed.com/list/36/22542.html" }
+    ]
+  },
+  {
+    "slug": "fourier-exomotus-m4",
+    "image": "/hardware/fourier-exomotus-m4.webp",
+    "imageCredit": "傅利叶 Fourier",
+    "name": "ExoMotus M4 下肢康复机器人",
+    "vendor": "傅利叶 Fourier",
+    "category": "exoskeleton",
+    "status": "mass",
+    "form": "坐站一体式下肢外骨骼（院内康复）",
+    "summary": "康复外骨骼这条线里卖得最稳的一台：据众成数科 2026 年 5 月统计，M4 是我国步态训练设备销售额市占第一；傅利叶的产品与服务已进入全球 40 多个国家、约 2000 家医疗机构。它的形态是「减重 + 步行训练」一体机，患者可完成站立、原地踏步与落地步行，被动模式由设备带动双腿，助力模式则在提供稳定支撑的同时诱导患者主动发力；步高、步长、步速都可按体型与训练目标调，训练后自动出报表并支持原始数据导出。价格是这条赛道最现实的约束：2026 年公开中标价约 58.5 万元（江苏省人民医院）到 59.98 万元（宁夏医科大学总医院），医用外骨骼普遍在七八十万元甚至上百万元。",
+    "highlights": [
+      "步态训练设备国内销售额市占第一（众成数科 2026-05）",
+      "进入全球 40 多个国家、约 2,000 家医疗机构",
+      "医院公开中标价 58.5 万—59.98 万元",
+      "2025 年国内外骨骼市场超 16 亿元、约 2.6 万台"
+    ],
+    "specs": [
+      { "label": "训练内容", "value": "站立、原地踏步、落地步行" },
+      { "label": "模式", "value": "被动 / 助力 / 同步 / 阻抗" },
+      { "label": "可调参数", "value": "步高、步长、步速" },
+      { "label": "数据类型", "value": "步态轨迹、关节角度、步数，可导出" },
+      { "label": "公开中标价", "value": "58.5 万—59.98 万元（2026）" }
+    ],
+    "price": "约 58.5 万—59.98 万元（2026 年医院公开中标价）",
+    "releaseDate": "2022（iF 设计奖公示）",
+    "updated": "2026-12",
+    "tags": [
+      "康复",
+      "外骨骼",
+      "步态训练",
+      "傅利叶"
+    ],
+    "url": "https://www.fftai.com/",
+    "sources": [
+      { "label": "观察者网 / 新浪：市占第一与医院中标价（2026-12-06）", "url": "https://finance.sina.com.cn/stock/t/2026-12-06/doc-inkcfhvf3807287.shtml" },
+      { "label": "亳州新闻网：ExoMotus M4 功能与份额口径（2026-12-09）", "url": "http://www.bozhou.cn/p/416298.html" },
+      { "label": "iF 设计奖：M4 产品信息与训练模式", "url": "https://ifdesigncom-website.azurefd.net/en/winner-ranking/project/exomotus-m4-lower-limb-exoskeleton-robot/344752" }
+    ]
   }
 ]
