@@ -960,5 +960,437 @@
       { "label": "36 氪：消费级外骨骼如何跨过第一个市场", "url": "https://36kr.com/p/3984390275717000" },
       { "label": "外骨骼产业与公司数据研究（2026-10）", "url": "https://www.adlegacy.cn/adl-update-1022/adl-exoskeleton-research-20261016.pdf" }
     ]
-  }
+  },
+{
+  "slug": "boston-dynamics-atlas",
+  "image": "/hardware/boston-dynamics-atlas.webp",
+  "imageCredit": "Boston Dynamics",
+  "name": "Atlas（电动版）",
+  "vendor": "Boston Dynamics",
+  "category": "humanoid",
+  "status": "pilot",
+  "form": "双足全尺寸",
+  "summary": "2026 年 12 月 16 日公布在佐治亚州现代 HMGMA 工厂完成为期一周的端到端零部件排序验证：从工厂 MES 接单、取件扫码、按装配顺序放到料架并回传进度，完成率 98%，人工干预率 9.5%（约每 20 分钟一次，多为一句话提示）。速度约为产线要求的一半，公司目标提至两倍，2027 年具备真实生产作业能力；现代计划 2028 年在 HMGMA 正式上线排序、2030 年扩至装配，未来几年在现代与起亚全球工厂部署 2.5 万台，并在美国建年产 3 万台的工厂。",
+  "highlights": [
+    "排序 POC：完成率 98%、干预率 9.5%",
+    "三层控制栈：50Hz 全身控制 / 5Hz 动作模型 / Gemini ER 推理",
+    "2027 生产就绪，2028 现代工厂正式上线",
+    "现代系全球 2.5 万台 + 美国年产 3 万台工厂"
+  ],
+  "specs": [
+    { "label": "形态", "value": "双足全尺寸" },
+    { "label": "验证场地", "value": "现代 HMGMA（佐治亚）" },
+    { "label": "任务完成率", "value": "98%（排序全流程）" },
+    { "label": "人工干预", "value": "约每 20 分钟一次" },
+    { "label": "作业速度", "value": "约为产线要求的一半" }
+  ],
+  "price": "未公开（分析师估计 13 万–30 万美元以上）",
+  "releaseDate": "2028（现代 HMGMA 正式部署）",
+  "updated": "2026-12",
+  "tags": [
+    "人形机器人",
+    "波士顿动力",
+    "现代汽车",
+    "工厂作业"
+  ],
+  "url": "https://bostondynamics.com/atlas/",
+  "sources": [
+    { "label": "IT之家/新浪科技：Atlas 完成现代工厂一周测试（2026-12-17）", "url": "https://finance.sina.com.cn/tech/digi/2026-12-17/doc-inkemyvf1577614.shtml" },
+    { "label": "The Robot Report：Atlas pilot 后目标提速一倍（2026-12-18）", "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/" },
+    { "label": "Boston Dynamics：RMAC 与 2.5 万台部署计划（2026-09-21）", "url": "https://bostondynamics.com/news/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks/" }
+  ]
+},
+{
+  "slug": "1x-neo",
+  "image": "/hardware/1x-neo.webp",
+  "imageCredit": "1X",
+  "name": "NEO（家用版）",
+  "vendor": "1X Technologies",
+  "category": "humanoid",
+  "status": "mass",
+  "form": "双足家用（软体）",
+  "summary": "定位「第一个消费品人形机器人」：1.68 米、约 30 公斤，全身 75 自由度（每只手 22），能举约 70 公斤、单臂提 8 公斤，续航约 4 小时、噪音 22 分贝，外壳是可拆洗的针织软体。2025 年 10 月开放预购，2026 年 12 月起向开发者与部分用户交付；售价 2 万美元或 499 美元/月订阅，先美国后其他市场。没学会的家务可预约「专家远程接管」，系统从人工示范里继续学。",
+  "highlights": [
+    "2 万美元买断 / 499 美元每月订阅",
+    "75 自由度、每只手 22 自由度，举重约 70kg",
+    "22 分贝，比冰箱还安静",
+    "未掌握的任务走远程专家模式"
+  ],
+  "specs": [
+    { "label": "身高", "value": "约 1.68 米" },
+    { "label": "重量", "value": "约 30 kg" },
+    { "label": "自由度", "value": "75（手部 22×2）" },
+    { "label": "负载", "value": "举约 70 kg / 单臂提 8 kg" },
+    { "label": "续航", "value": "约 4 小时（约 842Wh）" },
+    { "label": "噪音", "value": "约 22 dB" }
+  ],
+  "price": "20,000 美元，或 499 美元/月（美国）",
+  "releaseDate": "2026-12（首批交付）",
+  "updated": "2026-12",
+  "tags": [
+    "人形机器人",
+    "家用",
+    "1X",
+    "消费级"
+  ],
+  "url": "https://www.1x.tech/",
+  "sources": [
+    { "label": "1X 官方：NEO 发布与定价", "url": "https://www.1x.tech/discover/neo-home-robot" },
+    { "label": "RobotToday：1X 开始首批 NEO 交付（2026-12-03）", "url": "https://robottoday.com/industry-briefing/1x-technologies-begins-first-neo-home-humanoid-robot-deliveries-with-remote-expert-support/19616" },
+    { "label": "pogwire：NEO 价格与交付核对（2026-12-18）", "url": "https://pogwire.com/tech/1x-neo-price-release-date" }
+  ]
+},
+{
+  "slug": "galbot-g1",
+  "image": "/hardware/galbot-g1.webp",
+  "imageCredit": "银河通用",
+  "name": "Galbot G1",
+  "vendor": "银河通用",
+  "category": "humanoid",
+  "status": "mass",
+  "form": "轮式双臂（折叠腿）",
+  "summary": "轮式底盘 + 双臂的通用机器人：身高 1.73 米、臂展 1.9 米、躯干升降后可及 2.4 米，整机 85 公斤、34 自由度，抓取随机堆放与透明高光物成功率 95–97%。自研 GraspVLA / TrackVLA / GroceryVLA 三套 VLA 模型，先轮式后双足的路线让它在零售、药房、仓储先跑起来：截至 2026 年 9 月商业部署超千台、覆盖约 50 城、近 200 个「银河太空舱」与近百个智慧药房；2025 年营收超 3 亿元，2026 年 3 月融资 25 亿元、估值超 200 亿元。",
+  "highlights": [
+    "轮式折叠腿：1.73 米身高、2.4 米作业高度",
+    "抓取成功率 95–97%（含透明/高光物）",
+    "2026-09 部署超千台、约 50 城",
+    "2026-03 融资 25 亿元、估值超 200 亿元"
+  ],
+  "specs": [
+    { "label": "身高 / 臂展", "value": "173 cm / 190 cm" },
+    { "label": "重量", "value": "85 kg" },
+    { "label": "自由度", "value": "34" },
+    { "label": "持续负载", "value": "5 kg" },
+    { "label": "续航", "value": "约 10 小时" },
+    { "label": "底盘", "value": "360° 全向轮式 + 可折叠腿" }
+  ],
+  "price": "约 63 万–70 万元人民币（渠道口径，无全球统一报价）",
+  "releaseDate": "2024（首发）",
+  "updated": "2026-12",
+  "tags": [
+    "人形机器人",
+    "轮式",
+    "银河通用",
+    "零售药房"
+  ],
+  "url": "https://www.galbot.com/",
+  "sources": [
+    { "label": "观察者网：银河通用估值与落地数据（2026-12-05）", "url": "https://www.guancha.cn/CaiJing/2026_12_05_910529.shtml" },
+    { "label": "新浪科技：银河通用 2026 生态大会（2026-12-10）", "url": "https://finance.sina.com.cn/tech/roll/2026-12-10/doc-inkcrwsp5432441.shtml" },
+    { "label": "WRC 2026 展商资料：Galbot G1 参数", "url": "https://wrc.cie.org.cn/expo/company/434.html" }
+  ]
+},
+{
+  "slug": "boston-dynamics-spot",
+  "image": "/hardware/boston-dynamics-spot.webp",
+  "imageCredit": "Boston Dynamics",
+  "name": "Spot",
+  "vendor": "Boston Dynamics",
+  "category": "quadruped",
+  "status": "mass",
+  "form": "四足工业级",
+  "summary": "四足机器人的行业标杆：2020 年以 7.45 万美元开卖，如今基础平台约 10 万美元起、整套配置 17.5 万–30 万美元。主要干半导体、食品饮料、公用事业与公共安全的巡检读表，格芯伯灵顿厂已用超四年、2026 年 4 月扩到新加坡，两台 Spot 累计行走近 900 公里、完成 9 万多次巡检，成功率 99%；公司称全球在用超过 1500 台。",
+  "highlights": [
+    "基础平台约 10 万美元起，整套 17.5–30 万美元",
+    "格芯两台累计近 900 公里、9 万+ 次巡检",
+    "全球在用超 1500 台（公司口径）",
+    "单次作业约 90 分钟后回充"
+  ],
+  "specs": [
+    { "label": "定位", "value": "工业巡检 / 公共安全" },
+    { "label": "基础平台", "value": "约 10 万美元起" },
+    { "label": "整套配置", "value": "17.5 万–30 万美元" },
+    { "label": "单次续航", "value": "约 90 分钟" },
+    { "label": "配套软件", "value": "Orbit（云端巡检管理）" }
+  ],
+  "price": "约 10 万美元起（整套 17.5 万–30 万美元）",
+  "releaseDate": "2020（商用开卖）",
+  "updated": "2026-12",
+  "tags": [
+    "机器狗",
+    "四足",
+    "波士顿动力",
+    "工业巡检"
+  ],
+  "url": "https://bostondynamics.com/spot/",
+  "sources": [
+    { "label": "Fortune：波士顿动力如何把机器人做成生意（2026-10-19）", "url": "https://fortune.com/2026/10/19/how-boston-dynamics-turning-robots-into-a-real-business-cfo/" },
+    { "label": "科创板日报：Spot 在半导体厂巡检现状（2026-11-19）", "url": "https://m.chinastarmarket.cn/detail/2539331" },
+    { "label": "ThePricer：Spot 2026 报价区间核对（2026-10-24）", "url": "https://www.thepricer.org/how-much-does-a-boston-dynamics-robot-dog-cost/" }
+  ]
+},
+{
+  "slug": "deep-robotics-x30",
+  "image": "/hardware/deep-robotics-x30.webp",
+  "imageCredit": "云深处科技",
+  "name": "绝影 X30",
+  "vendor": "云深处科技",
+  "category": "quadruped",
+  "status": "mass",
+  "form": "四足工业级",
+  "summary": "为真实工业工况做的四足：整机约 56 公斤、持续负载 20 公斤，IP67 防护、-20℃ 到 55℃ 宽温运行，四组激光雷达 + 广角相机，支持自主充电与现场快速换电。2026 年在电力仓储、变电站、应急消防、管廊等场景批量上岗——国网泸州蓝田仓库用它做 24 小时盘点巡检，仓储盘点效率提升 70%、全量盘点时长缩短 60% 以上。",
+  "highlights": [
+    "IP67、-20~55℃，最大斜坡 30°、越 20cm 台阶",
+    "56 kg 机身、持续负载 20 kg",
+    "四激光雷达 + 多模态传感（热成像/气体/声学）",
+    "仓储盘点效率提升 70%（国网案例）"
+  ],
+  "specs": [
+    { "label": "整机重量", "value": "约 56 kg（含电池）" },
+    { "label": "持续负载", "value": "20 kg" },
+    { "label": "防护 / 温度", "value": "IP67 / -20℃~55℃" },
+    { "label": "续航", "value": "空载约 4 h、负载约 2.5 h" },
+    { "label": "换电", "value": "支持现场快速拆换 + 自主充电" },
+    { "label": "感知", "value": "4× 激光雷达 + 广角相机" }
+  ],
+  "price": "未公开（按行业方案报价）",
+  "releaseDate": "2023（X30 发布）",
+  "updated": "2026-12",
+  "tags": [
+    "机器狗",
+    "四足",
+    "云深处",
+    "电力巡检"
+  ],
+  "url": "https://www.deeprobotics.cn/",
+  "sources": [
+    { "label": "云深处官网：绝影 X30 参数", "url": "http://www.deeprobotics.cn/products/detail/6.html" },
+    { "label": "中新网四川：泸州供电仓储盘点案例（2026-07-19）", "url": "https://www.sc.chinanews.com.cn/cjbd/2026-07-19/246775.html" },
+    { "label": "新华网：云深处 2026 WRC 全矩阵亮相", "url": "http://www.xinhuanet.com/tech/20260821/c6efdcccef1b4b4db4e8153eaf4fbf8e/c.html" }
+  ]
+},
+{
+  "slug": "zoox-robotaxi",
+  "image": "/hardware/zoox-robotaxi.webp",
+  "imageCredit": "Zoox",
+  "name": "Zoox Robotaxi",
+  "vendor": "Zoox（Amazon）",
+  "category": "robotaxi",
+  "status": "mass",
+  "form": "无方向盘专用车",
+  "summary": "亚马逊旗下的专用无人出租车：没有方向盘和踏板，车厢对坐、双向行驶。2025 年 9 月在拉斯维加斯开放公众乘坐，2026 年 8 月 10 日起正式收费，11 月 16 日接入 Uber（首个第三方平台），服务已覆盖赌场大道、市中心、艺术区与哈里·里德机场。2026 年 7 月拿到 NHTSA 首个「无传统操控装置」商业豁免（12 个月内最多 2500 台）；车队约 150 台，累计乘客破百万，洛杉矶 2027 年接入 Uber。",
+  "highlights": [
+    "无方向盘、无踏板、对坐式车厢",
+    "2026-08 起收费，11-16 接入 Uber",
+    "NHTSA 首个无传统操控装置商业豁免",
+    "车队约 150 台，累计乘客超 100 万"
+  ],
+  "specs": [
+    { "label": "形态", "value": "专用无人车（无方向盘/踏板）" },
+    { "label": "运营城市", "value": "拉斯维加斯（收费）、旧金山（免费早鸟）、洛杉矶/亚特兰大起步" },
+    { "label": "车队", "value": "约 150 台（CEO 口径）" },
+    { "label": "累计乘客", "value": "超 100 万人次" },
+    { "label": "监管豁免", "value": "12 个月内最多 2,500 台" }
+  ],
+  "price": "按里程计费（拉斯维加斯已收费）",
+  "releaseDate": "2025-09（拉斯维加斯开放乘坐）",
+  "updated": "2026-12",
+  "tags": [
+    "自动驾驶",
+    "Robotaxi",
+    "Zoox",
+    "拉斯维加斯"
+  ],
+  "url": "https://zoox.com/",
+  "sources": [
+    { "label": "Uber × Zoox：拉斯维加斯上线 Uber 平台（2026-11-16）", "url": "https://www.gurufocus.com/news/9201360/zoox-is-now-available-on-uber-in-las-vegas" },
+    { "label": "ai.cars：Zoox 车队与豁免细节（2026-11-26）", "url": "https://ai.cars/news/zoox-hits-a-million-riders-still-a-rounding-error-next-to-waymo" },
+    { "label": "CleanTechnica：Zoox 扩大拉斯维加斯服务（2026-11-13）", "url": "https://cleantechnica.com/2026/11/13/zoox-expands-robotaxi-service-in-las-vegas/" }
+  ]
+},
+{
+  "slug": "pony-gen7",
+  "image": "/hardware/pony-gen7.webp",
+  "imageCredit": "小马智行",
+  "name": "第七代 Robotaxi",
+  "vendor": "小马智行",
+  "category": "robotaxi",
+  "status": "mass",
+  "form": "前装量产乘用车（丰田/北汽/广汽）",
+  "summary": "第七代车规级自动驾驶系统 2025 年 4 月发布，BOM 比第六代降 70%，与丰田铂智 4X、北汽极狐阿尔法 T5、广汽埃安霸王龙三款车合作量产。截至 2026 年 9 月 30 日全球车队 2768 台，年底目标 3500 台、20 城；三季度 Robotaxi 收入 1.19 亿元、同比 +165%，乘客车费同比涨近 400%。广州连片运营超 1000 平方公里、深圳把全无人服务接到宝安机场，广州与深圳的单车已盈利转正；海外以共建车队模式进入克罗地亚、英国等地。",
+  "highlights": [
+    "BOM 较第六代降 70%",
+    "车队 2768 台（2026-09），年底目标 3500 台/20 城",
+    "Q3 Robotaxi 收入 1.19 亿元、同比 +165%",
+    "广州/深圳单车盈利转正，续保保费降 19%"
+  ],
+  "specs": [
+    { "label": "车队规模", "value": "2,768 台（2026-09-30）" },
+    { "label": "年末目标", "value": "3,500 台 / 20 城" },
+    { "label": "硬件成本", "value": "较第六代降 70%（BOM）" },
+    { "label": "运营面积", "value": "广州连片 >1,000 km²" },
+    { "label": "合作车型", "value": "丰田铂智 4X / 极狐阿尔法 T5 / 埃安霸王龙" }
+  ],
+  "price": "按里程计费；整车与系统方案未公开",
+  "releaseDate": "2025-04（第七代系统发布）",
+  "updated": "2026-12",
+  "tags": [
+    "自动驾驶",
+    "Robotaxi",
+    "小马智行",
+    "全无人"
+  ],
+  "url": "https://www.pony.ai/",
+  "sources": [
+    { "label": "小马智行 2026 Q3 经营数据（2026-11-19）", "url": "http://news.qq.com/rain/a/20261119A093BO00" },
+    { "label": "Pony.ai 博客：Robotaxi 成本与规模（2026-11-20）", "url": "https://blog.pony.ai/what-it-takes-to-make-robotaxis-an-everyday-service/" },
+    { "label": "中国日报：车队 2768 辆与海外布局（2026-11-18）", "url": "https://tj.chinadaily.com.cn/a/202611/18/WS6afd8839e4b0e14252fcc004.html" }
+  ]
+},
+{
+  "slug": "synchron-stentrode",
+  "image": "/hardware/synchron-stentrode.webp",
+  "imageCredit": "Synchron",
+  "name": "Stentrode（第二代）",
+  "vendor": "Synchron",
+  "category": "bci",
+  "status": "research",
+  "form": "血管内支架电极（半侵入）",
+  "summary": "走「不开颅」路线：把支架式电极经颈静脉用导管送到大脑运动皮层上方的血管里贴壁采信号。第一代在美国、澳大利亚 10 名志愿者身上实现意念发邮件、网购、控制 Alexa 与 iPad/Vision Pro；2026 年第二代（电极更少、蓝牙全无线）在美澳加开展多中心试验，但 11 月因连接电极与体内机件的引线性能不达预期主动暂停入组，并同步重组团队、把引线设计与制造收回自研，公司强调不涉及器械安全问题，硬件升级完成后重启入组。",
+  "highlights": [
+    "经颈静脉植入，无需开颅",
+    "第一代 10 名志愿者已实现意念打字与控设备",
+    "第二代全无线，2026 年多中心试验进行中",
+    "2026-11 因引线问题主动暂停入组"
+  ],
+  "specs": [
+    { "label": "植入路径", "value": "颈静脉 → 运动皮层上方血管" },
+    { "label": "信号", "value": "血管内 LFP（支架电极贴壁）" },
+    { "label": "第二代", "value": "电极更少、蓝牙全无线" },
+    { "label": "临床", "value": "美/澳/加多中心（入组已暂停）" },
+    { "label": "首代人体", "value": "10 名（美/澳）" }
+  ],
+  "price": "未公开（临床阶段）",
+  "releaseDate": "2026（第二代多中心试验）",
+  "updated": "2026-12",
+  "tags": [
+    "脑机接口",
+    "血管内",
+    "Synchron",
+    "临床试验"
+  ],
+  "url": "https://www.synchron.com/",
+  "sources": [
+    { "label": "MassDevice：Synchron 暂停第二代试验（2026-11-12）", "url": "https://www.massdevice.com/synchron-halts-brain-computer-interface-trials-after-stentrode-device-fails-to-perform/" },
+    { "label": "36 氪：Synchron 卡在引线上（2026-12-06）", "url": "https://36kr.com/p/4099988633191431" },
+    { "label": "Tech News Vision：暂停与重组细节（2026-11-12）", "url": "https://technewsvision.co.uk/synchron-pauses-trials-of-its-brain-implant-due-to-performance-issues/" }
+  ]
+},
+{
+  "slug": "brainco-hand",
+  "image": "/hardware/brainco-hand.webp",
+  "imageCredit": "强脑科技",
+  "name": "智能仿生手",
+  "vendor": "强脑科技 BrainCo",
+  "category": "bci",
+  "status": "mass",
+  "form": "非侵入式（肌电 + 脑电）",
+  "summary": "非侵入路线的代表：不植入、不开颅，靠残肢表面肌电与自研算法驱动五指仿生手，把「脑机接口」做成了可佩戴的消费品。2026 年公司称一年内为约 1 万名截肢者完成装配，仅浙江就超 2000 人；2026 年 1 月完成约 20 亿元融资、估值超 120 亿元，并传以保密方式递交港股 IPO。技术线还在向具身智能延伸：21 自由度全掌触觉灵巧手 Revo3 已供宇树、乐聚等客户，脑控机器人训练平台在 WAIC/WRC 上演示。",
+  "highlights": [
+    "非侵入：肌电 + AI 算法，无需手术",
+    "一年约 1 万名截肢者装配（公司口径）",
+    "2026-01 融资约 20 亿元，估值超 120 亿元",
+    "延伸出 21 自由度 Revo3 灵巧手"
+  ],
+  "specs": [
+    { "label": "技术路线", "value": "非侵入（表面肌电 / 脑电）" },
+    { "label": "代表产品", "value": "智能仿生手、仿生腿、安睡仪" },
+    { "label": "装配量", "value": "约 1 万人/年（2026，公司口径）" },
+    { "label": "延伸", "value": "Revo3 灵巧手（21 自由度、全掌触觉）" }
+  ],
+  "price": "按型号与配置报价（未统一公开）",
+  "releaseDate": null,
+  "updated": "2026-12",
+  "tags": [
+    "脑机接口",
+    "非侵入",
+    "强脑科技",
+    "仿生手"
+  ],
+  "url": "https://www.brainco.cn/",
+  "sources": [
+    { "label": "Fortune：BrainCo 一年装配 1 万例（2026-12-08）", "url": "https://fortune.com/2026/12/08/brainco-no-brain-surgery-required/" },
+    { "label": "澎湃新闻：探访强脑科技、估值超 120 亿（2026-05-07）", "url": "https://www.thepaper.cn/newsDetail_forward_33105217" },
+    { "label": "东方财富：强脑在 WRC 展示灵巧手与脑控平台（2026-08-26）", "url": "https://finance.eastmoney.com/a/202608263855211985.html" }
+  ]
+},
+{
+  "slug": "antigravity-a1",
+  "image": "/hardware/antigravity-a1.webp",
+  "imageCredit": "Antigravity",
+  "name": "A1",
+  "vendor": "影翎 Antigravity（影石 Insta360 联合研发）",
+  "category": "drone",
+  "status": "mass",
+  "form": "8K 全景无人机（249 g）",
+  "summary": "把 360° 相机做上天：249 克（C0 级）折叠机身，上下两颗 1/1.28 英寸镜头一次飞完整个球面，8K30 / 5.2K60 / 4K100，标准电池 24 分钟、长续航电池 39 分钟，OmniLink 360 图传最远 6 公里。操控是「指哪飞哪」的 Grip 体感手柄加双目 Micro-OLED 眼镜（2560×2560），2026 年 4 月固件后支持全向避障。核心思路是「先飞后取景」：回到剪辑软件里再决定机位、做小行星和深度追踪。",
+  "highlights": [
+    "249 g（C0 级），可折叠、免培训",
+    "双 1/1.28\" 镜头，8K30 全景一次成片",
+    "24 / 39 分钟两档电池",
+    "体感手柄 + 双目 Micro-OLED 眼镜"
+  ],
+  "specs": [
+    { "label": "起飞重量", "value": "249 g（标准）/ 291 g（长续航）" },
+    { "label": "影像", "value": "8K30 / 5.2K60 / 4K100，360°" },
+    { "label": "续航", "value": "24 分钟 / 39 分钟" },
+    { "label": "图传", "value": "OmniLink 360，最远 6 km（CE）" },
+    { "label": "眼镜", "value": "双目 Micro-OLED 2560×2560" },
+    { "label": "避障", "value": "2026-04 固件起全向" }
+  ],
+  "price": "套装按地区定价（泰国 58,500 泰铢起）",
+  "releaseDate": "2026（上市）",
+  "updated": "2026-12",
+  "tags": [
+    "无人机",
+    "全景",
+    "Insta360",
+    "8K"
+  ],
+  "url": "https://www.antigravity.tech/",
+  "sources": [
+    { "label": "影翎官网：A1 购买页与参数", "url": "https://www.antigravity.tech/cn/drone/antigravity-a1/buy" },
+    { "label": "drohnen.de：Antigravity A1 评测与规格（2026-12-02）", "url": "https://www.drohnen.de/105050/antigravity-a1-review-en/" },
+    { "label": "TechOffside：A1 在泰国上市（2026-03-31）", "url": "https://www.techoffside.com/2026/03/antigravity-a1-drone-8k-360-thailand/" }
+  ]
+},
+{
+  "slug": "dnsys-x1",
+  "image": "/hardware/dnsys-x1.webp",
+  "imageCredit": "DNSYS",
+  "name": "X1",
+  "vendor": "DNSYS",
+  "category": "exoskeleton",
+  "status": "mass",
+  "form": "髋部助力（模块化）",
+  "summary": "把外骨骼做成「能装进背包」的消费电子：机械件 1.6 公斤、压缩后 12 升、10 秒三扣穿戴，900W 峰值电机给每一步抬腿加力。X1 Carbon 799 美元、Carbon Pro 959 美元（官网另标 1,299 美元参考价），单电池约 15 公里、双电池 30 公里，IP54；髋模块可与膝模块 Z1 组合。适合登山、长走和行动不便人群，媒体实测上坡与下坡支撑明显，槽点是手机 App 体验一般。",
+  "highlights": [
+    "机械件 1.6 kg，12 L 收纳，10 秒穿戴",
+    "900W 峰值、IP54",
+    "X1 Carbon 799 美元起",
+    "髋 / 膝模块可拆分组合"
+  ],
+  "specs": [
+    { "label": "机械重量", "value": "1.6 kg" },
+    { "label": "峰值功率", "value": "900W" },
+    { "label": "续航", "value": "15 km（单电池）/ 30 km（双电池）" },
+    { "label": "防护", "value": "IP54" },
+    { "label": "模块", "value": "髋模块 X1 / 膝模块 Z1" }
+  ],
+  "price": "799 美元起（Carbon Pro 959 美元）",
+  "releaseDate": null,
+  "updated": "2026-12",
+  "tags": [
+    "外骨骼",
+    "消费级",
+    "DNSYS",
+    "登山"
+  ],
+  "url": "https://dnsys.ai/",
+  "sources": [
+    { "label": "DNSYS 官网：X1 规格与定价", "url": "https://dnsys.ai/pages/dnsys-x1-exoskeleton" },
+    { "label": "Exoskeleton Index：2026 消费级外骨骼价格（2026-12-13）", "url": "https://exoskeletonindex.com/exoskeleton-prices/" },
+    { "label": "Tom's Guide：Dnsys X1 实测", "url": "https://www.tomsguide.com/ai/dnsys-x1-exoskeleton-review" }
+  ]
+}
 ]
