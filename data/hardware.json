@@ -2080,5 +2080,346 @@
       { "label": "大众日报：Ropet 37℃ 与 4 万台销量（2026-10-25）", "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3771653NDVVUTZWINDXA" },
       { "label": "Manila Metro：Ropet 定位与销量（2026-10-31）", "url": "https://www.manilametro.com/news/279405776/ai-pets-for-china-lonely-carve-out-market-of-their-own" }
     ]
+  },
+{
+    "slug": "hikrobot-amr",
+    "image": "/hardware/hikrobot-amr.webp",
+    "imageCredit": "海康机器人",
+    "name": "移动机器人全品类（潜伏 / 叉取）",
+    "vendor": "海康机器人 Hikrobot",
+    "category": "logistics",
+    "status": "mass",
+    "form": "潜伏顶升 / 叉取 / 全向叉取 AMR",
+    "summary": "2026 年 7 月 6 日，随着一台叉取机器人下线，海康机器人移动机器人全品类累计下线突破 20 万台——第二个 10 万台只用了两年。按移动机器人产业联盟统计，其 2025 年市占率全球第一；截至 2026 年 4 月累计服务客户超 2 万家、落地 1000 多个细分场景，锂电行业落地 500 多个项目、出货超 1 万台。第 20 万台 F4 叉取机器人负载从 1000kg 扩到 3000kg、举升覆盖 1.3–6m；安全控制器拿到全球首张 SIL3 认证，并牵头制定了《物流机器人信息系统通用技术规范》国家标准。",
+    "highlights": [
+      "全品类累计下线 20 万台，第二个 10 万台仅用 2 年",
+      "2025 年移动机器人市占率全球第一",
+      "客户超 2 万家、1000 多个细分场景",
+      "安全控制器全球首张 SIL3 认证"
+    ],
+    "specs": [
+      { "label": "累计下线", "value": "20 万台（2026-07）" },
+      { "label": "全球市占", "value": "第一（2025，移动机器人产业联盟）" },
+      { "label": "F4 叉取", "value": "1000–3000 kg / 举升 1.3–6 m" },
+      { "label": "国内份额", "value": "约 25%" }
+    ],
+    "price": "未公开（按项目报价；潜伏机器人海外渠道 2.2–3.8 万美元）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "AMR",
+      "仓储物流",
+      "海康",
+      "工业"
+    ],
+    "url": "https://www.hikrobotics.com/",
+    "sources": [
+      { "label": "南方+：第 20 万台下线与全球第一（2026-07-06）", "url": "https://www.nfnews.com/content/p3ZvzkmB3l.html" },
+      { "label": "高工机器人：两个月 2 万台与 F4 参数（2026-07-06）", "url": "https://view.inews.qq.com/a/20260706A08VBQ00" },
+      { "label": "三个皮匠报告：国内份额海康/极智嘉/快仓（2026-12-18）", "url": "https://www.sgpjbg.com/searchtag/27666764.html" }
+    ]
+  },
+  {
+    "slug": "geekplus-p800",
+    "image": "/hardware/geekplus-p800.webp",
+    "imageCredit": "极智嘉 Geek+",
+    "name": "P800 货架到人机器人",
+    "vendor": "极智嘉 Geek+",
+    "category": "logistics",
+    "status": "mass",
+    "form": "货架到人拣选 AMR",
+    "summary": "极智嘉的基本盘就是这台「钻到货架底下把整排货架顶走」的小车：P800 负载 500–1000kg，二维码、视觉与惯导混合导航，停止精度 5–10mm，低温版可在 -20℃ 冷库边充电边干活。公司 2026 上半年新签订单 23.85 亿元（+35.5%）、营收 12.84 亿元（+25.3%）、毛利率 35.8%，经调整净亏收窄 32.1%；截至 2026 年 6 月底已向 40 多个国家出货超 81,000 台，连续 7 年全球 AMR 份额第一，客户超 1000 家、含 85 家世界 500 强，复购率超 80%。",
+    "highlights": [
+      "累计部署 81,000 台，覆盖 40 多个国家",
+      "连续 7 年全球 AMR 份额第一",
+      "2026H1 订单 23.85 亿元，同比 +35.5%",
+      "P800 低温版可在 -20℃ 冷库作业"
+    ],
+    "specs": [
+      { "label": "负载", "value": "501–1000 kg" },
+      { "label": "停止精度", "value": "5–10 mm" },
+      { "label": "全球部署", "value": "81,000 台+" },
+      { "label": "2026H1 营收", "value": "12.84 亿元（+25.3%）" }
+    ],
+    "price": "未公开（按项目报价）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "仓储 AMR",
+      "货架到人",
+      "极智嘉",
+      "港股"
+    ],
+    "url": "https://www.geekplus.com/",
+    "sources": [
+      { "label": "极智嘉 2026 中期业绩（2026-09-01）", "url": "https://www.geekplus.com/resources/news/subscription-based-services-boom-geek-reports-2026-interim-results-orders-up-35.5-breakthroughs-across-the-business-spectrum" },
+      { "label": "证券之星：8.1 万台与连续 7 年第一（2026-09-19）", "url": "https://stock.stockstar.com/RB2026091900003187.shtml" },
+      { "label": "MM物流网：P800 低温版参数（冷库场景）", "url": "https://mh.jgvogel.cn/c/1118/1118044.shtml" }
+    ]
+  },
+  {
+    "slug": "quicktron-quickbin",
+    "image": "/hardware/quicktron-quickbin.webp",
+    "imageCredit": "快仓智能",
+    "name": "QuickBin 料箱到人系统",
+    "vendor": "快仓智能 Quicktron",
+    "category": "logistics",
+    "status": "mass",
+    "form": "料箱机器人 + 潜伏车双机型",
+    "summary": "快仓的思路是「大工盖楼、小工搬砖」：高个子料箱机器人爬货架精准取箱，潜伏式小车在地面高速搬运，两套机型共用一套调度、一套接口、一套运维，把托盘、料箱、潜伏搬运塞进同一个仓。QuickMix / QBU 方案单工作站出库可达 600 箱/小时，QuickBin 单日可处理 20 万单，托盘方案存储高度最高 30m、单托 1500kg。2026 年 4 月无锡全球总部基地投产（总投资 10 亿元、6 条产线、规划产值超 23 亿元），国内份额约 15%，海外订单占比 70–80%，欧洲靠与凯傲（林德 / 德马泰克）合作铺渠道。",
+    "highlights": [
+      "单工作站出库 600 箱/小时，QuickBin 日处理 20 万单",
+      "一套调度打通托盘 + 料箱 + 潜伏混场",
+      "海外订单占比 70–80%",
+      "无锡全球总部 2026-04 投产"
+    ],
+    "specs": [
+      { "label": "出库能力", "value": "600 箱/小时（单工作站）" },
+      { "label": "存储", "value": "最高 30 m / 单托 1500 kg" },
+      { "label": "国内份额", "value": "约 15%" },
+      { "label": "海外订单占比", "value": "70–80%" }
+    ],
+    "price": "未公开（按项目报价）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "仓储 AMR",
+      "料箱",
+      "快仓",
+      "出海"
+    ],
+    "url": "https://www.quicktron.com/",
+    "sources": [
+      { "label": "现代物流杂志：QuickMix 与海外占比（2026-11-12）", "url": "http://www.materialflow.com.cn/zixun/6170.html" },
+      { "label": "现代物流杂志：专访快仓 CEO，2025 海外占七成（2026-03-12）", "url": "http://www.materialflow.com.cn/znwl/2026/0312/5652.html" },
+      { "label": "太湖明珠：无锡总部投产（2026-04-08）", "url": "https://news.thmz.com/col89/2026-04-08/1447267.html" }
+    ]
+  },
+  {
+    "slug": "tinavi-tianji",
+    "image": "/hardware/tinavi-tianji.webp",
+    "imageCredit": "天智航",
+    "name": "天玑骨科手术机器人",
+    "vendor": "天智航 Tinavi",
+    "category": "medical",
+    "status": "mass",
+    "form": "光学跟踪 + 六轴机械臂手术平台",
+    "summary": "国内装机与手术量最扎实的骨科机器人：截至 2026 年三季度末累计完成近 20 万例机器人手术，2024 年 3.9 万例、2025 年 4.9 万例、2026 年第三季度单季 1.7 万例，全年预计破 6 万例。天玑是全球唯一覆盖创伤、脊柱、关节三类术式的通用平台，光学跟踪做「眼」、六轴机械臂做「手」，定位做到亚毫米级。2026 年前三季度营收 1.77 亿元（-5.84%）、归母净亏 9552 万元，正通过 MicroPort Orthopedics 作为申报主体推进 FDA 注册。",
+    "highlights": [
+      "累计手术近 20 万例，2026 年预计破 6 万例",
+      "全球唯一覆盖创伤 / 脊柱 / 关节的通用平台",
+      "亚毫米级定位精度",
+      "2026 前三季营收 1.77 亿元，亏损收窄"
+    ],
+    "specs": [
+      { "label": "累计手术", "value": "近 20 万例（2026Q3）" },
+      { "label": "2025 手术量", "value": "4.9 万例" },
+      { "label": "定位精度", "value": "亚毫米级" },
+      { "label": "覆盖术式", "value": "创伤 / 脊柱 / 关节" }
+    ],
+    "price": "未公开（按医院配置与集采招标定价）",
+    "releaseDate": "2016（首个 NMPA 三类证）",
+    "updated": "2026-12",
+    "tags": [
+      "手术机器人",
+      "骨科",
+      "天智航",
+      "临床"
+    ],
+    "url": "https://www.tinavi.com/",
+    "sources": [
+      { "label": "天智航 2026 三季报：累计近 20 万例（2026-10-28）", "url": "http://notice.10jqka.com.cn/api/pdf/cf7b4de4d24a7ebc.pdf" },
+      { "label": "深圳商报：业绩说明会与 FDA 进展（2026-11-30）", "url": "http://m.toutiao.com/group/7713814172038971944/" },
+      { "label": "经济日报：手术量逐年爬坡（2026-11-11）", "url": "https://www.jingjiribao.cn/static/detail.jsp?id=696870" }
+    ]
+  },
+  {
+    "slug": "microport-toumai",
+    "image": "/hardware/microport-toumai.webp",
+    "imageCredit": "微创机器人",
+    "name": "图迈腔镜手术机器人",
+    "vendor": "微创机器人 MicroPort MedBot",
+    "category": "medical",
+    "status": "mass",
+    "form": "四臂多孔腔镜手术平台",
+    "summary": "国产腔镜机器人里商业化跑得最快的一款：截至 2026 年 11 月 24 日，全球商业化订单突破 400 台，从 100 台到 400 台只用了 13 个月。2026 年国内新增订单 37 台、居全行业第一，是国产腔镜机器人首次在单年订单量上超过国际品牌；海外订单超 200 台、覆盖 70 多个国家，在 20 多个国家是当地唯一常规开展临床的手术机器人品牌，克利夫兰医学中心阿布扎比、比利时 Azorg、阿根廷 Hospital Italiano 都已二次甚至三次复购。四臂 + 裸眼 3D，2024 年 5 月拿到 CE，远程手术已在近 60 个国家和地区获批。",
+    "highlights": [
+      "全球订单突破 400 台，13 个月从 100 到 400",
+      "2026 国内新增 37 台，单年首超国际品牌",
+      "海外订单超 200 台，覆盖 70 多个国家",
+      "20 多个国家唯一常规开展临床的品牌"
+    ],
+    "specs": [
+      { "label": "全球订单", "value": "400 台+（2026-11）" },
+      { "label": "国内年新增", "value": "37 台（行业第一）" },
+      { "label": "覆盖", "value": "70+ 国家 / 近 70 家培训中心" },
+      { "label": "形态", "value": "四臂多孔 + 裸眼 3D" }
+    ],
+    "price": "未公开（单台千万元级，按配置与招标）",
+    "releaseDate": "2022（NMPA 上市）",
+    "updated": "2026-12",
+    "tags": [
+      "手术机器人",
+      "腔镜",
+      "微创",
+      "出海"
+    ],
+    "url": "https://www.medbotsurgical.com/",
+    "sources": [
+      { "label": "微创官网：全球订单破 400 台（2026-11-24）", "url": "https://www.microport.com.cn/news/xinwendongtai/2566.html" },
+      { "label": "港交所公告：订单与海外覆盖（2026-11-24）", "url": "https://data.eastmoney.com/notices/detail/02252/AN202611241832002282.html" },
+      { "label": "同花顺：远程手术覆盖近 60 国（2026-11-25）", "url": "http://news.10jqka.com.cn/20261125/c682179113.shtml" }
+    ]
+  },
+  {
+    "slug": "shurui-sr-ens-600",
+    "image": "/hardware/shurui-sr-ens-600.webp",
+    "imageCredit": "术锐机器人",
+    "name": "术锐单孔手术机器人 SR-ENS-600",
+    "vendor": "术锐机器人 Shurui",
+    "category": "medical",
+    "status": "mass",
+    "form": "蛇形臂单孔腔镜平台",
+    "summary": "国内首款、全球第二款获批上市的单孔腔镜手术机器人。单孔手术最怕「筷子效应」——几把硬杆器械在同一个切口里互相打架，术锐用镍钛合金蛇形臂加自研驱控算法，让多支器械在单通道内各自独立多自由度弯转，从机构层面绕开了这个问题。2023 年 6 月拿 NMPA，2025 年 8 月拿 CE，覆盖泌尿、妇科、普外、胸外并可用于儿童，是目前唯一获 CE 的儿科单孔机器人。2026 上半年以 242 万欧元直销价中标西班牙瓦尔德希伯伦大学医院（竞标对手是达芬奇 SP），8 月再拿下该院四年超 200 万欧元耗材合同；累计手术超 3500 例、全球首例创新术式近 40 项。2025 年只卖出 11 台、营收约 8131 万元，2026 年 6 月科创板 IPO 获受理。",
+    "highlights": [
+      "国内首款、全球第二款单孔腔镜机器人",
+      "唯一获 CE 的儿科单孔机器人",
+      "西班牙公立医院中标 242 万欧元，高于达芬奇 Xi 常见售价",
+      "累计手术 3500+ 例，创新术式近 40 项"
+    ],
+    "specs": [
+      { "label": "切口", "value": "单孔（1 个）" },
+      { "label": "累计手术", "value": "3,500+ 例" },
+      { "label": "2025 出货", "value": "11 台 / 营收约 8,131 万元" },
+      { "label": "海外", "value": "西班牙 242 万欧元 + 四年耗材合同" }
+    ],
+    "price": "未公开（西班牙公立医院中标价 242 万欧元含税）",
+    "releaseDate": "2023-06（NMPA 上市）",
+    "updated": "2026-12",
+    "tags": [
+      "手术机器人",
+      "单孔",
+      "术锐",
+      "原创技术"
+    ],
+    "url": "https://www.surgerii.com/",
+    "sources": [
+      { "label": "北京日报：西班牙中标与耗材合同（2026-12-07）", "url": "https://peking.bjd.com.cn/content/s6b16cde7e4b0e42f8f03dd1e.html" },
+      { "label": "上市保荐书：批证、手术例数与创新术式（2026-06-29）", "url": "https://data.eastmoney.com/notices/detail/A26213/AN202606291826549575.html" },
+      { "label": "虎嗅：2025 年 11 台、营收 8131 万元（2026-11-18）", "url": "http://m.toutiao.com/group/7709513333065433609/" }
+    ]
+  },
+  {
+    "slug": "xag-p150",
+    "image": "/hardware/xag-p150.webp",
+    "imageCredit": "极飞科技",
+    "name": "P150 农业无人飞机",
+    "vendor": "极飞科技 XAG",
+    "category": "agri",
+    "status": "mass",
+    "form": "多旋翼植保机 + 农业无人车",
+    "summary": "极飞已经把自己从「农业无人机公司」改称「农业机器人公司」：天上 P 系列负责喷洒播撒，地面农业无人车补上棚内和低矮果园，再往上叠智慧农场方案。2026 年业务覆盖 70 个国家和地区，海外收入约占总营收 35%，年底或超四成；巴西和美国是最大的两个单一市场，东欧与东南亚增速最快。第三方口径下全球农业无人机市场大疆约 59%、极飞约 17%（国内 63.9% vs 20.8%）。新疆「超级棉田」3000 亩只由两名 90 后管理，产量比周边高 8%、总成本低 23%。",
+    "highlights": [
+      "全球农业无人机份额第二，约 17%",
+      "业务覆盖 70 个国家和地区，海外收入约 35%",
+      "超级棉田 3000 亩仅 2 人管理，成本降 23%",
+      "国内农田无人机普及率仍只有约 8%"
+    ],
+    "specs": [
+      { "label": "全球份额", "value": "约 17%（大疆约 59%）" },
+      { "label": "覆盖", "value": "70 个国家和地区" },
+      { "label": "海外收入占比", "value": "约 35%" },
+      { "label": "超级棉田", "value": "3000 亩 / 2 人 / 成本 -23%" }
+    ],
+    "price": "约 4.5–4.8 万元（P150 渠道套装价，按配置）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "农业机器人",
+      "植保无人机",
+      "极飞",
+      "智慧农业"
+    ],
+    "url": "https://www.xa.com/",
+    "sources": [
+      { "label": "21 世纪经济报道：海外占比与超级棉田（2026-06-29）", "url": "https://m.21jingji.com/article/20260629/herald/1070f30d489faea018fbb8a8f24b9e32_zaker.html" },
+      { "label": "东方财富研报：全球份额 59% / 17.1%（2026-04-11）", "url": "https://pdf.dfcfw.com/pdf/H301_AP202604151821235746_1.pdf" }
+    ]
+  },
+  {
+    "slug": "fengjiang-at2",
+    "image": "/hardware/fengjiang-at2.webp",
+    "imageCredit": "丰疆智能",
+    "name": "疆驭农机自动驾驶套件",
+    "vendor": "丰疆智能 FJDynamics",
+    "category": "agri",
+    "status": "mass",
+    "form": "后装农机智驾套件",
+    "summary": "不给农户换整机，而是给存量拖拉机、插秧机、收割机「装智驾」：北斗 + RTK + 惯导融合，方向盘、10.1 英寸触控屏加姿态传感器，作业精度 ±2.5cm，装车不超过 1 天，成本只有新机的几分之一——这条后装路线让它在欧洲劳动力短缺的市场跑得很快。按弗若斯特沙利文 2025 年出货量口径，丰疆是全球第三大农业自动驾驶套件供应商（份额约 9.7%）、改装套件全球第二（17.5%）；营收 2023–2025 年为 5.30 / 5.70 / 7.40 亿元，2025 年同比 +29.8%、毛利率 65.8%，产品卖到 110 多个国家、海外收入超九成，2026 年 6 月二次递表港交所。",
+    "highlights": [
+      "后装套件，1 天内装完，成本为新机几分之一",
+      "作业精度 ±2.5cm，北斗 + RTK + 惯导",
+      "2025 营收 7.40 亿元（+29.8%），毛利率 65.8%",
+      "改装套件全球第二，覆盖 110 多个国家"
+    ],
+    "specs": [
+      { "label": "作业精度", "value": "±2.5 cm" },
+      { "label": "全球份额", "value": "9.7%（总）/ 17.5%（改装）" },
+      { "label": "2025 营收", "value": "7.40 亿元（+29.8%）" },
+      { "label": "覆盖", "value": "110+ 国家，海外收入超九成" }
+    ],
+    "price": "未公开（后装套件按机型报价，约为整机几分之一）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "农业机器人",
+      "农机智驾",
+      "丰疆",
+      "后装"
+    ],
+    "url": "https://www.fjdynamics.com/",
+    "sources": [
+      { "label": "钛媒体：全球第三 / 改装第二与营收（2026-06-11）", "url": "https://www.tmtpost.com/8024402.html" },
+      { "label": "界面新闻：110 多国与二次递表（2026-08-28）", "url": "https://www.jiemian.com/article/15012432.html" },
+      { "label": "福建省工信厅：疆驭 AT2MAX 精度 2.5cm（2026-04-23）", "url": "http://gxt.fj.gov.cn/zwgk/xw/hydt/snhydt/202604/t20260423_7130474.htm" }
+    ]
+  },
+  {
+    "slug": "deeprobotics-lynx-m20",
+    "image": "/hardware/deeprobotics-lynx-m20.webp",
+    "imageCredit": "云深处科技",
+    "name": "山猫 M20 轮足机器人",
+    "vendor": "云深处科技 Deep Robotics",
+    "category": "agri",
+    "status": "mass",
+    "form": "轮足复合行业机",
+    "summary": "四足加轮子的折中解法：平路用轮子跑得快，遇到台阶烂路再切足式越障。33kg 中型机身、16 关节、负载 15kg，IP66 防护、-20℃ 到 55℃ 都能干，最小能穿 50cm 窄道，支持热插拔电池和夜间补光，前后对称，倒着走也行。落点已经从变电站、换流站铺到公安巡逻、义乌国际商贸城和新加坡园区，还当过「AI 防汛勇士」的移动平台、进过哀牢山原始森林拍水晶兰。云深处在科创板问询回复中披露，电力巡检产品累计销售超 300 台、进入 100 多个变电站，整体已覆盖 46 个国家和地区。",
+    "highlights": [
+      "轮足复合：平路用轮、烂路用足",
+      "负载 15kg、IP66、-20℃–55℃、穿 50cm 窄道",
+      "电力巡检累计销售 300 台+，进入 100 多个变电站",
+      "整体进入 46 个国家和地区"
+    ],
+    "specs": [
+      { "label": "整机重量 / 负载", "value": "33 kg / 15 kg" },
+      { "label": "防护 / 温域", "value": "IP66 / -20℃ 至 55℃" },
+      { "label": "最小通行", "value": "50 cm" },
+      { "label": "电力巡检", "value": "300 台+ / 100+ 变电站" }
+    ],
+    "price": "未公开（行业机型按配置与项目报价）",
+    "releaseDate": null,
+    "updated": "2026-12",
+    "tags": [
+      "特种机器人",
+      "轮足",
+      "云深处",
+      "巡检"
+    ],
+    "url": "https://www.deeprobotics.cn/",
+    "sources": [
+      { "label": "科创板问询回复：电力巡检 300 台与里程碑（2026-08-07）", "url": "http://static.sse.com.cn/stock/disclosure/announcement/c/202608/002190_20260807_MP3Z.pdf" },
+      { "label": "财经网：山猫 M20 参数与场景（2026-03）", "url": "http://m.caijing.com.cn/s/202603/5149494" },
+      { "label": "新浪科技：50cm 窄道、15kg 负载（2025-10-13）", "url": "http://finance.sina.cn/tech/2025-10-13/detail-infttnsp3014430.d.html" }
+    ]
   }
 ]

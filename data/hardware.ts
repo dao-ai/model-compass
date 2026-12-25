@@ -23,6 +23,9 @@ export const hardwareCategoryLabels: Record<Hardware["category"], string> = {
   service: "服务与陪伴机器人",
   dexterity: "灵巧手与机械臂",
   wearable: "AI 随身硬件",
+  logistics: "物流与仓储机器人",
+  medical: "医疗手术机器人",
+  agri: "农业与特种机器人",
 };
 
 /** 分类的一句话说明，列表页与首页共用，避免读者对着分类名猜 */
@@ -37,6 +40,9 @@ export const hardwareCategoryNotes: Record<Hardware["category"], string> = {
   service: "陪伴、家用与桌面服务机器人，看留存和交付，不看参数堆料",
   dexterity: "灵巧手与机械臂，看自由度、负载与单手成本",
   wearable: "AI 随身硬件，看是不是真能被天天戴出门",
+  logistics: "货架到人、料箱与托盘自动化，看单仓吞吐和海外订单",
+  medical: "骨科、腔镜与单孔，看装机量、手术例数与耗材收入",
+  agri: "天上飞的植保机、地里跑的智驾农机与轮足巡检机，看替代了哪一段人工作业",
 };
 
 export const hardwareCategoryOptions = Object.entries(hardwareCategoryLabels).map(
