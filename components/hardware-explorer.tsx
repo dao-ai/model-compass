@@ -11,6 +11,7 @@ import {
   hardwareStatusOptions,
 } from "@/data/hardware";
 import { createSearcher } from "@/lib/search";
+import { nodeMonth } from "@/lib/format";
 import { HardwareCard } from "@/components/hardware-card";
 import { DEFAULT_PAGE_SIZE, PaginationNav } from "@/components/pagination-nav";
 import { Button } from "@/components/ui/button";
@@ -58,7 +59,7 @@ function syncUrl(next: {
   if ("category" in next) apply("category", next.category, ["all"]);
   if ("status" in next) apply("status", next.status, ["all"]);
   if ("vendor" in next) apply("vendor", next.vendor, ["all"]);
-  if ("sort" in next) apply("sort", next.sort, ["default"]);
+  if ("sort" in next) apply("sort", next.sort, ["new"]);
   if ("page" in next) apply("page", next.page, ["", "1"]);
   const qs = url.searchParams.toString();
   window.history.replaceState(
@@ -73,7 +74,8 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
   const [category, setCategory] = useState<string>("all");
   const [status, setStatus] = useState<string>("all");
   const [vendor, setVendor] = useState<string>("all");
-  const [sort, setSort] = useState<SortKey>("default");
+  // 默认按节点从新到旧：硬件是「什么时候出现」比「我手写的品类顺序」更有用的检索入口
+  const [sort, setSort] = useState<SortKey>("new");
   const [page, setPage] = useState(1);
   const listTopRef = useRef<HTMLDivElement>(null);
 
@@ -147,16 +149,17 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
     });
     let out = search(q, filtered);
 
-    // 精选顺序 = JSON 里的手写顺序：按品类铺开、同类里代表机型在前
+    // 默认「最新节点」：字段可能带说明文字，用 nodeMonth 归一成 YYYY-MM 再倒序
     if (sort === "new") {
       out = [...out].sort(
         (a, b) =>
-          (b.releaseDate ?? "").localeCompare(a.releaseDate ?? "") ||
+          nodeMonth(b.releaseDate).localeCompare(nodeMonth(a.releaseDate)) ||
           a.name.localeCompare(b.name, "zh-CN"),
       );
     } else if (sort === "name") {
       out = [...out].sort((a, b) => a.name.localeCompare(b.name, "zh-CN"));
     }
+    // 「精选顺序」= JSON 里的手写顺序：按品类铺开、同类里代表机型在前
     return out;
   }, [items, search, q, category, status, vendor, sort]);
 
@@ -202,14 +205,14 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
     setCategory("all");
     setStatus("all");
     setVendor("all");
-    setSort("default");
+    setSort("new");
     resetPage();
     syncUrl({
       q: "",
       category: "all",
       status: "all",
       vendor: "all",
-      sort: "default",
+      sort: "new",
       page: "1",
     });
   };
@@ -285,12 +288,12 @@ export function HardwareExplorer({ items }: { items: Hardware[] }) {
             }}
           >
             <SelectTrigger aria-label="排序方式" className="min-w-[7.5rem]">
-              <SelectValue placeholder="精选顺序">{sortLabels[sort]}</SelectValue>
+              <SelectValue placeholder="最新节点">{sortLabels[sort]}</SelectValue>
             </SelectTrigger>
             <SelectContent>
               <SelectGroup>
-                <SelectItem value="default">精选顺序</SelectItem>
                 <SelectItem value="new">最新节点</SelectItem>
+                <SelectItem value="default">精选顺序</SelectItem>
                 <SelectItem value="name">按名称</SelectItem>
               </SelectGroup>
             </SelectContent>

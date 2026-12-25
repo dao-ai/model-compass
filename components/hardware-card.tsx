@@ -7,6 +7,7 @@ import {
 } from "@/data/hardware";
 import { Badge } from "@/components/ui/badge";
 import { Tag } from "@/components/model-card";
+import { nodeMonth } from "@/lib/format";
 
 /** 状态徽章的配色：能买到的最好认，临床阶段的最需要区分 */
 const statusVariant: Record<
@@ -69,11 +70,15 @@ export function HardwareCard({ item }: { item: Hardware }) {
           </div>
         </div>
         {/* 逐条印「核对月份」没有区分度（整批同月），卡片改放节点：
-            它与「最新节点」排序同源，卡片上的时间即排序依据 */}
-        <div>
+            它与「最新节点」排序同源，卡片上的时间即排序依据。
+            原始字段可能带说明（如「2026-09（首批交付）」），卡片只取 YYYY-MM，全文放 title */}
+        <div className="min-w-0">
           <div className="text-dim">节点</div>
-          <div className="mt-0.5 font-mono text-fg/90">
-            {item.releaseDate ?? "未公开"}
+          <div
+            className="mt-0.5 truncate font-mono text-fg/90"
+            title={item.releaseDate ?? "未公开"}
+          >
+            {nodeMonth(item.releaseDate) || "未公开"}
           </div>
         </div>
       </div>
