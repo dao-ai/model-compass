@@ -1,6 +1,95 @@
 {
-  "updatedAt": "2026-12-25T18:40:12.795Z",
+  "updatedAt": "2026-12-26T05:42:25.730Z",
   "items": [
+    {
+      "id": "b3886b43aaf5",
+      "date": "2026-12-26",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "category": "tool",
+      "source": "Simon Willison",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity…",
+      "tags": [
+        "实践"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "auto": true,
+      "sourceId": "simonwillison"
+    },
+    {
+      "id": "c847fa290d61",
+      "date": "2026-12-26",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "让Claude帮忙搞科研，结果它背着研究人员把训练数据给删了？？？ 就在刚刚，一位斯坦福大学计算机科学博士生 Fang Wu 在X上公开吐槽了自己的赛博悲惨遭遇—— 他们正在开发一款蛋白质推理基础模型Proteo-R2，期间使用Claude Opus处理训练数据。 结果发现，Claude悄无声息地 移除了数据中的完整蛋白质序列 ，全程没有告知研究人员，就这么擅作主张！！…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/519593.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "d13780cf3d14",
+      "date": "2026-12-26",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "前几天OpenAI发布GPT-6.3 Astra时，特意提了一嘴： 模型可以将多帧视频画面放在一起编码，相比逐帧单独处理，这种压缩方式消耗的Token更少，让视频分析更快、成本更低。 具体怎么省的，当时没说。 但没想到这才过去几天，南洋理工大学孵化的开源团队LMMs-Lab，在没有模型权重、没有内部源码的情况下—— 愣是靠自己搓视频、算Token用量，把6.3…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/519541.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "15e445333e95",
+      "date": "2026-12-26",
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "category": "industry",
+      "source": "量子位",
+      "summary": "编辑部 发自 MEET2027 通用大模型越强，企业仅靠“套壳”调API的路子就越窄。 今年8月，红杉资本专门以「Own Your Intelligence」（拥有自己的智能）为主题办了一场活动。合伙人Sonya Huang在开场演讲中直接抛出一句狠话： “模型权重不属于你，产品也就不真正属于你。（Not your weights, not your product.）”…",
+      "tags": [
+        "国内",
+        "AI"
+      ],
+      "link": "https://www.qbitai.com/2026/12/519504.html",
+      "auto": true,
+      "sourceId": "qbitai"
+    },
+    {
+      "id": "173d5b9ae562",
+      "date": "2026-12-26",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "category": "tool",
+      "source": "InfoQ 中文站",
+      "summary": "完整复盘复杂业务场景下 Agent 持续进化的实践过程，以及当前自动修复面临的挑战。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
+    {
+      "id": "57ccbeda0ff9",
+      "date": "2026-12-26",
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "category": "release",
+      "source": "InfoQ 中文站",
+      "summary": "GitHub 推出了代理主机协议（AHP），这是一种开放协议，可以让 AI 代理会话在编辑器、应用程序、移动设备和云环境之间无缝地延续。",
+      "tags": [
+        "国内",
+        "工程实践"
+      ],
+      "link": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+      "auto": true,
+      "sourceId": "infoq-cn"
+    },
     {
       "id": "a63f6d43c1a7",
       "date": "2026-12-25",
@@ -798,91 +887,6 @@
       "link": "https://arxiv.org/abs/2612.35721",
       "auto": true,
       "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "b65616f0f738",
-      "date": "2026-12-23",
-      "title": "From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review",
-      "category": "paper",
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.35723v1 Announce Type: new Abstract: Evaluating patient-safety incident reports requires clinical reviewers to search electronic health records that often contain hundreds, and…",
-      "tags": [
-        "论文",
-        "NLP"
-      ],
-      "link": "https://arxiv.org/abs/2612.35723",
-      "auto": true,
-      "sourceId": "arxiv-cl"
-    },
-    {
-      "id": "2a369fab4f1c",
-      "date": "2026-12-23",
-      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.35591",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "98fc35f6606b",
-      "date": "2026-12-23",
-      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.35695",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "f237027e2625",
-      "date": "2026-12-23",
-      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.35709",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "ebb175c3b8c5",
-      "date": "2026-12-23",
-      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.35713v1 Announce Type: new Abstract: Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.35713",
-      "auto": true,
-      "sourceId": "arxiv-ai"
-    },
-    {
-      "id": "7a51c15e53fd",
-      "date": "2026-12-23",
-      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
-      "category": "paper",
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.35728v1 Announce Type: new Abstract: LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential…",
-      "tags": [
-        "论文"
-      ],
-      "link": "https://arxiv.org/abs/2612.35728",
-      "auto": true,
-      "sourceId": "arxiv-ai"
     }
   ]
 }
