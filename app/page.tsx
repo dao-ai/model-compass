@@ -122,8 +122,7 @@ export default async function HomePage() {
           </div>
 
           <h1 className="fade-up mt-6 text-balance text-display font-semibold leading-[1.15] tracking-tight md:text-hero">
-            把模型、Agent 和 AI 动态
-            <br />
+            把模型、Agent 和 AI 动态{" "}
             <span className="bg-gradient-to-r from-brand to-brand-2 bg-clip-text text-transparent">
               收进一个地方
             </span>
