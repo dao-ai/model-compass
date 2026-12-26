@@ -45,13 +45,13 @@ export default async function SkillsPage() {
             <span className="h-1.5 w-1.5 rounded-full bg-brand" />
             Skills · 已收录 {skills.length} 个（{textOnlyCount} 个纯文本不带脚本）
           </div>
-          <h1 className="mt-5 max-w-3xl text-display font-semibold leading-[1.15] tracking-tight">
+          <h1 className="mt-5 text-display font-semibold leading-[1.15] tracking-tight">
             热门 Skills，
             <span className="bg-gradient-to-r from-brand to-brand-2 bg-clip-text text-transparent">
               给 AI 装上一套做事流程
             </span>
           </h1>
-          <p className="mt-4 max-w-2xl text-body leading-relaxed text-muted">
+          <p className="mt-4 text-body leading-relaxed text-muted">
             MCP 是给 AI 接工具和数据，Skill 是教 AI 一套做事的
             <strong className="font-medium text-fg/90">流程和本领</strong>
             （一个 <span className="font-mono text-fg/85">SKILL.md</span> 加可选脚本）。

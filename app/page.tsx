@@ -121,7 +121,7 @@ export default async function HomePage() {
             {hardware.length} 款智能硬件 · {vendorCounts.size} 个厂商
           </div>
 
-          <h1 className="fade-up mt-6 max-w-4xl text-balance text-display font-semibold leading-[1.15] tracking-tight md:text-hero">
+          <h1 className="fade-up mt-6 text-balance text-display font-semibold leading-[1.15] tracking-tight md:text-hero">
             把模型、Agent 和 AI 动态
             <br />
             <span className="bg-gradient-to-r from-brand to-brand-2 bg-clip-text text-transparent">
@@ -129,7 +129,7 @@ export default async function HomePage() {
             </span>
           </h1>
 
-          <p className="fade-up mt-5 max-w-2xl text-body leading-relaxed text-muted">
+          <p className="fade-up mt-5 text-body leading-relaxed text-muted">
             按能力、厂商、开源状态查模型，按场景与形态找 Agent 工具，按时间线跟行业变化。
             不做资讯搬运，只做能查、能比、能用的结构化资料。
           </p>

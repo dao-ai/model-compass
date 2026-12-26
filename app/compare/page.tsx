@@ -10,15 +10,11 @@ export default async function ComparePage() {
   const models = await getModels();
   return (
     <main className="page-shell pb-10 pt-14">
-      <div className="max-w-2xl">
-        <h1 className="text-display font-semibold tracking-tight">
-          模型对比
-        </h1>
-        <p className="mt-3 text-note leading-relaxed text-muted">
-          选最多 4 个模型，按同一套维度并排看。先看上下文和价格是否符合场景，
-          再看能力标签与定位描述。
-        </p>
-      </div>
+      <h1 className="text-display font-semibold tracking-tight">模型对比</h1>
+      <p className="mt-3 text-note leading-relaxed text-muted">
+        选最多 4 个模型，按同一套维度并排看。先看上下文和价格是否符合场景，
+        再看能力标签与定位描述。
+      </p>
 
       <div className="mt-9">
         <CompareBoard models={models} />

@@ -18,14 +18,10 @@ export default async function ResourcesPage() {
   const resources = await getResources();
   return (
     <main className="page-shell pb-10 pt-14">
-      <div className="max-w-2xl">
-        <h1 className="text-display font-semibold tracking-tight">
-          学习资源
-        </h1>
-        <p className="mt-3 text-note leading-relaxed text-muted">
-          从会写到会搭：提示词、检索增强、Agent 架构与本地部署，按入门到实战排列。
-        </p>
-      </div>
+      <h1 className="text-display font-semibold tracking-tight">学习资源</h1>
+      <p className="mt-3 text-note leading-relaxed text-muted">
+        从会写到会搭：提示词、检索增强、Agent 架构与本地部署，按入门到实战排列。
+      </p>
 
       <div className="mt-9 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {resources.map((r) => (

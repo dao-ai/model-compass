@@ -45,13 +45,13 @@ export default async function McpPage() {
             <span className="h-1.5 w-1.5 rounded-full bg-brand" />
             MCP 服务 · 已收录 {servers.length} 个（{remoteCount} 个远程可直连）
           </div>
-          <h1 className="mt-5 max-w-3xl text-display font-semibold leading-[1.15] tracking-tight">
+          <h1 className="mt-5 text-display font-semibold leading-[1.15] tracking-tight">
             MCP 服务，
             <span className="bg-gradient-to-r from-brand to-brand-2 bg-clip-text text-transparent">
               照着装就能用
             </span>
           </h1>
-          <p className="mt-4 max-w-2xl text-body leading-relaxed text-muted">
+          <p className="mt-4 text-body leading-relaxed text-muted">
             MCP 是让 AI 接上外部工具和数据的标准接口。这里挑好了常用的服务，
             写清它<strong className="font-medium text-fg/90">能帮你干什么</strong>、
             <strong className="font-medium text-fg/90">怎么连</strong>——
