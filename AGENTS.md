@@ -38,6 +38,35 @@ npm run export:site         # 导出站点
 5. **中文文案为主**：界面文案、数据字段描述统一简体中文；英文资讯的中文译稿在 `data/news.zh.json`。
 6. **内容是给人看的**：新增条目要写清"能干什么/怎么装/多少钱"，面向小白，不要堆术语。
 
+## 硬件配图规范
+
+`public/hardware/` 下的图**全部是 1000×667、RGB、webp quality 88**，文件名等于条目 `slug`，`data/hardware.json` 里写 `image: "/hardware/<slug>.webp"`。新增硬件条目不配图等于卡片开天窗，必须补。
+
+### 来源降级链（按顺序试，前一级拿到合格图就停）
+
+1. **厂商官方产品页 / 官方商店**的 `og:image` 或商品主图——型号最准。
+2. **厂商官方区域站**——同一产品在不同区域站（`fanucamerica.com` / `fanuc.eu` / `store.ultimaker.com`）的图尺寸可能差一个量级，一处小图另一处可能是原图。
+3. **厂商官方新闻稿 / press 库**——常带 3000px 原图。
+4. 以上都小于 **800px** 时，才降级用官方授权经销商或行业媒体的产品图，但 `imageCredit` 仍写**厂商名**，不写媒体名。
+
+**不要用**：带水印的图、带文字标注的促销图、多产品拼图、AI 生成的「示意图」。产品图要对得上具体型号，同系列不同型号外观一致时可用，但必须在 `imageCredit` 只写厂商名、不写具体型号。
+
+### 处理算法
+
+统一走 `scripts/hardware-image.py`，不要每次手搓：
+
+```
+python scripts/hardware-image.py  slug=原图路径 [slug=原图路径 ...]
+```
+
+它取四边采样点的中位数作背景色 → 与背景色差 > 28 的像素为前景、求 bbox → 主体按高度缩放到 633px（预留 2.5% 边）→ 居中贴到同色画布 → 存 webp 88。**背景不均匀时自动切换成整图 cover 缩放 + 居中裁切**（判据是四边像素标准差 ≥ 6）。
+
+### 已踩过的坑
+
+- **原图背景是渐变时，不能「提取主体贴纯色画布」**：边缘会出现肉眼可见的矩形接缝（UR20 的米白渐变背景踩过）。这类图必须走 cover，背景连续，代价是上下各切掉一点留白。
+- **1:1 方形原图配 3:2 画幅**：主体高度往往超过 667 能容纳的比例，走 bbox 方案会被留白挤小、走 cover 方案会切底座。先看 bbox 高宽比，接近或超过 3:2 就直接 cover。
+- **`one.robotics.abb.com` 的 medias 接口按尺寸生成**：`<尺寸>-<文件名>.jpg?context=<base64>` 里的 base64 锁死了尺寸和文件名，改尺寸前缀会 400。拿不到大图时接受最小可用尺寸，别硬试。
+
 ## UI 组件：shadcn/ui
 
 写任何界面之前先看 `components/ui/` 有没有现成的；没有就 `npx shadcn@latest add <name>` 再按本节改写，不要回退到手搓 `<button>` / `<select>` / Chip / 抽屉 / 骨架屏。
@@ -94,10 +123,12 @@ npm run export:site         # 导出站点
 - **气泡和图例自己写**：`<Tooltip content={...}>` 用项目 token 拼 HTML（`bg-panel` + `border-line` + `text-label`）；虚线系列在 Recharts 自带图例里画不成虚线，所以 `SERIES` 带 `dashed` 标记，图例用 `repeating-linear-gradient` 拼出虚线色块。
 - **体积**：recharts 单独一个 chunk，未压缩 410KB / gzip 115KB，**只进首页**（`/models`、`/compare`、`/news`、`/agents` 都不加载它）；首页首屏 JS 因此是 1119KB 未压缩 / 343KB gzip。这个代价认了，但**别把图表组件引到列表页**。
 
-## 本机构建的两个坑
+## 本机构建的几个坑
 
 - **构建前先归档旧产物**：把 `.next`、`out` **移动**到 `/tmp` 或改名备份，**不要删除**——Next 清理旧目录会触发本机的批量删除保护而构建失败。
 - **Windows 下没有 Bash**：命令一律用 PowerShell，不要用 heredoc；脚本先落成 `.py`/`.mjs` 再执行。
+- **`deploy.ps1 -Include` 要吃数组**：参数类型是 `string[]`，在命令行传 `-Include "a.tsx,b.tsx"` 不会被拆分，脚本会报「待提交文件不存在」。要么用 `-All`，要么在 PowerShell 里写成 `-Include @("a.tsx","b.tsx")`。
+- **本机直连 github.com 会超时或连接重置**：需要代理 `127.0.0.1:7897`；代理不通时先试直连一次，仍失败就如实报错，不要解析残缺响应。
 
 ## 改完怎么验
 
