@@ -1,5 +1,216 @@
 [
   {
+    "slug": "fanuc-m-10id-12",
+    "image": "/hardware/fanuc-m-10id-12.webp",
+    "imageCredit": "发那科",
+    "name": "M-10iD/12",
+    "vendor": "发那科（FANUC）",
+    "category": "industrial",
+    "status": "mass",
+    "form": "六轴关节型，臂展 1441 mm，中空手臂与中空手腕内置线缆，本体 IP54（标配）/IP65（选配），手腕与 J3 臂 IP67（标配）",
+    "summary": "发那科 M-10iD/12 为 12 kg 级小型六轴搬运机器人，臂展 1441 mm、重复定位精度 ±0.02 mm（ISO 9283）、本体 145 kg，面向紧凑单元上下料、分拣与码垛。线缆经中空臂内走；手腕与 J3 臂标配 IP67，本体 IP65、ROBOGUIDE 离线编程、视觉与力控均为选配或另购。",
+    "highlights": [
+      "12 kg 负载与 1441 mm 臂展",
+      "ISO 9283 重复定位精度 ±0.02 mm",
+      "中空臂与手腕内走线缆，减少周边干涉",
+      "手腕/J3 臂标配 IP67，本体 IP65 选配"
+    ],
+    "specs": [
+      {
+        "label": "负载",
+        "value": "12 kg"
+      },
+      {
+        "label": "臂展",
+        "value": "1441 mm"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "±0.02 mm（ISO 9283）"
+      },
+      {
+        "label": "轴数",
+        "value": "6 轴"
+      },
+      {
+        "label": "本体重量",
+        "value": "145 kg"
+      },
+      {
+        "label": "防护等级",
+        "value": "本体 IP54（标配）/ IP65（选配）；手腕与 J3 臂 IP67（标配）"
+      }
+    ],
+    "price": "官方未公布（需询价）",
+    "releaseDate": "官方未公布（未查到官方首发月份）",
+    "updated": "2026-12",
+    "tags": [
+      "工业机器人",
+      "六轴关节型",
+      "小型搬运",
+      "机床上下料",
+      "码垛",
+      "发那科"
+    ],
+    "url": "https://www.fanuc.eu/eu-en/product/robot/m-10id12",
+    "sources": [
+      {
+        "label": "FANUC 欧洲官方 M-10iD/12 产品页：12 kg 负载、1441 mm 臂展、6 轴、±0.02 mm 重复定位精度（ISO 9283）、145 kg 本体重量、1 kW 平均功耗、本体 IP54 标配/IP65 选配、手腕与 J3 臂 IP67、R-30iB Plus 控制器",
+        "url": "https://www.fanuc.eu/eu-en/product/robot/m-10id12"
+      },
+      {
+        "label": "FANUC America 官方 M-10iD/12 产品页：紧凑单元与码垛应用、中空臂与手腕线缆内置、145 kg 本体重量、R-30iB Plus 控制器；食品级版本与 ROBOGUIDE 离线编程为选配/另购",
+        "url": "https://www.fanucamerica.com/products/robot/m-10id-12"
+      },
+      {
+        "label": "FANUC America 2019-07-17 官方新闻稿：M-10iD/12 定位下一代紧凑型搬运机器人，内走线弧形 J2 臂；示例配套 FS-15iA 力传感器相位匹配与轮廓选配功能（另购）",
+        "url": "https://www.fanucamerica.com/press-releases/fanuc-demonstrates-automation-solutions-for-the-woodworking-industry-at-awfs-fair-2019"
+      }
+    ]
+  },
+  {
+    "slug": "abb-irb-1600-10-145",
+    "image": "/hardware/abb-irb-1600-10-145.webp",
+    "imageCredit": "ABB",
+    "name": "IRB 1600-10/1.45",
+    "vendor": "ABB（ABB 机器人）",
+    "category": "industrial",
+    "status": "mass",
+    "form": "六轴关节型，臂展 1.45 m，整机 IP54 标准防护，Foundry Plus 2 铸造防护可达 IP67（选配），支持地面、壁挂、倾斜、倒装与支架安装",
+    "summary": "ABB IRB 1600-10/1.45 为 10 kg 级通用六轴机器人，臂展 1.45 m、位置重复精度 0.05 mm、路径 0.13 mm，面向弧焊、上下料与物料搬运。最高速功耗 0.58 kW、噪声低于 70 dB(A)，标准 IP54；Foundry Plus 2（IP67）与外轴为选配。",
+    "highlights": [
+      "10 kg 负载、1.45 m 臂展，六轴通用",
+      "位置重复精度 0.05 mm，路径 0.13 mm",
+      "功耗 0.58 kW，噪声低于 70 dB(A)",
+      "Foundry Plus 2 IP67 防护为选配"
+    ],
+    "specs": [
+      {
+        "label": "负载",
+        "value": "10 kg"
+      },
+      {
+        "label": "臂展",
+        "value": "1.45 m"
+      },
+      {
+        "label": "位置重复定位精度",
+        "value": "0.05 mm（ISO 9283；路径重复精度 0.13 mm）"
+      },
+      {
+        "label": "轴数",
+        "value": "6 轴（外轴及 MultiMove 为选配）"
+      },
+      {
+        "label": "本体重量",
+        "value": "250 kg"
+      },
+      {
+        "label": "防护等级",
+        "value": "整机 IP54（标配，敏感件 IP67）；Foundry Plus 2 IP67（选配）"
+      }
+    ],
+    "price": "官方未公布（需询价）",
+    "releaseDate": "官方未公布（未查到官方首发月份）",
+    "updated": "2026-12",
+    "tags": [
+      "工业机器人",
+      "六轴关节型",
+      "弧焊",
+      "机床上下料",
+      "物料搬运",
+      "ABB"
+    ],
+    "url": "https://one.robotics.abb.com/en/p/IRB-1600",
+    "sources": [
+      {
+        "label": "ABB 官方 IRB 1600 数据表 PR10282EN_R8：IRB 1600-10/1.45 负载 10 kg、臂展 1.45 m、位置重复精度 0.05 mm、路径重复精度 0.13 mm、250 kg 本体重量、0.58 kW 功耗、IP54 标配与 Foundry Plus 2 IP67 选配、6 轴（外轴/MultiMove 选配）、安装方式",
+        "url": "https://search.abb.com/library/Download.aspx?DocumentID=PR10282EN_R8&LanguageCode=en&DocumentPartId=&Action=Launch"
+      },
+      {
+        "label": "ABB Robotics 官方 IRB 1600 产品页：四种型号、TrueMove/QuickMove 运动控制、IP54 标配与 Foundry Plus IP67 选配、0.58 kW 功耗、<70 dB 噪音、应用场景",
+        "url": "https://one.robotics.abb.com/en/p/IRB-1600"
+      },
+      {
+        "label": "ABB 官方 IRB 1600 中文产品页：整机 IP54 与敏感件 IP67 标配、可选铸造专家型 IP67、0.58 kW 功耗、低于 70 dB(A) 噪声、装配/弧焊/上下料等应用",
+        "url": "https://www.new.abb.com/products/robotics/zh/robots/articulated-robots/irb-1600"
+      }
+    ]
+  },
+  {
+    "slug": "ur-ur20",
+    "image": "/hardware/ur-ur20.webp",
+    "imageCredit": "优傲机器人",
+    "name": "UR20",
+    "vendor": "优傲机器人（Universal Robots）",
+    "category": "industrial",
+    "status": "mass",
+    "form": "六轴协作机器人，臂展 1750 mm、底座占地 Ø245 mm、机械臂 IP65，标配法兰力/扭矩传感；25 kg 扩展负载须满足手册边界条件",
+    "summary": "优傲 UR20 为 20 kg 负载、1750 mm 臂展的六轴协作机器人，位姿重复精度 ±0.1 mm（ISO 9283）、本体 64 kg、最大 TCP 速度 5 m/s，用于码垛、上下料与焊接。力/扭矩传感与机械臂 IP65 为标配；25 kg 扩展负载需满足手册边界条件，OEM 控制箱与注塑机接口为选配。",
+    "highlights": [
+      "20 kg 负载、1750 mm 臂展",
+      "位姿重复精度 ±0.1 mm（ISO 9283）",
+      "机械臂 IP65，最大 TCP 速度 5 m/s",
+      "25 kg 扩展负载需满足手册边界条件"
+    ],
+    "specs": [
+      {
+        "label": "负载",
+        "value": "20 kg（25 kg 扩展负载需满足手册边界条件）"
+      },
+      {
+        "label": "臂展",
+        "value": "1750 mm"
+      },
+      {
+        "label": "位姿重复定位精度",
+        "value": "±0.1 mm（ISO 9283）"
+      },
+      {
+        "label": "轴数",
+        "value": "6 个旋转关节"
+      },
+      {
+        "label": "机械臂防护等级",
+        "value": "IP65（控制箱 IP44；OEM 控制箱与注塑机接口为选配）"
+      },
+      {
+        "label": "最大 TCP 速度",
+        "value": "5 m/s"
+      }
+    ],
+    "price": "官方未公布（需询价）",
+    "releaseDate": "2022-06（2022-06-21 慕尼黑发布新闻稿）",
+    "updated": "2026-12",
+    "tags": [
+      "协作机器人",
+      "六轴关节型",
+      "码垛",
+      "机床上下料",
+      "焊接",
+      "优傲"
+    ],
+    "url": "https://www.universal-robots.cn/products/ur20-1750",
+    "sources": [
+      {
+        "label": "Universal Robots 官方 UR20 技术规格表（2026-12 更新）：20 kg 负载、25 kg 边界条件扩展负载、1750 mm 臂展、6 旋转关节、±0.1 mm 位姿重复精度（ISO 9283）、5 m/s 最大 TCP 速度、IP65、Ø245 mm 占地、64 kg 重量、750 W 最大功率、26 项可配置安全功能、力/扭矩传感；OEM 版本与注塑机接口标注选配",
+        "url": "https://www.universal-robots.com/manuals/EN/DataSheets/UR20_techsheet_pdf_online/UR20_techsheet_en.pdf"
+      },
+      {
+        "label": "优傲机器人中国官方 UR20-1750 产品页：20 kg 负载与 25 kg 扩展负载、1750 mm 工作半径、5 m/s 最大 TCP 速度、64 kg 本体重量、IP65 与 ISO Class 4 洁净室、M8 8 针工具连接器、码垛/上下料/焊接应用",
+        "url": "https://www.universal-robots.cn/products/ur20-1750"
+      },
+      {
+        "label": "Universal Robots 官方 UR20 用户手册技术规格页：20 kg 负载（25 kg 需满足手册边界条件）、1750 mm 臂展、±0.1 mm 位姿重复性（ISO 9283）、IP65 机械臂、典型程序约 500 W、PolyScope 编程",
+        "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_19/Content/prod-usr-man/complianceUR20/H_g5_sections/appendix_g5/tech_spec_UR20.htm"
+      },
+      {
+        "label": "Universal Robots 官方 UR20 发布新闻稿（2022-06-21 慕尼黑）：20 kg 负载、1750 mm 臂展、Ø245 mm 占地、可堆至 2 m 标准欧托盘高度及码垛/焊接/机床上下料应用",
+        "url": "https://www.universal-robots.com/de/nachrichten-und-medien/news-center/universal-robots-stellt-neuen-cobot-mit-20-kg-traglast-vor"
+      }
+    ]
+  },
+  {
     "slug": "raise3d-pro3-hs",
     "image": "/hardware/raise3d-pro3-hs.webp",
     "imageCredit": "复志科技",
