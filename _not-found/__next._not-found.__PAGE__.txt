@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/model-compass/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/model-compass/_next/static/chunks/0qmdef3-3semy.js"
+b:"/model-compass/_next/static/chunks/1njfxfvug-4_d.js"
+c:"/model-compass/_next/static/chunks/1nc0ewu1esihq.js"
+d:"/model-compass/_next/static/chunks/3jcdvod9l_wie.js"
+e:"/model-compass/_next/static/chunks/0621k_0ekhua0.js"
+f:I[22016,["$a","$b","$c","$d","$e"],""]
+10:I[97367,["$3"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3"],"$16"]
+18:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"page-prose flex min-h-[60vh] flex-col items-center justify-center text-center","children":[["$","p",null,{"className":"font-mono text-label tracking-widest text-dim","children":"404"}],["$","h1",null,{"className":"mt-3 text-title font-semibold","children":"这条记录还不存在"}],["$","p",null,{"className":"mt-2 text-note text-muted","children":"可能链接过期，或者这个模型尚未收录。"}],["$","div",null,{"className":"mt-6 flex gap-3","children":[["$","$Lf",null,{"href":"/models","className":"rounded-lg bg-brand px-4 py-2 text-note font-medium text-ink","children":"浏览模型库"}],["$","$Lf",null,{"href":"/","className":"rounded-lg border border-line px-4 py-2 text-note text-muted hover:text-fg","children":"返回首页"}]]}]]}],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"模型罗盘 · 模型 / Agent / AI 动态"}],["$","meta","1",{"name":"description","content":"汇总主流大模型、AI Agent 产品、MCP 服务、Skills 与机器人、智能硬件等具身智能产品及行业动态的中文选型索引站，支持按类型、厂商、开源状态筛选与横向对比。"}],["$","meta","2",{"name":"application-name","content":"模型罗盘"}],["$","meta","3",{"name":"keywords","content":"大模型,AI Agent,模型对比,AI 工具,LLM,Agent Skills,Claude Skills,SKILL.md"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"property":"og:title","content":"模型罗盘 · 模型 / Agent / AI 动态"}],["$","meta","6",{"property":"og:description","content":"汇总主流大模型、AI Agent 产品、MCP 服务、Skills 与机器人、智能硬件等具身智能产品及行业动态的中文选型索引站，支持按类型、厂商、开源状态筛选与横向对比。"}],["$","meta","7",{"property":"og:url","content":"https://dao-ai.github.io/model-compass/"}],["$","meta","8",{"property":"og:site_name","content":"模型罗盘"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:image","content":"https://dao-ai.github.io/opengraph-image?a684f3e054565c98"}],["$","meta","11",{"property":"og:image:type","content":"image/png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"模型罗盘 · 模型 / Agent / AI 动态"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"模型罗盘 · 模型 / Agent / AI 动态"}],["$","meta","18",{"name":"twitter:description","content":"汇总主流大模型、AI Agent 产品、MCP 服务、Skills 与机器人、智能硬件等具身智能产品及行业动态的中文选型索引站，支持按类型、厂商、开源状态筛选与横向对比。"}],["$","meta","19",{"name":"twitter:image","content":"https://dao-ai.github.io/opengraph-image?a684f3e054565c98"}],["$","meta","20",{"name":"twitter:image:alt","content":"模型罗盘 · 模型 / Agent / AI 动态"}],["$","meta","21",{"name":"twitter:image:type","content":"image/png"}],["$","meta","22",{"name":"twitter:image:width","content":"1200"}],["$","meta","23",{"name":"twitter:image:height","content":"630"}],["$","link","24",{"rel":"icon","href":"/model-compass/icon.svg?icon.2w0owtq9c99l6.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","25",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$8"}},"u":"$@1a","b":"6jxJGBhDFXApjJmNkzfni"}
+12:null
+1a:true
+8:300
+8:C
+6:"$undefined"
+19:"$undefined"
+13:"$undefined"

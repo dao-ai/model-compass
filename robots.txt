@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://dao-ai.github.io/model-compass/sitemap.xml
